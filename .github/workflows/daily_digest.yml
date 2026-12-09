@@ -33,7 +33,7 @@ jobs:
       - name: Summarize & classify with Gemini API
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: "gemini-3.5-flash-lite"
+          GEMINI_MODEL: "gemini-4-hydrogen"
         run: python src/summarize.py
 
       - name: Render static Web pages
