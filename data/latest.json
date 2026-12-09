@@ -1,27 +1,137 @@
 {
-  "date_jst": "2026-12-09",
+  "date_jst": "2026-12-10",
   "highlights": [
-    "サンプル実行モード: Gemini APIキー設定前のUI確認用ダミーデータです。",
-    "GitHub SecretsにGEMINI_API_KEYを登録すると、収集した最新記事から自動生成されます。"
+    "Googleがレイヤー分解やオブジェクト編集に対応した画像生成AI「Nano Banana 3」を発表し、全ユーザーに順次提供を開始した。",
+    "Anthropicが、高度化するAIのサイバーセーフガード拡充および数学的能力の向上に伴い、暗号解読に関する研究開発をClaudeの利用規約で禁止した。",
+    "Metaが作業効率化とコスト削減を図った「Muse Ember 1.1」を公開し、vLLMプロジェクトも最新のv0.35.0リリースで多様な最先端モデルに対応した。"
   ],
   "items": [
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
-      "pharmacy_flag": true,
-      "title": "【サンプル】マルチモーダル画像・文書編集モデルの業務活用テスト",
+      "pharmacy_flag": false,
+      "title": "Google、レイヤー分解と個別編集が可能な画像生成AI「Nano Banana 3」を発表",
       "published_mmdd": "12/09",
       "tags": [
         "新機能",
+        "性能"
+      ],
+      "summary": "Googleは、画像内の要素を個別に編集し、レイヤー分解や透過背景の生成も可能な最新画像生成モデル「Nano Banana 3」を発表した。",
+      "impact": "プロクリエイター向けのデザインや画像編集プロセスを大幅に効率化する。",
+      "pharmacy_perspective": null,
+      "source_title": "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に　プロのニーズに対応",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/码"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "Anthropic、Claudeの利用規約を改定し暗号解読を禁止",
+      "published_mmdd": "12/09",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Anthropicは、AIの数学的能力の向上やサイバーセーフガード拡充を理由に、Claudeを用いて広く使われている暗号を破る手法の開発などを禁止する規約改定を行った。",
+      "impact": "セキュリティ監査や機密情報の取り扱い方針、利用ポリシーの厳格な再確認が求められる。",
+      "pharmacy_perspective": "調剤薬局業務における患者の要配慮個人情報や医療機密データの安全保持、セキュリティポリシー順守の観点から規約変更の把握が不可欠である。",
+      "source_title": "Anthropic、「Claude」での暗号解読を禁止",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "vLLM v0.35.0がリリース、最先端モデルのサービング機能を拡充",
+      "published_mmdd": "12/08",
+      "tags": [
+        "基盤",
+        "性能"
+      ],
+      "summary": "vLLMプロジェクトは、多種多様な最新モデルの高速サービングやP/Dディスアグリゲーションなどを強化したv0.35.0を公開した。",
+      "impact": "大規模言語モデルのローカルおよびオンプレミス環境における推論基盤の選択肢がさらに広がる。",
+      "pharmacy_perspective": null,
+      "source_title": "vllm-project/vllm v0.35.0",
+      "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Meta、作業効率化とコスト削減を図った「Muse Ember 1.1」を公開",
+      "published_mmdd": "12/09",
+      "tags": [
+        "コスト",
+        "性能"
+      ],
+      "summary": "Metaは最新バージョンとなる「Muse Ember 1.1」を公開し、API利用料金を前バージョンより30％安く設定して提供を開始した。",
+      "impact": "AIエージェントの構築や運用コストを抑制しつつ、高い処理性能を利用可能にする。",
+      "pharmacy_perspective": null,
+      "source_title": "Meta、AIエージェントの作業で威力を発揮する「Muse Ember 1.1」を公開",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2163268.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": true,
+      "title": "すぐに使える「生成AI社内規定」ひな型と管理台帳が無料公開",
+      "published_mmdd": "12/09",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Uravationが、生成AIの社内利用ルールを整備するための規定テンプレートや利用申請書、AIエージェント管理用Excel台帳を無料公開した。",
+      "impact": "組織における生成AIやエージェントの統制・コンプライアンス体制構築を迅速に進められる。",
+      "pharmacy_perspective": "薬局内でのAI利用ガイドラインやセキュリティポリシー、接続状況を管理する文書・台帳の整備にそのまま活用できる。",
+      "source_title": "すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も",
+      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Polaris.AI、AIエージェントの統制・運用基盤「AI Agent Security & Governance」を提供開始",
+      "published_mmdd": "12/08",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Polaris.AIは、AIエージェントのルール策定から安全性診断、権限管理、運用基盤の整備までを一貫して支援する新サービスの提供を開始した。",
+      "impact": "実業務で高度な自律エージェントを安全に運用するためのガバナンス体制を強化できる。",
+      "pharmacy_perspective": null,
+      "source_title": "Polaris.AI、AIエージェントの統制・運用基盤を提供 新サービス「AI Agent Security & Governance」",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2162957.html"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Cohereの音声認識モデル「Transcribe 2 Nano」のオンデバイス運用が進展",
+      "published_mmdd": "12/09",
+      "tags": [
+        "性能",
         "コスト"
       ],
-      "summary": "これはフェーズ1のWeb表示を確認するためのサンプル記事です。本番実行時はsources.yamlで収集した実ニュースがここに表示されます。",
-      "impact": "カテゴリ別表示やフィルタUI、アーカイブ遷移の動作を事前に検証できます。",
-      "pharmacy_perspective": "薬局活用フラグが付いた記事には、このように専用の薬局視点ブロックが表示されます。",
-      "source_title": "GitHub Actions 動作確認サンプル",
-      "source_url": "https://github.com/"
+      "summary": "Cohereの新音声認識モデルについて、ONNX形式への変換と4ビット量子化による軽量化が進められ、ローカル環境での実用的なリアルタイム文字起こしへの応用が示されている。",
+      "impact": "クラウドに依存しない高速かつセキュアな音声データ処理のローカル実装が容易になる。",
+      "pharmacy_perspective": null,
+      "source_title": "Earshot: speech to text that stays on your device",
+      "source_url": "https://simonwillison.net/2026/Dec/8/earshot/"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AXLBITがAmazon Bedrock Agent Coreを活用した帳票確認・転記の自動化を実現",
+      "published_mmdd": "12/09",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "AXLBIT株式会社は、Amazon Bedrock Agent Coreを用いて帳票の確認から転記に至る業務をマルチエージェントで自動化する仕組みを構築した。",
+      "impact": "定型的なバックオフィス業務におけるマルチエージェントを活用した効率化の優れたユースケースとなる。",
+      "pharmacy_perspective": null,
+      "source_title": "AXLBIT株式会社がAmazonBedrockAgentCoreで実現した 帳票確認・転記業務のマルチエージェント自動化",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/genai-case-study-axlbit/"
     }
   ],
-  "excluded_count": 0,
+  "excluded_count": 86,
   "merged_count": 0
 }

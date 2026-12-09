@@ -224,6 +224,15 @@
         <button class="filter-btn" data-filter="pharmacy">薬局活用のみ</button>
       </div>
       
+      <select class="archive-select" aria-label="過去のダイジェスト" onchange="if(this.value) location.href=this.value;">
+        <option value="../index.html" >最新号 (2026-12-10)</option>
+        
+        <option value="../archive/2026-12-10.html" >2026-12-10</option>
+        
+        <option value="../archive/2026-12-09.html" selected>2026-12-09</option>
+        
+      </select>
+      
     </div>
 
     
@@ -263,7 +272,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-09 23:43 JST</span>
+      <span>最終ビルド: 2026-12-10 00:09 JST</span>
       <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
     </footer>
   </div>

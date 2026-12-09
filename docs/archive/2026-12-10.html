@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIニュースダイジェスト (2026-12-10 JST)</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f766e;
+      --accent-soft: #f0fdfa;
+      --warn-bg: #fef2f2;
+      --warn-text: #b91c1c;
+      --info-bg: #f1f5f9;
+      --info-text: #334155;
+      --pharm-bg: #ecfdf5;
+      --pharm-border: #a7f3d0;
+      --pharm-text: #065f46;
+      --tag-bg: #eff6ff;
+      --tag-text: #1d4ed8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 24px 16px 64px;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #115e59 100%);
+      color: #ffffff;
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 20px;
+    }
+    header .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.85;
+      margin-bottom: 6px;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: clamp(20px, 3vw, 26px);
+      line-height: 1.35;
+    }
+    header .meta {
+      font-size: 13px;
+      opacity: 0.85;
+    }
+    .highlights {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 20px;
+    }
+    .highlights h2 {
+      margin: 0 0 10px;
+      font-size: 15px;
+      color: var(--accent);
+    }
+    .highlights ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    .highlights li {
+      margin-bottom: 6px;
+      font-size: 14.5px;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .filter-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .filter-btn.active {
+      background: var(--text);
+      color: #ffffff;
+      border-color: var(--text);
+    }
+    .archive-select {
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      font-size: 13px;
+      color: var(--text);
+    }
+    .section-title {
+      font-size: 18px;
+      margin: 28px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--border);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    .card.hidden { display: none; }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .badge-warn { background: var(--warn-bg); color: var(--warn-text); }
+    .badge-info { background: var(--info-bg); color: var(--info-text); }
+    .badge-pharm { background: var(--pharm-bg); color: var(--pharm-text); border: 1px solid var(--pharm-border); }
+    .badge-tag { background: var(--tag-bg); color: var(--tag-text); font-weight: 500; }
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 16.5px;
+      line-height: 1.45;
+    }
+    .date-pill {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-left: 4px;
+    }
+    .field {
+      margin: 0 0 8px;
+      font-size: 14.5px;
+    }
+    .field strong { color: #334155; }
+    .pharm-box {
+      background: var(--pharm-bg);
+      border: 1px solid var(--pharm-border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      margin: 10px 0;
+      font-size: 14px;
+      color: var(--pharm-text);
+    }
+    .source-link {
+      display: inline-block;
+      margin-top: 4px;
+      font-size: 13px;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .source-link:hover { text-decoration: underline; }
+    footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="eyebrow">AI Technology &amp; Pharmacy DX Daily Digest</div>
+      <h1>本日のAIニュースダイジェスト（2026-12-10 JST）</h1>
+      <div class="meta">
+        掲載: 8件 / 除外: 86件（重複統合: 0件）
+      </div>
+    </header>
+
+    <section class="highlights">
+      <h2>今日のハイライト</h2>
+      <ul>
+        
+        <li>Googleがレイヤー分解やオブジェクト編集に対応した画像生成AI「Nano Banana 3」を発表し、全ユーザーに順次提供を開始した。</li>
+        
+        <li>Anthropicが、高度化するAIのサイバーセーフガード拡充および数学的能力の向上に伴い、暗号解読に関する研究開発をClaudeの利用規約で禁止した。</li>
+        
+        <li>Metaが作業効率化とコスト削減を図った「Muse Ember 1.1」を公開し、vLLMプロジェクトも最新のv0.35.0リリースで多様な最先端モデルに対応した。</li>
+        
+      </ul>
+    </section>
+
+    <div class="toolbar">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">すべて</button>
+        <button class="filter-btn" data-filter="urgent">要検証のみ</button>
+        <button class="filter-btn" data-filter="pharmacy">薬局活用のみ</button>
+      </div>
+      
+      <select class="archive-select" aria-label="過去のダイジェスト" onchange="if(this.value) location.href=this.value;">
+        <option value="../index.html" >最新号 (2026-12-10)</option>
+        
+        <option value="../archive/2026-12-10.html" selected>2026-12-10</option>
+        
+        <option value="../archive/2026-12-09.html" >2026-12-09</option>
+        
+      </select>
+      
+    </div>
+
+    
+    <section class="category-block">
+      <h2 class="section-title">1. 企業・クローズドAI</h2>
+      
+      <article class="card"
+               data-importance="要検証"
+               data-pharmacy="false">
+        <div class="badges">
+          
+          <span class="badge badge-warn">要検証</span>
+          
+          
+          
+          <span class="badge badge-tag">#新機能</span>
+          
+          <span class="badge badge-tag">#性能</span>
+          
+        </div>
+        <h3>Google、レイヤー分解と個別編集が可能な画像生成AI「Nano Banana 3」を発表 <span class="date-pill">(12/09)</span></h3>
+        <p class="field"><strong>概要:</strong> Googleは、画像内の要素を個別に編集し、レイヤー分解や透過背景の生成も可能な最新画像生成モデル「Nano Banana 3」を発表した。</p>
+        <p class="field"><strong>影響/ポイント:</strong> プロクリエイター向けのデザインや画像編集プロセスを大幅に効率化する。</p>
+        
+        <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/码" target="_blank" rel="noopener noreferrer">
+          出典: Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に　プロのニーズに対応 ↗
+        </a>
+      </article>
+      
+      <article class="card"
+               data-importance="要検証"
+               data-pharmacy="true">
+        <div class="badges">
+          
+          <span class="badge badge-warn">要検証</span>
+          
+          
+          <span class="badge badge-pharm">薬局活用</span>
+          
+          
+          <span class="badge badge-tag">#規約・安全</span>
+          
+        </div>
+        <h3>Anthropic、Claudeの利用規約を改定し暗号解読を禁止 <span class="date-pill">(12/09)</span></h3>
+        <p class="field"><strong>概要:</strong> Anthropicは、AIの数学的能力の向上やサイバーセーフガード拡充を理由に、Claudeを用いて広く使われている暗号を破る手法の開発などを禁止する規約改定を行った。</p>
+        <p class="field"><strong>影響/ポイント:</strong> セキュリティ監査や機密情報の取り扱い方針、利用ポリシーの厳格な再確認が求められる。</p>
+        
+        <div class="pharm-box">
+          <strong>薬局視点:</strong> 調剤薬局業務における患者の要配慮個人情報や医療機密データの安全保持、セキュリティポリシー順守の観点から規約変更の把握が不可欠である。
+        </div>
+        
+        <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/09/2000003849/" target="_blank" rel="noopener noreferrer">
+          出典: Anthropic、「Claude」での暗号解読を禁止 ↗
+        </a>
+      </article>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="false">
+        <div class="badges">
+          
+          <span class="badge badge-info">把握のみ</span>
+          
+          
+          
+          <span class="badge badge-tag">#新機能</span>
+          
+          <span class="badge badge-tag">#基盤</span>
+          
+        </div>
+        <h3>AXLBITがAmazon Bedrock Agent Coreを活用した帳票確認・転記の自動化を実現 <span class="date-pill">(12/09)</span></h3>
+        <p class="field"><strong>概要:</strong> AXLBIT株式会社は、Amazon Bedrock Agent Coreを用いて帳票の確認から転記に至る業務をマルチエージェントで自動化する仕組みを構築した。</p>
+        <p class="field"><strong>影響/ポイント:</strong> 定型的なバックオフィス業務におけるマルチエージェントを活用した効率化の優れたユースケースとなる。</p>
+        
+        <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/genai-case-study-axlbit/" target="_blank" rel="noopener noreferrer">
+          出典: AXLBIT株式会社がAmazonBedrockAgentCoreで実現した 帳票確認・転記業務のマルチエージェント自動化 ↗
+        </a>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">2. ローカル・オープンAI</h2>
+      
+      <article class="card"
+               data-importance="要検証"
+               data-pharmacy="false">
+        <div class="badges">
+          
+          <span class="badge badge-warn">要検証</span>
+          
+          
+          
+          <span class="badge badge-tag">#基盤</span>
+          
+          <span class="badge badge-tag">#性能</span>
+          
+        </div>
+        <h3>vLLM v0.35.0がリリース、最先端モデルのサービング機能を拡充 <span class="date-pill">(12/08)</span></h3>
+        <p class="field"><strong>概要:</strong> vLLMプロジェクトは、多種多様な最新モデルの高速サービングやP/Dディスアグリゲーションなどを強化したv0.35.0を公開した。</p>
+        <p class="field"><strong>影響/ポイント:</strong> 大規模言語モデルのローカルおよびオンプレミス環境における推論基盤の選択肢がさらに広がる。</p>
+        
+        <a class="source-link" href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" target="_blank" rel="noopener noreferrer">
+          出典: vllm-project/vllm v0.35.0 ↗
+        </a>
+      </article>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="false">
+        <div class="badges">
+          
+          <span class="badge badge-info">把握のみ</span>
+          
+          
+          
+          <span class="badge badge-tag">#性能</span>
+          
+          <span class="badge badge-tag">#コスト</span>
+          
+        </div>
+        <h3>Cohereの音声認識モデル「Transcribe 2 Nano」のオンデバイス運用が進展 <span class="date-pill">(12/09)</span></h3>
+        <p class="field"><strong>概要:</strong> Cohereの新音声認識モデルについて、ONNX形式への変換と4ビット量子化による軽量化が進められ、ローカル環境での実用的なリアルタイム文字起こしへの応用が示されている。</p>
+        <p class="field"><strong>影響/ポイント:</strong> クラウドに依存しない高速かつセキュアな音声データ処理のローカル実装が容易になる。</p>
+        
+        <a class="source-link" href="https://simonwillison.net/2026/Dec/8/earshot/" target="_blank" rel="noopener noreferrer">
+          出典: Earshot: speech to text that stays on your device ↗
+        </a>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">3. 横断・エコシステム</h2>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="false">
+        <div class="badges">
+          
+          <span class="badge badge-info">把握のみ</span>
+          
+          
+          
+          <span class="badge badge-tag">#コスト</span>
+          
+          <span class="badge badge-tag">#性能</span>
+          
+        </div>
+        <h3>Meta、作業効率化とコスト削減を図った「Muse Ember 1.1」を公開 <span class="date-pill">(12/09)</span></h3>
+        <p class="field"><strong>概要:</strong> Metaは最新バージョンとなる「Muse Ember 1.1」を公開し、API利用料金を前バージョンより30％安く設定して提供を開始した。</p>
+        <p class="field"><strong>影響/ポイント:</strong> AIエージェントの構築や運用コストを抑制しつつ、高い処理性能を利用可能にする。</p>
+        
+        <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163268.html" target="_blank" rel="noopener noreferrer">
+          出典: Meta、AIエージェントの作業で威力を発揮する「Muse Ember 1.1」を公開 ↗
+        </a>
+      </article>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="true">
+        <div class="badges">
+          
+          <span class="badge badge-info">把握のみ</span>
+          
+          
+          <span class="badge badge-pharm">薬局活用</span>
+          
+          
+          <span class="badge badge-tag">#規約・安全</span>
+          
+        </div>
+        <h3>すぐに使える「生成AI社内規定」ひな型と管理台帳が無料公開 <span class="date-pill">(12/09)</span></h3>
+        <p class="field"><strong>概要:</strong> Uravationが、生成AIの社内利用ルールを整備するための規定テンプレートや利用申請書、AIエージェント管理用Excel台帳を無料公開した。</p>
+        <p class="field"><strong>影響/ポイント:</strong> 組織における生成AIやエージェントの統制・コンプライアンス体制構築を迅速に進められる。</p>
+        
+        <div class="pharm-box">
+          <strong>薬局視点:</strong> 薬局内でのAI利用ガイドラインやセキュリティポリシー、接続状況を管理する文書・台帳の整備にそのまま活用できる。
+        </div>
+        
+        <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html" target="_blank" rel="noopener noreferrer">
+          出典: すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も ↗
+        </a>
+      </article>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="false">
+        <div class="badges">
+          
+          <span class="badge badge-info">把握のみ</span>
+          
+          
+          
+          <span class="badge badge-tag">#規約・安全</span>
+          
+        </div>
+        <h3>Polaris.AI、AIエージェントの統制・運用基盤「AI Agent Security & Governance」を提供開始 <span class="date-pill">(12/08)</span></h3>
+        <p class="field"><strong>概要:</strong> Polaris.AIは、AIエージェントのルール策定から安全性診断、権限管理、運用基盤の整備までを一貫して支援する新サービスの提供を開始した。</p>
+        <p class="field"><strong>影響/ポイント:</strong> 実業務で高度な自律エージェントを安全に運用するためのガバナンス体制を強化できる。</p>
+        
+        <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2162957.html" target="_blank" rel="noopener noreferrer">
+          出典: Polaris.AI、AIエージェントの統制・運用基盤を提供 新サービス「AI Agent Security & Governance」 ↗
+        </a>
+      </article>
+      
+    </section>
+    
+
+    <footer>
+      <span>最終ビルド: 2026-12-10 00:09 JST</span>
+      <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
+    </footer>
+  </div>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.card');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const mode = btn.dataset.filter;
+        cards.forEach((card) => {
+          const isUrgent = card.dataset.importance === '要検証';
+          const isPharm = card.dataset.pharmacy === 'true';
+          let show = true;
+          if (mode === 'urgent') show = isUrgent;
+          if (mode === 'pharmacy') show = isPharm;
+          card.classList.toggle('hidden', !show);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
