@@ -1,8 +1,120 @@
 {
-  "fetched_at_jst": "2026-12-10T00:09:08.122365+09:00",
+  "fetched_at_jst": "2026-12-10T04:43:18.585742+09:00",
   "lookback_hours": 72,
-  "count": 94,
+  "count": 96,
   "items": [
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13107",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13107",
+      "published_jst": "2026-12-10T04:16:38+09:00",
+      "summary": "vulkan: dequantize once per row in mul_mat_vec; prefer dequant path over MMVQ on Mali (#33704) * vulkan: Mali: prefer dequant mul_mat_vec over MMVQ, dequantize once per row On ARM Mali (G720) the MMVQ path is slower than the dequant mul_mat_vec shader, so do not use it there. In mul_mat_vec.comp iter() for K_PER_ITER == 8, loop rows outside and columns inside so each A block is dequantized once for all NUM_COLS columns. Decode +17-22% at batch 1-4 on Mali-G720 (Qwen3.6-35B-A3B Q4_0). Assisted-by"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "published_jst": "2026-12-10T04:14:53+09:00",
+      "summary": ""
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13105",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13105",
+      "published_jst": "2026-12-10T04:01:21+09:00",
+      "summary": "common: return freed state blobs to the system on Apple platforms (#34106) libmalloc keeps freed large blocks in the process footprint for reuse. With the prompt cache and the context checkpoints this adds about 3 GB on a long agent load, so the server goes well past --cache-ram. Allocate the state blobs with mmap on Apple platforms, munmap returns the pages at once. Other platforms already return blocks of this size. **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm6"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "published_jst": "2026-12-10T04:00:00+09:00",
+      "summary": "Anthropic is also releasing a curated page of public artifacts."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "published_jst": "2026-12-10T02:50:19+09:00",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant."
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13104",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13104",
+      "published_jst": "2026-12-10T02:48:49+09:00",
+      "summary": "vulkan: handle misaligned tensors in rope and rope fusion (#33234) * vulkan: handle misaligned tensors in rope and rope fusion rms_norm_mul_rope fusion requires mul operand to have contiguous rows. Enable rms_norm_mul_rope fusion for mrope/imrope. Helps qwen models a tiny bit. tg128 on an RTX 5090: Qwen3.6-35B-A3B +0.6%, Qwen3.5-35B-A3B +0.5% (10 full-attention layers, ~4 us each); Qwen3-30B-A3B (neox rope) unchanged. * Address review feedback Don't allow the same tensor to be reused for rmsnorm"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "published_jst": "2026-12-10T02:47:47+09:00",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "published_jst": "2026-12-10T02:04:49+09:00",
+      "summary": ""
+    },
+    {
+      "source": "Google AI Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "published_jst": "2026-12-10T02:00:00+09:00",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "published_jst": "2026-12-10T02:00:00+09:00",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "published_jst": "2026-12-10T01:30:00+09:00",
+      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
+    },
+    {
+      "source": "OpenAI News",
+      "category_hint": "企業・クローズドAI",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published_jst": "2026-12-10T01:00:00+09:00",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13101",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13101",
+      "published_jst": "2026-12-10T00:26:11+09:00",
+      "summary": "server: thin out old context checkpoints by the min-step spacing (#34101) The min-step spacing was only applied once a slot held n_ctx_checkpoints checkpoints, so every user message kept one. On hybrid models a long agent conversation then holds 20 to 24 recurrent states, and only a few conversations fit in the prompt cache. Keep the checkpoints of the current task, those of the last min-step tokens and the oldest one. Before the last min-step tokens, keep only the newest checkpoint of each min-"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "published_jst": "2026-12-10T00:25:26+09:00",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
+    },
     {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
@@ -76,14 +188,6 @@
       "summary": "本ブログは AXLBIT株式会社 様と Amazon Web Services Japan 合同会社が共同で執 […]"
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13098",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13098",
-      "published_jst": "2026-12-09T16:31:50+09:00",
-      "summary": "CUDA: accept fully read sources in fusion overlap checks (#34089) Since the allocator reuses view parents in place, the Q/K RMS_NORM writes over its reshaped input, so the fused RMS_NORM + MUL + ROPE output is the norm input itself and the overlap check turned the fusion down. Replace the topk-moe flag of ggml_cuda_check_fusion_memory_ranges with a may_alias source that the fused kernel reads completely before it writes over it. rms_norm_mul_rope passes the norm input when the output is that exa"
-    },
-    {
       "source": "Anthropic News (Google News補完)",
       "category_hint": "企業・クローズドAI",
       "title": "Using Claude to find a new dwarf planet candidate in public telescope data - Anthropic",
@@ -140,14 +244,6 @@
       "summary": "Salesforceは、AIエージェント基盤の2つの新機能「Agent Identity」と「Agent Memory」を発表した。"
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13097",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13097",
-      "published_jst": "2026-12-09T14:57:47+09:00",
-      "summary": "vulkan: add initial support for PowerVR GPUs (#32400) * Introducing experimental Vulkan backend support for PowerVR GPUs * Force 64 SGS for Imagination devices due to lack of support for 128 SGS in some f16 aligned flash attention shaders * Skip GGML_OP_CONCAT and asynchronous submissions until fully supported on PowerVR * Enabling CONCAT tests on PowerVR * Removing device->serialize_submissions = true on PowerVR --------- Co-authored-by: Alex Pim **Website:** - **Attestations:** - **macOS/iOS:*"
-    },
-    {
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "datasette 1.0a48",
@@ -170,22 +266,6 @@
       "url": "https://ai.watch.impress.co.jp/docs/news/2163208.html",
       "published_jst": "2026-12-09T14:29:59+09:00",
       "summary": "富士通は12月9日、人とマルチロボットによる高精度かつ安全な協働を支援するフィジカルAIプラットフォーム「Fujitsu Kozuchi Physical OS」のバージョン1.0（V1.0）を開発したと発表した。現実世界の情報をAIが認識・分析し物理的な行動として実行するフィジカルAIによって、現場業務の変革と全体の最適化を図る。"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13095",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13095",
-      "published_jst": "2026-12-09T14:16:04+09:00",
-      "summary": "rpc : forget cached graph uids on the client when a buffer is freed (#34054) * rpc : forget cached graph uids on the client when a buffer is freed Since #24292 the server discards all of its cached graphs on FREE_BUFFER, but the client kept the uids in graph_uids. The next compute of a cached graph sent GRAPH_RECOMPUTE, the server failed with \"graph with uid N not found\" and closed the connection, and the client aborted with \"Remote RPC server crashed or returned malformed response\". This happen"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13093",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13093",
-      "published_jst": "2026-12-09T13:28:50+09:00",
-      "summary": "sycl: XMX enablement 2/4 - Complete type support (#32730) Co-authored-by: Titaniumtown Co-authored-by: cwriter **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13093/llama-b13093-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel (x64)](https://github.com/ggml-org/llama.cpp/releases/download/b13093/llama-b13093-"
     },
     {
       "source": "インプレス AI Watch",
@@ -460,22 +540,6 @@
       "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
     },
     {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "published_jst": "2026-12-09T03:00:00+09:00",
-      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "published_jst": "2026-12-09T02:00:38+09:00",
-      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
-    },
-    {
       "source": "Google AI Blog",
       "category_hint": "企業・クローズドAI",
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -490,38 +554,6 @@
       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "published_jst": "2026-12-09T02:00:00+09:00",
       "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
-      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "published_jst": "2026-12-09T02:00:00+09:00",
-      "summary": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-      "published_jst": "2026-12-09T01:00:00+09:00",
-      "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "published_jst": "2026-12-09T01:00:00+09:00",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Nvidia keeps finding out about chip diversion from journalists",
-      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-      "published_jst": "2026-12-09T00:47:40+09:00",
-      "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025"
     },
     {
       "source": "インプレス AI Watch",
@@ -716,6 +748,14 @@
       "summary": "Tool: Datasette release notes to Markdown Another deeply specific tool. Datasette's changelog is maintained as a changelog.rst file , but I like to publish those release notes in parallel as Markdown through GitHub's \"releases\" feature. That means I need to convert reStructuredText to Markdown. I had previously used my Rich text to Markdown tool for this - copying the rendered release notes in to "
     },
     {
+      "source": "NIST NVD",
+      "category_hint": "横断・エコシステム",
+      "title": "NVD CVE-2026-143519",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143519",
+      "published_jst": "2026-12-07T11:18:21.383000+09:00",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: net: usb: smsc75xx: reject frames without a full header and FCS smsc75xx_rx_fixup() takes the frame length from the RX command word supplied by the device and strips the FCS by using \"size - 4\" for the allocation, skb_put() and memcpy() of each frame that is not the last one in the URB. The length is only checked against an upper bound and against skb->len, so a device can report a length field of 2..5, which gives a size of 0.."
+    },
+    {
       "source": "Hugging Face Blog",
       "category_hint": "ローカル・オープンAI",
       "title": "Harness Adapters for All, Now!",
@@ -730,30 +770,6 @@
       "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
       "published_jst": "2026-12-07T06:40:29+09:00",
       "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more "
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek Open Weights: 4 Risk Areas, 3 Levels - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSFp1Sms3RENDLXYyRkZYY2VDc1ltYkJmSlpHbDJzLS1RVEtJcl80OFBRMTZmMjNFUXEwc2VsOG14WTA3Z01sWWFvU1BNWGlhU0NZbzFjb1lzUzV6dmVQNXFJZkx6Nkl0ZlpiamRLQVgtSm1Pd3A5S1NfWThFczdwejNFc2VZbC1oVE5V?oc=5",
-      "published_jst": "2026-12-07T02:09:19+09:00",
-      "summary": "DeepSeek Open Weights: 4 Risk Areas, 3 Levels &nbsp;&nbsp; shattered.io"
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-107470",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107470",
-      "published_jst": "2026-12-07T01:17:53.807000+09:00",
-      "summary": "The WINC1500 Wi-Fi offload driver (drivers/wifi/winc1500/wifi_winc1500.c) keeps per-socket state in w1500_data.socket_data[], sized by CONFIG_WIFI_WINC1500_OFFLOAD_MAX_SOCKETS (default 2). The socket event callback winc1500_socket_cb() and the accept handler handle_socket_msg_accept() indexed this array with socket IDs reported by the WINC1500 firmware without any bounds check. In the accept handler, a negative (error) socket ID also fell through into the indexing path because the error branch d"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek may stop releasing its most powerful AI models as open weights - The Next Web",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRU1OcUx3VzdGVVMxeldHb1lsX28tS3F4bEh1ZEp1b1dYNU1xMlBOSWF5Uk1rR0tDdElLTlYwUVFIU2NjdEJKc0tKT0dXX3V2WV9qTWJUQ1pfd1doR25ueUxZV1JiblJSQ2dUdEtBUFNnYVh2dmJCVjRzLWhFWDVFZ3lRN29PUQ?oc=5",
-      "published_jst": "2026-12-07T01:01:21+09:00",
-      "summary": "DeepSeek may stop releasing its most powerful AI models as open weights &nbsp;&nbsp; The Next Web"
     }
   ]
 }

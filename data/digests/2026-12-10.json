@@ -1,137 +1,202 @@
 {
   "date_jst": "2026-12-10",
   "highlights": [
-    "Googleがレイヤー分解やオブジェクト編集に対応した画像生成AI「Nano Banana 3」を発表し、全ユーザーに順次提供を開始した。",
-    "Anthropicが、高度化するAIのサイバーセーフガード拡充および数学的能力の向上に伴い、暗号解読に関する研究開発をClaudeの利用規約で禁止した。",
-    "Metaが作業効率化とコスト削減を図った「Muse Ember 1.1」を公開し、vLLMプロジェクトも最新のv0.35.0リリースで多様な最先端モデルに対応した。"
+    "Googleの画像生成・編集モデル「Nano Banana 3」がレイヤー分解や透過背景に対応し無料枠にも開放されたほか、Apache 2.0の音声認識「Cohere Transcribe 2」を4bit量子化してブラウザ上で端末内完結動作させる試みが実証された。",
+    "AnthropicがClaudeでの暗号解読利用を規約で禁止し、AIエージェント導入企業の99%がヒヤリハットを経験する中、AWSのRAGリアルタイム権限制御や無料の社内規定ひな型公開など統制・安全策が具体化している。",
+    "llama.cppでApple環境のメモリ解放改善とARM Mali高速化が進み、vLLM v0.35.0が最新モデル群に対応した一方、OpenAIのAIが発見した.NET Frameworkの緊急脆弱性を含む12月Microsoft更新の適用が急務となっている。"
   ],
   "items": [
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "Google、レイヤー分解と個別編集が可能な画像生成AI「Nano Banana 3」を発表",
-      "published_mmdd": "12/09",
+      "pharmacy_flag": true,
+      "title": "Google、レイヤー分解や透過背景に対応した画像生成AI「Nano Banana 3」を公開",
+      "published_mmdd": "12/08",
       "tags": [
         "新機能",
         "性能"
       ],
-      "summary": "Googleは、画像内の要素を個別に編集し、レイヤー分解や透過背景の生成も可能な最新画像生成モデル「Nano Banana 3」を発表した。",
-      "impact": "プロクリエイター向けのデザインや画像編集プロセスを大幅に効率化する。",
-      "pharmacy_perspective": null,
-      "source_title": "Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に　プロのニーズに対応",
-      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/码"
+      "summary": "Googleが画像生成・編集AI「Nano Banana 3」をGeminiアプリやGoogle検索で提供開始し、18歳以上の無料ユーザーも利用可能となった。既存レイアウトを保った任意オブジェクトの個別編集やレイヤー分解、透過背景生成、SVG出力に対応する。",
+      "impact": "プロ向けの細かな修正や素材切り出しが単一ツールで完結するため、デザイン・資料作成ワークフローの工数を大幅に削減できる。",
+      "pharmacy_perspective": "患者向けの健康情報掲示物や季節の案内POP、服薬指導補助資料のイラスト・図版作成および部分修正を無料枠から手軽に内製化できる。",
+      "source_title": "Nano Banana 3 brings precise creative control to your images",
+      "source_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": true,
-      "title": "Anthropic、Claudeの利用規約を改定し暗号解読を禁止",
+      "title": "AWS QuickとAmazon Bedrock、RAG検索時に元データソースのアクセス権限（ACL）をリアルタイム適用",
+      "published_mmdd": "12/08",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "AWS QuickとAmazon Bedrockナレッジベースにおいて、SharePointやGoogle Drive等をRAGで利用する際、クエリのたびに元ソースへ直接権限を確認するACLリアルタイム適用手法が解説された。回答生成時に参照元の閲覧権限を動的に反映させることで、権限外データの露出を防ぐ。",
+      "impact": "社内RAG構築における最大の障壁である権限制御の同期ずれ問題を、クエリ単位のリアルタイム検証で解決する設計パターンとして実用性が高い。",
+      "pharmacy_perspective": "調剤薬局の業務マニュアルや患者対応記録など機密性の高い文書をRAG連携する際、職種・役職ごとの閲覧権限を厳密に維持して情報漏洩を防げる。",
+      "source_title": "AWS Quick と Amazon Bedrock で RAG のアクセス制御を再考する",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/rethinking-access-control-for-rag-with-amazon-quick-and-amazon-bedrock/"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "OpenAI、Codexを活用した脆弱性対応の協調体制を拡大",
       "published_mmdd": "12/09",
       "tags": [
-        "規約・安全"
+        "規約・安全",
+        "性能"
       ],
-      "summary": "Anthropicは、AIの数学的能力の向上やサイバーセーフガード拡充を理由に、Claudeを用いて広く使われている暗号を破る手法の開発などを禁止する規約改定を行った。",
-      "impact": "セキュリティ監査や機密情報の取り扱い方針、利用ポリシーの厳格な再確認が求められる。",
-      "pharmacy_perspective": "調剤薬局業務における患者の要配慮個人情報や医療機密データの安全保持、セキュリティポリシー順守の観点から規約変更の把握が不可欠である。",
-      "source_title": "Anthropic、「Claude」での暗号解読を禁止",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/"
+      "summary": "OpenAIがソフトウェア製品の脆弱性対応をCodexで協調推進し、リスク評価やパッチ公開前の防御テストを行う取り組みを公開した。同社のAIは今回発表されたMicrosoft製品の脆弱性発見および対策にも活用されている。",
+      "impact": "AIコーディングエージェントが単なる開発支援にとどまらず、大規模ソフトウェアの脆弱性調査と修正検証の高速化を担う段階に入っている。",
+      "pharmacy_perspective": null,
+      "source_title": "Scaling a coordinated response to critical vulnerabilities",
+      "source_url": "https://openai.com/index/vulnerability-response-with-ai"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "CohereのApache 2.0音声認識「Transcribe 2」公開、4bit量子化で完全端末内ブラウザ動作も実証",
+      "published_mmdd": "12/08",
+      "tags": [
+        "新機能",
+        "コスト"
+      ],
+      "summary": "CohereがApache 2.0ライセンスの音声認識モデル「Transcribe 2」のフル版（4.32GB）とNano版（933MB）を公開し、OpenASRリーダーボードで高い評価を得た。さらにNano版をONNXへ移植し4bit量子化してブラウザ上のWebAssemblyで端末内完結動作させる「Earshot」も登場した。",
+      "impact": "商用利用しやすいApache 2.0かつ1GB未満の軽量モデルを4bit量子化することで、専用サーバー不要のブラウザ完結型リアルタイム文字起こしが現実的になった。",
+      "pharmacy_perspective": "患者の音声データを外部クラウドへ送信せずに端末内でリアルタイム文字起こしできるため、要配慮個人情報を含む服薬指導の記録や薬歴下書き支援に安全に組み込める。",
+      "source_title": "A web app for running live transcription through Cohere Transcribe 2",
+      "source_url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "vLLM v0.35.0がリリース、最先端モデルのサービング機能を拡充",
-      "published_mmdd": "12/08",
+      "title": "llama.cpp（b13099〜b13107）、Apple環境でのメモリ解放改善とARM Mali高速化を実施",
+      "published_mmdd": "12/10",
       "tags": [
-        "基盤",
-        "性能"
+        "性能",
+        "基盤"
       ],
-      "summary": "vLLMプロジェクトは、多種多様な最新モデルの高速サービングやP/Dディスアグリゲーションなどを強化したv0.35.0を公開した。",
-      "impact": "大規模言語モデルのローカルおよびオンプレミス環境における推論基盤の選択肢がさらに広がる。",
+      "summary": "llama.cppの連続リリース（b13099〜b13107）で、Appleプラットフォーム向けにstate blobをmmap/munmapで確保し長時間エージェント負荷時の約3GBのプロセス常駐メモリ増加を解消したほか、コンテキストチェックポイントの間引きやargmax不具合修正を行った。またARM Mali-G720でQwen3.6-35B-A3B Q4_0のデコード速度が17〜22%向上した。",
+      "impact": "Mac環境での長時間エージェント運用におけるメモリ超過問題が改善され、モバイルGPUやコンシューマー環境でのローカル推論の安定性と速度が底上げされた。",
       "pharmacy_perspective": null,
-      "source_title": "vllm-project/vllm v0.35.0",
-      "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+      "source_title": "ggml-org/llama.cpp b13107",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13107"
     },
     {
       "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "Meta、作業効率化とコスト削減を図った「Muse Ember 1.1」を公開",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "JPCERT/CCが2026年12月Microsoft更新を注意喚起、.NET Frameworkの緊急脆弱性はOpenAIが発見",
       "published_mmdd": "12/09",
       "tags": [
-        "コスト",
-        "性能"
+        "規約・安全",
+        "基盤"
       ],
-      "summary": "Metaは最新バージョンとなる「Muse Ember 1.1」を公開し、API利用料金を前バージョンより30％安く設定して提供を開始した。",
-      "impact": "AIエージェントの構築や運用コストを抑制しつつ、高い処理性能を利用可能にする。",
-      "pharmacy_perspective": null,
-      "source_title": "Meta、AIエージェントの作業で威力を発揮する「Muse Ember 1.1」を公開",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2163268.html"
+      "summary": "JPCERT/CCが2026年12月のマイクロソフトセキュリティ更新プログラムに関する注意喚起を公開した。今回の更新にはOpenAIのAIによって発見された「.NET Framework」の緊急の脆弱性への対策も含まれており、Windowsの更新が求められている。",
+      "impact": "AIによる脆弱性発見が実運用の月例パッチに組み込まれる時代となっており、開発環境・業務端末ともに迅速なWindows Updateの適用が不可欠である。",
+      "pharmacy_perspective": "調剤端末やレセコン周辺PCのWindows環境における緊急脆弱性対策は、医療情報システムの安全管理上ただちに計画的な更新適用を確認すべき事項となる。",
+      "source_title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)`",
+      "source_url": "https://www.jpcert.or.jp/at/2026/at260037.html"
     },
     {
       "category": "横断・エコシステム",
-      "importance": "把握のみ",
+      "importance": "要検証",
       "pharmacy_flag": true,
-      "title": "すぐに使える「生成AI社内規定」ひな型と管理台帳が無料公開",
+      "title": "Uravation、「生成AI社内規定」ひな型とAIエージェント管理用Excel台帳を無料公開",
       "published_mmdd": "12/09",
       "tags": [
         "規約・安全"
       ],
-      "summary": "Uravationが、生成AIの社内利用ルールを整備するための規定テンプレートや利用申請書、AIエージェント管理用Excel台帳を無料公開した。",
-      "impact": "組織における生成AIやエージェントの統制・コンプライアンス体制構築を迅速に進められる。",
-      "pharmacy_perspective": "薬局内でのAI利用ガイドラインやセキュリティポリシー、接続状況を管理する文書・台帳の整備にそのまま活用できる。",
+      "summary": "Uravationが企業の生成AI導入に向けた規定テンプレートや利用申請書に加え、業務に接続するAIエージェントの状況を一覧管理できるExcel台帳などを一式無料で公開した。",
+      "impact": "ルール未整備のまま進むシャドーAIやエージェントの野放し利用を防ぐためのガバナンス文書・管理台帳をゼロから作る手間を省ける。",
+      "pharmacy_perspective": "薬局内で生成AIの業務利用ルール（患者情報の入力禁止等）を明文化し、利用中のAIツールや外部接続状況を管理する運用台帳のひな型としてそのまま活用できる。",
       "source_title": "すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も",
       "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html"
     },
     {
       "category": "横断・エコシステム",
-      "importance": "把握のみ",
+      "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "Polaris.AI、AIエージェントの統制・運用基盤「AI Agent Security & Governance」を提供開始",
-      "published_mmdd": "12/08",
+      "title": "Anthropic、Claudeでの暗号解読および安全性前提の数学的問題解決を規約で禁止",
+      "published_mmdd": "12/09",
       "tags": [
         "規約・安全"
       ],
-      "summary": "Polaris.AIは、AIエージェントのルール策定から安全性診断、権限管理、運用基盤の整備までを一貫して支援する新サービスの提供を開始した。",
-      "impact": "実業務で高度な自律エージェントを安全に運用するためのガバナンス体制を強化できる。",
+      "summary": "Anthropicが12月8日にClaudeの利用規約を改定し、広く使われる暗号を破る手法の開発や安全性前提となる数学的問題の解決への利用を禁止した。AIの数学的能力向上を受けたサイバーセーフガード拡充として「Opus 5.5」等で保護措置を拡大し、「Cyber Verification Program」参加者を含む全顧客に適用する。",
+      "impact": "フロンティアモデルの高度な推論能力に対するサイバー悪用防止措置が強化されており、セキュリティ研究用途であっても規約・ガードレールによる制限範囲の確認が必要になる。",
       "pharmacy_perspective": null,
-      "source_title": "Polaris.AI、AIエージェントの統制・運用基盤を提供 新サービス「AI Agent Security & Governance」",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2162957.html"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "Cohereの音声認識モデル「Transcribe 2 Nano」のオンデバイス運用が進展",
-      "published_mmdd": "12/09",
-      "tags": [
-        "性能",
-        "コスト"
-      ],
-      "summary": "Cohereの新音声認識モデルについて、ONNX形式への変換と4ビット量子化による軽量化が進められ、ローカル環境での実用的なリアルタイム文字起こしへの応用が示されている。",
-      "impact": "クラウドに依存しない高速かつセキュアな音声データ処理のローカル実装が容易になる。",
-      "pharmacy_perspective": null,
-      "source_title": "Earshot: speech to text that stays on your device",
-      "source_url": "https://simonwillison.net/2026/Dec/8/earshot/"
+      "source_title": "Anthropic、「Claude」での暗号解読を禁止",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "AXLBITがAmazon Bedrock Agent Coreを活用した帳票確認・転記の自動化を実現",
+      "title": "Meta、AIエージェント作業向けの低価格モデル「Muse Ember 1.1」を公開",
       "published_mmdd": "12/09",
       "tags": [
-        "新機能",
+        "コスト",
+        "性能"
+      ],
+      "summary": "MetaがMuse CodeおよびMeta Model API向けに「Muse Ember 1.1」を公開し、12月15日まで無料で提供する。以降の料金は入力100万トークンあたり0.07ドル、出力0.35ドル、キャッシュ入力0.002ドルとMuse Ember 1.0比30%値下げされ、長文プロンプトの追加課金もない。",
+      "impact": "エージェント用途に特化した低単価かつ長文追加料金なしの価格設定により、大量のコンテキストを反復処理する自動化コストを大幅に抑えられる。",
+      "pharmacy_perspective": null,
+      "source_title": "Meta、AIエージェントの作業で威力を発揮する「Muse Ember 1.1」を公開",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2163268.html"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "vLLM v0.35.0リリース、Kimi K3.1 Proや1Mコンテキスト対応モデル等をサポート",
+      "published_mmdd": "12/08",
+      "tags": [
+        "基盤",
+        "新機能"
+      ],
+      "summary": "571名のコントリビュータによる1,709コミットを含むvLLM v0.35.0が公開され、NVIDIA BlackwellやAMD MI355X上でのKimi K3.1 Pro、マルチモーダル対応のTencent HY4およびHY4 Flashに対応した。また594B-A17B（1Mコンテキスト）のThinking Machines Inkling 2 Small等のサービングもサポートした。",
+      "impact": "BlackwellやMI355Xといった最新世代GPUと超長文コンテキストモデルへの対応が迅速に進み、オンプレミス推論基盤の選択肢が広がっている。",
+      "pharmacy_perspective": null,
+      "source_title": "vllm-project/vllm v0.35.0",
+      "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Hugging Face Hubが耐量子計算機暗号（PQC）対応のSSHを導入",
+      "published_mmdd": "12/08",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "Hugging Face Hubがモデルやデータセットのやり取りに用いるSSH接続において、耐量子計算機暗号（PQC：Post-quantum SSH）への対応を発表した。",
+      "impact": "将来の量子計算機による解読リスクを見据え、オープンAI開発の主要インフラでも通信暗号のPQC移行が始まっていることを押さえておきたい。",
+      "pharmacy_perspective": null,
+      "source_title": "Post-quantum SSH on the Hub",
+      "source_url": "https://huggingface.co/blog/ssh-post-quantum"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AIエージェント導入企業の99%が「ヒヤリハット」を経験、統制と監視体制の遅れが浮き彫りに",
+      "published_mmdd": "12/09",
+      "tags": [
+        "規約・安全",
         "基盤"
       ],
-      "summary": "AXLBIT株式会社は、Amazon Bedrock Agent Coreを用いて帳票の確認から転記に至る業務をマルチエージェントで自動化する仕組みを構築した。",
-      "impact": "定型的なバックオフィス業務におけるマルチエージェントを活用した効率化の優れたユースケースとなる。",
+      "summary": "業務判断をAIエージェントに委ねる企業が増える中、99%が何らかのヒヤリハットを経験しており、人間による監視のみに頼る従来の統制体制が限界を迎えている現状が報じられた。",
+      "impact": "エージェントの自律性を業務に取り入れる際は、実行権限の制限や承認フロー・即時停止機構をシステム設計段階から組み込むことが不可欠となる。",
       "pharmacy_perspective": null,
-      "source_title": "AXLBIT株式会社がAmazonBedrockAgentCoreで実現した 帳票確認・転記業務のマルチエージェント自動化",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/genai-case-study-axlbit/"
+      "source_title": "AIエージェントで99％が“ヒヤリハット”経験　見直すべき4つの論点",
+      "source_url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003826/"
     }
   ],
-  "excluded_count": 86,
-  "merged_count": 0
+  "excluded_count": 71,
+  "merged_count": 13
 }

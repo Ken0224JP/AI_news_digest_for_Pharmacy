@@ -202,7 +202,7 @@
       <div class="eyebrow">AI Technology &amp; Pharmacy DX Daily Digest</div>
       <h1>本日のAIニュースダイジェスト（2026-12-10 JST）</h1>
       <div class="meta">
-        掲載: 8件 / 除外: 86件（重複統合: 0件）
+        掲載: 12件 / 除外: 71件（重複統合: 13件）
       </div>
     </header>
 
@@ -210,11 +210,11 @@
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>Googleがレイヤー分解やオブジェクト編集に対応した画像生成AI「Nano Banana 3」を発表し、全ユーザーに順次提供を開始した。</li>
+        <li>Googleの画像生成・編集モデル「Nano Banana 3」がレイヤー分解や透過背景に対応し無料枠にも開放されたほか、Apache 2.0の音声認識「Cohere Transcribe 2」を4bit量子化してブラウザ上で端末内完結動作させる試みが実証された。</li>
         
-        <li>Anthropicが、高度化するAIのサイバーセーフガード拡充および数学的能力の向上に伴い、暗号解読に関する研究開発をClaudeの利用規約で禁止した。</li>
+        <li>AnthropicがClaudeでの暗号解読利用を規約で禁止し、AIエージェント導入企業の99%がヒヤリハットを経験する中、AWSのRAGリアルタイム権限制御や無料の社内規定ひな型公開など統制・安全策が具体化している。</li>
         
-        <li>Metaが作業効率化とコスト削減を図った「Muse Ember 1.1」を公開し、vLLMプロジェクトも最新のv0.35.0リリースで多様な最先端モデルに対応した。</li>
+        <li>llama.cppでApple環境のメモリ解放改善とARM Mali高速化が進み、vLLM v0.35.0が最新モデル群に対応した一方、OpenAIのAIが発見した.NET Frameworkの緊急脆弱性を含む12月Microsoft更新の適用が急務となっている。</li>
         
       </ul>
     </section>
@@ -243,11 +243,13 @@
       
       <article class="card"
                data-importance="要検証"
-               data-pharmacy="false">
+               data-pharmacy="true">
         <div class="badges">
           
           <span class="badge badge-warn">要検証</span>
           
+          
+          <span class="badge badge-pharm">薬局活用</span>
           
           
           <span class="badge badge-tag">#新機能</span>
@@ -255,12 +257,16 @@
           <span class="badge badge-tag">#性能</span>
           
         </div>
-        <h3>Google、レイヤー分解と個別編集が可能な画像生成AI「Nano Banana 3」を発表 <span class="date-pill">(12/09)</span></h3>
-        <p class="field"><strong>概要:</strong> Googleは、画像内の要素を個別に編集し、レイヤー分解や透過背景の生成も可能な最新画像生成モデル「Nano Banana 3」を発表した。</p>
-        <p class="field"><strong>影響/ポイント:</strong> プロクリエイター向けのデザインや画像編集プロセスを大幅に効率化する。</p>
+        <h3>Google、レイヤー分解や透過背景に対応した画像生成AI「Nano Banana 3」を公開 <span class="date-pill">(12/08)</span></h3>
+        <p class="field"><strong>概要:</strong> Googleが画像生成・編集AI「Nano Banana 3」をGeminiアプリやGoogle検索で提供開始し、18歳以上の無料ユーザーも利用可能となった。既存レイアウトを保った任意オブジェクトの個別編集やレイヤー分解、透過背景生成、SVG出力に対応する。</p>
+        <p class="field"><strong>影響/ポイント:</strong> プロ向けの細かな修正や素材切り出しが単一ツールで完結するため、デザイン・資料作成ワークフローの工数を大幅に削減できる。</p>
         
-        <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/09/2000003861/码" target="_blank" rel="noopener noreferrer">
-          出典: Google「Nano Banana 3」公開、レイヤー分解や透過背景も可能に　プロのニーズに対応 ↗
+        <div class="pharm-box">
+          <strong>薬局視点:</strong> 患者向けの健康情報掲示物や季節の案内POP、服薬指導補助資料のイラスト・図版作成および部分修正を無料枠から手軽に内製化できる。
+        </div>
+        
+        <a class="source-link" href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/" target="_blank" rel="noopener noreferrer">
+          出典: Nano Banana 3 brings precise creative control to your images ↗
         </a>
       </article>
       
@@ -277,17 +283,42 @@
           
           <span class="badge badge-tag">#規約・安全</span>
           
+          <span class="badge badge-tag">#基盤</span>
+          
         </div>
-        <h3>Anthropic、Claudeの利用規約を改定し暗号解読を禁止 <span class="date-pill">(12/09)</span></h3>
-        <p class="field"><strong>概要:</strong> Anthropicは、AIの数学的能力の向上やサイバーセーフガード拡充を理由に、Claudeを用いて広く使われている暗号を破る手法の開発などを禁止する規約改定を行った。</p>
-        <p class="field"><strong>影響/ポイント:</strong> セキュリティ監査や機密情報の取り扱い方針、利用ポリシーの厳格な再確認が求められる。</p>
+        <h3>AWS QuickとAmazon Bedrock、RAG検索時に元データソースのアクセス権限（ACL）をリアルタイム適用 <span class="date-pill">(12/08)</span></h3>
+        <p class="field"><strong>概要:</strong> AWS QuickとAmazon Bedrockナレッジベースにおいて、SharePointやGoogle Drive等をRAGで利用する際、クエリのたびに元ソースへ直接権限を確認するACLリアルタイム適用手法が解説された。回答生成時に参照元の閲覧権限を動的に反映させることで、権限外データの露出を防ぐ。</p>
+        <p class="field"><strong>影響/ポイント:</strong> 社内RAG構築における最大の障壁である権限制御の同期ずれ問題を、クエリ単位のリアルタイム検証で解決する設計パターンとして実用性が高い。</p>
         
         <div class="pharm-box">
-          <strong>薬局視点:</strong> 調剤薬局業務における患者の要配慮個人情報や医療機密データの安全保持、セキュリティポリシー順守の観点から規約変更の把握が不可欠である。
+          <strong>薬局視点:</strong> 調剤薬局の業務マニュアルや患者対応記録など機密性の高い文書をRAG連携する際、職種・役職ごとの閲覧権限を厳密に維持して情報漏洩を防げる。
         </div>
         
-        <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/09/2000003849/" target="_blank" rel="noopener noreferrer">
-          出典: Anthropic、「Claude」での暗号解読を禁止 ↗
+        <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/rethinking-access-control-for-rag-with-amazon-quick-and-amazon-bedrock/" target="_blank" rel="noopener noreferrer">
+          出典: AWS Quick と Amazon Bedrock で RAG のアクセス制御を再考する ↗
+        </a>
+      </article>
+      
+      <article class="card"
+               data-importance="要検証"
+               data-pharmacy="false">
+        <div class="badges">
+          
+          <span class="badge badge-warn">要検証</span>
+          
+          
+          
+          <span class="badge badge-tag">#規約・安全</span>
+          
+          <span class="badge badge-tag">#性能</span>
+          
+        </div>
+        <h3>OpenAI、Codexを活用した脆弱性対応の協調体制を拡大 <span class="date-pill">(12/09)</span></h3>
+        <p class="field"><strong>概要:</strong> OpenAIがソフトウェア製品の脆弱性対応をCodexで協調推進し、リスク評価やパッチ公開前の防御テストを行う取り組みを公開した。同社のAIは今回発表されたMicrosoft製品の脆弱性発見および対策にも活用されている。</p>
+        <p class="field"><strong>影響/ポイント:</strong> AIコーディングエージェントが単なる開発支援にとどまらず、大規模ソフトウェアの脆弱性調査と修正検証の高速化を担う段階に入っている。</p>
+        
+        <a class="source-link" href="https://openai.com/index/vulnerability-response-with-ai" target="_blank" rel="noopener noreferrer">
+          出典: Scaling a coordinated response to critical vulnerabilities ↗
         </a>
       </article>
       
@@ -300,17 +331,17 @@
           
           
           
-          <span class="badge badge-tag">#新機能</span>
+          <span class="badge badge-tag">#コスト</span>
           
-          <span class="badge badge-tag">#基盤</span>
+          <span class="badge badge-tag">#性能</span>
           
         </div>
-        <h3>AXLBITがAmazon Bedrock Agent Coreを活用した帳票確認・転記の自動化を実現 <span class="date-pill">(12/09)</span></h3>
-        <p class="field"><strong>概要:</strong> AXLBIT株式会社は、Amazon Bedrock Agent Coreを用いて帳票の確認から転記に至る業務をマルチエージェントで自動化する仕組みを構築した。</p>
-        <p class="field"><strong>影響/ポイント:</strong> 定型的なバックオフィス業務におけるマルチエージェントを活用した効率化の優れたユースケースとなる。</p>
+        <h3>Meta、AIエージェント作業向けの低価格モデル「Muse Ember 1.1」を公開 <span class="date-pill">(12/09)</span></h3>
+        <p class="field"><strong>概要:</strong> MetaがMuse CodeおよびMeta Model API向けに「Muse Ember 1.1」を公開し、12月15日まで無料で提供する。以降の料金は入力100万トークンあたり0.07ドル、出力0.35ドル、キャッシュ入力0.002ドルとMuse Ember 1.0比30%値下げされ、長文プロンプトの追加課金もない。</p>
+        <p class="field"><strong>影響/ポイント:</strong> エージェント用途に特化した低単価かつ長文追加料金なしの価格設定により、大量のコンテキストを反復処理する自動化コストを大幅に抑えられる。</p>
         
-        <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/genai-case-study-axlbit/" target="_blank" rel="noopener noreferrer">
-          出典: AXLBIT株式会社がAmazonBedrockAgentCoreで実現した 帳票確認・転記業務のマルチエージェント自動化 ↗
+        <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163268.html" target="_blank" rel="noopener noreferrer">
+          出典: Meta、AIエージェントの作業で威力を発揮する「Muse Ember 1.1」を公開 ↗
         </a>
       </article>
       
@@ -321,6 +352,35 @@
       
       <article class="card"
                data-importance="要検証"
+               data-pharmacy="true">
+        <div class="badges">
+          
+          <span class="badge badge-warn">要検証</span>
+          
+          
+          <span class="badge badge-pharm">薬局活用</span>
+          
+          
+          <span class="badge badge-tag">#新機能</span>
+          
+          <span class="badge badge-tag">#コスト</span>
+          
+        </div>
+        <h3>CohereのApache 2.0音声認識「Transcribe 2」公開、4bit量子化で完全端末内ブラウザ動作も実証 <span class="date-pill">(12/08)</span></h3>
+        <p class="field"><strong>概要:</strong> CohereがApache 2.0ライセンスの音声認識モデル「Transcribe 2」のフル版（4.32GB）とNano版（933MB）を公開し、OpenASRリーダーボードで高い評価を得た。さらにNano版をONNXへ移植し4bit量子化してブラウザ上のWebAssemblyで端末内完結動作させる「Earshot」も登場した。</p>
+        <p class="field"><strong>影響/ポイント:</strong> 商用利用しやすいApache 2.0かつ1GB未満の軽量モデルを4bit量子化することで、専用サーバー不要のブラウザ完結型リアルタイム文字起こしが現実的になった。</p>
+        
+        <div class="pharm-box">
+          <strong>薬局視点:</strong> 患者の音声データを外部クラウドへ送信せずに端末内でリアルタイム文字起こしできるため、要配慮個人情報を含む服薬指導の記録や薬歴下書き支援に安全に組み込める。
+        </div>
+        
+        <a class="source-link" href="https://simonwillison.net/2026/Dec/7/transcribe-2/" target="_blank" rel="noopener noreferrer">
+          出典: A web app for running live transcription through Cohere Transcribe 2 ↗
+        </a>
+      </article>
+      
+      <article class="card"
+               data-importance="要検証"
                data-pharmacy="false">
         <div class="badges">
           
@@ -328,14 +388,37 @@
           
           
           
-          <span class="badge badge-tag">#基盤</span>
-          
           <span class="badge badge-tag">#性能</span>
           
+          <span class="badge badge-tag">#基盤</span>
+          
         </div>
-        <h3>vLLM v0.35.0がリリース、最先端モデルのサービング機能を拡充 <span class="date-pill">(12/08)</span></h3>
-        <p class="field"><strong>概要:</strong> vLLMプロジェクトは、多種多様な最新モデルの高速サービングやP/Dディスアグリゲーションなどを強化したv0.35.0を公開した。</p>
-        <p class="field"><strong>影響/ポイント:</strong> 大規模言語モデルのローカルおよびオンプレミス環境における推論基盤の選択肢がさらに広がる。</p>
+        <h3>llama.cpp（b13099〜b13107）、Apple環境でのメモリ解放改善とARM Mali高速化を実施 <span class="date-pill">(12/10)</span></h3>
+        <p class="field"><strong>概要:</strong> llama.cppの連続リリース（b13099〜b13107）で、Appleプラットフォーム向けにstate blobをmmap/munmapで確保し長時間エージェント負荷時の約3GBのプロセス常駐メモリ増加を解消したほか、コンテキストチェックポイントの間引きやargmax不具合修正を行った。またARM Mali-G720でQwen3.6-35B-A3B Q4_0のデコード速度が17〜22%向上した。</p>
+        <p class="field"><strong>影響/ポイント:</strong> Mac環境での長時間エージェント運用におけるメモリ超過問題が改善され、モバイルGPUやコンシューマー環境でのローカル推論の安定性と速度が底上げされた。</p>
+        
+        <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13107" target="_blank" rel="noopener noreferrer">
+          出典: ggml-org/llama.cpp b13107 ↗
+        </a>
+      </article>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="false">
+        <div class="badges">
+          
+          <span class="badge badge-info">把握のみ</span>
+          
+          
+          
+          <span class="badge badge-tag">#基盤</span>
+          
+          <span class="badge badge-tag">#新機能</span>
+          
+        </div>
+        <h3>vLLM v0.35.0リリース、Kimi K3.1 Proや1Mコンテキスト対応モデル等をサポート <span class="date-pill">(12/08)</span></h3>
+        <p class="field"><strong>概要:</strong> 571名のコントリビュータによる1,709コミットを含むvLLM v0.35.0が公開され、NVIDIA BlackwellやAMD MI355X上でのKimi K3.1 Pro、マルチモーダル対応のTencent HY4およびHY4 Flashに対応した。また594B-A17B（1Mコンテキスト）のThinking Machines Inkling 2 Small等のサービングもサポートした。</p>
+        <p class="field"><strong>影響/ポイント:</strong> BlackwellやMI355Xといった最新世代GPUと超長文コンテキストモデルへの対応が迅速に進み、オンプレミス推論基盤の選択肢が広がっている。</p>
         
         <a class="source-link" href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" target="_blank" rel="noopener noreferrer">
           出典: vllm-project/vllm v0.35.0 ↗
@@ -351,17 +434,17 @@
           
           
           
-          <span class="badge badge-tag">#性能</span>
+          <span class="badge badge-tag">#基盤</span>
           
-          <span class="badge badge-tag">#コスト</span>
+          <span class="badge badge-tag">#規約・安全</span>
           
         </div>
-        <h3>Cohereの音声認識モデル「Transcribe 2 Nano」のオンデバイス運用が進展 <span class="date-pill">(12/09)</span></h3>
-        <p class="field"><strong>概要:</strong> Cohereの新音声認識モデルについて、ONNX形式への変換と4ビット量子化による軽量化が進められ、ローカル環境での実用的なリアルタイム文字起こしへの応用が示されている。</p>
-        <p class="field"><strong>影響/ポイント:</strong> クラウドに依存しない高速かつセキュアな音声データ処理のローカル実装が容易になる。</p>
+        <h3>Hugging Face Hubが耐量子計算機暗号（PQC）対応のSSHを導入 <span class="date-pill">(12/08)</span></h3>
+        <p class="field"><strong>概要:</strong> Hugging Face Hubがモデルやデータセットのやり取りに用いるSSH接続において、耐量子計算機暗号（PQC：Post-quantum SSH）への対応を発表した。</p>
+        <p class="field"><strong>影響/ポイント:</strong> 将来の量子計算機による解読リスクを見据え、オープンAI開発の主要インフラでも通信暗号のPQC移行が始まっていることを押さえておきたい。</p>
         
-        <a class="source-link" href="https://simonwillison.net/2026/Dec/8/earshot/" target="_blank" rel="noopener noreferrer">
-          出典: Earshot: speech to text that stays on your device ↗
+        <a class="source-link" href="https://huggingface.co/blog/ssh-post-quantum" target="_blank" rel="noopener noreferrer">
+          出典: Post-quantum SSH on the Hub ↗
         </a>
       </article>
       
@@ -371,34 +454,40 @@
       <h2 class="section-title">3. 横断・エコシステム</h2>
       
       <article class="card"
-               data-importance="把握のみ"
-               data-pharmacy="false">
+               data-importance="要検証"
+               data-pharmacy="true">
         <div class="badges">
           
-          <span class="badge badge-info">把握のみ</span>
+          <span class="badge badge-warn">要検証</span>
           
           
+          <span class="badge badge-pharm">薬局活用</span>
           
-          <span class="badge badge-tag">#コスト</span>
           
-          <span class="badge badge-tag">#性能</span>
+          <span class="badge badge-tag">#規約・安全</span>
+          
+          <span class="badge badge-tag">#基盤</span>
           
         </div>
-        <h3>Meta、作業効率化とコスト削減を図った「Muse Ember 1.1」を公開 <span class="date-pill">(12/09)</span></h3>
-        <p class="field"><strong>概要:</strong> Metaは最新バージョンとなる「Muse Ember 1.1」を公開し、API利用料金を前バージョンより30％安く設定して提供を開始した。</p>
-        <p class="field"><strong>影響/ポイント:</strong> AIエージェントの構築や運用コストを抑制しつつ、高い処理性能を利用可能にする。</p>
+        <h3>JPCERT/CCが2026年12月Microsoft更新を注意喚起、.NET Frameworkの緊急脆弱性はOpenAIが発見 <span class="date-pill">(12/09)</span></h3>
+        <p class="field"><strong>概要:</strong> JPCERT/CCが2026年12月のマイクロソフトセキュリティ更新プログラムに関する注意喚起を公開した。今回の更新にはOpenAIのAIによって発見された「.NET Framework」の緊急の脆弱性への対策も含まれており、Windowsの更新が求められている。</p>
+        <p class="field"><strong>影響/ポイント:</strong> AIによる脆弱性発見が実運用の月例パッチに組み込まれる時代となっており、開発環境・業務端末ともに迅速なWindows Updateの適用が不可欠である。</p>
         
-        <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163268.html" target="_blank" rel="noopener noreferrer">
-          出典: Meta、AIエージェントの作業で威力を発揮する「Muse Ember 1.1」を公開 ↗
+        <div class="pharm-box">
+          <strong>薬局視点:</strong> 調剤端末やレセコン周辺PCのWindows環境における緊急脆弱性対策は、医療情報システムの安全管理上ただちに計画的な更新適用を確認すべき事項となる。
+        </div>
+        
+        <a class="source-link" href="https://www.jpcert.or.jp/at/2026/at260037.html" target="_blank" rel="noopener noreferrer">
+          出典: 注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)` ↗
         </a>
       </article>
       
       <article class="card"
-               data-importance="把握のみ"
+               data-importance="要検証"
                data-pharmacy="true">
         <div class="badges">
           
-          <span class="badge badge-info">把握のみ</span>
+          <span class="badge badge-warn">要検証</span>
           
           
           <span class="badge badge-pharm">薬局活用</span>
@@ -407,16 +496,37 @@
           <span class="badge badge-tag">#規約・安全</span>
           
         </div>
-        <h3>すぐに使える「生成AI社内規定」ひな型と管理台帳が無料公開 <span class="date-pill">(12/09)</span></h3>
-        <p class="field"><strong>概要:</strong> Uravationが、生成AIの社内利用ルールを整備するための規定テンプレートや利用申請書、AIエージェント管理用Excel台帳を無料公開した。</p>
-        <p class="field"><strong>影響/ポイント:</strong> 組織における生成AIやエージェントの統制・コンプライアンス体制構築を迅速に進められる。</p>
+        <h3>Uravation、「生成AI社内規定」ひな型とAIエージェント管理用Excel台帳を無料公開 <span class="date-pill">(12/09)</span></h3>
+        <p class="field"><strong>概要:</strong> Uravationが企業の生成AI導入に向けた規定テンプレートや利用申請書に加え、業務に接続するAIエージェントの状況を一覧管理できるExcel台帳などを一式無料で公開した。</p>
+        <p class="field"><strong>影響/ポイント:</strong> ルール未整備のまま進むシャドーAIやエージェントの野放し利用を防ぐためのガバナンス文書・管理台帳をゼロから作る手間を省ける。</p>
         
         <div class="pharm-box">
-          <strong>薬局視点:</strong> 薬局内でのAI利用ガイドラインやセキュリティポリシー、接続状況を管理する文書・台帳の整備にそのまま活用できる。
+          <strong>薬局視点:</strong> 薬局内で生成AIの業務利用ルール（患者情報の入力禁止等）を明文化し、利用中のAIツールや外部接続状況を管理する運用台帳のひな型としてそのまま活用できる。
         </div>
         
         <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html" target="_blank" rel="noopener noreferrer">
           出典: すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も ↗
+        </a>
+      </article>
+      
+      <article class="card"
+               data-importance="要検証"
+               data-pharmacy="false">
+        <div class="badges">
+          
+          <span class="badge badge-warn">要検証</span>
+          
+          
+          
+          <span class="badge badge-tag">#規約・安全</span>
+          
+        </div>
+        <h3>Anthropic、Claudeでの暗号解読および安全性前提の数学的問題解決を規約で禁止 <span class="date-pill">(12/09)</span></h3>
+        <p class="field"><strong>概要:</strong> Anthropicが12月8日にClaudeの利用規約を改定し、広く使われる暗号を破る手法の開発や安全性前提となる数学的問題の解決への利用を禁止した。AIの数学的能力向上を受けたサイバーセーフガード拡充として「Opus 5.5」等で保護措置を拡大し、「Cyber Verification Program」参加者を含む全顧客に適用する。</p>
+        <p class="field"><strong>影響/ポイント:</strong> フロンティアモデルの高度な推論能力に対するサイバー悪用防止措置が強化されており、セキュリティ研究用途であっても規約・ガードレールによる制限範囲の確認が必要になる。</p>
+        
+        <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/09/2000003849/" target="_blank" rel="noopener noreferrer">
+          出典: Anthropic、「Claude」での暗号解読を禁止 ↗
         </a>
       </article>
       
@@ -431,13 +541,15 @@
           
           <span class="badge badge-tag">#規約・安全</span>
           
+          <span class="badge badge-tag">#基盤</span>
+          
         </div>
-        <h3>Polaris.AI、AIエージェントの統制・運用基盤「AI Agent Security & Governance」を提供開始 <span class="date-pill">(12/08)</span></h3>
-        <p class="field"><strong>概要:</strong> Polaris.AIは、AIエージェントのルール策定から安全性診断、権限管理、運用基盤の整備までを一貫して支援する新サービスの提供を開始した。</p>
-        <p class="field"><strong>影響/ポイント:</strong> 実業務で高度な自律エージェントを安全に運用するためのガバナンス体制を強化できる。</p>
+        <h3>AIエージェント導入企業の99%が「ヒヤリハット」を経験、統制と監視体制の遅れが浮き彫りに <span class="date-pill">(12/09)</span></h3>
+        <p class="field"><strong>概要:</strong> 業務判断をAIエージェントに委ねる企業が増える中、99%が何らかのヒヤリハットを経験しており、人間による監視のみに頼る従来の統制体制が限界を迎えている現状が報じられた。</p>
+        <p class="field"><strong>影響/ポイント:</strong> エージェントの自律性を業務に取り入れる際は、実行権限の制限や承認フロー・即時停止機構をシステム設計段階から組み込むことが不可欠となる。</p>
         
-        <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2162957.html" target="_blank" rel="noopener noreferrer">
-          出典: Polaris.AI、AIエージェントの統制・運用基盤を提供 新サービス「AI Agent Security & Governance」 ↗
+        <a class="source-link" href="https://kn.itmedia.co.jp/kn/article/2612/09/2000003826/" target="_blank" rel="noopener noreferrer">
+          出典: AIエージェントで99％が“ヒヤリハット”経験　見直すべき4つの論点 ↗
         </a>
       </article>
       
@@ -445,7 +557,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-10 00:09 JST</span>
+      <span>最終ビルド: 2026-12-10 04:44 JST</span>
       <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
     </footer>
   </div>
