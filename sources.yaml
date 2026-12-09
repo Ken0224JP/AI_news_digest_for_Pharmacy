@@ -1,0 +1,72 @@
+# 巡回する一次情報・主要メディア一覧
+# 不要なソースはコメントアウト、追加したいソースは同じ形式で追記できます。
+
+lookback_hours: 72
+max_items_per_source: 15
+
+rss_feeds:
+  # 1. 企業・クローズドAI
+  - name: "OpenAI News"
+    category_hint: "企業・クローズドAI"
+    url: "https://openai.com/news/rss.xml"
+  - name: "Google AI Blog"
+    category_hint: "企業・クローズドAI"
+    url: "https://blog.google/technology/ai/rss/"
+  - name: "Google DeepMind Blog"
+    category_hint: "企業・クローズドAI"
+    url: "https://deepmind.google/blog/rss.xml"
+  - name: "AWS Japan News Blog"
+    category_hint: "企業・クローズドAI"
+    url: "https://aws.amazon.com/jp/blogs/news/feed/"
+  - name: "Anthropic News (Google News補完)"
+    category_hint: "企業・クローズドAI"
+    url: "https://news.google.com/rss/search?q=site:anthropic.com/news+OR+%22Anthropic%22+Claude&hl=en-US&gl=US&ceid=US:en"
+
+  # 2. ローカル・オープンAI
+  - name: "Hugging Face Blog"
+    category_hint: "ローカル・オープンAI"
+    url: "https://huggingface.co/blog/feed.xml"
+  - name: "Simon Willison's Weblog"
+    category_hint: "ローカル・オープンAI"
+    url: "https://simonwillison.net/atom/everything/"
+  - name: "Open Models (Google News補完)"
+    category_hint: "ローカル・オープンAI"
+    url: "https://news.google.com/rss/search?q=(Gemma+OR+Qwen+OR+DeepSeek+OR+Llama)+release+model&hl=en-US&gl=US&ceid=US:en"
+
+  # 3. 横断・エコシステム
+  - name: "TechCrunch AI"
+    category_hint: "横断・エコシステム"
+    url: "https://techcrunch.com/category/artificial-intelligence/feed/"
+  - name: "インプレス AI Watch"
+    category_hint: "横断・エコシステム"
+    url: "https://ai.watch.impress.co.jp/data/rss/1.0/aiw/feed.rdf"
+  - name: "ITmedia AI+"
+    category_hint: "横断・エコシステム"
+    url: "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml"
+  - name: "JPCERT/CC 注意喚起"
+    category_hint: "横断・エコシステム"
+    url: "https://www.jpcert.or.jp/rss/jpcert.rdf"
+
+  # 4. 医療・薬局関連のAI・DX
+  - name: "厚生労働省 新着情報"
+    category_hint: "医療・薬局DX"
+    url: "https://www.mhlw.go.jp/stf/news.rdf"
+    keywords: ["医療DX", "電子処方箋", "薬局", "薬剤師", "AI", "人工知能", "安全管理", "ガイドライン"]
+  - name: "調剤薬局・医療生成AI (Google News)"
+    category_hint: "医療・薬局DX"
+    url: "https://news.google.com/rss/search?q=(%E8%AA%BF%E5%89%A4%E8%96%AC%E5%B1%80+OR+%E8%96%AC%E5%89%A4%E5%B8%AB+OR+%E5%8C%BB%E7%99%82DX)+(%E7%94%9F%E6%88%90AI+OR+AI)&hl=ja&gl=JP&ceid=JP:ja"
+
+github_releases:
+  - name: "Ollama Releases"
+    category_hint: "ローカル・オープンAI"
+    repo: "ollama/ollama"
+  - name: "llama.cpp Releases"
+    category_hint: "ローカル・オープンAI"
+    repo: "ggml-org/llama.cpp"
+  - name: "vLLM Releases"
+    category_hint: "ローカル・オープンAI"
+    repo: "vllm-project/vllm"
+
+nvd_cve:
+  enabled: true
+  keywords: ["MCP", "Model Context Protocol", "LLM", "Ollama", "vLLM"]
