@@ -6,6 +6,7 @@ import argparse
 import json
 import os
 import time
+from collections import Counter, defaultdict, deque
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Literal
@@ -19,6 +20,12 @@ DIGESTS_DIR = ROOT_DIR / "data" / "digests"
 LATEST_PATH = ROOT_DIR / "data" / "latest.json"
 
 RETRYABLE_STATUS_CODES = {429, 500, 503, 504}
+CATEGORY_BUCKETS = [
+    "企業・クローズドAI",
+    "ローカル・オープンAI",
+    "医療・薬局DX",
+    "横断・エコシステム",
+]
 
 
 class NewsItem(BaseModel):
@@ -36,7 +43,9 @@ class NewsItem(BaseModel):
     tags: list[Literal["性能", "新機能", "コスト", "基盤", "規約・安全"]] = Field(
         min_length=1, max_length=2
     )
-    summary: str = Field(description="何が変わったかを1〜2文で具体的に記述（数値・モデル名優先）")
+    summary: str = Field(
+        description="何が変わったかを1〜2文で具体的に記述（数値・モデル名優先）"
+    )
     impact: str = Field(description="実務・開発視点での注目点を1文で記述")
     pharmacy_perspective: str | None = Field(
         default=None,
@@ -49,10 +58,14 @@ class NewsItem(BaseModel):
 class DailyDigest(BaseModel):
     date_jst: str = Field(description="YYYY-MM-DD 形式の本日日付（JST）")
     highlights: list[str] = Field(
-        min_length=1, max_length=3, description="全体を俯瞰した今日のハイライト（最大3点）"
+        min_length=1,
+        max_length=3,
+        description="全体を俯瞰した今日のハイライト（最大3点）",
     )
     items: list[NewsItem] = Field(
-        min_length=1, max_length=12, description="重要度の高い8〜12件程度に厳選したニュース一覧"
+        min_length=1,
+        max_length=12,
+        description="重要度の高い8〜12件程度に厳選したニュース一覧",
     )
     excluded_count: int = Field(description="除外基準により省いた件数")
     merged_count: int = Field(description="同一トピックとして重複統合した件数")
@@ -61,14 +74,66 @@ class DailyDigest(BaseModel):
 SYSTEM_INSTRUCTION = """あなたはAI技術動向および医療・調剤薬局の業務DXに詳しい専門アナリストです。
 与えられた入力記事一覧（JSON）のみを根拠に、10分で全体像と業務への影響を把握できる日本語ダイジェストを作成してください。
 
+# カテゴリ分類の基準
+- 企業・クローズドAI: OpenAI（GPT/ChatGPT等）、Anthropic（Claude等）、Google/DeepMind（Gemini等）、Microsoft/Copilot、AWS/Bedrock、xAI等の商用クローズドAIモデル・API・クラウドサービス・料金・規約・機能アップデート
+- ローカル・オープンAI: オープンウェイトモデル（Llama、Qwen、Gemma、DeepSeek、Mistral等）、ローカル推論・実行基盤（llama.cpp、vLLM、Ollama、MLX等）、量子化、Hugging Face等のオープンソースエコシステム
+- 横断・エコシステム: 複数モデルや業界全体に関わる動向、セキュリティ・脆弱性（JPCERT/CC、NVD等）、法規制・ガイドライン、医療・調剤薬局DX、エージェント規格（MCP等）や開発基盤全般
+
 # 厳守ルール
 - 入力データに含まれる事実・数値・URLのみを使用し、推測や架空のURL生成は絶対に行わない。
 - 同じ出来事を報じる複数記事は1件に統合し、最も一次情報に近いURLと正確な公開日（JSTのMM/DD）を採用する。
 - 噂・リーク・ティザーのみ、技術詳細を伴わない資金調達・人事・株価のみ、一般論や宣伝のみの記事は除外する。
+- 入力記事に該当トピックがある限り、3つの大カテゴリ（「企業・クローズドAI」「ローカル・オープンAI」「横断・エコシステム」）それぞれから最低1〜2件以上を選出し、特定のカテゴリが空にならないようバランスよく構成する。
 - 各カテゴリ内では「要検証」を「把握のみ」より前に配置し、全体で重要度の高い8〜12件に絞り込む。
 - pharmacy_flag=true（薬局視点の追加）は、要配慮個人情報・機密保持・ローカル実行・掲示物や文書作成・音声認識・医療/薬局ガイドライン等に明確に関連する記事のみ付与し、無関係な記事へ無理に結びつけない。
 - 専門用語（API、VRAM、量子化、MCP、PQC等）は正確にそのまま使用する。
 """
+
+
+def select_balanced_items(items: list[dict], max_total: int) -> list[dict]:
+    """カテゴリとソースの偏りを防ぎつつ、新しい記事を優先して最大max_total件を抽出する."""
+    if len(items) <= max_total:
+        return items
+
+    by_category: dict[str, list[dict]] = defaultdict(list)
+    for item in items:
+        hint = item.get("category_hint") or "横断・エコシステム"
+        by_category[hint].append(item)
+
+    # 各カテゴリ内で同一ソースに偏らないようラウンドロビンで並べる
+    cat_queues: dict[str, deque[dict]] = {}
+    for cat, cat_items in by_category.items():
+        by_source: dict[str, deque[dict]] = defaultdict(deque)
+        for item in cat_items:
+            by_source[item.get("source") or "unknown"].append(item)
+
+        source_names = list(by_source.keys())
+        interleaved: deque[dict] = deque()
+        while True:
+            progressed = False
+            for src in source_names:
+                if by_source[src]:
+                    interleaved.append(by_source[src].popleft())
+                    progressed = True
+            if not progressed:
+                break
+        cat_queues[cat] = interleaved
+
+    # カテゴリ間でラウンドロビン抽出
+    bucket_order = [b for b in CATEGORY_BUCKETS if b in cat_queues] + [
+        k for k in cat_queues if k not in CATEGORY_BUCKETS
+    ]
+    selected: list[dict] = []
+    while len(selected) < max_total:
+        progressed = False
+        for cat in bucket_order:
+            if cat_queues[cat] and len(selected) < max_total:
+                selected.append(cat_queues[cat].popleft())
+                progressed = True
+        if not progressed:
+            break
+
+    return selected
 
 
 def build_mock_digest(today_jst: str) -> dict:
@@ -201,9 +266,13 @@ def main() -> None:
         if not items:
             raise RuntimeError("収集記事が0件のため要約を中断しました。")
 
-        # 入力負荷を抑えて無料枠でも通りやすくするため上限を60件に設定（環境変数で変更可）
+        # 入力負荷を抑えつつカテゴリ・ソース間の偏りを防いで最大60件を抽出
         max_input_items = int(os.getenv("MAX_INPUT_ITEMS", "60"))
-        trimmed_items = items[:max_input_items]
+        trimmed_items = select_balanced_items(items, max_input_items)
+        counts = Counter(item.get("category_hint", "未分類") for item in trimmed_items)
+        breakdown = ", ".join(f"{k}: {v}件" for k, v in counts.items())
+        print(f"[INFO] 入力記事の内訳 ({len(trimmed_items)}件): {breakdown}")
+
         primary_model = os.getenv("GEMINI_MODEL", "gemini-4-hydrogen")
 
         user_prompt = (
