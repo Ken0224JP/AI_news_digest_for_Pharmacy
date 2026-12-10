@@ -34,6 +34,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: "gemini-4-hydrogen"
+          MAX_INPUT_ITEMS: 120
         run: python src/summarize.py
 
       - name: Render static Web pages
