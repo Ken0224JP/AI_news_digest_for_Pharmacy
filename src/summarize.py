@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Literal
@@ -16,6 +17,8 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 RAW_PATH = ROOT_DIR / "data" / "raw_latest.json"
 DIGESTS_DIR = ROOT_DIR / "data" / "digests"
 LATEST_PATH = ROOT_DIR / "data" / "latest.json"
+
+RETRYABLE_STATUS_CODES = {429, 500, 503, 504}
 
 
 class NewsItem(BaseModel):
@@ -96,9 +99,85 @@ def build_mock_digest(today_jst: str) -> dict:
     }
 
 
+def build_candidate_models(primary_model: str) -> list[str]:
+    """優先モデル＋フォールバック候補の重複なしリストを返す."""
+    raw_fallbacks = os.getenv(
+        "GEMINI_FALLBACK_MODELS",
+        "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.8-flash",
+    )
+    candidates = [primary_model.strip()] + [
+        m.strip() for m in raw_fallbacks.split(",") if m.strip()
+    ]
+    seen: set[str] = set()
+    unique: list[str] = []
+    for m in candidates:
+        if m and m not in seen:
+            seen.add(m)
+            unique.append(m)
+    return unique
+
+
+def generate_digest_with_fallback(
+    api_key: str,
+    primary_model: str,
+    user_prompt: str,
+    max_retries_per_model: int = 3,
+) -> DailyDigest:
+    """一時エラー（503/429等）時にリトライおよび別モデルへ自動フォールバックする."""
+    from google import genai
+    from google.genai import errors, types
+
+    client = genai.Client(api_key=api_key)
+    candidate_models = build_candidate_models(primary_model)
+    last_err: Exception | None = None
+
+    for target_model in candidate_models:
+        for attempt in range(1, max_retries_per_model + 1):
+            try:
+                print(
+                    f"[INFO] 要約実行中: {target_model} (試行 {attempt}/{max_retries_per_model})"
+                )
+                response = client.models.generate_content(
+                    model=target_model,
+                    contents=user_prompt,
+                    config=types.GenerateContentConfig(
+                        system_instruction=SYSTEM_INSTRUCTION,
+                        response_mime_type="application/json",
+                        response_schema=DailyDigest,
+                        temperature=0.2,
+                    ),
+                )
+                digest_obj = DailyDigest.model_validate_json(response.text)
+                print(f"[INFO] 要約成功: {target_model}")
+                return digest_obj
+            except (errors.ServerError, errors.ClientError) as exc:
+                last_err = exc
+                status_code = getattr(exc, "code", None)
+                if status_code in RETRYABLE_STATUS_CODES:
+                    wait_sec = 10 * attempt
+                    print(
+                        f"[WARN] {target_model} 一時エラー({status_code})。{wait_sec}秒待機して再試行します..."
+                    )
+                    time.sleep(wait_sec)
+                    continue
+                # 404（モデル未対応）などは次の候補モデルへ切り替え
+                print(f"[WARN] {target_model} 呼び出しエラー({status_code}): {exc}")
+                break
+            except Exception as exc:
+                last_err = exc
+                print(f"[WARN] {target_model} 予期しないエラー: {exc}")
+                break
+
+    raise RuntimeError(
+        f"全候補モデル({', '.join(candidate_models)})で要約に失敗しました: {last_err}"
+    )
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--mock", action="store_true", help="APIを呼ばずにサンプルJSONを生成")
+    parser.add_argument(
+        "--mock", action="store_true", help="APIを呼ばずにサンプルJSONを生成"
+    )
     args = parser.parse_args()
 
     today_jst = datetime.now(JST).strftime("%Y-%m-%d")
@@ -113,21 +192,20 @@ def main() -> None:
                 "環境変数 GEMINI_API_KEY が設定されていません。GitHub Secretsに登録するか --mock で動作確認してください。"
             )
         if not RAW_PATH.exists():
-            raise FileNotFoundError(f"先に src/fetch.py を実行してください: {RAW_PATH}")
+            raise FileNotFoundError(
+                f"先に src/fetch.py を実行してください: {RAW_PATH}"
+            )
 
         raw_data = json.loads(RAW_PATH.read_text(encoding="utf-8"))
         items = raw_data.get("items", [])
         if not items:
             raise RuntimeError("収集記事が0件のため要約を中断しました。")
 
-        # トークン節約のため最新120件を上限に投入
-        trimmed_items = items[:120]
-        model_name = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+        # 入力負荷を抑えて無料枠でも通りやすくするため上限を60件に設定（環境変数で変更可）
+        max_input_items = int(os.getenv("MAX_INPUT_ITEMS", "60"))
+        trimmed_items = items[:max_input_items]
+        primary_model = os.getenv("GEMINI_MODEL", "gemini-4-hydrogen")
 
-        from google import genai
-        from google.genai import types
-
-        client = genai.Client(api_key=api_key)
         user_prompt = (
             f"本日（基準日・JST）: {today_jst}\n"
             f"入力記事数: {len(trimmed_items)}件\n"
@@ -135,17 +213,11 @@ def main() -> None:
             + json.dumps(trimmed_items, ensure_ascii=False)
         )
 
-        response = client.models.generate_content(
-            model=model_name,
-            contents=user_prompt,
-            config=types.GenerateContentConfig(
-                system_instruction=SYSTEM_INSTRUCTION,
-                response_mime_type="application/json",
-                response_schema=DailyDigest,
-                temperature=0.2,
-            ),
+        digest_obj = generate_digest_with_fallback(
+            api_key=api_key,
+            primary_model=primary_model,
+            user_prompt=user_prompt,
         )
-        digest_obj = DailyDigest.model_validate_json(response.text)
         digest_dict = digest_obj.model_dump()
         digest_dict["date_jst"] = today_jst
 
