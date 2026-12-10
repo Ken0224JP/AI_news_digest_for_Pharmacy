@@ -20,7 +20,7 @@
       </div>
       <h1>本日のAIニュースダイジェスト（2026-12-11 JST）</h1>
       <div class="header-meta">
-        掲載: 8件 / 除外: 112件（重複統合: 0件）
+        掲載: 12件 / 除外: 36件（重複統合: 7件）
       </div>
     </header>
 
@@ -28,11 +28,11 @@
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>Googleが企業向けマルチエージェントツール「Geminiエージェント」と業務特化型「minis」の本格展開を発表.</li>
+        <li>Googleが法人向け「Geminiエージェント」と継続業務特化型「minis」のグローバル展開を開始したほか、AnthropicやOpenAIらがエージェント認可の新標準「WAG」を共同策定するなど、企業向けエージェントの運用基盤と統制規格が急速に整備された。</li>
         
-        <li>.NET FrameworkにCVSS 9.8の緊急脆弱性（CVE-2026-142748）が発覚しOpenAI Codexで修正対応.</li>
+        <li>ローカル・オープンAIではvLLM v0.35.0による最新MoE・1Mコンテキスト対応やGemma 4 12Bの10W未満エッジ動作、ブラウザ上で完結する4bit量子化音声認識「Earshot」が進展する一方、MiniMax M4の暗号解読能力を理由としたウェイト公開保留など安全面の制約も顕在化した。</li>
         
-        <li>Anthropicが暗号解読手法の開発を禁止する利用規約の改定とサイバーセキュリティの強化を実施.</li>
+        <li>Nextcloud MCP Serverの認証回避（CVE-2026-62970）や.NET Frameworkの緊急脆弱性（CVE-2026-142748、CVSS 9.8）、レビューAIによる架空脆弱性の捏造事例が報告され、AI連携基盤のアクセス制御と検証プロセスの見直しが急務となっている。</li>
         
       </ul>
     </section>
@@ -81,7 +81,7 @@
       
       <article class="card"
                data-importance="要検証"
-               data-pharmacy="true">
+               data-pharmacy="false">
         <div class="card-header">
           
           <span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
@@ -89,7 +89,7 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Google、企業向け「Geminiエージェント」と業務特化型「minis」を本格展開<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">Google、企業向け「Geminiエージェント」を世界展開し業務特化型「minis」も発表<span class="date-pill">(12/10)</span></h3>
           </div>
         </div>
 
@@ -101,12 +101,8 @@
             <span class="badge-tag">#基盤</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> Google Cloudは、Workspace向けにクラウド動作のマルチエージェントツール「Geminiエージェント」および「minis」の順次展開を発表した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 定型業務や複数アプリにわたる連携処理の自動化基盤として、医療・調剤現場での導入検証が進む見込み。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 調剤報酬改定の事務作業や申し送り事項の自動整理など、ルーティン業務の省力化に活用できるか検証が求められます。
-          </div>
+          <p class="field"><strong>概要:</strong> GoogleおよびGoogle Cloudは企業向けマルチエージェント「Geminiエージェント」を日本含む世界で展開し、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択できる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Workspaceの既存契約環境へ順次組み込まれるうえ複数ベンダーのモデルを切り替え可能なため、社内業務自動化の標準基盤として権限設計とガバナンスの検証が必要になる。</p>
           
           <div class="card-footer">
             <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/10/2000003888/" target="_blank" rel="noopener noreferrer">
@@ -117,8 +113,78 @@
       </article>
       
       <article class="card"
-               data-importance="把握のみ"
+               data-importance="要検証"
                data-pharmacy="false">
+        <div class="card-header">
+          
+          <span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Google AI Ultraプランの利用枠がHermes AgentやOpenClaw等の外部エージェントに対応<span class="date-pill">(12/10)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#コスト</span>
+            
+            <span class="badge-tag">#基盤</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> Googleは個人向け最上位プラン「Google AI Ultra」の枠を使い、Hermes Agent、OpenClaw、OpenCode、Piなどの対象コーディングエージェント上でGemini 4を直接利用できる試験提供（2027年1月9日まで）を開始した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 従量課金のAPIキーとは別に定額サブスクリプション枠でサードパーティ製エージェントを運用できるため、開発検証時のコスト予測と予算管理が容易になる。</p>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener noreferrer">
+              出典: Try your Google AI Ultra plan in eligible coding agents ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card"
+               data-importance="要検証"
+               data-pharmacy="true">
+        <div class="card-header">
+          
+          <span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Amazon BedrockナレッジベースがRAG検索時のリアルタイムACL権限制御に対応<span class="date-pill">(12/08)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#規約・安全</span>
+            
+            <span class="badge-tag">#基盤</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> AWS QuickとAmazon Bedrockナレッジベースにおいて、SharePointやGoogle Driveなどの元データソースに対し、検索クエリのたびにアクセス制御リスト（ACL）を直接照合してリアルタイム適用する仕組みが紹介された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> インデックス同期の遅延による情報漏洩リスクを排除でき、部門や役職ごとに閲覧権限が厳格に分かれた社内RAGの構築要件を満たしやすくなる。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 患者の要配慮個人情報や店舗限定の業務マニュアルを含む社内文書をRAGで横断検索する際、スタッフの権限に応じた厳密なアクセス制限を担保できる点が有用である。
+          </div>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/rethinking-access-control-for-rag-with-amazon-quick-and-amazon-bedrock/" target="_blank" rel="noopener noreferrer">
+              出典: AWS Quick と Amazon Bedrock で RAG のアクセス制御を再考する ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="true">
         <div class="card-header">
           
           <span class="importance-icon normal" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
@@ -126,24 +192,28 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Google、最上位画像モデル「Nano Banana 3」を検索やアプリで無料開放<span class="date-pill">(12/09)</span></h3>
+            <h3 class="card-title">Google、画像生成AI「Nano Banana 3」を公開しレイヤー分割や透過背景に対応<span class="date-pill">(12/08)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
           <div class="tag-row">
             
-            <span class="badge-tag">#性能</span>
-            
             <span class="badge-tag">#新機能</span>
             
+            <span class="badge-tag">#性能</span>
+            
           </div>
-          <p class="field"><strong>概要:</strong> Googleは、画像内の要素個別編集や透過背景生成に対応した最新画像生成AIモデル「Nano Banana 3」を発表し、無料ユーザーへも提供を開始した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> クリエイティブ作業における編集精度が向上し、資料作成などのグラフィック面で利便性が高まる。</p>
+          <p class="field"><strong>概要:</strong> Googleは最新の画像生成・編集モデル「Nano Banana 3」を発表し、Geminiアプリ（無料プラン含む18歳以上）やGoogle検索で提供を開始した。要素ごとの精密な段階的編集に加え、レイヤー分割や透過背景の生成に対応している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 既存画像の一貫性を保った部分修正と透過素材の直接出力が可能になり、資料作成やUI試作の素材加工工数を削減できる。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 薬局内の掲示物や患者向けの服薬指導チラシを作成する際、背景透過イラストや分かりやすい図解を無料プランの範囲から手軽に作成・修正できる。
+          </div>
           
           <div class="card-footer">
-            <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/09/2000003851/" target="_blank" rel="noopener noreferrer">
-              出典: Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能 ↗
+            <a class="source-link" href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/" target="_blank" rel="noopener noreferrer">
+              出典: Nano Banana 3 brings precise creative control to your images ↗
             </a>
           </div>
         </div>
@@ -164,24 +234,57 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">vLLM v0.35.0がリリースされBlackwellやAMD MI355X等に対応<span class="date-pill">(12/08)</span></h3>
+            <h3 class="card-title">Cohere Transcribe 2公開とブラウザ上で完結する4bit量子化ローカル音声認識「Earshot」<span class="date-pill">(12/09)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
           <div class="tag-row">
             
+            <span class="badge-tag">#新機能</span>
+            
             <span class="badge-tag">#基盤</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> Apache 2.0ライセンスで公開された音声認識モデル「Cohere Transcribe 2」（通常版4.32GB、Nano版933MB）のNano版をONNX 4bit量子化し、ブラウザ内のWebAssemblyで完全ローカル文字起こしを行う「Earshot」が公開された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 外部APIや専用GPUサーバーを用意せずブラウザ単体でリアルタイム音声認識を実装できるため、通信遮断環境やプライバシー重視のアプリ開発に適している。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 患者との服薬指導会話や聞き取りメモを外部クラウドへ送信せず端末内のみで文字起こしできるため、要配慮個人情報を保護しながら薬歴入力を省力化する選択肢となる。
+          </div>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://simonwillison.net/2026/Dec/8/earshot/" target="_blank" rel="noopener noreferrer">
+              出典: Earshot: speech to text that stays on your device ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card"
+               data-importance="要検証"
+               data-pharmacy="false">
+        <div class="card-header">
+          
+          <span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">vLLM v0.35.0公開、Kimi K3.1 Proや1MコンテキストのInkling 2 Smallに対応<span class="date-pill">(12/08)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
             
             <span class="badge-tag">#性能</span>
             
+            <span class="badge-tag">#基盤</span>
+            
           </div>
-          <p class="field"><strong>概要:</strong> vLLMプロジェクトは、Kimi K3.1 ProやTencent HY4などの新モデルのサービングに対応したv0.35.0をリリースした。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 最新のハードウェアアーキテクチャを活用したローカル・オンプレミス環境での推論スループットの大幅な向上が期待される。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 院内・局内サーバーでの大規模言語モデルのローカル運用における推論コスト削減と高速化の検証に直結します。
-          </div>
+          <p class="field"><strong>概要:</strong> 1,709コミットを含むvLLM v0.35.0がリリースされ、NVIDIA BlackwellやAMD MI355X上でのKimi K3.1 ProのP/D分離実行、Tencent HY4のマルチモーダル対応、1Mコンテキストを持つInkling 2 Small（594B-A17B）に対応した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 最新世代アクセラレータでの超長文コンテキストモデルや大規模MoEモデルの推論最適化が進み、自前推論基盤のスループット向上が見込める。</p>
           
           <div class="card-footer">
             <a class="source-link" href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" target="_blank" rel="noopener noreferrer">
@@ -201,24 +304,55 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">llama.cppがb13146を公開しDeepSeek関連のプロセッシングを最適化<span class="date-pill">(12/11)</span></h3>
+            <h3 class="card-title">UnigenのAmaretti AIモジュールがGemma 4 12Bを消費電力10W未満で実行可能に<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
           <div class="tag-row">
             
-            <span class="badge-tag">#性能</span>
-            
             <span class="badge-tag">#コスト</span>
             
+            <span class="badge-tag">#基盤</span>
+            
           </div>
-          <p class="field"><strong>概要:</strong> llama.cppはバージョンb13146をリリースし、DeepSeekなどのモデルにおけるプロンプト処理やmoe-cacheの最適化を行った。</p>
-          <p class="field"><strong>影響/ポイント:</strong> CPUやApple Silicon環境でのオープンウェイトモデルの実行効率がさらに改善される。</p>
+          <p class="field"><strong>概要:</strong> UnigenのAmaretti AIモジュールが、Googleのオープンモデル「Gemma 4 12B」を10W未満の消費電力で動作可能になったことが報じられた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 12Bクラスの汎用言語モデルを極めて低い電力枠で組み込み実行できるため、省スペース・低発熱が求められるエッジ端末やオンプレミス機器への実装余地が広がる。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13146" target="_blank" rel="noopener noreferrer">
-              出典: ggml-org/llama.cpp b13146 ↗
+            <a class="source-link" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQmJBenFVSDlBTGlNUjdWTEFEaUF5bHRab0FpcEZULVA5VFBteHRSZ3A2ZDQ5NjZjN2JfYTV5dWJDbUduc19IU3FIeThONHVCYVhJUjJWNC1RYTR0QUlJYjdVQkhIU3VMMldudnpIM2hzWGp5UDhCUGlXbFc3aS1oU3Vxd012SFhlMVF2WExIMnZRazRkVVZWc1Y0YmxlRmJtOHpacVp1NTlGdDZHeTlUWHAwX25lSkk3aUFCeEp5RmtGLXF0WEFCRi1LTkxmVENuc2Jr?oc=5" target="_blank" rel="noopener noreferrer">
+              出典: Unigen’s Amaretti AI Modules Can Now Run Google’s Gemma 4 12B Model in Under 10 Watts - Kitsap Sun ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="false">
+        <div class="card-header">
+          
+          <span class="importance-icon normal" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">MiniMax M4が暗号解読能力を理由にウェイト公開を保留、DeepSeekも同措置を検討<span class="date-pill">(12/10)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#規約・安全</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> MiniMaxがモデルの高度な暗号解読スキルを隔離するため「MiniMax M4」のウェイト公開を保留し、DeepSeekも同様の公開制限措置を検討していることが報じられた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 高性能オープンモデルのサイバー悪用リスクへの懸念から、今後はフロンティア級モデルの重み公開が見送られたり利用規約が厳格化したりする動向に留意する必要がある。</p>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTFVtMkF0Umk1LVlzMHpfUERoZ2dTLS1iRkl4UWk5bVhZWmUwb3dYaS1zT2ZOY2w3OWM1MXFkM04yLWpMeGw1OXJfZ2dfUGdpZG1Ldi1fcGQzRUE4SkloQk5yYVJUV2JyVTJldWxFSm9kcjMzNzZvZ1JiWVAtSk52c0dGNVBjZG9CN0hSN3NsUHZMa1FGNEVsVkNFbmVpTEhoOW5mWnZRUG9FekRBdDZkZlBOOTNKZEFfVnpVRkxoV3I4SWxGNmxZaVNmNHFoUEhrd2RR?oc=5" target="_blank" rel="noopener noreferrer">
+              出典: MiniMax M4 Weights Go on Hold as the Lab Fences Off Its Codebreaking Skills, and DeepSeek Weighs the Same Move - Hardware Busters ↗
             </a>
           </div>
         </div>
@@ -231,7 +365,7 @@
       
       <article class="card"
                data-importance="要検証"
-               data-pharmacy="true">
+               data-pharmacy="false">
         <div class="card-header">
           
           <span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
@@ -239,7 +373,7 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">.NET FrameworkにCVSS 9.8の緊急脆弱性、OpenAI Codexで修正対応<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">AnthropicやOpenAIらが共同策定、AIエージェント認可のオープン標準「WAG」<span class="date-pill">(12/10)</span></h3>
           </div>
         </div>
 
@@ -251,16 +385,12 @@
             <span class="badge-tag">#基盤</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> Microsoftは.NET Frameworkの任意コード実行脆弱性（CVE-2026-142748）を公開し、その発見・分析にOpenAIのAIモデルやCodexが活用された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 影響範囲が広いため、該当するWindowsサーバーやアプリケーション環境の速やかなアップデートが必須となる。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 調剤レセプトコンピュータや電子薬歴システムが稼働する基盤システムの安全性を保つため、緊急の脆弱性パッチ適用が必要です。
-          </div>
+          <p class="field"><strong>概要:</strong> AnthropicやOpenAIらが共同策定した、AIエージェントのアクセス制御を行うOAuthベースのオープン標準「WAG」が発表された。共有APIキーを不要とし、エージェント単位での権限管理や操作の追跡を可能にする。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 複数サービスを自律操作するエージェント導入において、最小権限の原則と監査証跡の確保を標準化された認可フローで実装できるようになる。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/09/2000003868/" target="_blank" rel="noopener noreferrer">
-              出典: 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用 ↗
+            <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html" target="_blank" rel="noopener noreferrer">
+              出典: AnthropicやOpenAIらが共同策定　エージェント認可の新標準「WAG」が解決する3つの課題 ↗
             </a>
           </div>
         </div>
@@ -276,7 +406,7 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Anthropicが暗号解読手法の開発を禁止する利用規約の改定を実施<span class="date-pill">(12/09)</span></h3>
+            <h3 class="card-title">Nextcloud MCP Serverにパスワード検証を欠く認証回避の脆弱性（CVE-2026-62970）<span class="date-pill">(12/08)</span></h3>
           </div>
         </div>
 
@@ -286,12 +416,43 @@
             <span class="badge-tag">#規約・安全</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> Anthropicは利用規約を改定し、Claudeを使用して広く使われている暗号の解読手法や数学的問題を解決することを禁止する方針を打ち出した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> セキュリティ研究や開発の現場において、AIツールの利用目的やガバナンスの厳格な確認が求められる。</p>
+          <p class="field"><strong>概要:</strong> NextcloudとAIアシスタントを接続する「Nextcloud MCP Server」の0.126.4未満において、管理エンドポイントがパスワードを検証せずユーザー名のみを照合する認証回避の脆弱性（CVE-2026-62970）が公表された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 対象のユーザーIDを知る未認証の攻撃者によりアクセス権やスコープを操作される恐れがあるため、MCPサーバー運用環境では即時のバージョン確認と修正版への更新が必要である。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://simonwillison.net/2026/Dec/8/anthropic/" target="_blank" rel="noopener noreferrer">
-              出典: Quoting Anthropic ↗
+            <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-62970" target="_blank" rel="noopener noreferrer">
+              出典: NVD CVE-2026-62970 ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card"
+               data-importance="要検証"
+               data-pharmacy="false">
+        <div class="card-header">
+          
+          <span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">.NET Frameworkの緊急脆弱性（CVE-2026-142748、CVSS 9.8）にOpenAIのAIが関与<span class="date-pill">(12/10)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#規約・安全</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> Microsoftが公開した.NET Frameworkのリモートコード実行脆弱性（CVE-2026-142748、CVSS基本スコア9.8）について、JPCERT/CCが注意喚起を発出した。発見から影響調査、暫定防御策の検証までOpenAIのAIモデルやCodexが活用された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 未認証で任意のコード実行を許す緊急度の高い脆弱性であり、Windows端末の即時パッチ適用とともに、脆弱性対応プロセス自体へのAI活用が実戦段階に入ったことを示している。</p>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://www.jpcert.or.jp/at/2026/at260039.html" target="_blank" rel="noopener noreferrer">
+              出典: 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)  ↗
             </a>
           </div>
         </div>
@@ -307,7 +468,7 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AIエージェントのアクセス制御に向けたOAuthベースの新標準「WAG」が策定<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">レビューAIが「架空の脆弱性」を捏造し危険な対処策を推奨、Dockerが6つの防止策を公開<span class="date-pill">(12/10)</span></h3>
           </div>
         </div>
 
@@ -319,43 +480,12 @@
             <span class="badge-tag">#基盤</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> Anthropicなどの主要企業が共同策定したエージェント認可の新標準「WAG」により、共有APIキーなしでエージェント単位の権限管理や追跡が可能になる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 複数ツールや外部APIをまたぐエンタープライズ向けAIエージェントのセキュリティガバナンスが向上する。</p>
+          <p class="field"><strong>概要:</strong> Dockerは、読み取り専用のAIコーディングレビューエージェントが存在しないCVE番号を含む虚偽のセキュリティ報告を生成し、危険な対処策まで推奨した事例を公表し、これを防ぐ6つのベストプラクティスを示した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 開発・監査工程へレビューAIを組み込む際は、出力されたCVEや根拠の実在性検証と人間による最終確認フローを設計段階から組み込む必要がある。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html" target="_blank" rel="noopener noreferrer">
-              出典: AnthropicやOpenAIらが共同策定　エージェント認可の新標準「WAG」が解決する3つの課題 ↗
-            </a>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card"
-               data-importance="把握のみ"
-               data-pharmacy="false">
-        <div class="card-header">
-          
-          <span class="importance-icon normal" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">IT部門の評価軸が「予算順守」から「AIの単位経済性」へ移行する予測<span class="date-pill">(12/10)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#コスト</span>
-            
-          </div>
-          <p class="field"><strong>概要:</strong> IDCの調査予測によると、2029年までに大企業のIT部門トップの4割が、単なる予算順守ではなく成果1件当たりのコストを指す「AIの単位経済性」で評価されるようになる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 生成AIやエージェント導入の効果測定やROIの可視化が、組織的な評価に直結するようになる。</p>
-          
-          <div class="card-footer">
-            <a class="source-link" href="https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html" target="_blank" rel="noopener noreferrer">
-              出典: AIが成功するほど、IT部門の評価が下がる？　IDCが示す新たな評価軸 ↗
+            <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html" target="_blank" rel="noopener noreferrer">
+              出典: 【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス ↗
             </a>
           </div>
         </div>
@@ -365,7 +495,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-11 06:07 JST</span>
+      <span>最終ビルド: 2026-12-11 06:15 JST</span>
       <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
     </footer>
   </div>
