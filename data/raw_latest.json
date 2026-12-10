@@ -1,8 +1,144 @@
 {
-  "fetched_at_jst": "2026-12-10T22:05:41.997279+09:00",
+  "fetched_at_jst": "2026-12-11T06:02:22.661271+09:00",
   "lookback_hours": 72,
-  "count": 111,
+  "count": 121,
   "items": [
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Unigen’s Amaretti AI Modules Can Now Run Google’s Gemma 4 12B Model in Under 10 Watts - Kitsap Sun",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQmJBenFVSDlBTGlNUjdWTEFEaUF5bHRab0FpcEZULVA5VFBteHRSZ3A2ZDQ5NjZjN2JfYTV5dWJDbUduc19IU3FIeThONHVCYVhJUjJWNC1RYTR0QUlJYjdVQkhIU3VMMldudnpIM2hzWGp5UDhCUGlXbFc3aS1oU3Vxd012SFhlMVF2WExIMnZRazRkVVZWc1Y0YmxlRmJtOHpacVp1NTlGdDZHeTlUWHAwX25lSkk3aUFCeEp5RmtGLXF0WEFCRi1LTkxmVENuc2Jr?oc=5",
+      "published_jst": "2026-12-11T04:50:03+09:00",
+      "summary": "Unigen’s Amaretti AI Modules Can Now Run Google’s Gemma 4 12B Model in Under 10 Watts &nbsp;&nbsp; Kitsap Sun"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "published_jst": "2026-12-11T04:15:09+09:00",
+      "summary": ""
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "published_jst": "2026-12-11T03:49:39+09:00",
+      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "published_jst": "2026-12-11T02:06:40+09:00",
+      "summary": ""
+    },
+    {
+      "source": "Google AI Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "published_jst": "2026-12-11T02:00:00+09:00",
+      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+    },
+    {
+      "source": "Google AI Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "published_jst": "2026-12-11T02:00:00+09:00",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+    },
+    {
+      "source": "Google AI Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "published_jst": "2026-12-11T02:00:00+09:00",
+      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "published_jst": "2026-12-11T01:39:55+09:00",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13146",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
+      "published_jst": "2026-12-11T01:20:36+09:00",
+      "summary": "moe-cache : look up and fill the cache within the graph (#33963) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13146/llama-b13146-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel (x64)](https://github.com/ggml-org/llama.cpp/releases/download/b13146/llama-b13146-bin-macos-x64.tar.gz) - [iOS XCFramework](http"
+    },
+    {
+      "source": "Google AI Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "published_jst": "2026-12-11T01:00:00+09:00",
+      "summary": "A barn in a grass field"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "published_jst": "2026-12-11T01:00:00+09:00",
+      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "published_jst": "2026-12-11T00:20:13+09:00",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "published_jst": "2026-12-11T00:05:52+09:00",
+      "summary": ""
+    },
+    {
+      "source": "OpenAI News",
+      "category_hint": "企業・クローズドAI",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "published_jst": "2026-12-11T00:00:00+09:00",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "published_jst": "2026-12-10T23:58:02+09:00",
+      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
+    },
+    {
+      "source": "OpenAI News",
+      "category_hint": "企業・クローズドAI",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "published_jst": "2026-12-10T23:00:00+09:00",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "published_jst": "2026-12-10T22:59:25+09:00",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
+    },
     {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
@@ -36,6 +172,14 @@
       "summary": "ggml : BF16 for the DSV4 hc_pre and hc_post ops (CPU, CUDA) and CUDA REPEAT (#34062) * ggml : BF16 for the DSV4 hc_pre and hc_post ops (CPU, CUDA) and CUDA REPEAT * CUDA : drop the _f32 suffix of the templated dsv4 hc_pre and hc_post kernels **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13144/llama-b13144-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.co"
     },
     {
+      "source": "OpenAI News",
+      "category_hint": "企業・クローズドAI",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "published_jst": "2026-12-10T21:00:00+09:00",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
+    },
+    {
       "source": "AWS Japan News Blog",
       "category_hint": "企業・クローズドAI",
       "title": "How aegise centralizes keys for remote key injection (RKI) and decryption with AWS Payment Cryptography",
@@ -52,9 +196,17 @@
       "summary": "ggml : use a separate host weight copy for each split (#33256) * ggml : use a separate host weight copy for each split * ggml : address review findings for per-split host weight copies Assisted-by: Gemini 4 Neon * ggml : add co-author trailer Co-authored-by: erdincyasar --------- Co-authored-by: erdincyasar **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13141/llama-b13141-bin-macos-arm64.tar.gz) - macOS A"
     },
     {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "MiniMax M4 Weights Go on Hold as the Lab Fences Off Its Codebreaking Skills, and DeepSeek Weighs the Same Move - Hardware Busters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTFVtMkF0Umk1LVlzMHpfUERoZ2dTLS1iRkl4UWk5bVhZWmUwb3dYaS1zT2ZOY2w3OWM1MXFkM04yLWpMeGw1OXJfZ2dfUGdpZG1Ldi1fcGQzRUE4SkloQk5yYVJUV2JyVTJldWxFSm9kcjMzNzZvZ1JiWVAtSk52c0dGNVBjZG9CN0hSN3NsUHZMa1FGNEVsVkNFbmVpTEhoOW5mWnZRUG9FekRBdDZkZlBOOTNKZEFfVnpVRkxoV3I4SWxGNmxZaVNmNHFoUEhrd2RR?oc=5",
+      "published_jst": "2026-12-10T19:09:33+09:00",
+      "summary": "MiniMax M4 Weights Go on Hold as the Lab Fences Off Its Codebreaking Skills, and DeepSeek Weighs the Same Move &nbsp;&nbsp; Hardware Busters"
+    },
+    {
       "source": "インプレス AI Watch",
       "category_hint": "横断・エコシステム",
-      "title": "NTTデータ経営研究所、Microsoft環境でのAIエージェント導入を支援 AIコンサルサービス「SPARK」第3弾「Agentic AI Adoption Practice」",
+      "title": "NTTデータ経研、Microsoft環境でのAIエージェント導入を支援 AIコンサルサービス「SPARK」第3弾「Agentic AI Adoption Practice」",
       "url": "https://ai.watch.impress.co.jp/docs/news/2163784.html",
       "published_jst": "2026-12-10T18:43:46+09:00",
       "summary": "NTTデータ経営研究所は12月10日、AIを活用したコンサルティングサービス「SPARK（Strategic Perspectives on AI Research and Knowledge）」の第3弾として、「Agentic AI Adoption Practice」（以下、AAAP）の提供を開始した。"
@@ -114,6 +266,14 @@
       "url": "https://ai.watch.impress.co.jp/docs/news/2163733.html",
       "published_jst": "2026-12-10T17:03:06+09:00",
       "summary": "個人開発レーベル「Whitepoop」は12月10日、クラウドファンディングサイト「Makuake」で、AIホログラムペット「ヨビタマ 人面犬」のクラウドファンディングを開始した。実施期間は2026年12月10日〜2027年1月30日22時まで。一般販売予定価格は5,980円。"
+    },
+    {
+      "source": "OpenAI News",
+      "category_hint": "企業・クローズドAI",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "published_jst": "2026-12-10T17:00:00+09:00",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
     },
     {
       "source": "Simon Willison's Weblog",
@@ -230,10 +390,10 @@
     {
       "source": "インプレス AI Watch",
       "category_hint": "横断・エコシステム",
-      "title": "Google Cloud、「Gemini エージェント」を提供開始 個人・チーム特化型「minis」やマルチモデルにも対応",
+      "title": "Google、個人・チーム特化型エージェント「minis」を発表 「Gemini エージェント」提供開始",
       "url": "https://ai.watch.impress.co.jp/docs/news/2163545.html",
       "published_jst": "2026-12-10T12:36:35+09:00",
-      "summary": "Google Cloudは12月9日（米国時間）、Webおよびモバイルでの「Gemini エージェント」のグローバル展開開始と機能拡張を発表した。ネイティブデスクトップアプリもまもなく提供予定で、Google Workspaceの利用者向けには、新規のセルフサービス版（Google Workspace Business）契約者へ段階的に提供が始まっており、既存顧客のアカウントへも今後数週間にわたって順次展開される。"
+      "summary": "GoogleおよびGoogle Cloudは12月9日（米国時間）、Webおよびモバイルでの「Gemini エージェント」のグローバル展開開始と機能拡張を発表した。ネイティブデスクトップアプリもまもなく提供予定で、Google Workspaceの利用者向けには、新規のセルフサービス版（Google Workspace Business）契約者へ段階的に提供が始まっており、既存顧客のアカウントへも今後数週間にわたって順次展開される。"
     },
     {
       "source": "インプレス AI Watch",
@@ -298,6 +458,30 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/",
       "published_jst": "2026-12-10T09:05:07+09:00",
       "summary": "Googleは、企業向けAIエージェント「Geminiエージェント」の世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択可能になる。中小企業向けの割引や非Workspace企業向けプランも用意する。"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "published_jst": "2026-12-10T09:00:00+09:00",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "published_jst": "2026-12-10T09:00:00+09:00",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "published_jst": "2026-12-10T09:00:00+09:00",
+      "summary": ""
     },
     {
       "source": "Simon Willison's Weblog",
@@ -388,14 +572,6 @@
       "summary": "SlackにAIエージェントを招き入れる動きが広がっているが、実際に楽になる業務や注意すべき点などを正しく理解できているだろうか。標準機能の「Slackbot」と外部AIエージェントの「Claude Tag」「ChatGPT dots」を使い込む現場の工夫から、導入の勘所を探る。"
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13129",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13129",
-      "published_jst": "2026-12-10T06:51:03+09:00",
-      "summary": "CUDA: fuse the Inkling 2 relative-position bias (#33726) * CUDA: fuse the Inkling 2 relative-position bias * CUDA: check dst in the rel-bias fusion, cap grid.y at the SM count * inkling2 : build the rel bias before the KV stores --------- Co-authored-by: praneshgo **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13129/llama-b13129-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISA"
-    },
-    {
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
       "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
@@ -484,22 +660,6 @@
       "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
     },
     {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "published_jst": "2026-12-10T02:50:19+09:00",
-      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "published_jst": "2026-12-10T02:47:47+09:00",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut."
-    },
-    {
       "source": "Hugging Face Blog",
       "category_hint": "ローカル・オープンAI",
       "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
@@ -516,36 +676,12 @@
       "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
     },
     {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "published_jst": "2026-12-10T02:00:00+09:00",
-      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-      "published_jst": "2026-12-10T01:30:00+09:00",
-      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country."
-    },
-    {
       "source": "OpenAI News",
       "category_hint": "企業・クローズドAI",
       "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
       "published_jst": "2026-12-10T01:00:00+09:00",
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "published_jst": "2026-12-10T00:25:26+09:00",
-      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
     },
     {
       "source": "AWS Japan News Blog",
@@ -692,14 +828,6 @@
       "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantize it to 4 bits, reducing it in size t"
     },
     {
-      "source": "Hugging Face Blog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "published_jst": "2026-12-09T05:06:21+09:00",
-      "summary": ""
-    },
-    {
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "Quoting Anthropic",
@@ -828,68 +956,20 @@
       "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leaderboard . The full model is 4.32GB while the Nano m"
     },
     {
-      "source": "Anthropic News (Google News補完)",
-      "category_hint": "企業・クローズドAI",
-      "title": "Can coding agents accelerate social science? - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vOU9uZFo5SmlPNk8xSElwMmlvNkJocGRtNFZZdmYwYUc2OTd2R01PeWZDenZKcWQ5ZFl3eFZpQm9YV3dOeEVWTnVya1pRZW9tMkt4ZTRsbDRxdlJlWFpfRFZ6Zw?oc=5",
-      "published_jst": "2026-12-08T05:15:35+09:00",
-      "summary": "Can coding agents accelerate social science? &nbsp;&nbsp; Anthropic"
-    },
-    {
-      "source": "Google AI Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "published_jst": "2026-12-08T03:00:00+09:00",
-      "summary": "Abstract intersecting boxes"
+      "source": "NIST NVD",
+      "category_hint": "横断・エコシステム",
+      "title": "NVD CVE-2026-62970",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62970",
+      "published_jst": "2026-12-08T06:17:51.363000+09:00",
+      "summary": "Nextcloud MCP Server is a production-ready MCP server that connects AI assistants to a Nextcloud instance. Prior to 0.126.4, the management endpoints PATCH /api/v1/users/{user_id}/scopes and GET /api/v1/users/{user_id}/access use _extract_basic_auth to compare the Basic authentication username to the requested user ID without validating the password. The update_user_scopes and get_user_access handlers then proceed without credential validation. An unauthenticated caller who knows a victim's user"
     },
     {
       "source": "NIST NVD",
       "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-77245",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77245",
-      "published_jst": "2026-12-08T01:18:26.350000+09:00",
-      "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, the icon_url parameter in Jira issue/project creation/update tools accepts a URL that is fetched server-side without validation. An attacker controlling the AI tool invocation (or a malicious MCP client) can supply an arbitrary http:// URL including internal/cloud-metadata endpoints, causing the server process to make outbound HTTP requests to attacker-controlled hosts. T"
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-145477",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145477",
-      "published_jst": "2026-12-08T01:18:03.713000+09:00",
-      "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, content written to Confluence comments/pages is not sanitized before storage. An attacker can inject JavaScript via an AI agent session that creates/updates Confluence content, and the malicious script executes when a human views the Confluence page in a browser. This issue has been patched in version 0.22.0."
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-145476",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145476",
-      "published_jst": "2026-12-08T01:18:03.570000+09:00",
-      "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, Jira Query Language (JQL) strings are constructed by concatenating user-supplied input without parameterization. An attacker who can influence the JQL query (e.g. via a specially crafted Confluence page with LLM instructions) can break out of the intended query scope and exfiltrate arbitrary Jira data. This issue has been patched in version 0.22.0."
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-145373",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145373",
-      "published_jst": "2026-12-08T01:18:03.413000+09:00",
-      "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, attachment download/fetch tools pass attacker-supplied attachment URLs directly to the HTTP client without validation of the URL scheme or host. This can result in server-side request forgery enabling internal network reconnaissance and cloud metadata theft. This issue has been patched in version 0.22.0."
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-146595",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146595",
-      "published_jst": "2026-12-08T00:22:47.680000+09:00",
-      "summary": "Repowise 0.57.0 through 0.63.0 contains a credential disclosure vulnerability that allows repository-scoped token holders to exfiltrate server-global LLM provider API keys by setting an attacker-chosen base_url. Attackers can PATCH /api/providers/active with a repo_id to auto-trust their host, then call the validate endpoint to receive the operator's OpenAI or Anthropic key in a Bearer header."
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-138024",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138024",
-      "published_jst": "2026-12-08T00:22:12.690000+09:00",
-      "summary": "In Eclipse Amlen versions before 1.1.1, the HTTP framer stores the `Content-Length` request header in a signed 32-bit integer without checking its range. A value of 2147483648 or more becomes negative, which defeats the check that the full request body has been received. This leads to an out-of-bounds write and a `memcpy` with a huge length, causing the server process to crash. A remote attacker can trigger this with a single HTTP request that has no body, before authentication takes place, resu"
+      "title": "NVD CVE-2026-129298",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129298",
+      "published_jst": "2026-12-08T06:17:44.343000+09:00",
+      "summary": "mcp-searxng is a Model Context Protocol server that gives AI assistants web search and URL-reading capabilities through SearXNG. Prior to 1.12.0, credentials embedded in SEARXNG_URL are included without redaction in stderr when the STDIO server starts and in MCP notifications/message logging notifications when a client connects. parseSearxngUrls() and getSearxngInstances() return raw values without applying redactSearxngInstanceUrl(). validateSearxngInstanceUrl() and validateEnvironment() constr"
     }
   ]
 }

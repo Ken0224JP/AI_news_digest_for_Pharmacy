@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AIニュースダイジェスト (2026-12-10 JST)</title>
+  <title>AIニュースダイジェスト (2026-12-11 JST)</title>
   <link rel="stylesheet" href="./assets/style.css" />
   <script src="./assets/theme.js"></script>
 </head>
@@ -18,9 +18,9 @@
           <button id="theme-toggle-btn" class="theme-toggle" type="button">🌙 ダーク</button>
         </div>
       </div>
-      <h1>本日のAIニュースダイジェスト（2026-12-10 JST）</h1>
+      <h1>本日のAIニュースダイジェスト（2026-12-11 JST）</h1>
       <div class="header-meta">
-        掲載: 8件 / 除外: 103件（重複統合: 5件）
+        掲載: 8件 / 除外: 112件（重複統合: 0件）
       </div>
     </header>
 
@@ -28,11 +28,11 @@
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>Googleが企業向け「Geminiエージェント」と業務特化型AI社員「minis」の本格展開を開始し、複数モデル連携を強化。</li>
+        <li>Googleが企業向けマルチエージェントツール「Geminiエージェント」と業務特化型「minis」の本格展開を発表.</li>
         
-        <li>Anthropicが暗号解読手法の改良や脆弱性悪用を防ぐセキュリティ方針を新たに導入し、利用規約を改定。</li>
+        <li>.NET FrameworkにCVSS 9.8の緊急脆弱性（CVE-2026-142748）が発覚しOpenAI Codexで修正対応.</li>
         
-        <li>MCP（Model Context Protocol）サーバーやAI開発ツール関連で深刻な脆弱性が複数報告され、早急なセキュリティ対策が急務。</li>
+        <li>Anthropicが暗号解読手法の開発を禁止する利用規約の改定とサイバーセキュリティの強化を実施.</li>
         
       </ul>
     </section>
@@ -48,7 +48,9 @@
       </div>
       
       <select class="archive-select" aria-label="過去のダイジェスト" onchange="if(this.value) location.href=this.value;">
-        <option value="./index.html" selected>最新号 (2026-12-10)</option>
+        <option value="./index.html" selected>最新号 (2026-12-11)</option>
+        
+        <option value="./archive/2026-12-11.html" >2026-12-11</option>
         
         <option value="./archive/2026-12-10.html" >2026-12-10</option>
         
@@ -87,26 +89,28 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Anthropic、暗号解読の高度化や暗号セキュリティを危うくする開発を禁じる利用規約を改定<span class="date-pill">(12/09)</span></h3>
+            <h3 class="card-title">Google、企業向け「Geminiエージェント」と業務特化型「minis」を本格展開<span class="date-pill">(12/10)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
           <div class="tag-row">
             
-            <span class="badge-tag">#規約・安全</span>
+            <span class="badge-tag">#新機能</span>
+            
+            <span class="badge-tag">#基盤</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> Anthropicは、Claudeを使用して広く使われている暗号を破る新手法や、暗号のセキュリティが依拠する数学的問題を解くコードの開発を禁止する利用規約の改定およびサイバー安全保障の強化を発表した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 安全保障や機密保護の観点から、商用生成AIモデルの利用制限がさらに厳格化されるトレンドを示す。</p>
+          <p class="field"><strong>概要:</strong> Google Cloudは、Workspace向けにクラウド動作のマルチエージェントツール「Geminiエージェント」および「minis」の順次展開を発表した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 定型業務や複数アプリにわたる連携処理の自動化基盤として、医療・調剤現場での導入検証が進む見込み。</p>
           
           <div class="pharm-box">
-            <strong>薬局視点:</strong> 医療・調剤分野で取り扱う要配慮個人情報や患者のカルテ等の機密データを保護する上でも、厳格なセキュリティポリシーに準拠したAI利用ルールへの適合が求められる。
+            <strong>薬局視点:</strong> 調剤報酬改定の事務作業や申し送り事項の自動整理など、ルーティン業務の省力化に活用できるか検証が求められます。
           </div>
           
           <div class="card-footer">
-            <a class="source-link" href="https://simonwillison.net/2026/Dec/8/anthropic/" target="_blank" rel="noopener noreferrer">
-              出典: Simon Willison's Weblog ↗
+            <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/10/2000003888/" target="_blank" rel="noopener noreferrer">
+              出典: Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も ↗
             </a>
           </div>
         </div>
@@ -122,22 +126,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">OpenAIとMoonshotが提携、ChatGPTに暴力行為を未然に防ぐ早期介入機能を導入<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">Google、最上位画像モデル「Nano Banana 3」を検索やアプリで無料開放<span class="date-pill">(12/09)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
           <div class="tag-row">
             
-            <span class="badge-tag">#規約・安全</span>
+            <span class="badge-tag">#性能</span>
+            
+            <span class="badge-tag">#新機能</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> OpenAIは、チャット内での警告や会話の強制終了、アカウントの24時間一時利用停止を含む、暴力行為被害を防止するための新たな安全対策をChatGPTに順次導入すると発表した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 生成AIプラットフォーム全体のセーフガード強化が進んでおり、不適切な利用に対する自動検知と制限が厳格化している。</p>
+          <p class="field"><strong>概要:</strong> Googleは、画像内の要素個別編集や透過背景生成に対応した最新画像生成AIモデル「Nano Banana 3」を発表し、無料ユーザーへも提供を開始した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> クリエイティブ作業における編集精度が向上し、資料作成などのグラフィック面で利便性が高まる。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163493.html" target="_blank" rel="noopener noreferrer">
-              出典: インプレス AI Watch ↗
+            <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/09/2000003851/" target="_blank" rel="noopener noreferrer">
+              出典: Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能 ↗
             </a>
           </div>
         </div>
@@ -158,61 +164,28 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">ローカル音声認識モデルの新展開、デバイス上で高速動作するトランスクリプション基盤の整備<span class="date-pill">(12/09)</span></h3>
+            <h3 class="card-title">vLLM v0.35.0がリリースされBlackwellやAMD MI355X等に対応<span class="date-pill">(12/08)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
           <div class="tag-row">
+            
+            <span class="badge-tag">#基盤</span>
             
             <span class="badge-tag">#性能</span>
             
-            <span class="badge-tag">#基盤</span>
-            
           </div>
-          <p class="field"><strong>概要:</strong> オープンソースの音声認識やローカル推論の分野において、軽量に量子化されたモデルをデバイス上で直接リアルタイム実行する環境整備が進んでいる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> クラウドを介さずに機密性の高い音声をローカル環境でテキスト化する手法が現実的になっている。</p>
+          <p class="field"><strong>概要:</strong> vLLMプロジェクトは、Kimi K3.1 ProやTencent HY4などの新モデルのサービングに対応したv0.35.0をリリースした。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 最新のハードウェアアーキテクチャを活用したローカル・オンプレミス環境での推論スループットの大幅な向上が期待される。</p>
           
           <div class="pharm-box">
-            <strong>薬局視点:</strong> 患者との服薬指導やカウンターでの会話などの音声データを、クラウドに送信せず完全にローカルの端末内でテキスト化・要約する安全な業務DX基盤への応用が期待される。
+            <strong>薬局視点:</strong> 院内・局内サーバーでの大規模言語モデルのローカル運用における推論コスト削減と高速化の検証に直結します。
           </div>
-          
-          <div class="card-footer">
-            <a class="source-link" href="https://simonwillison.net/2026/Dec/8/earshot/" target="_blank" rel="noopener noreferrer">
-              出典: Simon Willison's Weblog ↗
-            </a>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card"
-               data-importance="把握のみ"
-               data-pharmacy="false">
-        <div class="card-header">
-          
-          <span class="importance-icon normal" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">vLLM v0.35.0がリリース、BlackwellやMI355Xへの対応と新モデルサポートを強化<span class="date-pill">(12/08)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#新機能</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
-          <p class="field"><strong>概要:</strong> vLLMプロジェクトは、1700以上のコミットを含む大規模アップデート「v0.35.0」を公開し、NVIDIA BlackwellやAMD MI355Xでの高度な推論最適化や新モデルのサービングに対応した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 大規模なローカル・オープンモデルをオンプレミスや専用クラウドで高速かつ効率的に運用するための基盤が強化された。</p>
           
           <div class="card-footer">
             <a class="source-link" href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" target="_blank" rel="noopener noreferrer">
-              出典: vLLM Releases ↗
+              出典: vllm-project/vllm v0.35.0 ↗
             </a>
           </div>
         </div>
@@ -228,7 +201,7 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">llama.cpp（b13145）がプロンプト処理の最適化やDSparkモデルのサポートを追加<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">llama.cppがb13146を公開しDeepSeek関連のプロセッシングを最適化<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
@@ -237,15 +210,15 @@
             
             <span class="badge-tag">#性能</span>
             
-            <span class="badge-tag">#新機能</span>
+            <span class="badge-tag">#コスト</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> llama.cppは、プロンプト処理の最適化やマルチubatch SWAマスキングの修正を含んだビルド「b13145」をリリースした。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 多様なオープンウェイトモデルをコンシューマーハードウェア上で効率的にローカル実行する精度とパフォーマンスが継続的に向上している。</p>
+          <p class="field"><strong>概要:</strong> llama.cppはバージョンb13146をリリースし、DeepSeekなどのモデルにおけるプロンプト処理やmoe-cacheの最適化を行った。</p>
+          <p class="field"><strong>影響/ポイント:</strong> CPUやApple Silicon環境でのオープンウェイトモデルの実行効率がさらに改善される。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13145" target="_blank" rel="noopener noreferrer">
-              出典: llama.cpp Releases ↗
+            <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13146" target="_blank" rel="noopener noreferrer">
+              出典: ggml-org/llama.cpp b13146 ↗
             </a>
           </div>
         </div>
@@ -258,39 +231,6 @@
       
       <article class="card"
                data-importance="要検証"
-               data-pharmacy="false">
-        <div class="card-header">
-          
-          <span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Google Cloud、「Geminiエージェント」および業務特化型「minis」をグローバル展開開始<span class="date-pill">(12/10)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#新機能</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
-          <p class="field"><strong>概要:</strong> Google Cloudは、マルチエージェントツール「Geminiエージェント」と業務特化型のAI社員「minis」の本格展開をGoogle Workspace向けに順次開始した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 社内業務の自動化や複数アプリ間の連携基盤として、Google環境を導入する組織への影響が大きい。</p>
-          
-          <div class="card-footer">
-            <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163545.html" target="_blank" rel="noopener noreferrer">
-              出典: インプレス AI Watch ↗
-            </a>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card"
-               data-importance="要検証"
                data-pharmacy="true">
         <div class="card-header">
           
@@ -299,7 +239,7 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">MCP Atlassianサーバーにおける複数の深刻な脆弱性（SSRFやJQLインジェクション等）<span class="date-pill">(12/08)</span></h3>
+            <h3 class="card-title">.NET FrameworkにCVSS 9.8の緊急脆弱性、OpenAI Codexで修正対応<span class="date-pill">(12/10)</span></h3>
           </div>
         </div>
 
@@ -311,16 +251,47 @@
             <span class="badge-tag">#基盤</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> ConfluenceやJira向けのModel Context Protocol（MCP）サーバーにおいて、バージョン0.22.0未満にURL検証不備やJQLの非パラメータ化による脆弱性が複数発見され、アップデートが公開された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> AIエージェントと外部ツールを連携させるMCP環境において、内部ネットワークへの不正アクセスリスクを検証する必要がある。</p>
+          <p class="field"><strong>概要:</strong> Microsoftは.NET Frameworkの任意コード実行脆弱性（CVE-2026-142748）を公開し、その発見・分析にOpenAIのAIモデルやCodexが活用された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 影響範囲が広いため、該当するWindowsサーバーやアプリケーション環境の速やかなアップデートが必須となる。</p>
           
           <div class="pharm-box">
-            <strong>薬局視点:</strong> 調剤薬局などで患者情報や機密性の高い業務マニュアルを扱う内部システムをMCP経由でAIに接続する際、アクセス制御や最新パッチの適用が不可欠である。
+            <strong>薬局視点:</strong> 調剤レセプトコンピュータや電子薬歴システムが稼働する基盤システムの安全性を保つため、緊急の脆弱性パッチ適用が必要です。
           </div>
           
           <div class="card-footer">
-            <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-77245" target="_blank" rel="noopener noreferrer">
-              出典: NVD CVE-2026-77245 ↗
+            <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/09/2000003868/" target="_blank" rel="noopener noreferrer">
+              出典: 「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用 ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card"
+               data-importance="要検証"
+               data-pharmacy="false">
+        <div class="card-header">
+          
+          <span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropicが暗号解読手法の開発を禁止する利用規約の改定を実施<span class="date-pill">(12/09)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#規約・安全</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> Anthropicは利用規約を改定し、Claudeを使用して広く使われている暗号の解読手法や数学的問題を解決することを禁止する方針を打ち出した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> セキュリティ研究や開発の現場において、AIツールの利用目的やガバナンスの厳格な確認が求められる。</p>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://simonwillison.net/2026/Dec/8/anthropic/" target="_blank" rel="noopener noreferrer">
+              出典: Quoting Anthropic ↗
             </a>
           </div>
         </div>
@@ -336,24 +307,55 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AIエージェントのアクセス制御を管理するOAuthベースのオープン標準「WAG」が発表<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">AIエージェントのアクセス制御に向けたOAuthベースの新標準「WAG」が策定<span class="date-pill">(12/10)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
           <div class="tag-row">
             
-            <span class="badge-tag">#基盤</span>
-            
             <span class="badge-tag">#規約・安全</span>
             
+            <span class="badge-tag">#基盤</span>
+            
           </div>
-          <p class="field"><strong>概要:</strong> Anthropicをはじめとする主要各社が共同策定した、AIエージェントの認可に関する新標準「WAG」がサポートされ、共有APIキーの排除やエージェント単位での権限管理が可能になる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 複数ツールやAPIにアクセスするAIエージェントのセキュリティガバナンスと追跡性が大幅に改善される。</p>
+          <p class="field"><strong>概要:</strong> Anthropicなどの主要企業が共同策定したエージェント認可の新標準「WAG」により、共有APIキーなしでエージェント単位の権限管理や追跡が可能になる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 複数ツールや外部APIをまたぐエンタープライズ向けAIエージェントのセキュリティガバナンスが向上する。</p>
           
           <div class="card-footer">
             <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html" target="_blank" rel="noopener noreferrer">
-              出典: ITmedia AI+ ↗
+              出典: AnthropicやOpenAIらが共同策定　エージェント認可の新標準「WAG」が解決する3つの課題 ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="false">
+        <div class="card-header">
+          
+          <span class="importance-icon normal" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">IT部門の評価軸が「予算順守」から「AIの単位経済性」へ移行する予測<span class="date-pill">(12/10)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#コスト</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> IDCの調査予測によると、2029年までに大企業のIT部門トップの4割が、単なる予算順守ではなく成果1件当たりのコストを指す「AIの単位経済性」で評価されるようになる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 生成AIやエージェント導入の効果測定やROIの可視化が、組織的な評価に直結するようになる。</p>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html" target="_blank" rel="noopener noreferrer">
+              出典: AIが成功するほど、IT部門の評価が下がる？　IDCが示す新たな評価軸 ↗
             </a>
           </div>
         </div>
@@ -363,7 +365,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-10 22:07 JST</span>
+      <span>最終ビルド: 2026-12-11 06:07 JST</span>
       <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
     </footer>
   </div>

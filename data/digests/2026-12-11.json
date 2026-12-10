@@ -1,0 +1,138 @@
+{
+  "date_jst": "2026-12-11",
+  "highlights": [
+    "Googleが企業向けマルチエージェントツール「Geminiエージェント」と業務特化型「minis」の本格展開を発表.",
+    ".NET FrameworkにCVSS 9.8の緊急脆弱性（CVE-2026-142748）が発覚しOpenAI Codexで修正対応.",
+    "Anthropicが暗号解読手法の開発を禁止する利用規約の改定とサイバーセキュリティの強化を実施."
+  ],
+  "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "Google、企業向け「Geminiエージェント」と業務特化型「minis」を本格展開",
+      "published_mmdd": "12/10",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "Google Cloudは、Workspace向けにクラウド動作のマルチエージェントツール「Geminiエージェント」および「minis」の順次展開を発表した。",
+      "impact": "定型業務や複数アプリにわたる連携処理の自動化基盤として、医療・調剤現場での導入検証が進む見込み。",
+      "pharmacy_perspective": "調剤報酬改定の事務作業や申し送り事項の自動整理など、ルーティン業務の省力化に活用できるか検証が求められます。",
+      "source_title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "vLLM v0.35.0がリリースされBlackwellやAMD MI355X等に対応",
+      "published_mmdd": "12/08",
+      "tags": [
+        "基盤",
+        "性能"
+      ],
+      "summary": "vLLMプロジェクトは、Kimi K3.1 ProやTencent HY4などの新モデルのサービングに対応したv0.35.0をリリースした。",
+      "impact": "最新のハードウェアアーキテクチャを活用したローカル・オンプレミス環境での推論スループットの大幅な向上が期待される。",
+      "pharmacy_perspective": "院内・局内サーバーでの大規模言語モデルのローカル運用における推論コスト削減と高速化の検証に直結します。",
+      "source_title": "vllm-project/vllm v0.35.0",
+      "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": ".NET FrameworkにCVSS 9.8の緊急脆弱性、OpenAI Codexで修正対応",
+      "published_mmdd": "12/10",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Microsoftは.NET Frameworkの任意コード実行脆弱性（CVE-2026-142748）を公開し、その発見・分析にOpenAIのAIモデルやCodexが活用された。",
+      "impact": "影響範囲が広いため、該当するWindowsサーバーやアプリケーション環境の速やかなアップデートが必須となる。",
+      "pharmacy_perspective": "調剤レセプトコンピュータや電子薬歴システムが稼働する基盤システムの安全性を保つため、緊急の脆弱性パッチ適用が必要です。",
+      "source_title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Anthropicが暗号解読手法の開発を禁止する利用規約の改定を実施",
+      "published_mmdd": "12/09",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Anthropicは利用規約を改定し、Claudeを使用して広く使われている暗号の解読手法や数学的問題を解決することを禁止する方針を打ち出した。",
+      "impact": "セキュリティ研究や開発の現場において、AIツールの利用目的やガバナンスの厳格な確認が求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "Quoting Anthropic",
+      "source_url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Google、最上位画像モデル「Nano Banana 3」を検索やアプリで無料開放",
+      "published_mmdd": "12/09",
+      "tags": [
+        "性能",
+        "新機能"
+      ],
+      "summary": "Googleは、画像内の要素個別編集や透過背景生成に対応した最新画像生成AIモデル「Nano Banana 3」を発表し、無料ユーザーへも提供を開始した。",
+      "impact": "クリエイティブ作業における編集精度が向上し、資料作成などのグラフィック面で利便性が高まる。",
+      "pharmacy_perspective": null,
+      "source_title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "llama.cppがb13146を公開しDeepSeek関連のプロセッシングを最適化",
+      "published_mmdd": "12/11",
+      "tags": [
+        "性能",
+        "コスト"
+      ],
+      "summary": "llama.cppはバージョンb13146をリリースし、DeepSeekなどのモデルにおけるプロンプト処理やmoe-cacheの最適化を行った。",
+      "impact": "CPUやApple Silicon環境でのオープンウェイトモデルの実行効率がさらに改善される。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13146",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AIエージェントのアクセス制御に向けたOAuthベースの新標準「WAG」が策定",
+      "published_mmdd": "12/10",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Anthropicなどの主要企業が共同策定したエージェント認可の新標準「WAG」により、共有APIキーなしでエージェント単位の権限管理や追跡が可能になる。",
+      "impact": "複数ツールや外部APIをまたぐエンタープライズ向けAIエージェントのセキュリティガバナンスが向上する。",
+      "pharmacy_perspective": null,
+      "source_title": "AnthropicやOpenAIらが共同策定　エージェント認可の新標準「WAG」が解決する3つの課題",
+      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "IT部門の評価軸が「予算順守」から「AIの単位経済性」へ移行する予測",
+      "published_mmdd": "12/10",
+      "tags": [
+        "コスト"
+      ],
+      "summary": "IDCの調査予測によると、2029年までに大企業のIT部門トップの4割が、単なる予算順守ではなく成果1件当たりのコストを指す「AIの単位経済性」で評価されるようになる。",
+      "impact": "生成AIやエージェント導入の効果測定やROIの可視化が、組織的な評価に直結するようになる。",
+      "pharmacy_perspective": null,
+      "source_title": "AIが成功するほど、IT部門の評価が下がる？　IDCが示す新たな評価軸",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html"
+    }
+  ],
+  "excluded_count": 112,
+  "merged_count": 0
+}
