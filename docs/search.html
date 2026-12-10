@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>過去記事検索 | AIニュースダイジェスト</title>
+  <link rel="stylesheet" href="./assets/style.css" />
+  <script src="./assets/theme.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div class="header-top">
+        <span class="eyebrow">AI Technology &amp; Pharmacy DX Archive Search</span>
+        <div class="header-actions">
+          <a class="nav-link" href="./index.html">最新号</a>
+          <a class="nav-link active" href="./search.html">過去記事検索</a>
+          <button id="theme-toggle-btn" class="theme-toggle" type="button">🌙 ダーク</button>
+        </div>
+      </div>
+      <h1>過去記事の検索</h1>
+      <div class="header-meta">
+        収録アーカイブ: 2日分 / 合計 11記事
+      </div>
+    </header>
+
+    <section class="search-panel">
+      <div class="search-row">
+        <input
+          id="keyword-input"
+          class="search-input"
+          type="search"
+          placeholder="キーワード検索（例: MCP 脆弱性、薬局 音声、Claude 等／スペース区切りAND検索）"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="search-controls">
+        <select id="category-select" class="search-select" aria-label="大分類で絞り込み">
+          <option value="">すべてのカテゴリ</option>
+          <option value="企業・クローズドAI">1. 企業・クローズドAI</option>
+          <option value="ローカル・オープンAI">2. ローカル・オープンAI</option>
+          <option value="横断・エコシステム">3. 横断・エコシステム</option>
+        </select>
+
+        <select id="importance-select" class="search-select" aria-label="重要度で絞り込み">
+          <option value="">すべての重要度</option>
+          <option value="要検証">重要トピック（電球）のみ</option>
+          <option value="把握のみ">トレンド把握（新芽）のみ</option>
+        </select>
+
+        <select id="sort-select" class="search-select" aria-label="並び替え">
+          <option value="newest">新しい順</option>
+          <option value="oldest">古い順</option>
+          <option value="importance">重要度優先（新しい順）</option>
+        </select>
+
+        <label class="filter-btn" style="user-select:none;">
+          <input id="pharmacy-only" type="checkbox" style="margin:0;" />
+          薬局視点ありのみ
+        </label>
+      </div>
+
+      <div class="tag-filter-bar" id="tag-bar" aria-label="タグで絞り込み">
+        
+        <button type="button" class="tag-chip-btn" data-tag="性能">#性能</button>
+        
+        <button type="button" class="tag-chip-btn" data-tag="新機能">#新機能</button>
+        
+        <button type="button" class="tag-chip-btn" data-tag="コスト">#コスト</button>
+        
+        <button type="button" class="tag-chip-btn" data-tag="基盤">#基盤</button>
+        
+        <button type="button" class="tag-chip-btn" data-tag="規約・安全">#規約・安全</button>
+        
+      </div>
+    </section>
+
+    <div class="search-status">
+      <span id="result-count">読み込み中...</span>
+      <button type="button" id="reset-btn" class="reset-btn">条件をリセット</button>
+    </div>
+
+    <div id="results-container"></div>
+
+    <footer>
+      <span>最終ビルド: 2026-12-10 20:55 JST</span>
+      <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
+    </footer>
+  </div>
+
+  <script>
+    const ICON_URGENT = `<span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></span>`;
+    const ICON_NORMAL = `<span class="importance-icon normal" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg></span>`;
+
+    let allArticles = [];
+    const selectedTags = new Set();
+
+    const keywordInput = document.getElementById("keyword-input");
+    const categorySelect = document.getElementById("category-select");
+    const importanceSelect = document.getElementById("importance-select");
+    const sortSelect = document.getElementById("sort-select");
+    const pharmacyOnly = document.getElementById("pharmacy-only");
+    const resultsContainer = document.getElementById("results-container");
+    const resultCount = document.getElementById("result-count");
+    const resetBtn = document.getElementById("reset-btn");
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function renderResults() {
+      const keywords = keywordInput.value
+        .trim()
+        .toLowerCase()
+        .split(/[\s\u3000]+/)
+        .filter(Boolean);
+      const cat = categorySelect.value;
+      const imp = importanceSelect.value;
+      const sortMode = sortSelect.value;
+      const onlyPharm = pharmacyOnly.checked;
+
+      let filtered = allArticles.filter((item) => {
+        if (cat && item.category !== cat) return false;
+        if (imp && item.importance !== imp) return false;
+        if (onlyPharm && !item.pharmacy_flag) return false;
+        if (selectedTags.size > 0) {
+          const itemTags = item.tags || [];
+          for (const t of selectedTags) {
+            if (!itemTags.includes(t)) return false;
+          }
+        }
+        if (keywords.length > 0) {
+          const hay = [
+            item.title,
+            item.summary,
+            item.impact,
+            item.pharmacy_perspective || "",
+            item.source_title,
+            (item.tags || []).join(" "),
+            item.digest_date,
+          ]
+            .join(" ")
+            .toLowerCase();
+          if (!keywords.every((kw) => hay.includes(kw))) return false;
+        }
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        if (sortMode === "oldest") {
+          return a.digest_date.localeCompare(b.digest_date);
+        }
+        if (sortMode === "importance") {
+          const rankA = a.importance === "要検証" ? 0 : 1;
+          const rankB = b.importance === "要検証" ? 0 : 1;
+          if (rankA !== rankB) return rankA - rankB;
+          return b.digest_date.localeCompare(a.digest_date);
+        }
+        return b.digest_date.localeCompare(a.digest_date);
+      });
+
+      resultCount.textContent = `${filtered.length}件ヒット（全${allArticles.length}件中）`;
+
+      if (filtered.length === 0) {
+        resultsContainer.innerHTML = `<div class="empty-state">条件に一致する記事は見つかりませんでした。キーワードや絞り込み条件を変えてみてください。</div>`;
+        return;
+      }
+
+      resultsContainer.innerHTML = filtered
+        .map((item) => {
+          const icon = item.importance === "要検証" ? ICON_URGENT : ICON_NORMAL;
+          const tagsHtml = (item.tags || [])
+            .map((t) => `<span class="badge-tag">#${escapeHtml(t)}</span>`)
+            .join("");
+          const pharmHtml =
+            item.pharmacy_flag && item.pharmacy_perspective
+              ? `<div class="pharm-box"><strong>薬局視点:</strong> ${escapeHtml(item.pharmacy_perspective)}</div>`
+              : "";
+          return `
+            <article class="card">
+              <div class="card-header">
+                ${icon}
+                <div class="card-title-wrap">
+                  <h3 class="card-title">${escapeHtml(item.title)}<span class="date-pill">(${escapeHtml(item.published_mmdd)})</span></h3>
+                </div>
+              </div>
+              <div class="card-body">
+                <div class="tag-row">
+                  <span class="badge-cat">${escapeHtml(item.category)}</span>
+                  ${tagsHtml}
+                </div>
+                <p class="field"><strong>概要:</strong> ${escapeHtml(item.summary)}</p>
+                <p class="field"><strong>影響/ポイント:</strong> ${escapeHtml(item.impact)}</p>
+                ${pharmHtml}
+                <div class="card-footer">
+                  <a class="source-link" href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener noreferrer">
+                    出典: ${escapeHtml(item.source_title)} ↗
+                  </a>
+                  <a class="issue-link" href="./archive/${escapeHtml(item.digest_date)}.html">
+                    収録号: ${escapeHtml(item.digest_date)} →
+                  </a>
+                </div>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    document.querySelectorAll(".tag-chip-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const tag = btn.dataset.tag;
+        if (selectedTags.has(tag)) {
+          selectedTags.delete(tag);
+          btn.classList.remove("active");
+        } else {
+          selectedTags.add(tag);
+          btn.classList.add("active");
+        }
+        renderResults();
+      });
+    });
+
+    [keywordInput, categorySelect, importanceSelect, sortSelect, pharmacyOnly].forEach((el) => {
+      el.addEventListener("input", renderResults);
+      el.addEventListener("change", renderResults);
+    });
+
+    resetBtn.addEventListener("click", () => {
+      keywordInput.value = "";
+      categorySelect.value = "";
+      importanceSelect.value = "";
+      sortSelect.value = "newest";
+      pharmacyOnly.checked = false;
+      selectedTags.clear();
+      document.querySelectorAll(".tag-chip-btn").forEach((b) => b.classList.remove("active"));
+      renderResults();
+    });
+
+    fetch("./search-index.json")
+      .then((res) => res.json())
+      .then((data) => {
+        allArticles = data.articles || [];
+        renderResults();
+      })
+      .catch(() => {
+        resultCount.textContent = "検索データの読み込みに失敗しました。";
+      });
+  </script>
+</body>
+</html>

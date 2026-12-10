@@ -4,204 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AIニュースダイジェスト (2026-12-09 JST)</title>
-  <style>
-    :root {
-      --bg: #f6f8fa;
-      --surface: #ffffff;
-      --border: #e2e8f0;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #0f766e;
-      --accent-soft: #f0fdfa;
-      --warn-bg: #fef2f2;
-      --warn-text: #b91c1c;
-      --info-bg: #f1f5f9;
-      --info-text: #334155;
-      --pharm-bg: #ecfdf5;
-      --pharm-border: #a7f3d0;
-      --pharm-text: #065f46;
-      --tag-bg: #eff6ff;
-      --tag-text: #1d4ed8;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      padding: 24px 16px 64px;
-    }
-    header {
-      background: linear-gradient(135deg, #0f172a 0%, #115e59 100%);
-      color: #ffffff;
-      border-radius: 16px;
-      padding: 28px 24px;
-      margin-bottom: 20px;
-    }
-    header .eyebrow {
-      font-size: 12px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      opacity: 0.85;
-      margin-bottom: 6px;
-    }
-    header h1 {
-      margin: 0 0 8px;
-      font-size: clamp(20px, 3vw, 26px);
-      line-height: 1.35;
-    }
-    header .meta {
-      font-size: 13px;
-      opacity: 0.85;
-    }
-    .highlights {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--accent);
-      border-radius: 12px;
-      padding: 18px 20px;
-      margin-bottom: 20px;
-    }
-    .highlights h2 {
-      margin: 0 0 10px;
-      font-size: 15px;
-      color: var(--accent);
-    }
-    .highlights ul {
-      margin: 0;
-      padding-left: 20px;
-    }
-    .highlights li {
-      margin-bottom: 6px;
-      font-size: 14.5px;
-    }
-    .toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 20px;
-    }
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .filter-btn {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 13px;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .filter-btn.active {
-      background: var(--text);
-      color: #ffffff;
-      border-color: var(--text);
-    }
-    .archive-select {
-      padding: 6px 10px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      font-size: 13px;
-      color: var(--text);
-    }
-    .section-title {
-      font-size: 18px;
-      margin: 28px 0 12px;
-      padding-bottom: 6px;
-      border-bottom: 2px solid var(--border);
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px 20px;
-      margin-bottom: 14px;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-    }
-    .card.hidden { display: none; }
-    .badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 8px;
-      align-items: center;
-    }
-    .badge {
-      display: inline-block;
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 6px;
-    }
-    .badge-warn { background: var(--warn-bg); color: var(--warn-text); }
-    .badge-info { background: var(--info-bg); color: var(--info-text); }
-    .badge-pharm { background: var(--pharm-bg); color: var(--pharm-text); border: 1px solid var(--pharm-border); }
-    .badge-tag { background: var(--tag-bg); color: var(--tag-text); font-weight: 500; }
-    .card h3 {
-      margin: 0 0 10px;
-      font-size: 16.5px;
-      line-height: 1.45;
-    }
-    .date-pill {
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--muted);
-      margin-left: 4px;
-    }
-    .field {
-      margin: 0 0 8px;
-      font-size: 14.5px;
-    }
-    .field strong { color: #334155; }
-    .pharm-box {
-      background: var(--pharm-bg);
-      border: 1px solid var(--pharm-border);
-      border-radius: 8px;
-      padding: 10px 12px;
-      margin: 10px 0;
-      font-size: 14px;
-      color: var(--pharm-text);
-    }
-    .source-link {
-      display: inline-block;
-      margin-top: 4px;
-      font-size: 13px;
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .source-link:hover { text-decoration: underline; }
-    footer {
-      margin-top: 36px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      font-size: 12.5px;
-      color: var(--muted);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 8px;
-    }
-  </style>
+  <link rel="stylesheet" href="../assets/style.css" />
+  <script src="../assets/theme.js"></script>
 </head>
 <body>
   <div class="container">
-    <header>
-      <div class="eyebrow">AI Technology &amp; Pharmacy DX Daily Digest</div>
+    <header class="site-header">
+      <div class="header-top">
+        <span class="eyebrow">AI Technology &amp; Pharmacy DX Daily Digest</span>
+        <div class="header-actions">
+          <a class="nav-link " href="../index.html">最新号</a>
+          <a class="nav-link" href="../search.html">過去記事検索</a>
+          <button id="theme-toggle-btn" class="theme-toggle" type="button">🌙 ダーク</button>
+        </div>
+      </div>
       <h1>本日のAIニュースダイジェスト（2026-12-09 JST）</h1>
-      <div class="meta">
+      <div class="header-meta">
         掲載: 1件 / 除外: 0件（重複統合: 0件）
       </div>
     </header>
@@ -220,8 +38,11 @@
     <div class="toolbar">
       <div class="filters">
         <button class="filter-btn active" data-filter="all">すべて</button>
-        <button class="filter-btn" data-filter="urgent">要検証のみ</button>
-        <button class="filter-btn" data-filter="pharmacy">薬局活用のみ</button>
+        <button class="filter-btn" data-filter="urgent" title="既存業務・規約・セキュリティ等に直結する重要トピック">
+          <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          重要トピック
+        </button>
+        <button class="filter-btn" data-filter="pharmacy">薬局視点あり</button>
       </div>
       
       <select class="archive-select" aria-label="過去のダイジェスト" onchange="if(this.value) location.href=this.value;">
@@ -235,6 +56,21 @@
       
     </div>
 
+    <div class="legend" aria-label="重要度アイコンの凡例">
+      <span class="legend-item">
+        <span class="importance-icon urgent" style="width:20px;height:20px;border-radius:5px;">
+          <svg style="width:13px;height:13px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+        </span>
+        実務・検証優先（要検証）
+      </span>
+      <span class="legend-item">
+        <span class="importance-icon normal" style="width:20px;height:20px;border-radius:5px;">
+          <svg style="width:13px;height:13px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+        </span>
+        トレンド把握（把握のみ）
+      </span>
+    </div>
+
     
     <section class="category-block">
       <h2 class="section-title">1. 企業・クローズドAI</h2>
@@ -242,37 +78,45 @@
       <article class="card"
                data-importance="要検証"
                data-pharmacy="true">
-        <div class="badges">
+        <div class="card-header">
           
-          <span class="badge badge-warn">要検証</span>
+          <span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
           
-          
-          <span class="badge badge-pharm">薬局活用</span>
-          
-          
-          <span class="badge badge-tag">#新機能</span>
-          
-          <span class="badge badge-tag">#コスト</span>
-          
+          <div class="card-title-wrap">
+            <h3 class="card-title">【サンプル】マルチモーダル画像・文書編集モデルの業務活用テスト<span class="date-pill">(12/09)</span></h3>
+          </div>
         </div>
-        <h3>【サンプル】マルチモーダル画像・文書編集モデルの業務活用テスト <span class="date-pill">(12/09)</span></h3>
-        <p class="field"><strong>概要:</strong> これはフェーズ1のWeb表示を確認するためのサンプル記事です。本番実行時はsources.yamlで収集した実ニュースがここに表示されます。</p>
-        <p class="field"><strong>影響/ポイント:</strong> カテゴリ別表示やフィルタUI、アーカイブ遷移の動作を事前に検証できます。</p>
-        
-        <div class="pharm-box">
-          <strong>薬局視点:</strong> 薬局活用フラグが付いた記事には、このように専用の薬局視点ブロックが表示されます。
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#新機能</span>
+            
+            <span class="badge-tag">#コスト</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> これはフェーズ1のWeb表示を確認するためのサンプル記事です。本番実行時はsources.yamlで収集した実ニュースがここに表示されます。</p>
+          <p class="field"><strong>影響/ポイント:</strong> カテゴリ別表示やフィルタUI、アーカイブ遷移の動作を事前に検証できます。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 薬局活用フラグが付いた記事には、このように専用の薬局視点ブロックが表示されます。
+          </div>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">
+              出典: GitHub Actions 動作確認サンプル ↗
+            </a>
+          </div>
         </div>
-        
-        <a class="source-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">
-          出典: GitHub Actions 動作確認サンプル ↗
-        </a>
       </article>
       
     </section>
     
 
     <footer>
-      <span>最終ビルド: 2026-12-10 04:44 JST</span>
+      <span>最終ビルド: 2026-12-10 20:55 JST</span>
       <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
     </footer>
   </div>

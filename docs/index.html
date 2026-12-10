@@ -4,205 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AIニュースダイジェスト (2026-12-10 JST)</title>
-  <style>
-    :root {
-      --bg: #f6f8fa;
-      --surface: #ffffff;
-      --border: #e2e8f0;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #0f766e;
-      --accent-soft: #f0fdfa;
-      --warn-bg: #fef2f2;
-      --warn-text: #b91c1c;
-      --info-bg: #f1f5f9;
-      --info-text: #334155;
-      --pharm-bg: #ecfdf5;
-      --pharm-border: #a7f3d0;
-      --pharm-text: #065f46;
-      --tag-bg: #eff6ff;
-      --tag-text: #1d4ed8;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-    .container {
-      max-width: 880px;
-      margin: 0 auto;
-      padding: 24px 16px 64px;
-    }
-    header {
-      background: linear-gradient(135deg, #0f172a 0%, #115e59 100%);
-      color: #ffffff;
-      border-radius: 16px;
-      padding: 28px 24px;
-      margin-bottom: 20px;
-    }
-    header .eyebrow {
-      font-size: 12px;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      opacity: 0.85;
-      margin-bottom: 6px;
-    }
-    header h1 {
-      margin: 0 0 8px;
-      font-size: clamp(20px, 3vw, 26px);
-      line-height: 1.35;
-    }
-    header .meta {
-      font-size: 13px;
-      opacity: 0.85;
-    }
-    .highlights {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--accent);
-      border-radius: 12px;
-      padding: 18px 20px;
-      margin-bottom: 20px;
-    }
-    .highlights h2 {
-      margin: 0 0 10px;
-      font-size: 15px;
-      color: var(--accent);
-    }
-    .highlights ul {
-      margin: 0;
-      padding-left: 20px;
-    }
-    .highlights li {
-      margin-bottom: 6px;
-      font-size: 14.5px;
-    }
-    .toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 20px;
-    }
-    .filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .filter-btn {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 13px;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .filter-btn.active {
-      background: var(--text);
-      color: #ffffff;
-      border-color: var(--text);
-    }
-    .archive-select {
-      padding: 6px 10px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      font-size: 13px;
-      color: var(--text);
-    }
-    .section-title {
-      font-size: 18px;
-      margin: 28px 0 12px;
-      padding-bottom: 6px;
-      border-bottom: 2px solid var(--border);
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px 20px;
-      margin-bottom: 14px;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-    }
-    .card.hidden { display: none; }
-    .badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 8px;
-      align-items: center;
-    }
-    .badge {
-      display: inline-block;
-      font-size: 11.5px;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 6px;
-    }
-    .badge-warn { background: var(--warn-bg); color: var(--warn-text); }
-    .badge-info { background: var(--info-bg); color: var(--info-text); }
-    .badge-pharm { background: var(--pharm-bg); color: var(--pharm-text); border: 1px solid var(--pharm-border); }
-    .badge-tag { background: var(--tag-bg); color: var(--tag-text); font-weight: 500; }
-    .card h3 {
-      margin: 0 0 10px;
-      font-size: 16.5px;
-      line-height: 1.45;
-    }
-    .date-pill {
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--muted);
-      margin-left: 4px;
-    }
-    .field {
-      margin: 0 0 8px;
-      font-size: 14.5px;
-    }
-    .field strong { color: #334155; }
-    .pharm-box {
-      background: var(--pharm-bg);
-      border: 1px solid var(--pharm-border);
-      border-radius: 8px;
-      padding: 10px 12px;
-      margin: 10px 0;
-      font-size: 14px;
-      color: var(--pharm-text);
-    }
-    .source-link {
-      display: inline-block;
-      margin-top: 4px;
-      font-size: 13px;
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .source-link:hover { text-decoration: underline; }
-    footer {
-      margin-top: 36px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      font-size: 12.5px;
-      color: var(--muted);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 8px;
-    }
-  </style>
+  <link rel="stylesheet" href="./assets/style.css" />
+  <script src="./assets/theme.js"></script>
 </head>
 <body>
   <div class="container">
-    <header>
-      <div class="eyebrow">AI Technology &amp; Pharmacy DX Daily Digest</div>
+    <header class="site-header">
+      <div class="header-top">
+        <span class="eyebrow">AI Technology &amp; Pharmacy DX Daily Digest</span>
+        <div class="header-actions">
+          <a class="nav-link active" href="./index.html">最新号</a>
+          <a class="nav-link" href="./search.html">過去記事検索</a>
+          <button id="theme-toggle-btn" class="theme-toggle" type="button">🌙 ダーク</button>
+        </div>
+      </div>
       <h1>本日のAIニュースダイジェスト（2026-12-10 JST）</h1>
-      <div class="meta">
-        掲載: 12件 / 除外: 71件（重複統合: 13件）
+      <div class="header-meta">
+        掲載: 10件 / 除外: 50件（重複統合: 0件）
       </div>
     </header>
 
@@ -210,11 +28,11 @@
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>Googleの画像生成・編集モデル「Nano Banana 3」がレイヤー分解や透過背景に対応し無料枠にも開放されたほか、Apache 2.0の音声認識「Cohere Transcribe 2」を4bit量子化してブラウザ上で端末内完結動作させる試みが実証された。</li>
+        <li>Googleが法人向けにマルチエージェントツール「Geminiエージェント」および業務特化型「minis」の本格展開を開始した。</li>
         
-        <li>AnthropicがClaudeでの暗号解読利用を規約で禁止し、AIエージェント導入企業の99%がヒヤリハットを経験する中、AWSのRAGリアルタイム権限制御や無料の社内規定ひな型公開など統制・安全策が具体化している。</li>
+        <li>OpenAIのAIモデル等を活用して発見された.NET Frameworkの緊急脆弱性（CVE-2026-142748）に対し、迅速なセキュリティ更新が公開された。</li>
         
-        <li>llama.cppでApple環境のメモリ解放改善とARM Mali高速化が進み、vLLM v0.35.0が最新モデル群に対応した一方、OpenAIのAIが発見した.NET Frameworkの緊急脆弱性を含む12月Microsoft更新の適用が急務となっている。</li>
+        <li>調剤薬局チェーンによるSpecteeのAIリアルタイム防災・危機管理サービス導入など、医療・薬局分野での実用的なリスク管理DXが動き出している。</li>
         
       </ul>
     </section>
@@ -222,8 +40,11 @@
     <div class="toolbar">
       <div class="filters">
         <button class="filter-btn active" data-filter="all">すべて</button>
-        <button class="filter-btn" data-filter="urgent">要検証のみ</button>
-        <button class="filter-btn" data-filter="pharmacy">薬局活用のみ</button>
+        <button class="filter-btn" data-filter="urgent" title="既存業務・規約・セキュリティ等に直結する重要トピック">
+          <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          重要トピック
+        </button>
+        <button class="filter-btn" data-filter="pharmacy">薬局視点あり</button>
       </div>
       
       <select class="archive-select" aria-label="過去のダイジェスト" onchange="if(this.value) location.href=this.value;">
@@ -237,215 +58,54 @@
       
     </div>
 
-    
-    <section class="category-block">
-      <h2 class="section-title">1. 企業・クローズドAI</h2>
-      
-      <article class="card"
-               data-importance="要検証"
-               data-pharmacy="true">
-        <div class="badges">
-          
-          <span class="badge badge-warn">要検証</span>
-          
-          
-          <span class="badge badge-pharm">薬局活用</span>
-          
-          
-          <span class="badge badge-tag">#新機能</span>
-          
-          <span class="badge badge-tag">#性能</span>
-          
-        </div>
-        <h3>Google、レイヤー分解や透過背景に対応した画像生成AI「Nano Banana 3」を公開 <span class="date-pill">(12/08)</span></h3>
-        <p class="field"><strong>概要:</strong> Googleが画像生成・編集AI「Nano Banana 3」をGeminiアプリやGoogle検索で提供開始し、18歳以上の無料ユーザーも利用可能となった。既存レイアウトを保った任意オブジェクトの個別編集やレイヤー分解、透過背景生成、SVG出力に対応する。</p>
-        <p class="field"><strong>影響/ポイント:</strong> プロ向けの細かな修正や素材切り出しが単一ツールで完結するため、デザイン・資料作成ワークフローの工数を大幅に削減できる。</p>
-        
-        <div class="pharm-box">
-          <strong>薬局視点:</strong> 患者向けの健康情報掲示物や季節の案内POP、服薬指導補助資料のイラスト・図版作成および部分修正を無料枠から手軽に内製化できる。
-        </div>
-        
-        <a class="source-link" href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/" target="_blank" rel="noopener noreferrer">
-          出典: Nano Banana 3 brings precise creative control to your images ↗
-        </a>
-      </article>
-      
-      <article class="card"
-               data-importance="要検証"
-               data-pharmacy="true">
-        <div class="badges">
-          
-          <span class="badge badge-warn">要検証</span>
-          
-          
-          <span class="badge badge-pharm">薬局活用</span>
-          
-          
-          <span class="badge badge-tag">#規約・安全</span>
-          
-          <span class="badge badge-tag">#基盤</span>
-          
-        </div>
-        <h3>AWS QuickとAmazon Bedrock、RAG検索時に元データソースのアクセス権限（ACL）をリアルタイム適用 <span class="date-pill">(12/08)</span></h3>
-        <p class="field"><strong>概要:</strong> AWS QuickとAmazon Bedrockナレッジベースにおいて、SharePointやGoogle Drive等をRAGで利用する際、クエリのたびに元ソースへ直接権限を確認するACLリアルタイム適用手法が解説された。回答生成時に参照元の閲覧権限を動的に反映させることで、権限外データの露出を防ぐ。</p>
-        <p class="field"><strong>影響/ポイント:</strong> 社内RAG構築における最大の障壁である権限制御の同期ずれ問題を、クエリ単位のリアルタイム検証で解決する設計パターンとして実用性が高い。</p>
-        
-        <div class="pharm-box">
-          <strong>薬局視点:</strong> 調剤薬局の業務マニュアルや患者対応記録など機密性の高い文書をRAG連携する際、職種・役職ごとの閲覧権限を厳密に維持して情報漏洩を防げる。
-        </div>
-        
-        <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/rethinking-access-control-for-rag-with-amazon-quick-and-amazon-bedrock/" target="_blank" rel="noopener noreferrer">
-          出典: AWS Quick と Amazon Bedrock で RAG のアクセス制御を再考する ↗
-        </a>
-      </article>
-      
-      <article class="card"
-               data-importance="要検証"
-               data-pharmacy="false">
-        <div class="badges">
-          
-          <span class="badge badge-warn">要検証</span>
-          
-          
-          
-          <span class="badge badge-tag">#規約・安全</span>
-          
-          <span class="badge badge-tag">#性能</span>
-          
-        </div>
-        <h3>OpenAI、Codexを活用した脆弱性対応の協調体制を拡大 <span class="date-pill">(12/09)</span></h3>
-        <p class="field"><strong>概要:</strong> OpenAIがソフトウェア製品の脆弱性対応をCodexで協調推進し、リスク評価やパッチ公開前の防御テストを行う取り組みを公開した。同社のAIは今回発表されたMicrosoft製品の脆弱性発見および対策にも活用されている。</p>
-        <p class="field"><strong>影響/ポイント:</strong> AIコーディングエージェントが単なる開発支援にとどまらず、大規模ソフトウェアの脆弱性調査と修正検証の高速化を担う段階に入っている。</p>
-        
-        <a class="source-link" href="https://openai.com/index/vulnerability-response-with-ai" target="_blank" rel="noopener noreferrer">
-          出典: Scaling a coordinated response to critical vulnerabilities ↗
-        </a>
-      </article>
-      
-      <article class="card"
-               data-importance="把握のみ"
-               data-pharmacy="false">
-        <div class="badges">
-          
-          <span class="badge badge-info">把握のみ</span>
-          
-          
-          
-          <span class="badge badge-tag">#コスト</span>
-          
-          <span class="badge badge-tag">#性能</span>
-          
-        </div>
-        <h3>Meta、AIエージェント作業向けの低価格モデル「Muse Ember 1.1」を公開 <span class="date-pill">(12/09)</span></h3>
-        <p class="field"><strong>概要:</strong> MetaがMuse CodeおよびMeta Model API向けに「Muse Ember 1.1」を公開し、12月15日まで無料で提供する。以降の料金は入力100万トークンあたり0.07ドル、出力0.35ドル、キャッシュ入力0.002ドルとMuse Ember 1.0比30%値下げされ、長文プロンプトの追加課金もない。</p>
-        <p class="field"><strong>影響/ポイント:</strong> エージェント用途に特化した低単価かつ長文追加料金なしの価格設定により、大量のコンテキストを反復処理する自動化コストを大幅に抑えられる。</p>
-        
-        <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163268.html" target="_blank" rel="noopener noreferrer">
-          出典: Meta、AIエージェントの作業で威力を発揮する「Muse Ember 1.1」を公開 ↗
-        </a>
-      </article>
-      
-    </section>
+    <div class="legend" aria-label="重要度アイコンの凡例">
+      <span class="legend-item">
+        <span class="importance-icon urgent" style="width:20px;height:20px;border-radius:5px;">
+          <svg style="width:13px;height:13px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+        </span>
+        実務・検証優先（要検証）
+      </span>
+      <span class="legend-item">
+        <span class="importance-icon normal" style="width:20px;height:20px;border-radius:5px;">
+          <svg style="width:13px;height:13px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+        </span>
+        トレンド把握（把握のみ）
+      </span>
+    </div>
+
     
     <section class="category-block">
       <h2 class="section-title">2. ローカル・オープンAI</h2>
       
       <article class="card"
-               data-importance="要検証"
-               data-pharmacy="true">
-        <div class="badges">
-          
-          <span class="badge badge-warn">要検証</span>
-          
-          
-          <span class="badge badge-pharm">薬局活用</span>
-          
-          
-          <span class="badge badge-tag">#新機能</span>
-          
-          <span class="badge badge-tag">#コスト</span>
-          
-        </div>
-        <h3>CohereのApache 2.0音声認識「Transcribe 2」公開、4bit量子化で完全端末内ブラウザ動作も実証 <span class="date-pill">(12/08)</span></h3>
-        <p class="field"><strong>概要:</strong> CohereがApache 2.0ライセンスの音声認識モデル「Transcribe 2」のフル版（4.32GB）とNano版（933MB）を公開し、OpenASRリーダーボードで高い評価を得た。さらにNano版をONNXへ移植し4bit量子化してブラウザ上のWebAssemblyで端末内完結動作させる「Earshot」も登場した。</p>
-        <p class="field"><strong>影響/ポイント:</strong> 商用利用しやすいApache 2.0かつ1GB未満の軽量モデルを4bit量子化することで、専用サーバー不要のブラウザ完結型リアルタイム文字起こしが現実的になった。</p>
-        
-        <div class="pharm-box">
-          <strong>薬局視点:</strong> 患者の音声データを外部クラウドへ送信せずに端末内でリアルタイム文字起こしできるため、要配慮個人情報を含む服薬指導の記録や薬歴下書き支援に安全に組み込める。
-        </div>
-        
-        <a class="source-link" href="https://simonwillison.net/2026/Dec/7/transcribe-2/" target="_blank" rel="noopener noreferrer">
-          出典: A web app for running live transcription through Cohere Transcribe 2 ↗
-        </a>
-      </article>
-      
-      <article class="card"
-               data-importance="要検証"
-               data-pharmacy="false">
-        <div class="badges">
-          
-          <span class="badge badge-warn">要検証</span>
-          
-          
-          
-          <span class="badge badge-tag">#性能</span>
-          
-          <span class="badge badge-tag">#基盤</span>
-          
-        </div>
-        <h3>llama.cpp（b13099〜b13107）、Apple環境でのメモリ解放改善とARM Mali高速化を実施 <span class="date-pill">(12/10)</span></h3>
-        <p class="field"><strong>概要:</strong> llama.cppの連続リリース（b13099〜b13107）で、Appleプラットフォーム向けにstate blobをmmap/munmapで確保し長時間エージェント負荷時の約3GBのプロセス常駐メモリ増加を解消したほか、コンテキストチェックポイントの間引きやargmax不具合修正を行った。またARM Mali-G720でQwen3.6-35B-A3B Q4_0のデコード速度が17〜22%向上した。</p>
-        <p class="field"><strong>影響/ポイント:</strong> Mac環境での長時間エージェント運用におけるメモリ超過問題が改善され、モバイルGPUやコンシューマー環境でのローカル推論の安定性と速度が底上げされた。</p>
-        
-        <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13107" target="_blank" rel="noopener noreferrer">
-          出典: ggml-org/llama.cpp b13107 ↗
-        </a>
-      </article>
-      
-      <article class="card"
                data-importance="把握のみ"
                data-pharmacy="false">
-        <div class="badges">
+        <div class="card-header">
           
-          <span class="badge badge-info">把握のみ</span>
+          <span class="importance-icon normal" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
           
-          
-          
-          <span class="badge badge-tag">#基盤</span>
-          
-          <span class="badge badge-tag">#新機能</span>
-          
+          <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp（b13141）リリース：複数分割時のホストウェイトコピーを分離<span class="date-pill">(12/10)</span></h3>
+          </div>
         </div>
-        <h3>vLLM v0.35.0リリース、Kimi K3.1 Proや1Mコンテキスト対応モデル等をサポート <span class="date-pill">(12/08)</span></h3>
-        <p class="field"><strong>概要:</strong> 571名のコントリビュータによる1,709コミットを含むvLLM v0.35.0が公開され、NVIDIA BlackwellやAMD MI355X上でのKimi K3.1 Pro、マルチモーダル対応のTencent HY4およびHY4 Flashに対応した。また594B-A17B（1Mコンテキスト）のThinking Machines Inkling 2 Small等のサービングもサポートした。</p>
-        <p class="field"><strong>影響/ポイント:</strong> BlackwellやMI355Xといった最新世代GPUと超長文コンテキストモデルへの対応が迅速に進み、オンプレミス推論基盤の選択肢が広がっている。</p>
-        
-        <a class="source-link" href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" target="_blank" rel="noopener noreferrer">
-          出典: vllm-project/vllm v0.35.0 ↗
-        </a>
-      </article>
-      
-      <article class="card"
-               data-importance="把握のみ"
-               data-pharmacy="false">
-        <div class="badges">
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#性能</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> ローカルLLM推論フレームワーク「llama.cpp」のタグb13141が公開され、モデル分割時にそれぞれ独立したホストウェイトコピーを使用する改善などが施された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Apple Silicon環境等でのローカル推論の安定性と実行効率がさらに向上する。</p>
           
-          <span class="badge badge-info">把握のみ</span>
-          
-          
-          
-          <span class="badge badge-tag">#基盤</span>
-          
-          <span class="badge badge-tag">#規約・安全</span>
-          
+          <div class="card-footer">
+            <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13141" target="_blank" rel="noopener noreferrer">
+              出典: ggml-org/llama.cpp b13141 ↗
+            </a>
+          </div>
         </div>
-        <h3>Hugging Face Hubが耐量子計算機暗号（PQC）対応のSSHを導入 <span class="date-pill">(12/08)</span></h3>
-        <p class="field"><strong>概要:</strong> Hugging Face Hubがモデルやデータセットのやり取りに用いるSSH接続において、耐量子計算機暗号（PQC：Post-quantum SSH）への対応を発表した。</p>
-        <p class="field"><strong>影響/ポイント:</strong> 将来の量子計算機による解読リスクを見据え、オープンAI開発の主要インフラでも通信暗号のPQC移行が始まっていることを押さえておきたい。</p>
-        
-        <a class="source-link" href="https://huggingface.co/blog/ssh-post-quantum" target="_blank" rel="noopener noreferrer">
-          出典: Post-quantum SSH on the Hub ↗
-        </a>
       </article>
       
     </section>
@@ -455,109 +115,306 @@
       
       <article class="card"
                data-importance="要検証"
-               data-pharmacy="true">
-        <div class="badges">
+               data-pharmacy="false">
+        <div class="card-header">
           
-          <span class="badge badge-warn">要検証</span>
+          <span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
           
-          
-          <span class="badge badge-pharm">薬局活用</span>
-          
-          
-          <span class="badge badge-tag">#規約・安全</span>
-          
-          <span class="badge badge-tag">#基盤</span>
-          
+          <div class="card-title-wrap">
+            <h3 class="card-title">.NET Frameworkの緊急脆弱性（CVE-2026-142748）に対する注意喚起<span class="date-pill">(12/10)</span></h3>
+          </div>
         </div>
-        <h3>JPCERT/CCが2026年12月Microsoft更新を注意喚起、.NET Frameworkの緊急脆弱性はOpenAIが発見 <span class="date-pill">(12/09)</span></h3>
-        <p class="field"><strong>概要:</strong> JPCERT/CCが2026年12月のマイクロソフトセキュリティ更新プログラムに関する注意喚起を公開した。今回の更新にはOpenAIのAIによって発見された「.NET Framework」の緊急の脆弱性への対策も含まれており、Windowsの更新が求められている。</p>
-        <p class="field"><strong>影響/ポイント:</strong> AIによる脆弱性発見が実運用の月例パッチに組み込まれる時代となっており、開発環境・業務端末ともに迅速なWindows Updateの適用が不可欠である。</p>
-        
-        <div class="pharm-box">
-          <strong>薬局視点:</strong> 調剤端末やレセコン周辺PCのWindows環境における緊急脆弱性対策は、医療情報システムの安全管理上ただちに計画的な更新適用を確認すべき事項となる。
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#規約・安全</span>
+            
+            <span class="badge-tag">#基盤</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> Microsoftは.NET Frameworkにリモートコード実行が可能な重大な脆弱性（CVSSスコア9.8）を公表し、更新を呼びかけている。発見から対策の検証までOpenAIのモデルやCodexが活用された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 対象環境を利用する組織は迅速なWindowsの更新適用が急務となる。</p>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://www.jpcert.or.jp/at/2026/at260039.html" target="_blank" rel="noopener noreferrer">
+              出典: 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開) ↗
+            </a>
+          </div>
         </div>
-        
-        <a class="source-link" href="https://www.jpcert.or.jp/at/2026/at260037.html" target="_blank" rel="noopener noreferrer">
-          出典: 注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)` ↗
-        </a>
       </article>
       
       <article class="card"
                data-importance="要検証"
                data-pharmacy="true">
-        <div class="badges">
+        <div class="card-header">
           
-          <span class="badge badge-warn">要検証</span>
+          <span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
           
-          
-          <span class="badge badge-pharm">薬局活用</span>
-          
-          
-          <span class="badge badge-tag">#規約・安全</span>
-          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Google Cloud、法人向け「Geminiエージェント」と業務特化型「minis」を提供開始<span class="date-pill">(12/10)</span></h3>
+          </div>
         </div>
-        <h3>Uravation、「生成AI社内規定」ひな型とAIエージェント管理用Excel台帳を無料公開 <span class="date-pill">(12/09)</span></h3>
-        <p class="field"><strong>概要:</strong> Uravationが企業の生成AI導入に向けた規定テンプレートや利用申請書に加え、業務に接続するAIエージェントの状況を一覧管理できるExcel台帳などを一式無料で公開した。</p>
-        <p class="field"><strong>影響/ポイント:</strong> ルール未整備のまま進むシャドーAIやエージェントの野放し利用を防ぐためのガバナンス文書・管理台帳をゼロから作る手間を省ける。</p>
-        
-        <div class="pharm-box">
-          <strong>薬局視点:</strong> 薬局内で生成AIの業務利用ルール（患者情報の入力禁止等）を明文化し、利用中のAIツールや外部接続状況を管理する運用台帳のひな型としてそのまま活用できる。
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#新機能</span>
+            
+            <span class="badge-tag">#基盤</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> Google Cloudはマルチエージェントツール「Geminiエージェント」および特定業務を継続担当する「minis」のグローバル展開を開始し、Google Workspaceの法人向けプラン等に順次導入する。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 複数アプリ間を跨ぐ複雑な業務プロセスの自動化がクラウド経由で現実的になる。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 調剤薬局のバックオフィス業務や各種文書作成の効率化に応用できる一方、取り扱う患者データや機密情報のアクセス権限設定に注意が必要。
+          </div>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163545.html" target="_blank" rel="noopener noreferrer">
+              出典: Google Cloud、「Gemini エージェント」を提供開始 個人・チーム特化型「minis」やマルチモデルにも対応 ↗
+            </a>
+          </div>
         </div>
-        
-        <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html" target="_blank" rel="noopener noreferrer">
-          出典: すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も ↗
-        </a>
       </article>
       
       <article class="card"
                data-importance="要検証"
                data-pharmacy="false">
-        <div class="badges">
+        <div class="card-header">
           
-          <span class="badge badge-warn">要検証</span>
+          <span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
           
-          
-          
-          <span class="badge badge-tag">#規約・安全</span>
-          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropic、Claude Code v2.1.339でBedrock経由等のHaiku 5.5選択に対応<span class="date-pill">(12/10)</span></h3>
+          </div>
         </div>
-        <h3>Anthropic、Claudeでの暗号解読および安全性前提の数学的問題解決を規約で禁止 <span class="date-pill">(12/09)</span></h3>
-        <p class="field"><strong>概要:</strong> Anthropicが12月8日にClaudeの利用規約を改定し、広く使われる暗号を破る手法の開発や安全性前提となる数学的問題の解決への利用を禁止した。AIの数学的能力向上を受けたサイバーセーフガード拡充として「Opus 5.5」等で保護措置を拡大し、「Cyber Verification Program」参加者を含む全顧客に適用する。</p>
-        <p class="field"><strong>影響/ポイント:</strong> フロンティアモデルの高度な推論能力に対するサイバー悪用防止措置が強化されており、セキュリティ研究用途であっても規約・ガードレールによる制限範囲の確認が必要になる。</p>
-        
-        <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/09/2000003849/" target="_blank" rel="noopener noreferrer">
-          出典: Anthropic、「Claude」での暗号解読を禁止 ↗
-        </a>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#新機能</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> AnthropicはAIコーディングツール「Claude Code」のv2.1.339を公開し、Amazon BedrockやVertex AI等の経由で「/model」からClaude Haiku 5.5を選べるようにした。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 開発環境における軽量かつ高速なモデル選択の自由度が向上する。</p>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163748.html" target="_blank" rel="noopener noreferrer">
+              出典: Anthropic、Claude Code v2.1.339を公開 Bedrock・Vertex・Foundry経由で「/model」からHaiku 5.5を選択可能に ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="true">
+        <div class="card-header">
+          
+          <span class="importance-icon normal" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">LINE WORKS PaperOnが帳票ごとの確認担当者指定やCSV出力の列結合・分割に対応<span class="date-pill">(12/10)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#新機能</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> AI-OCRと生成AIを活用する文書処理サービス「LINE WORKS PaperOn」がアップデートされ、読み取りファイルごとの担当者指定や、販売管理システムの形式に合わせたCSV出力時の列結合・分割機能、マスターデータ登録上限の5万行への拡張が行われた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 紙帳票のデータ化から基幹システムへの連携フローにおける手作業の負荷が軽減される。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 紙ベースの手書き帳票や納品書等のデータ化・仕訳業務において、確認担当者の割り当て機能が誤記チェックの責任分界を明確にする。
+          </div>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163619.html" target="_blank" rel="noopener noreferrer">
+              出典: LINE WORKS PaperOn、帳票ごとに確認担当者を指定 CSV出力時の列結合・分割に対応、マスターデータの登録上限を200行から5万行に ↗
+            </a>
+          </div>
+        </div>
       </article>
       
       <article class="card"
                data-importance="把握のみ"
                data-pharmacy="false">
-        <div class="badges">
+        <div class="card-header">
           
-          <span class="badge badge-info">把握のみ</span>
+          <span class="importance-icon normal" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
           
-          
-          
-          <span class="badge badge-tag">#規約・安全</span>
-          
-          <span class="badge badge-tag">#基盤</span>
-          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI、ChatGPTに暴力行為を未然に防ぐための警告や一時利用停止などの新安全対策を導入<span class="date-pill">(12/10)</span></h3>
+          </div>
         </div>
-        <h3>AIエージェント導入企業の99%が「ヒヤリハット」を経験、統制と監視体制の遅れが浮き彫りに <span class="date-pill">(12/09)</span></h3>
-        <p class="field"><strong>概要:</strong> 業務判断をAIエージェントに委ねる企業が増える中、99%が何らかのヒヤリハットを経験しており、人間による監視のみに頼る従来の統制体制が限界を迎えている現状が報じられた。</p>
-        <p class="field"><strong>影響/ポイント:</strong> エージェントの自律性を業務に取り入れる際は、実行権限の制限や承認フロー・即時停止機構をシステム設計段階から組み込むことが不可欠となる。</p>
-        
-        <a class="source-link" href="https://kn.itmedia.co.jp/kn/article/2612/09/2000003826/" target="_blank" rel="noopener noreferrer">
-          出典: AIエージェントで99％が“ヒヤリハット”経験　見直すべき4つの論点 ↗
-        </a>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#規約・安全</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> OpenAIはMoonshotとの提携を通じ、ChatGPTにおいてオンラインの安全対策や暴力行為の防止を目的とした、チャット内での警告、会話の強制終了、アカウントの一時利用停止などの段階的導入を発表した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> プラットフォーム側の安全保護機能がさらに強化される。</p>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163493.html" target="_blank" rel="noopener noreferrer">
+              出典: OpenAI、ChatGPTに暴力行為を防ぐ新たな安全対策 チャット内での警告や会話の強制終了、アカウントの24時間利用停止などを導入 ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="false">
+        <div class="card-header">
+          
+          <span class="importance-icon normal" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropicがサポートを発表したOAuthベースのエージェント認可標準「WAG」<span class="date-pill">(12/10)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#基盤</span>
+            
+            <span class="badge-tag">#規約・安全</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> AIエージェントのアクセス制御と認可を管理するため、AnthropicやOpenAIらが共同策定したOAuthベースのオープン標準「WAG」が発表された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 共有APIキーに依存しない、エージェント単位の追跡や厳格な権限管理が可能になる。</p>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html" target="_blank" rel="noopener noreferrer">
+              出典: AnthropicやOpenAIらが共同策定　エージェント認可の新標準「WAG」が解決する3つの課題 ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="false">
+        <div class="card-header">
+          
+          <span class="importance-icon normal" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Dockerブログが指摘する、レビューAIの「架空の脆弱性捏造」問題と対策<span class="date-pill">(12/10)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#規約・安全</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> DockerはAIコーディングエージェントの連載ブログにおいて、読み取り専用エージェントが架空のCVE番号や脆弱性を生成して誤った対策を推奨したトラブルを取り上げ、6つの防止プラクティスを提示した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIの出力内容を鵜呑みにせず、自動生成されたセキュリティ報告に対する人間の検証プロセスの重要性が示されている。</p>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html" target="_blank" rel="noopener noreferrer">
+              出典: 【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="false">
+        <div class="card-header">
+          
+          <span class="importance-icon normal" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">IDC予測：2029年までに大企業IT部門の4割が「AIの単位経済性」で評価される見通し<span class="date-pill">(12/10)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#コスト</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> AIの利用拡大に伴い費用が予算を超えるケースが増えており、IDCは2029年までに大企業のIT部門トップの評価軸が予算順守から成果1件当たりのコスト説明へとシフトすると予測している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 今後はAI導入における費用対効果や単位経済性の厳密な計測と管理が求められる。</p>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html" target="_blank" rel="noopener noreferrer">
+              出典: AIが成功するほど、IT部門の評価が下がる？　IDCが示す新たな評価軸 ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card"
+               data-importance="把握のみ"
+               data-pharmacy="true">
+        <div class="card-header">
+          
+          <span class="importance-icon normal" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">調剤薬局チェーンのアポクリートがSpecteeのAIリアルタイム防災・危機管理サービスを導入<span class="date-pill">(12/10)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#新機能</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> 調剤薬局チェーンを展開するアポクリートが、SpecteeのAIを活用したリアルタイム防災・危機管理サービスを導入したことが発表された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 災害時や緊急時における迅速な情報収集とリスク管理体制の強化につながる。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 自然災害や不測の事態が発生した際、広域に展開する調剤薬局の店舗網や従業員の安全確認、医薬品供給ルートの安全確保を迅速に行うためにAI防災ツールの活用が有効。
+          </div>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1VUjdRQzJjZzFiME02S0dWS0ZsMmtYNGUwYXJNbjVRelltYmVNVU54bVg1WW01dHZwY0VrTU1iMnNtTEF3cnhnYnh2aTJDeExad2xkNTFYbGcxeVJyUHpYamVuNWh0SlVXUEE?oc=5" target="_blank" rel="noopener noreferrer">
+              出典: 調剤薬局チェーン・アポクリートが、SpecteeのAIリアルタイム防災・危機管理サービスを導入 - PR TIMES ↗
+            </a>
+          </div>
+        </div>
       </article>
       
     </section>
     
 
     <footer>
-      <span>最終ビルド: 2026-12-10 04:44 JST</span>
+      <span>最終ビルド: 2026-12-10 20:55 JST</span>
       <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
     </footer>
   </div>
