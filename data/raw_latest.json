@@ -1,8 +1,40 @@
 {
-  "fetched_at_jst": "2026-12-10T20:53:54.565955+09:00",
+  "fetched_at_jst": "2026-12-10T22:05:41.997279+09:00",
   "lookback_hours": 72,
-  "count": 110,
+  "count": 111,
   "items": [
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "published_jst": "2026-12-10T22:00:00+09:00",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13145",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
+      "published_jst": "2026-12-10T21:54:18+09:00",
+      "summary": "deepseek41: prompt processing optimization (#33578) * deepseek41: prompt processing optimization * deepseek41 : fix multi-ubatch SWA masking and rollback margin Assisted-by: Antigravity * deepseek41: added support for the DSpark model * deepseek41: bug fix for the stale KV for DSpark model * cont : add llama_model_n_layer_swa * deepseek41: added note on the effect of batch-splitting --------- Co-authored-by: ggerganov **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm6"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Why Is China’s DeepSeek Eyeing a $250 Billion IPO Valuation? - Open Magazine",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUnYxTXVKY1cyNzlONEhnNFZQcnBvNUNTNVN0cHRaRHhtREpaZXY3SjVCTWZLOXJQZmtWYUxRWlE4cmxPZEZMZ09Xb3RaTk9jSVROUXd1TGlidzJEc216RmkxczhnUTVaalA5NjNUS3lyLVlvUS0tQWtmUjY4N1pkbXNKMThKRkFwdzM4OEJZNXVmYklaVFZvMXNMSnk?oc=5",
+      "published_jst": "2026-12-10T21:49:36+09:00",
+      "summary": "Why Is China’s DeepSeek Eyeing a $250 Billion IPO Valuation? &nbsp;&nbsp; Open Magazine"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13144",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13144",
+      "published_jst": "2026-12-10T21:31:25+09:00",
+      "summary": "ggml : BF16 for the DSV4 hc_pre and hc_post ops (CPU, CUDA) and CUDA REPEAT (#34062) * ggml : BF16 for the DSV4 hc_pre and hc_post ops (CPU, CUDA) and CUDA REPEAT * CUDA : drop the _f32 suffix of the templated dsv4 hc_pre and hc_post kernels **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13144/llama-b13144-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.co"
+    },
     {
       "source": "AWS Japan News Blog",
       "category_hint": "企業・クローズドAI",
@@ -380,28 +412,12 @@
       "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13122",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13122",
-      "published_jst": "2026-12-10T06:30:32+09:00",
-      "summary": "vulkan : fuse qwen4exp's SIGMOID -> SCALE -> hc_post chain again (#33710) Since #31028 qwen4exp builds the hc_post weights as 2*sigmoid(inject), with the 1/hc scale moved into the inject matmul. The existing HC_POST_GATE pattern expects SCALE -> UNARY -> SCALE -> DSV4_HC_POST, so it no longer matched and the three ops ran as separate dispatches. Add a SIGMOID -> SCALE -> DSV4_HC_POST pattern that reuses the hc_post gate path with an input scale of 1, keep it together in graph_optimize, and add t"
-    },
-    {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
       "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
       "published_jst": "2026-12-10T06:17:22+09:00",
       "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13121",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13121",
-      "published_jst": "2026-12-10T06:12:27+09:00",
-      "summary": "vulkan: use the large tile for the i-quant and K-quant matmul on GCN (#33784) * vulkan: use the large tile for the i-quant and K-quant matmul on GCN The medium tile for the quant matmul is 64x64 on GCN. The 128x128 large tile halves the shared memory traffic per MAC and is up to 16% faster at prefill batch sizes. It only pays off for the LUT i-quants and the K-quants, the legacy quants do not benefit. Assisted-by: DeepSeek V4.1 Flash Free * vulkan : limit the GCN large tile to RADV and the measu"
     },
     {
       "source": "TechCrunch AI",
@@ -530,14 +546,6 @@
       "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
       "published_jst": "2026-12-10T00:25:26+09:00",
       "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "published_jst": "2026-12-09T23:30:00+09:00",
-      "summary": "Google has launched its own breed of cute little AI helpers."
     },
     {
       "source": "AWS Japan News Blog",
@@ -838,6 +846,14 @@
     {
       "source": "NIST NVD",
       "category_hint": "横断・エコシステム",
+      "title": "NVD CVE-2026-77245",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77245",
+      "published_jst": "2026-12-08T01:18:26.350000+09:00",
+      "summary": "MCP Atlassian is a Model Context Protocol (MCP) server for Atlassian products (Confluence and Jira). Prior to version 0.22.0, the icon_url parameter in Jira issue/project creation/update tools accepts a URL that is fetched server-side without validation. An attacker controlling the AI tool invocation (or a malicious MCP client) can supply an arbitrary http:// URL including internal/cloud-metadata endpoints, causing the server process to make outbound HTTP requests to attacker-controlled hosts. T"
+    },
+    {
+      "source": "NIST NVD",
+      "category_hint": "横断・エコシステム",
       "title": "NVD CVE-2026-145477",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145477",
       "published_jst": "2026-12-08T01:18:03.713000+09:00",
@@ -874,14 +890,6 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138024",
       "published_jst": "2026-12-08T00:22:12.690000+09:00",
       "summary": "In Eclipse Amlen versions before 1.1.1, the HTTP framer stores the `Content-Length` request header in a signed 32-bit integer without checking its range. A value of 2147483648 or more becomes negative, which defeats the check that the full request body has been received. This leads to an out-of-bounds write and a `memcpy` with a huge length, causing the server process to crash. A remote attacker can trigger this with a single HTTP request that has no body, before authentication takes place, resu"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Google DeepMind open-sources CellGemma, a small AI model that predicts how cells respond to drugs - CEO Economy",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVXJEYl84WU94NmlCQzlhRUJIZHZpRkpKdmJIZWc1V0lTWlEweTIwQVc2cFh3Uk5uWURYT2xnQ0hvT0QzMWJLMEVYY2ZwcUxwbkJBMkJhOTdVc3lDYlFEQjVGQ2ktckNLa2JfWG41dmZTTi01UzU5dklDRDR1STFWS08ycFJUc0hnajhCSElHZnFPRU0?oc=5",
-      "published_jst": "2026-12-07T22:00:00+09:00",
-      "summary": "Google DeepMind open-sources CellGemma, a small AI model that predicts how cells respond to drugs &nbsp;&nbsp; CEO Economy"
     }
   ]
 }
