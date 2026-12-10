@@ -33,12 +33,12 @@ jobs:
       - name: Summarize & classify with Gemini API
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: "gemini-4-hydrogen"
+          GEMINI_MODEL: "gemini-3.5-flash-light"
         run: python src/summarize.py
 
       - name: Render static Web pages
         run: python src/render_web.py
-
+        
       # --- フェーズ2（LINE通知を後から追加する場所） ---
       # - name: Send LINE Flex Message
       #   env:
