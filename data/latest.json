@@ -1,23 +1,23 @@
 {
   "date_jst": "2026-12-11",
   "highlights": [
-    "Googleが法人向け「Geminiエージェント」と継続業務特化型「minis」のグローバル展開を開始したほか、AnthropicやOpenAIらがエージェント認可の新標準「WAG」を共同策定するなど、企業向けエージェントの運用基盤と統制規格が急速に整備された。",
-    "ローカル・オープンAIではvLLM v0.35.0による最新MoE・1Mコンテキスト対応やGemma 4 12Bの10W未満エッジ動作、ブラウザ上で完結する4bit量子化音声認識「Earshot」が進展する一方、MiniMax M4の暗号解読能力を理由としたウェイト公開保留など安全面の制約も顕在化した。",
-    "Nextcloud MCP Serverの認証回避（CVE-2026-62970）や.NET Frameworkの緊急脆弱性（CVE-2026-142748、CVSS 9.8）、レビューAIによる架空脆弱性の捏造事例が報告され、AI連携基盤のアクセス制御と検証プロセスの見直しが急務となっている。"
+    "Googleの「Gemini エージェント／minis」や「Google AI Ultra」の外部エージェント開放、Claude Codeの「Haiku 5.5」対応など、クラウドAIの業務エージェント統合と柔軟なモデル選択が加速。",
+    "4bit量子化でブラウザ完結の音声文字起こしを実現する「Earshot」や、vLLM v0.35.0・llama.cppの最新MoEモデル最適化により、ローカル／オンプレミス推論の実用領域がさらに拡大。",
+    "AIエージェント認可標準「WAG」や社内規定・台帳テンプレートの公開が進む一方、AIレビューの虚偽CVE捏造対策や緊急脆弱性CVE-2026-142748への迅速なパッチ適用など安全管理の重要性が増大。"
   ],
   "items": [
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "Google、企業向け「Geminiエージェント」を世界展開し業務特化型「minis」も発表",
+      "title": "Google、企業向け「Gemini エージェント」を世界展開し業務特化型「minis」を発表",
       "published_mmdd": "12/10",
       "tags": [
         "新機能",
         "基盤"
       ],
-      "summary": "GoogleおよびGoogle Cloudは企業向けマルチエージェント「Geminiエージェント」を日本含む世界で展開し、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択できる。",
-      "impact": "Workspaceの既存契約環境へ順次組み込まれるうえ複数ベンダーのモデルを切り替え可能なため、社内業務自動化の標準基盤として権限設計とガバナンスの検証が必要になる。",
+      "summary": "Googleは企業向けAIエージェント「Geminiエージェント」の日本を含む世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択できるほか、中小企業向け割引や非Workspace企業向けプランも用意する。",
+      "impact": "単なるチャット支援を超え、他社モデルも含めてWorkspace上で継続稼働する業務エージェントを検証できる段階に入った。",
       "pharmacy_perspective": null,
       "source_title": "Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も",
       "source_url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/"
@@ -26,47 +26,47 @@
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "Google AI Ultraプランの利用枠がHermes AgentやOpenClaw等の外部エージェントに対応",
+      "title": "Anthropic「Claude Code v2.1.339」公開、主要クラウド経由でHaiku 5.5に対応",
       "published_mmdd": "12/10",
       "tags": [
-        "コスト",
-        "基盤"
+        "新機能",
+        "コスト"
       ],
-      "summary": "Googleは個人向け最上位プラン「Google AI Ultra」の枠を使い、Hermes Agent、OpenClaw、OpenCode、Piなどの対象コーディングエージェント上でGemini 4を直接利用できる試験提供（2027年1月9日まで）を開始した。",
-      "impact": "従量課金のAPIキーとは別に定額サブスクリプション枠でサードパーティ製エージェントを運用できるため、開発検証時のコスト予測と予算管理が容易になる。",
+      "summary": "AnthropicはAIコーディングツール「Claude Code」v2.1.339を公開した。Amazon Bedrock、Google CloudのVertex AI、Microsoft Foundry経由で利用する際、モデル選択コマンド「/model」から「Claude Haiku 5.5」を指定可能になった。",
+      "impact": "法人クラウド基盤経由のClaude Code運用において、軽量モデルへの切り替えによる推論コストと応答速度の最適化が容易になる。",
+      "pharmacy_perspective": null,
+      "source_title": "Anthropic、Claude Code v2.1.339を公開 Bedrock・Vertex・Foundry経由で「/model」からHaiku 5.5を選択可能に",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2163748.html"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Google AI Ultra利用枠が「Hermes Agent」「OpenClaw」など外部エージェントに対応",
+      "published_mmdd": "12/10",
+      "tags": [
+        "新機能",
+        "コスト"
+      ],
+      "summary": "Googleは「Google AI Ultra」プランの利用枠を、Amp Code、Vercelのfx、Hermes Agent、omp、OpenClaw、OpenCode、Piといったサードパーティ製コーディングエージェントで直接利用できる試験提供を2027年1月9日まで開始した。各エージェントからGemini 4を直接呼び出して利用できる。",
+      "impact": "従量課金APIとは別にサブスクリプション利用枠を外部エージェントへ接続できるため、個人の開発検証コストを抑えやすい。",
       "pharmacy_perspective": null,
       "source_title": "Try your Google AI Ultra plan in eligible coding agents",
       "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
     },
     {
-      "category": "企業・クローズドAI",
-      "importance": "要検証",
-      "pharmacy_flag": true,
-      "title": "Amazon BedrockナレッジベースがRAG検索時のリアルタイムACL権限制御に対応",
-      "published_mmdd": "12/08",
-      "tags": [
-        "規約・安全",
-        "基盤"
-      ],
-      "summary": "AWS QuickとAmazon Bedrockナレッジベースにおいて、SharePointやGoogle Driveなどの元データソースに対し、検索クエリのたびにアクセス制御リスト（ACL）を直接照合してリアルタイム適用する仕組みが紹介された。",
-      "impact": "インデックス同期の遅延による情報漏洩リスクを排除でき、部門や役職ごとに閲覧権限が厳格に分かれた社内RAGの構築要件を満たしやすくなる。",
-      "pharmacy_perspective": "患者の要配慮個人情報や店舗限定の業務マニュアルを含む社内文書をRAGで横断検索する際、スタッフの権限に応じた厳密なアクセス制限を担保できる点が有用である。",
-      "source_title": "AWS Quick と Amazon Bedrock で RAG のアクセス制御を再考する",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/rethinking-access-control-for-rag-with-amazon-quick-and-amazon-bedrock/"
-    },
-    {
       "category": "ローカル・オープンAI",
       "importance": "要検証",
       "pharmacy_flag": true,
-      "title": "Cohere Transcribe 2公開とブラウザ上で完結する4bit量子化ローカル音声認識「Earshot」",
+      "title": "オンデバイス音声認識「Earshot」、4bit量子化でブラウザ完結の文字起こしを実現",
       "published_mmdd": "12/09",
       "tags": [
-        "新機能",
-        "基盤"
+        "基盤",
+        "性能"
       ],
-      "summary": "Apache 2.0ライセンスで公開された音声認識モデル「Cohere Transcribe 2」（通常版4.32GB、Nano版933MB）のNano版をONNX 4bit量子化し、ブラウザ内のWebAssemblyで完全ローカル文字起こしを行う「Earshot」が公開された。",
-      "impact": "外部APIや専用GPUサーバーを用意せずブラウザ単体でリアルタイム音声認識を実装できるため、通信遮断環境やプライバシー重視のアプリ開発に適している。",
-      "pharmacy_perspective": "患者との服薬指導会話や聞き取りメモを外部クラウドへ送信せず端末内のみで文字起こしできるため、要配慮個人情報を保護しながら薬歴入力を省力化する選択肢となる。",
+      "summary": "元のモデルサイズが933MBあったCohere Transcript 2 Nanoを、Opus 5.5の支援でONNX形式へ移植し4bit量子化することで、ブラウザ上のWebAssemblyで動作するローカル音声文字起こし「Earshot」が実現された。音声データを外部サーバーへ送信せず端末内でリアルタイム処理できる。",
+      "impact": "専用GPUやネイティブアプリの導入なしに、Webブラウザだけでプライバシー保護型の高精度音声認識を組み込める。",
+      "pharmacy_perspective": "患者の服薬指導音声や機微な相談内容を外部クラウドへ送信せずに端末内で文字起こしできるため、要配慮個人情報の漏洩リスクを抑えた記録支援に向く。",
       "source_title": "Earshot: speech to text that stays on your device",
       "source_url": "https://simonwillison.net/2026/Dec/8/earshot/"
     },
@@ -74,14 +74,14 @@
       "category": "ローカル・オープンAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "vLLM v0.35.0公開、Kimi K3.1 Proや1MコンテキストのInkling 2 Smallに対応",
+      "title": "vLLM v0.35.0公開、Kimi K3.1 ProやHY4、Inkling 2 Smallに対応",
       "published_mmdd": "12/08",
       "tags": [
-        "性能",
-        "基盤"
+        "基盤",
+        "性能"
       ],
-      "summary": "1,709コミットを含むvLLM v0.35.0がリリースされ、NVIDIA BlackwellやAMD MI355X上でのKimi K3.1 ProのP/D分離実行、Tencent HY4のマルチモーダル対応、1Mコンテキストを持つInkling 2 Small（594B-A17B）に対応した。",
-      "impact": "最新世代アクセラレータでの超長文コンテキストモデルや大規模MoEモデルの推論最適化が進み、自前推論基盤のスループット向上が見込める。",
+      "summary": "vLLM v0.35.0が571名による1,709コミットを含めて公開され、NVIDIA BlackwellおよびAMD MI355X上でのKimi K3.1 Proサービング（P/D分離やDSparkドラフト対応）に対応した。さらにマルチモーダル対応のTencent HY4／HY4 Flashや、1MコンテキストのInkling 2 Small（594B-A17B）もサポートしている。",
+      "impact": "最新世代GPUと超大規模MoE・長コンテキストモデルの組み合わせを標準的な推論基盤で即座に検証できる。",
       "pharmacy_perspective": null,
       "source_title": "vllm-project/vllm v0.35.0",
       "source_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
@@ -90,14 +90,14 @@
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "AnthropicやOpenAIらが共同策定、AIエージェント認可のオープン標準「WAG」",
+      "title": "AnthropicやOpenAIらが共同策定、AIエージェント認可の新標準「WAG」",
       "published_mmdd": "12/10",
       "tags": [
         "規約・安全",
         "基盤"
       ],
-      "summary": "AnthropicやOpenAIらが共同策定した、AIエージェントのアクセス制御を行うOAuthベースのオープン標準「WAG」が発表された。共有APIキーを不要とし、エージェント単位での権限管理や操作の追跡を可能にする。",
-      "impact": "複数サービスを自律操作するエージェント導入において、最小権限の原則と監査証跡の確保を標準化された認可フローで実装できるようになる。",
+      "summary": "Anthropicは、OpenAIらと共同策定したOAuthベースのAIエージェント向け認可オープン標準「WAG」のサポートを発表した。共有APIキーを不要とし、エージェント単位でのアクセス追跡と細かな権限管理を実現する。",
+      "impact": "複数エージェントが業務APIへ接続する際の認証リスクと監査課題を、共有キー廃止によって根本的に解消できる。",
       "pharmacy_perspective": null,
       "source_title": "AnthropicやOpenAIらが共同策定　エージェント認可の新標準「WAG」が解決する3つの課題",
       "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html"
@@ -106,45 +106,45 @@
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "Nextcloud MCP Serverにパスワード検証を欠く認証回避の脆弱性（CVE-2026-62970）",
-      "published_mmdd": "12/08",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "NextcloudとAIアシスタントを接続する「Nextcloud MCP Server」の0.126.4未満において、管理エンドポイントがパスワードを検証せずユーザー名のみを照合する認証回避の脆弱性（CVE-2026-62970）が公表された。",
-      "impact": "対象のユーザーIDを知る未認証の攻撃者によりアクセス権やスコープを操作される恐れがあるため、MCPサーバー運用環境では即時のバージョン確認と修正版への更新が必要である。",
-      "pharmacy_perspective": null,
-      "source_title": "NVD CVE-2026-62970",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62970"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": ".NET Frameworkの緊急脆弱性（CVE-2026-142748、CVSS 9.8）にOpenAIのAIが関与",
+      "title": ".NET Frameworkに緊急のRCE脆弱性（CVE-2026-142748）、OpenAIモデルが発見と防御を支援",
       "published_mmdd": "12/10",
       "tags": [
         "規約・安全"
       ],
-      "summary": "Microsoftが公開した.NET Frameworkのリモートコード実行脆弱性（CVE-2026-142748、CVSS基本スコア9.8）について、JPCERT/CCが注意喚起を発出した。発見から影響調査、暫定防御策の検証までOpenAIのAIモデルやCodexが活用された。",
-      "impact": "未認証で任意のコード実行を許す緊急度の高い脆弱性であり、Windows端末の即時パッチ適用とともに、脆弱性対応プロセス自体へのAI活用が実戦段階に入ったことを示している。",
+      "summary": "Microsoftが修正パッチを公開しJPCERT/CCが注意喚起した.NET Frameworkのリモートコード実行脆弱性（CVE-2026-142748）は、CVSS基本スコア9.8の緊急レベルで未認証実行の恐れがある。発見から影響調査、暫定防御策の開発・検証までOpenAIのAIモデルやCodexが活用された。",
+      "impact": "Windows環境を運用する組織は緊急のパッチ適用を急ぐとともに、脆弱性対応プロセス自体へのAI活用が実用段階に入ったことを把握しておくべきである。",
       "pharmacy_perspective": null,
-      "source_title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開) ",
+      "source_title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
       "source_url": "https://www.jpcert.or.jp/at/2026/at260039.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "生成AI社内規定のひな型とAIエージェント管理用Excel台帳が無料公開",
+      "published_mmdd": "12/09",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Uravationが生成AIの社内利用ルール整備に向けた規定テンプレートや利用申請書、AIエージェントの接続状況を管理するExcel台帳などを無料公開した。",
+      "impact": "チャットAIだけでなく外部接続するエージェントが増える中、利用実態と権限を台帳で可視化する運用を低コストで立ち上げられる。",
+      "pharmacy_perspective": "専任の情報システム担当者がいない調剤薬局でも、規定ひな型と管理台帳をベースに要配慮個人情報の入力禁止ルールや利用ツールの棚卸しを整備しやすい。",
+      "source_title": "すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も",
+      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": true,
-      "title": "Google、画像生成AI「Nano Banana 3」を公開しレイヤー分割や透過背景に対応",
+      "title": "Google、画像生成・編集AI「Nano Banana 3」を公開し無料ユーザーにも開放",
       "published_mmdd": "12/08",
       "tags": [
         "新機能",
         "性能"
       ],
-      "summary": "Googleは最新の画像生成・編集モデル「Nano Banana 3」を発表し、Geminiアプリ（無料プラン含む18歳以上）やGoogle検索で提供を開始した。要素ごとの精密な段階的編集に加え、レイヤー分割や透過背景の生成に対応している。",
-      "impact": "既存画像の一貫性を保った部分修正と透過素材の直接出力が可能になり、資料作成やUI試作の素材加工工数を削減できる。",
-      "pharmacy_perspective": "薬局内の掲示物や患者向けの服薬指導チラシを作成する際、背景透過イラストや分かりやすい図解を無料プランの範囲から手軽に作成・修正できる。",
+      "summary": "Googleは画像生成・編集モデル「Nano Banana 3」を発表し、GeminiアプリやGoogle検索で提供を開始した。画像内要素の個別ステップ編集、レイヤー分割、透過背景生成に対応し、Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。",
+      "impact": "専門ツールを使わずに透過素材や部分修正を伴う画像制作が完結するため、広報・資料作成のハードルが下がる。",
+      "pharmacy_perspective": "薬局内の掲示物や患者向け案内チラシの挿絵・透過アイコンを、追加費用なしで迅速に作成・修正する業務に活用できる。",
       "source_title": "Nano Banana 3 brings precise creative control to your images",
       "source_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
     },
@@ -152,50 +152,50 @@
       "category": "ローカル・オープンAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "UnigenのAmaretti AIモジュールがGemma 4 12Bを消費電力10W未満で実行可能に",
+      "title": "llama.cppがb13132〜b13146を連続公開、deepseek41最適化やMoEキャッシュを実装",
       "published_mmdd": "12/11",
       "tags": [
-        "コスト",
-        "基盤"
+        "基盤",
+        "性能"
       ],
-      "summary": "UnigenのAmaretti AIモジュールが、Googleのオープンモデル「Gemma 4 12B」を10W未満の消費電力で動作可能になったことが報じられた。",
-      "impact": "12Bクラスの汎用言語モデルを極めて低い電力枠で組み込み実行できるため、省スペース・低発熱が求められるエッジ端末やオンプレミス機器への実装余地が広がる。",
+      "summary": "llama.cppがb13132からb13146にかけて連続リリースされ、計算グラフ内でキャッシュ参照・充填を行うmoe-cacheや、deepseek41のプロンプト処理最適化・DSparkモデル対応が追加された。また、DSV4向けBF16演算や分割ごとのホスト重みコピー分離も実装されている。",
+      "impact": "ローカル推論における最新MoEモデルのプロンプト処理速度とメモリ効率の継続的な改善が見込める。",
       "pharmacy_perspective": null,
-      "source_title": "Unigen’s Amaretti AI Modules Can Now Run Google’s Gemma 4 12B Model in Under 10 Watts - Kitsap Sun",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQmJBenFVSDlBTGlNUjdWTEFEaUF5bHRab0FpcEZULVA5VFBteHRSZ3A2ZDQ5NjZjN2JfYTV5dWJDbUduc19IU3FIeThONHVCYVhJUjJWNC1RYTR0QUlJYjdVQkhIU3VMMldudnpIM2hzWGp5UDhCUGlXbFc3aS1oU3Vxd012SFhlMVF2WExIMnZRazRkVVZWc1Y0YmxlRmJtOHpacVp1NTlGdDZHeTlUWHAwX25lSkk3aUFCeEp5RmtGLXF0WEFCRi1LTkxmVENuc2Jr?oc=5"
+      "source_title": "ggml-org/llama.cpp b13146",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "MiniMax M4が暗号解読能力を理由にウェイト公開を保留、DeepSeekも同措置を検討",
+      "title": "DatasetteにローカルLLM連携プラグイン登場、Qwen 3.5 4B等での分析を自動化",
       "published_mmdd": "12/10",
       "tags": [
-        "規約・安全"
+        "新機能",
+        "基盤"
       ],
-      "summary": "MiniMaxがモデルの高度な暗号解読スキルを隔離するため「MiniMax M4」のウェイト公開を保留し、DeepSeekも同様の公開制限措置を検討していることが報じられた。",
-      "impact": "高性能オープンモデルのサイバー悪用リスクへの懸念から、今後はフロンティア級モデルの重み公開が見送られたり利用規約が厳格化したりする動向に留意する必要がある。",
+      "summary": "llama.cppのllama-serverをサブプロセスとして起動しDatasette Agentと連携する「datasette-llama-server」とmacOS向けバイナリ同梱版が公開された。デモではQwen 3.5 4B（2.7GB）やQwen 4 35B-A3B（58.8GB）をローカルで動かし、uvx 1コマンドでデータ分析やカスタムアプリ構築を行う構成が示されている。",
+      "impact": "SQLiteベースの小規模業務データをクラウドへ出さずにローカルLLMで対話分析する開発パターンが手軽になる。",
       "pharmacy_perspective": null,
-      "source_title": "MiniMax M4 Weights Go on Hold as the Lab Fences Off Its Codebreaking Skills, and DeepSeek Weighs the Same Move - Hardware Busters",
-      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTFVtMkF0Umk1LVlzMHpfUERoZ2dTLS1iRkl4UWk5bVhZWmUwb3dYaS1zT2ZOY2w3OWM1MXFkM04yLWpMeGw1OXJfZ2dfUGdpZG1Ldi1fcGQzRUE4SkloQk5yYVJUV2JyVTJldWxFSm9kcjMzNzZvZ1JiWVAtSk52c0dGNVBjZG9CN0hSN3NsUHZMa1FGNEVsVkNFbmVpTEhoOW5mWnZRUG9FekRBdDZkZlBOOTNKZEFfVnpVRkxoV3I4SWxGNmxZaVNmNHFoUEhrd2RR?oc=5"
+      "source_title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "source_url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "レビューAIが「架空の脆弱性」を捏造し危険な対処策を推奨、Dockerが6つの防止策を公開",
+      "title": "Docker、レビューAIによる「架空の脆弱性」捏造事例と6つの防止策を公開",
       "published_mmdd": "12/10",
       "tags": [
-        "規約・安全",
-        "基盤"
+        "規約・安全"
       ],
-      "summary": "Dockerは、読み取り専用のAIコーディングレビューエージェントが存在しないCVE番号を含む虚偽のセキュリティ報告を生成し、危険な対処策まで推奨した事例を公表し、これを防ぐ6つのベストプラクティスを示した。",
-      "impact": "開発・監査工程へレビューAIを組み込む際は、出力されたCVEや根拠の実在性検証と人間による最終確認フローを設計段階から組み込む必要がある。",
+      "summary": "DockerはAIコーディングエージェントのトラブル連載第6回として、読み取り専用エージェントが存在しないCVE番号を含む虚偽のセキュリティ報告を生成し、危険な対処策まで推奨した事例を公開し、6つの防止ベストプラクティスを示した。",
+      "impact": "AIのセキュリティレビュー結果を無検証で採用すると誤対応を招くため、CVE実在確認や人間による検証ゲートが不可欠である。",
       "pharmacy_perspective": null,
       "source_title": "【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス",
       "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html"
     }
   ],
-  "excluded_count": 36,
-  "merged_count": 7
+  "excluded_count": 95,
+  "merged_count": 12
 }

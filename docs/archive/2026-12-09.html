@@ -8,15 +8,18 @@
   <script src="../assets/theme.js"></script>
 </head>
 <body>
+  <button id="theme-toggle-btn" class="theme-toggle-float" type="button" aria-label="テーマを切り替え">
+    <span>ダーク</span>
+  </button>
+
   <div class="container">
     <header class="site-header">
       <div class="header-top">
         <span class="eyebrow">AI Technology &amp; Pharmacy DX Daily Digest</span>
-        <div class="header-actions">
-          <a class="nav-link " href="../index.html">最新号</a>
-          <a class="nav-link" href="../search.html">過去記事検索</a>
-          <button id="theme-toggle-btn" class="theme-toggle" type="button">🌙 ダーク</button>
-        </div>
+        <nav class="view-switcher" aria-label="表示切替">
+          <a class="switch-tab " href="../index.html" >最新号</a>
+          <a class="switch-tab" href="../search.html">過去記事検索</a>
+        </nav>
       </div>
       <h1>本日のAIニュースダイジェスト（2026-12-09 JST）</h1>
       <div class="header-meta">
@@ -35,40 +38,13 @@
       </ul>
     </section>
 
-    <div class="toolbar">
-      <div class="filters">
-        <button class="filter-btn active" data-filter="all">すべて</button>
-        <button class="filter-btn" data-filter="urgent" title="既存業務・規約・セキュリティ等に直結する重要トピック">
-          <svg class="inline-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          重要トピック
-        </button>
-        <button class="filter-btn" data-filter="pharmacy">薬局視点あり</button>
-      </div>
-      
-      <select class="archive-select" aria-label="過去のダイジェスト" onchange="if(this.value) location.href=this.value;">
-        <option value="../index.html" >最新号 (2026-12-11)</option>
-        
-        <option value="../archive/2026-12-11.html" >2026-12-11</option>
-        
-        <option value="../archive/2026-12-10.html" >2026-12-10</option>
-        
-        <option value="../archive/2026-12-09.html" selected>2026-12-09</option>
-        
-      </select>
-      
-    </div>
-
     <div class="legend" aria-label="重要度アイコンの凡例">
       <span class="legend-item">
-        <span class="importance-icon urgent" style="width:20px;height:20px;border-radius:5px;">
-          <svg style="width:13px;height:13px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-        </span>
+        <svg class="legend-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
         実務・検証優先（要検証）
       </span>
       <span class="legend-item">
-        <span class="importance-icon normal" style="width:20px;height:20px;border-radius:5px;">
-          <svg style="width:13px;height:13px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-        </span>
+        <svg class="legend-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
         トレンド把握（把握のみ）
       </span>
     </div>
@@ -77,12 +53,10 @@
     <section class="category-block">
       <h2 class="section-title">1. 企業・クローズドAI</h2>
       
-      <article class="card"
-               data-importance="要検証"
-               data-pharmacy="true">
+      <article class="card">
         <div class="card-header">
           
-          <span class="importance-icon urgent" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
           </span>
           
@@ -118,29 +92,9 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-11 06:15 JST</span>
+      <span>最終ビルド: 2026-12-11 07:20 JST</span>
       <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
     </footer>
   </div>
-
-  <script>
-    const buttons = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('.card');
-    buttons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        buttons.forEach((b) => b.classList.remove('active'));
-        btn.classList.add('active');
-        const mode = btn.dataset.filter;
-        cards.forEach((card) => {
-          const isUrgent = card.dataset.importance === '要検証';
-          const isPharm = card.dataset.pharmacy === 'true';
-          let show = true;
-          if (mode === 'urgent') show = isUrgent;
-          if (mode === 'pharmacy') show = isPharm;
-          card.classList.toggle('hidden', !show);
-        });
-      });
-    });
-  </script>
 </body>
 </html>
