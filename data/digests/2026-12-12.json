@@ -1,0 +1,200 @@
+{
+  "date_jst": "2026-12-12",
+  "highlights": [
+    "OpenAIが最上位モデルGPT-6.3 Astraを発表し、AnthropicのClaude DuetやGoogleのGemini Transcribe 1など主要プロバイダの新規展開が相次ぎました。",
+    "Pythonライブラリorjsonの未修正脆弱性やSQLite MCP ServerのSQLインジェクション（CVE-2026-77631）、.NET FrameworkのRCE（CVE-2026-142748）など実装・運用上の緊急対処案件が浮上しています。",
+    "オンデバイス音声文字起こしEarshotの4bit量子化や、DeepSeek・MiniMaxのモデル公開制限の動き、厚労省の第12回電子処方箋等検討WG開催など安全管理と実装基盤の転換点が重なりました。"
+  ],
+  "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "OpenAIが新フラッグシップモデル「GPT-6.3 Astra」を発表",
+      "published_mmdd": "12/12",
+      "tags": [
+        "性能",
+        "新機能"
+      ],
+      "summary": "OpenAIは、最も難易度の高い業務向けの新フラッグシップモデルとして「GPT-6.3 Astra」を発表しました。",
+      "impact": "従来のGPT-6.2 Astra世代からの性能変化や既存APIワークフローとの互換性・移行条件を公式ドキュメントで確認する必要があります。",
+      "pharmacy_perspective": null,
+      "source_title": "Introducing GPT‑6.3 Astra",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "Googleが音声文字起こし特化「Gemini Transcribe 1」とリアルタイム版を発表",
+      "published_mmdd": "12/11",
+      "tags": [
+        "性能",
+        "コスト"
+      ],
+      "summary": "Googleは実環境の音声認識精度を高めAPI料金を引き下げた「Gemini Transcribe 1」およびリアルタイム用の「Gemini Transcribe Live 1」を発表しました。一般向けにもGeminiアプリやYouTube自動字幕へ即日導入され、Chrome等にも展開されます。",
+      "impact": "音声書き起こしAPIのコスト削減と認識精度向上により、会議録や顧客対応の音声処理パイプラインの見直しが現実的になります。",
+      "pharmacy_perspective": "服薬指導や電話応対の音声記録をクラウドAPIで文字起こしする場合、認識精度とコスト面の利点がある一方、患者の要配慮個人情報の外部送信規約と匿名化手順の確認が不可欠です。",
+      "source_title": "Accurate, robust transcription for real-world audio",
+      "source_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Anthropicが常時稼働エージェント「Claude Duet」を日本含む有料プランへ展開",
+      "published_mmdd": "12/11",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "Anthropicは常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了して待機リストを撤廃し、日本を含む150以上の国・地域でPro/Max/Ultra向けに提供を開始しました（Teamプランは12/17有効化）。承認頻度を約3分の1に削減し機能連携も強化しています。",
+      "impact": "承認プロンプト削減に伴う自律実行範囲の拡大を踏まえ、組織導入時の権限設計と監査ログ方針の再点検が求められます。",
+      "pharmacy_perspective": null,
+      "source_title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Pythonライブラリ「orjson」に未修正の重大脆弱性、代替フォーク等への移行が推奨",
+      "published_mmdd": "12/11",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Trail of BitsがPython/C製の高速JSONライブラリ「orjson」に重大な脆弱性を発見したものの、メンテナによる修正版リリースが得られていないと報じられました。信頼できない入力由来のJSONを扱う環境では、削除または新フォーク「meteorjson」への切り替えが推奨されています。",
+      "impact": "多くのLLMフレームワークやAPIサーバーで標準的に依存されているため、依存ツリー上のorjson利用有無を早急に棚卸しする必要があります。",
+      "pharmacy_perspective": null,
+      "source_title": "Unpatched critical vulnerabilities in orjson",
+      "source_url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "4bit量子化ONNXでブラウザ完結のローカル音声認識「Earshot」が実現",
+      "published_mmdd": "12/09",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "元々933MBだった「Cohere Transcript 2 Nano」をONNXへ移植して4bit量子化することで、WebAssembly経由で端末内のブラウザ上のみで完結する音声文字起こし「Earshot」が実装されました。",
+      "impact": "外部サーバーへ音声データを一切送信せずにリアルタイム文字起こしを組み込める軽量ローカル推論の実装例として参考になります。",
+      "pharmacy_perspective": "患者氏名や処方内容など要配慮個人情報を外部クラウドへ送信せずに薬歴作成や面談記録を補助できるローカル音声認識の有力な選択肢になります。",
+      "source_title": "Earshot: speech to text that stays on your device",
+      "source_url": "https://simonwillison.net/2026/Dec/8/earshot/"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "SQLite MCP Server（1.1.0未満）に未認証SQLインジェクション脆弱性（CVE-2026-77631）",
+      "published_mmdd": "12/09",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "SQLite MCP Serverの1.1.0未満において、create_tableツールが複数ステートメント検証を欠いていたため、Streamable HTTP構成で未認証のリモートクライアントから任意のSQL読み取り・改ざん・削除が可能となる脆弱性（CVE-2026-77631）が公開されました。",
+      "impact": "MCPサーバーをHTTP経由で公開・連携している環境では、1.1.0以降へのアップデートとネットワーク境界の再確認が急務です。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-77631",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77631"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "JPCERT/CCが.NET FrameworkのRCE脆弱性（CVE-2026-142748）の注意喚起を更新",
+      "published_mmdd": "12/11",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "JPCERT/CCは、.NET Frameworkにおけるリモートコード実行（RCE）が可能な脆弱性（CVE-2026-142748）に関する注意喚起を更新しました。",
+      "impact": "Windowsサーバーや業務クライアント上で稼働する.NETアプリケーションのパッチ適用状況を優先確認する必要があります。",
+      "pharmacy_perspective": "調剤薬局のレセコン周辺端末や業務支援ソフトはWindowsおよび.NET Frameworkに依存するケースが多く、医療情報システムの安全管理上、速やかな更新適用が必要です。",
+      "source_title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)}{\"",
+      "source_url": "https://www.jpcert.or.jp/at/2026/at260039.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "厚生労働省が「第12回電子処方箋等検討ワーキンググループ」開催を案内",
+      "published_mmdd": "12/11",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "厚生労働省は「第12回電子処方箋等検討ワーキンググループ」の開催案内を公開しました。",
+      "impact": "医療DX・電子処方箋関連システムの開発や運用に関わるベンダー・事業者は、公表予定の議事資料や制度方針の更新を注視する必要があります。",
+      "pharmacy_perspective": "電子処方箋の運用要件や普及・機能拡張に関する検討内容は、調剤薬局の受付・調剤ワークフローやシステム改修計画に直結するため確認が欠かせません。",
+      "source_title": "「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内）",
+      "source_url": "https://www.mhlw.go.jp/stf/newpage_77876.html"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Microsoft「MAI Code 2.1」がGPT-6.2 Astra並みのコーディング性能を約1/10のコストで達成",
+      "published_mmdd": "12/11",
+      "tags": [
+        "性能",
+        "コスト"
+      ],
+      "summary": "Artificial Analysisの報告によると、MicrosoftのAIモデル「MAI Code 2.1」はコーディング性能でOpenAIの「GPT-6.2 Astra」に匹敵し、コストは約10分の1にとどまります。",
+      "impact": "開発支援やコード生成ワークロードにおいて、フロンティア級性能を低単価で代替できる選択肢として注目されます。",
+      "pharmacy_perspective": null,
+      "source_title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "DeepSeekやMiniMaxが最上位オープンモデルの公開・重み配布を制限する動き",
+      "published_mmdd": "12/12",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "DeepSeekがサイバー攻撃を理由に最上位モデルの利用制限を検討していると報じられたほか、MiniMaxもコード解析・解読能力の制御を理由に「MiniMax M4」の重み公開を保留しています。",
+      "impact": "オープンウェイト陣営でも安全性・悪用防止を理由に最上位モデルの公開を絞る動きが広がっており、ローカル運用前提のモデル調達計画に影響し得ます。",
+      "pharmacy_perspective": null,
+      "source_title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks - WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "DatasetteでQwen等をローカル実行できる「datasette-llama-server」公開",
+      "published_mmdd": "12/10",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "llama.cppの「llama-server」をサブプロセス起動してHugging FaceのGGUFモデルをOpenAI互換APIで提供するプラグイン「datasette-llama-server」が公開され、Qwen 3.5 4B（2.7GB）やQwen 4 35B-A3B（58.8GB）での動作が実証されました。macOS向けバイナリ同梱版によりuvxの1コマンドで起動可能です。",
+      "impact": "ローカルSQLiteデータと小規模〜中規模オープンモデルを最小構成で連携させるプロトタイピング基盤として有用です。",
+      "pharmacy_perspective": null,
+      "source_title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)}{\"",
+      "source_url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "日立とSakana AIがサイバー防御・ソブリンAIで戦略提携、フィジカルAI実装を推進",
+      "published_mmdd": "12/11",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "日立製作所とSakana AIは12月11日、フィジカルAIを社会インフラや産業領域へ安全に実装するため、サイバーセキュリティとソブリンAI（国産AI）分野での戦略的アライアンスを締結しました。",
+      "impact": "国内の重要インフラ向けAI導入において、セキュリティ担保と国産技術基盤を組み合わせた実装モデルの進展が注目されます。",
+      "pharmacy_perspective": null,
+      "source_title": "日立とSakana AI、サイバー防御やソブリンAI分野で協業 フィジカルAIの安全な社会実装を推進",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164135.html"
+    }
+  ],
+  "excluded_count": 103,
+  "merged_count": 5
+}

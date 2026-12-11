@@ -1,12 +1,92 @@
 {
-  "fetched_at_jst": "2026-12-11T19:49:51.515254+09:00",
+  "fetched_at_jst": "2026-12-12T07:04:58.515812+09:00",
   "lookback_hours": 72,
   "count": 127,
   "items": [
     {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "published_jst": "2026-12-12T05:57:05+09:00",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+    },
+    {
+      "source": "OpenAI News",
+      "category_hint": "企業・クローズドAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published_jst": "2026-12-12T04:00:00+09:00",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "published_jst": "2026-12-12T01:10:27+09:00",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "published_jst": "2026-12-12T01:05:06+09:00",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "published_jst": "2026-12-12T00:59:27+09:00",
+      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5",
+      "published_jst": "2026-12-12T00:50:17+09:00",
+      "summary": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks &nbsp;&nbsp; WSJ"
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "published_jst": "2026-12-11T23:59:34+09:00",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+    },
+    {
+      "source": "Anthropic News (Google News補完)",
+      "category_hint": "企業・クローズドAI",
+      "title": "Inside Anthropic \\ Episode 2 - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VT0NBUjYtMm8yZXhDcDJKT25wTHdwUDZMODhBRUxnTDJpRGRqa0xZWWI0ZmJpamV5RjF2ZGRYdDk3V0tmTUxUXzBhNzM4ZWVpeFVZWmlmRDhjc0FqZldlS2FHZXJ4XzhLRDgtRVpYT09oUQ?oc=5",
+      "published_jst": "2026-12-11T23:04:15+09:00",
+      "summary": "Inside Anthropic \\ Episode 2 &nbsp;&nbsp; Anthropic"
+    },
+    {
+      "source": "Anthropic News (Google News補完)",
+      "category_hint": "企業・クローズドAI",
+      "title": "Inside Anthropic \\ Our new podcast - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xMWIyUWxOU050WjNLeXFEZ1VqMS1sSjVzV3FYdEszRGQ3c2ltMThpbktoVlBCTHVwbFVPWmNEV1lndTVwaGlKOA?oc=5",
+      "published_jst": "2026-12-11T22:58:45+09:00",
+      "summary": "Inside Anthropic \\ Our new podcast &nbsp;&nbsp; Anthropic"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "Well-Architected Foundations Accelerator と継続的なアセスメント",
+      "url": "https://aws.amazon.com/jp/blogs/news/well-architected-foundations-accelerator-and-ongoing-assessment-jp/",
+      "published_jst": "2026-12-11T21:19:53+09:00",
+      "summary": "クラウド基盤のガバナンスを確立・維持するための2つのリソース、ハンズオンワークショップ「Well-Architected Foundations Accelerator」と、組織の成熟度を評価するオープンソースツール「Well-Architected Foundations Assessment」を紹介します。"
+    },
+    {
       "source": "インプレス AI Watch",
       "category_hint": "横断・エコシステム",
-      "title": "リコー、汎用人型ロボット開発の米Noble Machinesに出資 フィジカルAIとヒューマノイドロボット活用で産業DX実現へ",
+      "title": "リコー、独自のロボット開発技術を有する米Noble Machinesに出資 フィジカルAIとヒューマノイドロボット活用で産業DX実現へ",
       "url": "https://ai.watch.impress.co.jp/docs/news/2164228.html",
       "published_jst": "2026-12-11T19:27:29+09:00",
       "summary": "リコーは12月10日、CVC（コーポレート・ベンチャー・キャピタル）ファンド「RICOH Innovation Fund II」を通じて、米国のNoble Machinesへ出資したと発表した。フィジカルAIとヒューマノイドロボットを活用し、産業分野のDX実現を目指す取り組みとなる。"
@@ -62,14 +142,6 @@
     {
       "source": "Open Models (Google News補完)",
       "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek and Liang Wenfeng’s Dual Trillion-Yuan Ambition: 2 Hidden Trump Cards That Make It Achievable - eu.36kr.com",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Xc24zT0x0YVZhanA1UVJSbV9XN2pHdm55VFlEZ1haWG44c2tyMHhMWXFFdzY0QVpuamlGY180VEJBOUphOFFVVmJrVFZzaTgxZjZj?oc=5",
-      "published_jst": "2026-12-11T17:24:30+09:00",
-      "summary": "DeepSeek and Liang Wenfeng’s Dual Trillion-Yuan Ambition: 2 Hidden Trump Cards That Make It Achievable &nbsp;&nbsp; eu.36kr.com"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
       "title": "DeepSeek weighs a $250 billion IPO in Shanghai - Pasquale Pillitteri",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFpJQWdjbzAxMzhKM3d2TER4eGd0al84Rzg3bTdnczY5Vm1TQl8zLXFfQ21qMlZOMFpoSUVQUkFfa0thN0NWMVg0UlBBRVBDV05OLXBhU2I3MW53Zkdtd1YxbHQ4ZGVSNThFWTk1WV9jaVk0X2N3ZXU3dVQ2YWl6aFBkX2JYZ3BNMG9xLQ?oc=5",
       "published_jst": "2026-12-11T17:10:07+09:00",
@@ -98,6 +170,14 @@
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "published_jst": "2026-12-11T16:41:20+09:00",
       "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+    },
+    {
+      "source": "Anthropic News (Google News補完)",
+      "category_hint": "企業・クローズドAI",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+      "published_jst": "2026-12-11T16:22:11+09:00",
+      "summary": "Updating the alignment and AI R&amp;D risk assessments from our August Risk Report &nbsp;&nbsp; Anthropic"
     },
     {
       "source": "インプレス AI Watch",
@@ -134,7 +214,7 @@
     {
       "source": "インプレス AI Watch",
       "category_hint": "横断・エコシステム",
-      "title": "三井不動産がAI・ロボットと人で業務を高度化、新警備体制を導入",
+      "title": "三井不動産、AI・ロボットと人で業務を高度化　新警備体制を導入",
       "url": "https://ai.watch.impress.co.jp/docs/news/2164084.html",
       "published_jst": "2026-12-11T15:11:57+09:00",
       "summary": "三井不動産は12月10日、警備ロボットとAIカメラを活用した新たな警備体制を、日本橋三井タワー・三井二号館をはじめとする8拠点で順次導入すると発表した。今後は他のオフィスビルへも導入拠点を拡大する。"
@@ -182,7 +262,7 @@
     {
       "source": "インプレス AI Watch",
       "category_hint": "横断・エコシステム",
-      "title": "サンシャインシティがAI警備を本格導入、LLMで映像解析 RSCとソフトバンクロボティクスが実証実験を経て全館へ拡大",
+      "title": "RSCとソフトバンクロボティクス、実証実験を経て全館へ拡大 サンシャインシティがSBX AI警備を本格導入　LLMで映像解析",
       "url": "https://ai.watch.impress.co.jp/docs/news/2164021.html",
       "published_jst": "2026-12-11T13:08:10+09:00",
       "summary": "アール・エス・シー（以下、RSC）とソフトバンクロボティクスは、東京・池袋の大型複合施設「サンシャインシティ」において、AI警備システム「SBX AI警備 Powered by ICETANA AI」の本格運用を12月より開始した。両社は2025年11月に締結した資本業務提携に基づき、2026年4月から一部エリアで実証実験を進めており、今回その対象を施設全体へと拡大した。"
@@ -321,7 +401,7 @@
       "title": "Nvidia’s stock gives back its Huang bump entirely",
       "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
       "published_jst": "2026-12-11T09:55:42+09:00",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
     },
     {
       "source": "ITmedia AI+",
@@ -332,12 +412,28 @@
       "summary": "Artificial Analysisは、MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能が、OpenAIの「GPT-6.2 Astra」並みだと報告した。"
     },
     {
-      "source": "Anthropic News (Google News補完)",
+      "source": "OpenAI News",
       "category_hint": "企業・クローズドAI",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
-      "published_jst": "2026-12-11T09:35:13+09:00",
-      "summary": "Updating the alignment and AI R&amp;D risk assessments from our August Risk Report &nbsp;&nbsp; Anthropic"
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published_jst": "2026-12-11T09:00:00+09:00",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "published_jst": "2026-12-11T09:00:00+09:00",
+      "summary": ""
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "published_jst": "2026-12-11T09:00:00+09:00",
+      "summary": ""
     },
     {
       "source": "Simon Willison's Weblog",
@@ -452,14 +548,6 @@
       "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
     },
     {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Unigen’s Amaretti AI Modules Can Now Run Google’s Gemma 4 12B Model in Under 10 Watts - Kitsap Sun",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQmJBenFVSDlBTGlNUjdWTEFEaUF5bHRab0FpcEZULVA5VFBteHRSZ3A2ZDQ5NjZjN2JfYTV5dWJDbUduc19IU3FIeThONHVCYVhJUjJWNC1RYTR0QUlJYjdVQkhIU3VMMldudnpIM2hzWGp5UDhCUGlXbFc3aS1oU3Vxd012SFhlMVF2WExIMnZRazRkVVZWc1Y0YmxlRmJtOHpacVp1NTlGdDZHeTlUWHAwX25lSkk3aUFCeEp5RmtGLXF0WEFCRi1LTkxmVENuc2Jr?oc=5",
-      "published_jst": "2026-12-11T04:50:03+09:00",
-      "summary": "Unigen’s Amaretti AI Modules Can Now Run Google’s Gemma 4 12B Model in Under 10 Watts &nbsp;&nbsp; Kitsap Sun"
-    },
-    {
       "source": "Hugging Face Blog",
       "category_hint": "ローカル・オープンAI",
       "title": "The Open Data Behind Nemotron Models",
@@ -556,14 +644,6 @@
       "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
     },
     {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60% - CyberSecurityNews",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbUJTOWRvakNzQnpmSUFjYnVNamF2czM2RzgwQWFnVm9LRWhXOGZwTlFnQlZsN2Jibkh3RUZ0U1B0bTFTdFNkVXBQek5UbzdzRFBSQzRGdEVjMDNuMEQ2WUVzTWkxWE9qaURxZEktS3R5R2RncVpjdGQwNU9iTk5FRThR?oc=5",
-      "published_jst": "2026-12-11T00:16:09+09:00",
-      "summary": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek's Exploit Capabilities by Nearly 60% &nbsp;&nbsp; CyberSecurityNews"
-    },
-    {
       "source": "Hugging Face Blog",
       "category_hint": "ローカル・オープンAI",
       "title": "Training the next Olmo with Google Cloud TPUs",
@@ -636,12 +716,12 @@
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
     },
     {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "How aegise centralizes keys for remote key injection (RKI) and decryption with AWS Payment Cryptography",
-      "url": "https://aws.amazon.com/jp/blogs/news/aegise_apc_en/",
-      "published_jst": "2026-12-10T20:50:35+09:00",
-      "summary": "This post was co-authored by aegise Corporation (former […]"
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "MiniMax M4 Weights Go on Hold as the Lab Fences Off Its Codebreaking Skills, and DeepSeek Weighs the Same Move - Hardware Busters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTFVtMkF0Umk1LVlzMHpfUERoZ2dTLS1iRkl4UWk5bVhZWmUwb3dYaS1zT2ZOY2w3OWM1MXFkM04yLWpMeGw1OXJfZ2dfUGdpZG1Ldi1fcGQzRUE4SkloQk5yYVJUV2JyVTJldWxFSm9kcjMzNzZvZ1JiWVAtSk52c0dGNVBjZG9CN0hSN3NsUHZMa1FGNEVsVkNFbmVpTEhoOW5mWnZRUG9FekRBdDZkZlBOOTNKZEFfVnpVRkxoV3I4SWxGNmxZaVNmNHFoUEhrd2RR?oc=5",
+      "published_jst": "2026-12-10T19:09:33+09:00",
+      "summary": "MiniMax M4 Weights Go on Hold as the Lab Fences Off Its Codebreaking Skills, and DeepSeek Weighs the Same Move &nbsp;&nbsp; Hardware Busters"
     },
     {
       "source": "インプレス AI Watch",
@@ -716,14 +796,6 @@
       "summary": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake! Here's mine - I decided to recreate myself as a karaoke snake: Great work by Cristián Maureira-Fredes, Georgi Ker, and Marie Nordin. You should head over there , make your own snake, and donate some money to help support Python and the Python ecosystem! Tags: python , ps"
     },
     {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "published_jst": "2026-12-10T09:38:14+09:00",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
-    },
-    {
       "source": "Hugging Face Blog",
       "category_hint": "ローカル・オープンAI",
       "title": "Phonon TTS now speaks 15 languages",
@@ -778,30 +850,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "published_jst": "2026-12-10T07:30:00+09:00",
       "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Former product chief at X launches trust infrastructure startup called Foil",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "published_jst": "2026-12-10T07:26:39+09:00",
-      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "published_jst": "2026-12-10T07:19:32+09:00",
-      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
-      "published_jst": "2026-12-10T06:48:56+09:00",
-      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
     },
     {
       "source": "Anthropic News (Google News補完)",
@@ -964,60 +1012,12 @@
       "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantize it to 4 bits, reducing it in size t"
     },
     {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Quoting Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "published_jst": "2026-12-09T04:17:25+09:00",
-      "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. &mdash; Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms , ai-ethics , generative-ai , ai-security-research , cryptography"
-    },
-    {
-      "source": "OpenAI News",
-      "category_hint": "企業・クローズドAI",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "published_jst": "2026-12-09T03:00:00+09:00",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available."
-    },
-    {
-      "source": "Google AI Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "published_jst": "2026-12-09T02:00:00+09:00",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
-    },
-    {
-      "source": "Google AI Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "published_jst": "2026-12-09T02:00:00+09:00",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Qwen4-35B uncensored AI models surge on Hugging Face - Cybernews",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1RMMHFTRTV3MmdzWHhKc0lkbnR1SHNlLWswOEgtZVkwS3pnQS0tc3d5SW9ZQ0c5cUdZS3RlWEt0YlNFcVk3Y3BLQ2NndDdibWRCT2ZXajRfcGhaVVd6TDhXUi1qQ05WdmJreWVmYldVMURxeUV5MnpSM0k5RGlBMjJURndQQ0VQbGhwVTZXOA?oc=5",
-      "published_jst": "2026-12-09T00:46:06+09:00",
-      "summary": "Qwen4-35B uncensored AI models surge on Hugging Face &nbsp;&nbsp; Cybernews"
-    },
-    {
-      "source": "Google DeepMind Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "published_jst": "2026-12-08T23:20:38+09:00",
-      "summary": ""
-    },
-    {
-      "source": "vLLM Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "vllm-project/vllm v0.35.0",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
-      "published_jst": "2026-12-08T20:07:57+09:00",
-      "summary": "# v0.35.0 ## Highlights This release features 1709 commits from 571 contributors (193 new)! * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701); Tencent HY4 and HY4 Flash with multimodal support, DFly speculative decoding, and ROCm MI355X enablement (#68296, #68875, #68839, #70300); Thinking Machines Inkling 2 Small (594B-A17B, 1M context, DSpa"
+      "source": "NIST NVD",
+      "category_hint": "横断・エコシステム",
+      "title": "NVD CVE-2026-77631",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77631",
+      "published_jst": "2026-12-09T07:19:39.310000+09:00",
+      "summary": "SQLite MCP Server is a Model Context Protocol server that provides SQLite database operations over stdio or Streamable HTTP. Prior to 1.1.0, the create_table tool passed user-supplied SQL to validateCreateTableQuery, which verified that the text started with CREATE TABLE but did not call queryHasMultipleStatements. An unauthenticated remote client of a Streamable HTTP deployment could append additional statements after a valid CREATE TABLE statement, allowing arbitrary SQL to read, modify, or de"
     }
   ]
 }
