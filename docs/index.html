@@ -23,7 +23,7 @@
       </div>
       <h1>本日のAIニュースダイジェスト（2026-12-11 JST）</h1>
       <div class="header-meta">
-        掲載: 12件 / 除外: 95件（重複統合: 12件）
+        掲載: 12件 / 除外: 24件（重複統合: 12件）
       </div>
     </header>
 
@@ -31,11 +31,11 @@
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>Googleの「Gemini エージェント／minis」や「Google AI Ultra」の外部エージェント開放、Claude Codeの「Haiku 5.5」対応など、クラウドAIの業務エージェント統合と柔軟なモデル選択が加速。</li>
+        <li>音声文字起こしAIがクラウドとローカルの両面で進化：Googleが「Gemini Transcribe 1」で高精度化とAPI値下げを発表した一方、4bit量子化でブラウザ内完結する「Earshot」も登場</li>
         
-        <li>4bit量子化でブラウザ完結の音声文字起こしを実現する「Earshot」や、vLLM v0.35.0・llama.cppの最新MoEモデル最適化により、ローカル／オンプレミス推論の実用領域がさらに拡大。</li>
+        <li>Python製AI基盤で多用されるJSONライブラリ「orjson」に未修正の重大な脆弱性が発覚し移行が推奨されたほか、JPCERT/CCが.NET FrameworkのRCE脆弱性を注意喚起</li>
         
-        <li>AIエージェント認可標準「WAG」や社内規定・台帳テンプレートの公開が進む一方、AIレビューの虚偽CVE捏造対策や緊急脆弱性CVE-2026-142748への迅速なパッチ適用など安全管理の重要性が増大。</li>
+        <li>Anthropic「Claude Duet」の日本含む有料プラン一般提供やGoogle Cloud「Geminiエージェント」展開、アドビの各種AIエージェント連携など実務投入が加速</li>
         
       </ul>
     </section>
@@ -63,7 +63,7 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Google、企業向け「Gemini エージェント」を世界展開し業務特化型「minis」を発表<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">Anthropic、常時稼働AIエージェント「Claude Duet」を日本含む有料プランに一般提供<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
@@ -75,12 +75,12 @@
             <span class="badge-tag">#基盤</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> Googleは企業向けAIエージェント「Geminiエージェント」の日本を含む世界展開と、特定業務を継続担当する「minis」のプレビュー提供を発表した。Google Workspaceの各アプリや外部サービスと連携し、AnthropicやOpenAIのモデルも選択できるほか、中小企業向け割引や非Workspace企業向けプランも用意する。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 単なるチャット支援を超え、他社モデルも含めてWorkspace上で継続稼働する業務エージェントを検証できる段階に入った。</p>
+          <p class="field"><strong>概要:</strong> Anthropicは常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃して日本を含む150以上の国と地域でPro・Max・Ultra向けに提供を開始した。12月17日にはTeamプランでも有効化され、承認頻度を約3分の1削減したほか機能連携も強化している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 自律型エージェントの承認負荷が下がり有料プランで即時試用可能になったため、業務ワークフローへの組み込み可否を検証すべき段階に入った。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/10/2000003888/" target="_blank" rel="noopener noreferrer">
-              出典: Google、企業向け「Geminiエージェント」を日本含む世界で本格展開　AI社員「minis」も ↗
+            <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/11/2000003939/" target="_blank" rel="noopener noreferrer">
+              出典: Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に ↗
             </a>
           </div>
         </div>
@@ -94,55 +94,28 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Anthropic「Claude Code v2.1.339」公開、主要クラウド経由でHaiku 5.5に対応<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">Google、文字起こし特化「Gemini Transcribe 1」およびリアルタイム版を発表<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
           <div class="tag-row">
             
-            <span class="badge-tag">#新機能</span>
+            <span class="badge-tag">#性能</span>
             
             <span class="badge-tag">#コスト</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> AnthropicはAIコーディングツール「Claude Code」v2.1.339を公開した。Amazon Bedrock、Google CloudのVertex AI、Microsoft Foundry経由で利用する際、モデル選択コマンド「/model」から「Claude Haiku 5.5」を指定可能になった。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 法人クラウド基盤経由のClaude Code運用において、軽量モデルへの切り替えによる推論コストと応答速度の最適化が容易になる。</p>
+          <p class="field"><strong>概要:</strong> Googleは音声文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表し、精度向上とAPI料金の引き下げを実現した。開発者や企業向け提供に加え、同日からGeminiアプリやYouTubeの自動字幕に導入しChromeなどにも展開する。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 実環境音声の文字起こし精度向上とAPI単価低下により、音声議事録や通話解析システムのコスト対効果が改善する。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 薬局内の服薬指導記録や電話問い合わせの文字起こし業務の効率化が期待できる一方、患者音声という要配慮個人情報を扱うためクラウドAPI利用時の規約・安全管理措置の確認が必須となる。
+          </div>
           
           <div class="card-footer">
-            <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163748.html" target="_blank" rel="noopener noreferrer">
-              出典: Anthropic、Claude Code v2.1.339を公開 Bedrock・Vertex・Foundry経由で「/model」からHaiku 5.5を選択可能に ↗
-            </a>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Google AI Ultra利用枠が「Hermes Agent」「OpenClaw」など外部エージェントに対応<span class="date-pill">(12/10)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#新機能</span>
-            
-            <span class="badge-tag">#コスト</span>
-            
-          </div>
-          <p class="field"><strong>概要:</strong> Googleは「Google AI Ultra」プランの利用枠を、Amp Code、Vercelのfx、Hermes Agent、omp、OpenClaw、OpenCode、Piといったサードパーティ製コーディングエージェントで直接利用できる試験提供を2027年1月9日まで開始した。各エージェントからGemini 4を直接呼び出して利用できる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 従量課金APIとは別にサブスクリプション利用枠を外部エージェントへ接続できるため、個人の開発検証コストを抑えやすい。</p>
-          
-          <div class="card-footer">
-            <a class="source-link" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener noreferrer">
-              出典: Try your Google AI Ultra plan in eligible coding agents ↗
+            <a class="source-link" href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/" target="_blank" rel="noopener noreferrer">
+              出典: Accurate, robust transcription for real-world audio ↗
             </a>
           </div>
         </div>
@@ -156,7 +129,7 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Google、画像生成・編集AI「Nano Banana 3」を公開し無料ユーザーにも開放<span class="date-pill">(12/08)</span></h3>
+            <h3 class="card-title">Google Cloud、企業向け「Geminiエージェント」を日本含むグローバルで提供開始<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
@@ -165,19 +138,46 @@
             
             <span class="badge-tag">#新機能</span>
             
-            <span class="badge-tag">#性能</span>
+            <span class="badge-tag">#規約・安全</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> Googleは画像生成・編集モデル「Nano Banana 3」を発表し、GeminiアプリやGoogle検索で提供を開始した。画像内要素の個別ステップ編集、レイヤー分割、透過背景生成に対応し、Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 専門ツールを使わずに透過素材や部分修正を伴う画像制作が完結するため、広報・資料作成のハードルが下がる。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 薬局内の掲示物や患者向け案内チラシの挿絵・透過アイコンを、追加費用なしで迅速に作成・修正する業務に活用できる。
-          </div>
+          <p class="field"><strong>概要:</strong> Google Cloudは「Geminiエージェント」のグローバル提供を日本を含め開始し、「Gemini 4 Neon」への最適化や特化型AI「minis」を搭載した。Microsoft Entra ID連携などのエンタープライズ向けガバナンス機能も強化している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 既存のID管理基盤であるEntra IDと連携してエージェントを統制できるため、企業におけるガバナンス担保と導入ハードル低下につながる。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/" target="_blank" rel="noopener noreferrer">
-              出典: Nano Banana 3 brings precise creative control to your images ↗
+            <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html" target="_blank" rel="noopener noreferrer">
+              出典: もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？ ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Microsoft「MAI Code 2.1」のコーディング性能がGPT-6.2 Astra並み、コストは約10分の1との評価<span class="date-pill">(12/11)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#性能</span>
+            
+            <span class="badge-tag">#コスト</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> Artificial Analysisの報告によると、MicrosoftのAIモデル「MAI Code 2.1」はコーディング性能でOpenAIの「GPT-6.2 Astra」と同等水準に達しつつ、コストは約10分の1に抑えられている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> コーディング支援や開発エージェントのバックエンド選定において、同等の開発生産性を維持しながらAPIコストを大幅に削減できる選択肢となる。</p>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/" target="_blank" rel="noopener noreferrer">
+              出典: MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1 ↗
             </a>
           </div>
         </div>
@@ -196,23 +196,23 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">オンデバイス音声認識「Earshot」、4bit量子化でブラウザ完結の文字起こしを実現<span class="date-pill">(12/09)</span></h3>
+            <h3 class="card-title">オンデバイス音声文字起こし「Earshot」、4bit量子化ONNXによりブラウザ内完結を実現<span class="date-pill">(12/09)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
           <div class="tag-row">
             
+            <span class="badge-tag">#新機能</span>
+            
             <span class="badge-tag">#基盤</span>
             
-            <span class="badge-tag">#性能</span>
-            
           </div>
-          <p class="field"><strong>概要:</strong> 元のモデルサイズが933MBあったCohere Transcript 2 Nanoを、Opus 5.5の支援でONNX形式へ移植し4bit量子化することで、ブラウザ上のWebAssemblyで動作するローカル音声文字起こし「Earshot」が実現された。音声データを外部サーバーへ送信せず端末内でリアルタイム処理できる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 専用GPUやネイティブアプリの導入なしに、Webブラウザだけでプライバシー保護型の高精度音声認識を組み込める。</p>
+          <p class="field"><strong>概要:</strong> Cohere Transcript 2 Nano（元サイズ933MB）をONNX形式へ移植し4bit量子化を施すことで、WebAssembly上のブラウザ内でリアルタイム動作するオンデバイス音声文字起こしツール「Earshot」が実現された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> クラウドへ音声データを送信せずにブラウザだけで高精度なリアルタイム文字起こしを組み込めるため、プライバシー重視のローカルAI開発に有用となる。</p>
           
           <div class="pharm-box">
-            <strong>薬局視点:</strong> 患者の服薬指導音声や機微な相談内容を外部クラウドへ送信せずに端末内で文字起こしできるため、要配慮個人情報の漏洩リスクを抑えた記録支援に向く。
+            <strong>薬局視点:</strong> 患者との対話音声を外部サーバーへ一切送信せず端末内でテキスト化できるため、要配慮個人情報を扱う薬局現場での安全な業務支援ツール候補として検証価値が高い。
           </div>
           
           <div class="card-footer">
@@ -226,25 +226,25 @@
       <article class="card">
         <div class="card-header">
           
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">vLLM v0.35.0公開、Kimi K3.1 ProやHY4、Inkling 2 Smallに対応<span class="date-pill">(12/08)</span></h3>
+            <h3 class="card-title">推論基盤「vLLM v0.35.0」公開、Kimi K3.1 Proや1MコンテキストのInkling 2 Smallに対応<span class="date-pill">(12/08)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
           <div class="tag-row">
             
-            <span class="badge-tag">#基盤</span>
-            
             <span class="badge-tag">#性能</span>
             
+            <span class="badge-tag">#基盤</span>
+            
           </div>
-          <p class="field"><strong>概要:</strong> vLLM v0.35.0が571名による1,709コミットを含めて公開され、NVIDIA BlackwellおよびAMD MI355X上でのKimi K3.1 Proサービング（P/D分離やDSparkドラフト対応）に対応した。さらにマルチモーダル対応のTencent HY4／HY4 Flashや、1MコンテキストのInkling 2 Small（594B-A17B）もサポートしている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 最新世代GPUと超大規模MoE・長コンテキストモデルの組み合わせを標準的な推論基盤で即座に検証できる。</p>
+          <p class="field"><strong>概要:</strong> 571人の貢献者による1,709コミットを含むvLLM v0.35.0がリリースされ、Kimi K3.1 Pro、マルチモーダル対応のTencent HY4およびHY4 Flash、1Mコンテキスト対応のThinking Machines Inkling 2 Small（594B-A17B）をサポートした。NVIDIA BlackwellおよびAMD MI355X向けの最適化やP/D分離も強化されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 最新の大規模オープンウェイトモデルや超長文コンテキストモデルを本番環境で効率よくサービングするための実行基盤が整う。</p>
           
           <div class="card-footer">
             <a class="source-link" href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" target="_blank" rel="noopener noreferrer">
@@ -262,24 +262,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">llama.cppがb13132〜b13146を連続公開、deepseek41最適化やMoEキャッシュを実装<span class="date-pill">(12/11)</span></h3>
+            <h3 class="card-title">「llama.cpp」が相次ぎアップデート、deepseek41最適化やFP16非対応Vulkan環境に対応<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
           <div class="tag-row">
             
-            <span class="badge-tag">#基盤</span>
-            
             <span class="badge-tag">#性能</span>
             
+            <span class="badge-tag">#基盤</span>
+            
           </div>
-          <p class="field"><strong>概要:</strong> llama.cppがb13132からb13146にかけて連続リリースされ、計算グラフ内でキャッシュ参照・充填を行うmoe-cacheや、deepseek41のプロンプト処理最適化・DSparkモデル対応が追加された。また、DSV4向けBF16演算や分割ごとのホスト重みコピー分離も実装されている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> ローカル推論における最新MoEモデルのプロンプト処理速度とメモリ効率の継続的な改善が見込める。</p>
+          <p class="field"><strong>概要:</strong> llama.cppの最新リリース群（b13145〜b13171）により、deepseek41のプロンプト処理最適化とDSparkモデル対応、MoEキャッシュのグラフ内処理、さらにFP16非対応デバイスでのVulkan LIGHTNING_INDEXER実行やRPCサーバーの安全性修正が追加された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> エッジ端末や多様なGPU環境における最新オープンモデルのローカル推論性能と安定性が継続的に向上している。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13146" target="_blank" rel="noopener noreferrer">
-              出典: ggml-org/llama.cpp b13146 ↗
+            <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13171" target="_blank" rel="noopener noreferrer">
+              出典: ggml-org/llama.cpp b13171 ↗
             </a>
           </div>
         </div>
@@ -293,7 +293,7 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">DatasetteにローカルLLM連携プラグイン登場、Qwen 3.5 4B等での分析を自動化<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">Datasetteにllama-server連携プラグイン登場、Qwen 3.5/4等のローカルLLMでデータ分析が可能に<span class="date-pill">(12/10)</span></h3>
           </div>
         </div>
 
@@ -305,12 +305,12 @@
             <span class="badge-tag">#基盤</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> llama.cppのllama-serverをサブプロセスとして起動しDatasette Agentと連携する「datasette-llama-server」とmacOS向けバイナリ同梱版が公開された。デモではQwen 3.5 4B（2.7GB）やQwen 4 35B-A3B（58.8GB）をローカルで動かし、uvx 1コマンドでデータ分析やカスタムアプリ構築を行う構成が示されている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> SQLiteベースの小規模業務データをクラウドへ出さずにローカルLLMで対話分析する開発パターンが手軽になる。</p>
+          <p class="field"><strong>概要:</strong> llama.cppのllama-serverをサブプロセスで起動するDatasette用プラグインが公開され、Qwen 3.5 4B（2.7GB）やQwen 4 35B-A3B（58.8GB）などのローカルLLMを用いたデータ分析とアプリ構築が可能になった。macOS向けバイナリを同梱したワンライナー起動用パッケージも提供されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> SQLiteデータベースとオープンモデルを組み合わせたローカル完結型のデータ探索・業務アプリのプロトタイピングが容易になる。</p>
           
           <div class="card-footer">
             <a class="source-link" href="https://simonwillison.net/2026/Dec/9/running-local-llms/" target="_blank" rel="noopener noreferrer">
-              出典: Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) ↗
+              出典: Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)  ↗
             </a>
           </div>
         </div>
@@ -329,7 +329,7 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AnthropicやOpenAIらが共同策定、AIエージェント認可の新標準「WAG」<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">Python用JSONパーサ「orjson」に未修正の重大な脆弱性、別ライブラリへの移行が強く推奨<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
@@ -341,12 +341,12 @@
             <span class="badge-tag">#基盤</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> Anthropicは、OpenAIらと共同策定したOAuthベースのAIエージェント向け認可オープン標準「WAG」のサポートを発表した。共有APIキーを不要とし、エージェント単位でのアクセス追跡と細かな権限管理を実現する。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 複数エージェントが業務APIへ接続する際の認証リスクと監査課題を、共有キー廃止によって根本的に解消できる。</p>
+          <p class="field"><strong>概要:</strong> Trail of BitsがPython/C製JSON解析ライブラリ「orjson」に重大な脆弱性を発見したが、メンテナから修正版がリリースされていないことが報告された。信頼できないソースからのJSON処理に利用している場合は、即時削除またはフォーク版の「meteorjson」への切り替えが推奨されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> LLMのAPIレスポンス処理やPython製AIエージェント基盤の多くが依存している可能性が高く、依存関係の棚卸しと緊急対応が必要となる。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html" target="_blank" rel="noopener noreferrer">
-              出典: AnthropicやOpenAIらが共同策定　エージェント認可の新標準「WAG」が解決する3つの課題 ↗
+            <a class="source-link" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" target="_blank" rel="noopener noreferrer">
+              出典: Unpatched critical vulnerabilities in orjson ↗
             </a>
           </div>
         </div>
@@ -360,7 +360,7 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">.NET Frameworkに緊急のRCE脆弱性（CVE-2026-142748）、OpenAIモデルが発見と防御を支援<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">JPCERT/CC、.NET Frameworkのリモートコード実行脆弱性（CVE-2026-142748）を注意喚起<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
@@ -370,45 +370,12 @@
             <span class="badge-tag">#規約・安全</span>
             
           </div>
-          <p class="field"><strong>概要:</strong> Microsoftが修正パッチを公開しJPCERT/CCが注意喚起した.NET Frameworkのリモートコード実行脆弱性（CVE-2026-142748）は、CVSS基本スコア9.8の緊急レベルで未認証実行の恐れがある。発見から影響調査、暫定防御策の開発・検証までOpenAIのAIモデルやCodexが活用された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> Windows環境を運用する組織は緊急のパッチ適用を急ぐとともに、脆弱性対応プロセス自体へのAI活用が実用段階に入ったことを把握しておくべきである。</p>
+          <p class="field"><strong>概要:</strong> JPCERT/CCは、.NET Frameworkにおいてリモートコード実行が可能となる脆弱性（CVE-2026-142748）に関する注意喚起を更新し公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Windowsベースの業務アプリケーションや社内システムを運用している開発・情シス部門は、パッチ適用状況を速やかに確認する必要がある。</p>
           
           <div class="card-footer">
             <a class="source-link" href="https://www.jpcert.or.jp/at/2026/at260039.html" target="_blank" rel="noopener noreferrer">
-              出典: 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開) ↗
-            </a>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">生成AI社内規定のひな型とAIエージェント管理用Excel台帳が無料公開<span class="date-pill">(12/09)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#規約・安全</span>
-            
-          </div>
-          <p class="field"><strong>概要:</strong> Uravationが生成AIの社内利用ルール整備に向けた規定テンプレートや利用申請書、AIエージェントの接続状況を管理するExcel台帳などを無料公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> チャットAIだけでなく外部接続するエージェントが増える中、利用実態と権限を台帳で可視化する運用を低コストで立ち上げられる。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 専任の情報システム担当者がいない調剤薬局でも、規定ひな型と管理台帳をベースに要配慮個人情報の入力禁止ルールや利用ツールの棚卸しを整備しやすい。
-          </div>
-          
-          <div class="card-footer">
-            <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html" target="_blank" rel="noopener noreferrer">
-              出典: すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も ↗
+              出典: 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)  ↗
             </a>
           </div>
         </div>
@@ -422,7 +389,7 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Docker、レビューAIによる「架空の脆弱性」捏造事例と6つの防止策を公開<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">厚生労働省、「第12回電子処方箋等検討ワーキンググループ」の開催案内を公表<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
@@ -431,13 +398,50 @@
             
             <span class="badge-tag">#規約・安全</span>
             
+            <span class="badge-tag">#基盤</span>
+            
           </div>
-          <p class="field"><strong>概要:</strong> DockerはAIコーディングエージェントのトラブル連載第6回として、読み取り専用エージェントが存在しないCVE番号を含む虚偽のセキュリティ報告を生成し、危険な対処策まで推奨した事例を公開し、6つの防止ベストプラクティスを示した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> AIのセキュリティレビュー結果を無検証で採用すると誤対応を招くため、CVE実在確認や人間による検証ゲートが不可欠である。</p>
+          <p class="field"><strong>概要:</strong> 厚生労働省は12月11日、「第12回電子処方箋等検討ワーキンググループ」を開催する旨の開催案内を新着情報として公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 医療DXの中核である電子処方箋の制度設計や運用ルールの最新動向を追う上で重要な会議体となる。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 調剤薬局の窓口業務やレセプトコンピュータ連携に直結する電子処方箋の仕様・運用変更が議論される可能性があり、公開後の会議資料の追跡が望ましい。
+          </div>
           
           <div class="card-footer">
-            <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html" target="_blank" rel="noopener noreferrer">
-              出典: 【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス ↗
+            <a class="source-link" href="https://www.mhlw.go.jp/stf/newpage_77876.html" target="_blank" rel="noopener noreferrer">
+              出典: 「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内） ↗
+            </a>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">アドビ、Meta「Muse」やCopilot・Claude向けにPhotoshop/Acrobat連携コネクタを拡充<span class="date-pill">(12/11)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="tag-row">
+            
+            <span class="badge-tag">#新機能</span>
+            
+            <span class="badge-tag">#基盤</span>
+            
+          </div>
+          <p class="field"><strong>概要:</strong> アドビはMetaの中小企業向けAIエージェント「Muse」向けにPhotoshopやAcrobat等を直接操作できるコネクタを米国から提供開始した。あわせてMicrosoft Copilot向けコネクタの活用や、AnthropicのClaude向けコネクタにおける画像編集機能の拡充も発表している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 主要AIエージェントのチャットUI上から既存のクリエイティブ・PDF業務ツールを呼び出せるエコシステム連携が加速している。</p>
+          
+          <div class="card-footer">
+            <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163985.html" target="_blank" rel="noopener noreferrer">
+              出典: アドビ、Museと連携。チャットからPhotoshopやAcrobatを直接操作 ↗
             </a>
           </div>
         </div>
@@ -447,7 +451,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-11 07:20 JST</span>
+      <span>最終ビルド: 2026-12-11 19:50 JST</span>
       <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
     </footer>
   </div>
