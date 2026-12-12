@@ -70,7 +70,10 @@ def main() -> None:
     sync_static_assets()
 
     archive_dates = load_archive_dates()
-    generated_at = datetime.now(JST).strftime("%Y-%m-%d %H:%M JST")
+    now_jst = datetime.now(JST)
+    generated_at = now_jst.strftime("%Y-%m-%d %H:%M JST")
+    updated_at = now_jst.strftime("%Y/%m/%d %H:%M JST")
+    build_id = now_jst.strftime("%Y%m%d%H%M")
 
     search_articles: list[dict] = []
     discovered_tags: set[str] = set(DEFAULT_TAGS)
@@ -88,6 +91,8 @@ def main() -> None:
             is_archive=True,
             base_path="..",
             generated_at=generated_at,
+            updated_at=updated_at,
+            build_id=build_id,
         )
         (ARCHIVE_DOCS_DIR / f"{date_str}.html").write_text(html, encoding="utf-8")
 
@@ -130,6 +135,7 @@ def main() -> None:
         total_articles=len(search_articles),
         all_tags=ordered_tags,
         generated_at=generated_at,
+        build_id=build_id,
     )
     (DOCS_DIR / "search.html").write_text(search_html, encoding="utf-8")
 
@@ -143,6 +149,8 @@ def main() -> None:
         is_archive=False,
         base_path=".",
         generated_at=generated_at,
+        updated_at=updated_at,
+        build_id=build_id,
     )
     (DOCS_DIR / "index.html").write_text(index_html, encoding="utf-8")
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
