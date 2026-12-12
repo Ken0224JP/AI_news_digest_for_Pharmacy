@@ -1,8 +1,32 @@
 {
-  "fetched_at_jst": "2026-12-12T21:19:50.422370+09:00",
+  "fetched_at_jst": "2026-12-13T07:10:33.185315+09:00",
   "lookback_hours": 48,
-  "count": 91,
+  "count": 68,
   "items": [
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published_jst": "2026-12-13T05:50:56+09:00",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "published_jst": "2026-12-13T03:00:00+09:00",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "published_jst": "2026-12-13T02:27:55+09:00",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November."
+    },
     {
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
@@ -94,14 +118,6 @@
     {
       "source": "Anthropic News (Google News補完)",
       "category_hint": "企業・クローズドAI",
-      "title": "Inside Anthropic \\ Episode 2 - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VT0NBUjYtMm8yZXhDcDJKT25wTHdwUDZMODhBRUxnTDJpRGRqa0xZWWI0ZmJpamV5RjF2ZGRYdDk3V0tmTUxUXzBhNzM4ZWVpeFVZWmlmRDhjc0FqZldlS2FHZXJ4XzhLRDgtRVpYT09oUQ?oc=5",
-      "published_jst": "2026-12-11T23:04:15+09:00",
-      "summary": "Inside Anthropic \\ Episode 2 &nbsp;&nbsp; Anthropic"
-    },
-    {
-      "source": "Anthropic News (Google News補完)",
-      "category_hint": "企業・クローズドAI",
       "title": "Inside Anthropic \\ Our new podcast - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xMWIyUWxOU050WjNLeXFEZ1VqMS1sSjVzV3FYdEszRGQ3c2ltMThpbktoVlBCTHVwbFVPWmNEV1lndTVwaGlKOA?oc=5",
       "published_jst": "2026-12-11T22:58:45+09:00",
@@ -170,14 +186,6 @@
       "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
       "published_jst": "2026-12-11T17:30:19+09:00",
       "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. "
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek weighs a $250 billion IPO in Shanghai - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFpJQWdjbzAxMzhKM3d2TER4eGd0al84Rzg3bTdnczY5Vm1TQl8zLXFfQ21qMlZOMFpoSUVQUkFfa0thN0NWMVg0UlBBRVBDV05OLXBhU2I3MW53Zkdtd1YxbHQ4ZGVSNThFWTk1WV9jaVk0X2N3ZXU3dVQ2YWl6aFBkX2JYZ3BNMG9xLQ?oc=5",
-      "published_jst": "2026-12-11T17:10:07+09:00",
-      "summary": "DeepSeek weighs a $250 billion IPO in Shanghai &nbsp;&nbsp; Pasquale Pillitteri"
     },
     {
       "source": "インプレス AI Watch",
@@ -322,6 +330,14 @@
       "url": "https://ai.watch.impress.co.jp/docs/news/2163985.html",
       "published_jst": "2026-12-11T12:26:16+09:00",
       "summary": "アドビは12月11日、MetaのAIエージェント「Muse」向けに、クリエイティブツールおよび生産性向上ツールを利用できる「Muse向けアドビコネクタ」の提供を開始した。あわせて、「Microsoft Copilot向けアドビコネクタ」の活用や、Anthropicの「Claude」向けアドビコネクタにおける画像編集機能の拡充も発表した。"
+    },
+    {
+      "source": "NIST NVD",
+      "category_hint": "横断・エコシステム",
+      "title": "NVD CVE-2026-150030",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150030",
+      "published_jst": "2026-12-11T12:20:26.323000+09:00",
+      "summary": "Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the organization through the public API. The backend accepted such a token as long as it had not been revoked, and gave it administrator rights in the organization regardless of the role of the member who approved it. It did not check whether that member was still part of the organization, and removing a member did not revoke the tokens they had approved. A member who was removed or disabl"
     },
     {
       "source": "ITmedia AI+",
@@ -530,206 +546,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
       "published_jst": "2026-12-11T07:11:07+09:00",
       "summary": "TIME誌は、2026年の「今年の人」にAnthropicのダリオ・アモデイCEOを選出した。同氏は2025年の「AIの設計者たち」の1人でもあり、2年連続で表紙を飾る。「今年の人」は、良くも悪くもその年に大きな影響を与えた人物を選ぶものだ。特集では、AIの危険性を警告しながら開発競争を主導する同氏の矛盾にも焦点を当てた。"
-    },
-    {
-      "source": "Anthropic News (Google News補完)",
-      "category_hint": "企業・クローズドAI",
-      "title": "Understanding the acceleration in AI capabilities - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51QTRxWnJTTHRGM29tMWU3Q3BGX1p6S0JUNzVfSmRZa19WcTJqMjZ2U2Y0UnkybkExQk5CbVRNTHdUQWx0RC1qYlp0TFk5MU16b1lRUTdzT3pJeTlIeDQtekd6RWN6X09iaU1adUtLNHU0STFR?oc=5",
-      "published_jst": "2026-12-11T07:05:24+09:00",
-      "summary": "Understanding the acceleration in AI capabilities &nbsp;&nbsp; Anthropic"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "日沼諭史の「AI活用入門塾」 もうプロンプトは毎回入力しない、ダブルクリックだけで作業させよう",
-      "url": "https://ai.watch.impress.co.jp/docs/serial/beginner/2163456.html",
-      "published_jst": "2026-12-11T07:00:00+09:00",
-      "summary": "今や当たり前の存在になってきたスマホやパソコンで使えるAIツール。まだ本格的に触れたことがない人でも、便利に使いこなすためのヒントをお届けします。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "部下が「AIで作った文章や資料」をそのまま送付→顧客が激怒　上司はどう対応すべき？",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/11/news056.html",
-      "published_jst": "2026-12-11T07:00:00+09:00",
-      "summary": "新人が、生成AIによるメール文面をそのまま顧客に送信し、クレームが届いた……。本人は「AIがそう言ったので」の一点張り。AIを禁止すべきなのか。"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "published_jst": "2026-12-11T06:20:03+09:00",
-      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "published_jst": "2026-12-11T06:14:59+09:00",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\""
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "published_jst": "2026-12-11T04:15:09+09:00",
-      "summary": ""
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "published_jst": "2026-12-11T03:49:39+09:00",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions."
-    },
-    {
-      "source": "Google DeepMind Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Accurate, robust transcription for real-world audio",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "published_jst": "2026-12-11T02:06:40+09:00",
-      "summary": ""
-    },
-    {
-      "source": "Anthropic News (Google News補完)",
-      "category_hint": "企業・クローズドAI",
-      "title": "Your thoughts on AI - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zcEVCd3A2VHotQ09QcnVJa0lsM2JDQ1pOWXlJb285RkN1ZW1pZkFvbGt6cFpmMEg5VG1adjZkWUl6NVQwUG9oM2ZKRkVHX24wOE1UV3VRSTJIY2tzdVQzbGFB?oc=5",
-      "published_jst": "2026-12-11T02:05:46+09:00",
-      "summary": "Your thoughts on AI &nbsp;&nbsp; Anthropic"
-    },
-    {
-      "source": "Google AI Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "published_jst": "2026-12-11T02:00:00+09:00",
-      "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
-    },
-    {
-      "source": "Google AI Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "published_jst": "2026-12-11T02:00:00+09:00",
-      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
-    },
-    {
-      "source": "Google AI Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "published_jst": "2026-12-11T02:00:00+09:00",
-      "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "published_jst": "2026-12-11T01:39:55+09:00",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download."
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13146",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
-      "published_jst": "2026-12-11T01:20:36+09:00",
-      "summary": "moe-cache : look up and fill the cache within the graph (#33963) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13146/llama-b13146-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel (x64)](https://github.com/ggml-org/llama.cpp/releases/download/b13146/llama-b13146-bin-macos-x64.tar.gz) - [iOS XCFramework](http"
-    },
-    {
-      "source": "Google AI Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "published_jst": "2026-12-11T01:00:00+09:00",
-      "summary": "A barn in a grass field"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "published_jst": "2026-12-11T01:00:00+09:00",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "published_jst": "2026-12-11T00:20:13+09:00",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice."
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "published_jst": "2026-12-11T00:05:52+09:00",
-      "summary": ""
-    },
-    {
-      "source": "OpenAI News",
-      "category_hint": "企業・クローズドAI",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "published_jst": "2026-12-11T00:00:00+09:00",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "published_jst": "2026-12-10T23:58:02+09:00",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic."
-    },
-    {
-      "source": "OpenAI News",
-      "category_hint": "企業・クローズドAI",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "published_jst": "2026-12-10T23:00:00+09:00",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns."
-    },
-    {
-      "source": "Google DeepMind Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "published_jst": "2026-12-10T22:59:25+09:00",
-      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "published_jst": "2026-12-10T22:00:00+09:00",
-      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13145",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
-      "published_jst": "2026-12-10T21:54:18+09:00",
-      "summary": "deepseek41: prompt processing optimization (#33578) * deepseek41: prompt processing optimization * deepseek41 : fix multi-ubatch SWA masking and rollback margin Assisted-by: Antigravity * deepseek41: added support for the DSpark model * deepseek41: bug fix for the stale KV for DSpark model * cont : add llama_model_n_layer_swa * deepseek41: added note on the effect of batch-splitting --------- Co-authored-by: ggerganov **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm6"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Why Is China’s DeepSeek Eyeing a $250 Billion IPO Valuation? - Open Magazine",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUnYxTXVKY1cyNzlONEhnNFZQcnBvNUNTNVN0cHRaRHhtREpaZXY3SjVCTWZLOXJQZmtWYUxRWlE4cmxPZEZMZ09Xb3RaTk9jSVROUXd1TGlidzJEc216RmkxczhnUTVaalA5NjNUS3lyLVlvUS0tQWtmUjY4N1pkbXNKMThKRkFwdzM4OEJZNXVmYklaVFZvMXNMSnk?oc=5",
-      "published_jst": "2026-12-10T21:49:36+09:00",
-      "summary": "Why Is China’s DeepSeek Eyeing a $250 Billion IPO Valuation? &nbsp;&nbsp; Open Magazine"
     }
   ]
 }

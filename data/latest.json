@@ -1,23 +1,23 @@
 {
-  "date_jst": "2026-12-12",
+  "date_jst": "2026-12-13",
   "highlights": [
-    "OpenAIが動画・音声の直接理解と1日以上の自律稼働に対応する最上位モデル「GPT-6.3 Astra」をリリースし、同料金枠内で前世代比約3倍の利用が可能に。",
-    "Googleの音声文字起こし特化モデル「Gemini Transcribe 1」やAnthropicの常時稼働エージェント「Claude Duet」など、実務向けの音声・エージェント機能が相次いで展開。",
-    "Pythonの高速JSONライブラリ「orjson」の未修正脆弱性や.NET FrameworkのRCE脆弱性、厚労省の電子処方箋検討WG開催など、基盤・セキュリティと医療DX面の確認事項が浮上。"
+    "OpenAIが動画・音声直接理解と自律稼働対応の「GPT-6.3 Astra」を投入し、AnthropicやGoogleも日本向けエージェント提供を本格化",
+    "音声文字起こし特化の「Gemini Transcribe 1」や低コストな「MAI Code 2.1」など、用途特化・高コスパモデルの競争が加速",
+    "MCP連携のOAuth権限昇格（CVE-2026-150030）やorjsonの未修正脆弱性、.NET FrameworkのRCEなど実務基盤の安全対策が急務"
   ],
   "items": [
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "OpenAIが動画・音声の直接理解に対応した最上位モデル「GPT-6.3 Astra」をリリース",
+      "title": "OpenAI、「GPT-6.3 Astra」を正式発表（動画・音声直接理解と自律稼働に対応）",
       "published_mmdd": "12/12",
       "tags": [
         "性能",
         "新機能"
       ],
-      "summary": "OpenAIは最上位モデル「GPT-6.3 Astra」を発表し、動画・音声の直接理解や1日以上自律稼働する「Persistent mode」を導入した。API料金を据え置いたまま標準速度で前世代比約3倍利用でき、Terminal-Bench 4.1ではGemini 4 NeonやClaude Fable 5.2を上回るスコアを記録している。",
-      "impact": "同コストで処理枠が大幅に拡大し長時間自律タスクも扱えるため、既存GPT-6.2系からのAPI移行検証とエージェント設計の見直しが推奨される。",
+      "summary": "OpenAIが最上位モデル「GPT-6.3 Astra」を発表し、新たに動画や音声の直接理解および1日以上自律稼働できる「Persistent mode」を導入した。標準速度でChatGPT同料金枠内の利用量が前世代比約3倍、API料金は据え置きで、Terminal-Bench 4.1ではGemini 4 NeonやClaude Fable 5.2を上回るスコアを記録した。",
+      "impact": "据え置き価格での利用枠拡大と長時間自律稼働により、開発や専門業務でのAPI・エージェント活用の費用対効果が大きく向上する。",
       "pharmacy_perspective": null,
       "source_title": "Introducing GPT‑6.3 Astra",
       "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
@@ -26,29 +26,30 @@
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": true,
-      "title": "Googleが音声文字起こし特化モデル「Gemini Transcribe 1」とリアルタイム版を発表",
+      "title": "Google、音声文字起こし特化モデル「Gemini Transcribe 1」とリアルタイム版を発表",
       "published_mmdd": "12/11",
       "tags": [
-        "新機能",
+        "性能",
         "コスト"
       ],
-      "summary": "Googleは実世界の音声に対応した文字起こし特化AIモデル「Gemini Transcribe 1」およびリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者・企業向け提供とあわせてGeminiアプリやYouTube自動字幕にも導入する。",
-      "impact": "高精度かつ低コストなバッチ・リアルタイム音声認識APIとして、議事録作成や音声インターフェースの置き換え候補になる。",
-      "pharmacy_perspective": "服薬指導やオンライン服薬相談の記録効率化に活用し得るが、患者の要配慮個人情報を含む音声データをクラウドAPIへ送信する際の安全管理と同意・規約確認が必須となる。",
-      "source_title": "Accurate, robust transcription for real-world audio",
-      "source_url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+      "summary": "Googleが音声文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表し、精度向上とAPI料金の引き下げを実現した。開発者・企業向けAPIに加え、GeminiアプリやYouTubeの自動字幕にも導入され、Chrome等へ展開される。",
+      "impact": "高精度かつ低コストなリアルタイム文字起こしAPIは、業務通話や会議記録の自動化パイプラインに組み込みやすい。",
+      "pharmacy_perspective": "患者との服薬指導や疑義照会の音声記録を高精度にテキスト化し、薬歴作成の負荷軽減につなげる検証対象として有望である。",
+      "source_title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "Anthropicが常時稼働型AIエージェント「Claude Duet」の一般提供を開始",
+      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」を日本含む有料プランで一般提供",
       "published_mmdd": "12/11",
       "tags": [
-        "新機能"
+        "新機能",
+        "基盤"
       ],
-      "summary": "Anthropicは常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃して日本を含む150以上の国と地域でPro・Max・Ultra向けに提供を開始した。承認頻度を約3分の1に削減し機能連携も強化しており、Teamプランでも12月17日に有効化される。",
-      "impact": "利用中の承認負担が軽減されたことで、開発や定型業務における自律エージェントのチーム導入が現実的な段階に入っている。",
+      "summary": "Anthropicが常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、日本を含む150以上の国・地域のPro/Max/Ultraプランで待機リストなしに提供を開始した。承認頻度が約3分の1削減され機能連携も強化されており、Teamプランでも12月17日に有効化される。",
+      "impact": "確認の手間を減らした常時稼働エージェントがTeamプランにも広がるため、組織利用時の権限設計と承認フローの検証が必要となる。",
       "pharmacy_perspective": null,
       "source_title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
       "source_url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/"
@@ -57,30 +58,14 @@
       "category": "ローカル・オープンAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "llama.cppがDeepSeek41最適化・DSpark対応やVulkan・RPC修正を含む複数リリースを公開",
-      "published_mmdd": "12/11",
-      "tags": [
-        "性能",
-        "基盤"
-      ],
-      "summary": "llama.cppの連続リリース（b13145〜b13171）にて、DeepSeek41のプロンプト処理最適化とDSparkモデル対応、MoEキャッシュのグラフ内参照が追加された。またfp16非対応デバイス向けVulkan LIGHTNING_INDEXER対応や、RPCサーバーでカスタムopがクラッシュする不具合の修正も行われている。",
-      "impact": "最新オープンモデル推論の高速化と安定性向上に直結するため、ローカル推論基盤や分散RPC環境を運用している場合はビルド更新の検証が望ましい。",
-      "pharmacy_perspective": null,
-      "source_title": "ggml-org/llama.cpp b13171",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "Python高速JSONライブラリ「orjson」に未修正の重大脆弱性、削除や代替への移行を推奨",
+      "title": "Python高速JSONライブラリ「orjson」に未修正の重大な脆弱性、移行を推奨",
       "published_mmdd": "12/11",
       "tags": [
         "規約・安全",
         "基盤"
       ],
-      "summary": "Trail of BitsによりPython/C製JSONパーサー「orjson」に重大な脆弱性が発見されたが、メンテナーによる修正版がリリースされない状態が続いている。外部の信頼できないJSON入力を処理する用途では、即座にorjsonを削除するかフォーク版のmeteorjson等へ切り替えることが推奨されている。",
-      "impact": "多くのPython製AIフレームワークやAPIサーバーの依存関係に含まれる可能性があるため、SBOMやrequirementsの棚卸しと代替ライブラリへの移行が急務となる。",
+      "summary": "Trail of BitsがPython/C製のJSON解析ライブラリ「orjson」に重大な脆弱性を発見したが、メンテナーから修正版がリリースされていないことが公表された。信頼できないソースからのJSON処理に使用している場合、完全削除またはフォーク版「meteorjson」への切り替えが推奨されている。",
+      "impact": "多くのPython製AIフレームワークやローカル推論サーバーの依存関係に含まれる可能性が高いため、依存関係を確認し早急に移行する必要がある。",
       "pharmacy_perspective": null,
       "source_title": "Unpatched critical vulnerabilities in orjson",
       "source_url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
@@ -88,46 +73,46 @@
     {
       "category": "横断・エコシステム",
       "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "JPCERT/CCが.NET FrameworkのRCE脆弱性（CVE-2026-142748）に関する注意喚起を更新",
-      "published_mmdd": "12/11",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "JPCERT/CCは、.NET Frameworkにおいてリモートコード実行が可能となる脆弱性（CVE-2026-142748）に関する注意喚起を更新した。",
-      "impact": "Windows環境で稼働する業務システムや社内ツールへの影響を確認し、最新の更新プログラム適用状況を速やかに点検する必要がある。",
-      "pharmacy_perspective": null,
-      "source_title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
-      "source_url": "https://www.jpcert.or.jp/at/2026/at260039.html"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "要検証",
       "pharmacy_flag": true,
-      "title": "厚生労働省が「第12回電子処方箋等検討ワーキンググループ」の開催を案内",
+      "title": "PostizのOAuth/MCPクライアント連携で権限昇格・トークン失効漏れの脆弱性（CVE-2026-150030）",
       "published_mmdd": "12/11",
       "tags": [
         "規約・安全",
         "基盤"
       ],
-      "summary": "厚生労働省は「第12回電子処方箋等検討ワーキンググループ」の開催案内を公開した。",
-      "impact": "医療DXにおける電子処方箋の運用ルールやシステム要件に関する公式議論の場として、関係システムベンダーや医療機関・薬局は動向の注視が必要となる。",
-      "pharmacy_perspective": "電子処方箋の運用見直しや機能追加の方針は調剤薬局の窓口オペレーションやレセコン・電子薬歴の改修要件に直結するため、開催後の資料・議事確認が推奨される。",
-      "source_title": "「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内）",
-      "source_url": "https://www.mhlw.go.jp/stf/newpage_77876.html"
+      "summary": "Postizにおいて、メンバーがMCPクライアントや自動化ツール等のOAuthアプリを承認した際、承認者の権限に関わらず組織の管理者権限が付与される脆弱性（CVE-2026-150030）が公開された。さらに、承認したメンバーが組織から削除・無効化されてもトークンが失効しない問題が確認されている。",
+      "impact": "AIエージェントやMCP連携の普及に伴い、OAuthトークンの最小権限原則とユーザー削除時の自動失効設計の重要性が改めて浮き彫りとなった。",
+      "pharmacy_perspective": "外部自動化ツールやMCP連携を業務アカウントへ接続する際は、権限昇格リスクを防ぐため管理者承認制と退職・異動時のトークン失効確認を徹底する必要がある。",
+      "source_title": "NVD CVE-2026-150030",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150030"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "JPCERT/CC、.NET FrameworkのRCE脆弱性（CVE-2026-142748）に関する注意喚起を更新",
+      "published_mmdd": "12/11",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "JPCERT/CCが、.NET Frameworkにおいてリモートコード実行（RCE）が可能となる脆弱性（CVE-2026-142748）に関する注意喚起を更新した。",
+      "impact": "Windows環境で稼働する業務アプリケーションや社内ツールの基盤に影響するため、システム管理者は更新プログラムの適用状況を確認する必要がある。",
+      "pharmacy_perspective": "薬局内のWindows業務端末や調剤・レセプト関連システムの基盤となる.NET Frameworkについて、保守ベンダーやIT担当者と連携しパッチ適用状況を確認すべきである。",
+      "source_title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新) ",
+      "source_url": "https://www.jpcert.or.jp/at/2026/at260039.html"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Google Cloudが「Geminiエージェント」を日本含むグローバルで提供開始",
+      "title": "Google Cloud、「Geminiエージェント」を日本含めグローバル提供開始",
       "published_mmdd": "12/11",
       "tags": [
         "新機能",
-        "基盤"
+        "規約・安全"
       ],
-      "summary": "Google Cloudは「Geminiエージェント」のグローバル提供を開始し、「Gemini 4 Neon」への最適化や特化型AI「minis」を提供している。あわせてMicrosoft Entra ID連携などのガバナンス機能も強化された。",
-      "impact": "既存のID基盤と連携した企業向けエージェント統制の選択肢が増え、Microsoft環境との併用が容易になる。",
+      "summary": "Google Cloudが「Geminiエージェント」のグローバル提供を日本を含め開始し、「Gemini 4 Neon」への最適化や特化型AI「minis」を搭載した。Microsoft Entra ID連携などの企業向けガバナンス機能も強化されている。",
+      "impact": "既存のID基盤（Entra ID）と連携してエージェントを統制できる点は、エンタープライズ導入時のセキュリティ要件を満たす上で重要である。",
       "pharmacy_perspective": null,
       "source_title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
       "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html"
@@ -136,14 +121,14 @@
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Microsoft「MAI Code 2.1」がコーディング性能でGPT-6.2 Astra並み・約10分の1のコストと評価",
+      "title": "Microsoftの「MAI Code 2.1」、GPT-6.2 Astra並みのコーディング性能を約10分の1のコストで達成",
       "published_mmdd": "12/11",
       "tags": [
         "性能",
         "コスト"
       ],
-      "summary": "Artificial Analysisの検証において、MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能がOpenAIの「GPT-6.2 Astra」並みであると報告された。タスクあたりのコストは約10分の1に抑えられている。",
-      "impact": "コーディング支援用途におけるコストパフォーマンス競争が激化しており、用途別のモデル使い分けによるAPI費用削減の余地が広がる。",
+      "summary": "Artificial Analysisの報告により、MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能が「GPT-6.2 Astra」と同等水準に達したことが示された。コスト面でも約10分の1という高い効率性を達成している。",
+      "impact": "フロンティア級のコード生成性能を低コストで得られる選択肢が増え、開発支援ツールのモデル選定における価格競争が一段と進んでいる。",
       "pharmacy_perspective": null,
       "source_title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
       "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/"
@@ -152,51 +137,67 @@
       "category": "ローカル・オープンAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "サイコムがNVIDIA GB10搭載の小型AIスパコン「GIGABYTE AI TOP ATOM」を約198万円で発売",
+      "title": "llama.cppがb13171等をリリース、Vulkanのfp16非対応環境改善やRPCクラッシュを修正",
       "published_mmdd": "12/11",
       "tags": [
         "基盤",
-        "コスト"
+        "性能"
       ],
-      "summary": "サイコムはGIGABYTEの「AI TOP PC」取り扱いを開始し、NVIDIA GB10を搭載した小型AIスーパーコンピューター「GIGABYTE AI TOP ATOM」を1,981,280円で発売した。",
-      "impact": "オンプレミス環境で大規模なローカルLLMを運用・検証するためのデスクサイド向けハードウェアの選択肢が国内でも入手しやすくなる。",
+      "summary": "llama.cppの連続リリース（b13159/b13170/b13171）により、fp16非対応デバイスでのVulkan向けLIGHTNING_INDEXER対応や、RISC-V Vector（RVV）でのF16/F8_E4M3内積演算が追加された。また、RPCサーバー上でクライアントポインタ参照によりクラッシュしていたカスタムopの拒否処理（b13170）も修正された。",
+      "impact": "ローカルLLMの多様なGPU・CPU環境での互換性と安定性が着実に向上しており、分散推論（RPC）利用時はb13170以降への更新が望ましい。",
       "pharmacy_perspective": null,
-      "source_title": "価格は約198万円。サイコム、小型AIスパコン「GIGABYTE AI TOP ATOM」発売",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164190.html"
+      "source_title": "ggml-org/llama.cpp b13171",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "datasette-graphql 3.2a0が公開、Datasette Agentとの連携でSQLiteクエリ構築を支援",
-      "published_mmdd": "12/12",
+      "title": "サイコム、NVIDIA GB10搭載の小型AIスパコン「GIGABYTE AI TOP ATOM」を約198万円で発売",
+      "published_mmdd": "12/11",
       "tags": [
-        "新機能",
-        "基盤"
+        "基盤",
+        "コスト"
       ],
-      "summary": "SQLiteデータベースにGraphQLエンドポイントを追加するプラグイン「datasette-graphql 3.2a0」がリリースされた。新たにDatasette Agentとの連携に対応し、エージェントがGraphQLクエリの作成やテストを行うためのツールを提供する。",
-      "impact": "ローカルのSQLiteデータを扱う軽量なAIエージェントワークフローにおいて、構造化データ取得の実装例として参考になる。",
+      "summary": "サイコムはGIGABYTE製「AI TOP PC」の取り扱いを開始し、NVIDIA GB10を搭載した小型AIスーパーコンピューター「GIGABYTE AI TOP ATOM」を1,981,280円で発売した。",
+      "impact": "デスクトップ規模でGB10を搭載したハードウェアの国内調達が容易になり、クラウドへデータを出せないオンプレミスAI検証環境構築の選択肢となる。",
       "pharmacy_perspective": null,
-      "source_title": "datasette-graphql 3.2a0",
-      "source_url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
+      "source_title": "価格は約198万円。サイコム、小型AIスパコン「GIGABYTE AI TOP ATOM」発売",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164190.html"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "日立製作所とSakana AIがサイバー防御・ソブリンAI分野で戦略的アライアンスを締結",
+      "pharmacy_flag": true,
+      "title": "厚生労働省、「第12回電子処方箋等検討ワーキンググループ」の開催を案内",
       "published_mmdd": "12/11",
       "tags": [
         "規約・安全",
         "基盤"
       ],
-      "summary": "日立製作所とSakana AIは、フィジカルAIを社会インフラや産業領域へ安全に実装することを見据え、サイバーセキュリティおよびソブリンAIに関する戦略的アライアンスを締結した。",
-      "impact": "国内の重要インフラや産業分野における国産・ソブリンAIのセキュリティ確保に向けた具体的な協業事例として注目される。",
+      "summary": "厚生労働省が「第12回電子処方箋等検討ワーキンググループ」の開催案内を公開した。",
+      "impact": "電子処方箋の運用ルールや今後の制度・システム要件の議論動向を追う上で、一次情報の公開タイミングを把握しておく必要がある。",
+      "pharmacy_perspective": "電子処方箋の運用改善やシステム要件の見直しは調剤薬局の受付・調剤フローに直結するため、会議資料の公表後に変更点を確認する体制が求められる。",
+      "source_title": "「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内）",
+      "source_url": "https://www.mhlw.go.jp/stf/newpage_77876.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "日立製作所とSakana AI、サイバーセキュリティとソブリンAI分野で戦略的アライアンスを締結",
+      "published_mmdd": "12/11",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "日立製作所とSakana AIが、フィジカルAIを社会インフラや産業領域へ安全に実装するため、サイバーセキュリティおよびソブリンAIに関する戦略的アライアンスを締結した。",
+      "impact": "国内インフラ向けの国産・ソブリンAIとセキュリティ対策の統合が進み、機密性の高い産業分野でのAI導入基盤の整備が期待される。",
       "pharmacy_perspective": null,
       "source_title": "日立とSakana AI、サイバー防御やソブリンAI分野で協業 フィジカルAIの安全な社会実装を推進",
       "source_url": "https://ai.watch.impress.co.jp/docs/news/2164135.html"
     }
   ],
-  "excluded_count": 70,
-  "merged_count": 9
+  "excluded_count": 51,
+  "merged_count": 5
 }
