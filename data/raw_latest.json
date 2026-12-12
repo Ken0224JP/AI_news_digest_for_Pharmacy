@@ -1,7 +1,7 @@
 {
-  "fetched_at_jst": "2026-12-12T11:21:25.636170+09:00",
+  "fetched_at_jst": "2026-12-12T12:42:57.545722+09:00",
   "lookback_hours": 72,
-  "count": 123,
+  "count": 120,
   "items": [
     {
       "source": "ITmedia AI+",
@@ -962,30 +962,6 @@
       "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
       "published_jst": "2026-12-09T13:01:29+09:00",
       "summary": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. dbshare.town uses t"
-    },
-    {
-      "source": "JPCERT/CC 注意喚起",
-      "category_hint": "横断・エコシステム",
-      "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260038.html",
-      "published_jst": "2026-12-09T12:11:00+09:00",
-      "summary": ""
-    },
-    {
-      "source": "JPCERT/CC 注意喚起",
-      "category_hint": "横断・エコシステム",
-      "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260037.html",
-      "published_jst": "2026-12-09T12:11:00+09:00",
-      "summary": ""
-    },
-    {
-      "source": "調剤薬局・医療生成AI (Google News)",
-      "category_hint": "医療・薬局DX",
-      "title": "AIネイティブ怖い - PHARMACY NEWSBREAK",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWR092cTUtUnowV3l6RkNrejd4cEl5OUZ3SUJHdUdEWU00RGVJYUwtcGxBZWVvVVo5bGNqdWtnSUprd1Q5azJMODlR0gFPQVVfeXFMTlUtYmoyYkxjOVNSVkJobHFTNjg0N0VfRy1ZXzZsVTBNUFhyUkw1bmJLaGhKeW12bkNPUDRpUmtNcUlhOWlFbkQ2WWtvMFF4NA?oc=5",
-      "published_jst": "2026-12-09T11:59:00+09:00",
-      "summary": "AIネイティブ怖い &nbsp;&nbsp; PHARMACY NEWSBREAK"
     }
   ]
 }
