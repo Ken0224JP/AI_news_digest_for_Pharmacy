@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AIニュースダイジェスト (2026-12-12 JST)</title>
-  <link rel="stylesheet" href="../assets/style.css?v=202612121957" />
-  <script src="../assets/theme.js?v=202612121957"></script>
+  <link rel="stylesheet" href="../assets/style.css?v=202612122120" />
+  <script src="../assets/theme.js?v=202612122120"></script>
 </head>
 <body>
   <header class="site-header">
@@ -61,18 +61,18 @@
 
   <div class="container">
     <div class="meta-bar">
-      アーカイブ: 2026-12-12 JST / 掲載: 12件 / 除外: 93件（重複統合: 10件）
+      アーカイブ: 2026-12-12 JST / 掲載: 12件 / 除外: 70件（重複統合: 9件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>OpenAIが動画・音声の直接理解と1日超の自律稼働に対応する「GPT-6.3 Astra」を公開し、Anthropicの「Claude Duet」やGoogle Cloudの「Geminiエージェント」の日本展開など商用AIのエージェント化・マルチモーダル化が加速した。</li>
+        <li>OpenAIが動画・音声の直接理解と1日以上の自律稼働に対応する最上位モデル「GPT-6.3 Astra」をリリースし、同料金枠内で前世代比約3倍の利用が可能に。</li>
         
-        <li>オープンモデル領域ではMiniMax M4が暗号解読能力への懸念からウェイト公開を保留するなど安全上の制限検討が広がる一方、llama.cppやDatasette連携によるローカルLLM実行基盤の最適化が進んでいる。</li>
+        <li>Googleの音声文字起こし特化モデル「Gemini Transcribe 1」やAnthropicの常時稼働エージェント「Claude Duet」など、実務向けの音声・エージェント機能が相次いで展開。</li>
         
-        <li>Python製高速JSONパーサー「orjson」の未修正脆弱性やJPCERT/CCの.NET Framework RCE注意喚起への対応が急務であるほか、医療・薬局分野では厚労省の電子処方箋WG開催や音声文字起こし「Gemini Transcribe 1」の活用可能性が注目される。</li>
+        <li>Pythonの高速JSONライブラリ「orjson」の未修正脆弱性や.NET FrameworkのRCE脆弱性、厚労省の電子処方箋検討WG開催など、基盤・セキュリティと医療DX面の確認事項が浮上。</li>
         
       </ul>
     </section>
@@ -89,13 +89,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">OpenAIが最上位モデル「GPT-6.3 Astra」をリリース、動画・音声の直接理解と1日超の自律稼働に対応<span class="date-pill">(12/12)</span></h3>
+            <h3 class="card-title">OpenAIが動画・音声の直接理解に対応した最上位モデル「GPT-6.3 Astra」をリリース<span class="date-pill">(12/12)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> OpenAIは最上位モデル「GPT-6.3 Astra」を公開し、動画・音声の直接理解や1日以上自律稼働できる「Persistent mode」を導入した。API料金を据え置いたまま標準速度で前世代比約3倍利用でき、Terminal-Bench 4.1でGemini 4 NeonやClaude Fable 5.2を上回り、Fableの約10分の1のタスクコストを達成している。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 長時間自律稼働とマルチモーダル直接理解により、高度な開発・業務自動化タスクの費用対効果検証を優先すべきアップデートです。</p>
+          <p class="field"><strong>概要:</strong> OpenAIは最上位モデル「GPT-6.3 Astra」を発表し、動画・音声の直接理解や1日以上自律稼働する「Persistent mode」を導入した。API料金を据え置いたまま標準速度で前世代比約3倍利用でき、Terminal-Bench 4.1ではGemini 4 NeonやClaude Fable 5.2を上回るスコアを記録している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 同コストで処理枠が大幅に拡大し長時間自律タスクも扱えるため、既存GPT-6.2系からのAPI移行検証とエージェント設計の見直しが推奨される。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -122,16 +122,16 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Googleが音声文字起こし特化「Gemini Transcribe 1」とリアルタイム版を発表、API料金を引き下げ<span class="date-pill">(12/11)</span></h3>
+            <h3 class="card-title">Googleが音声文字起こし特化モデル「Gemini Transcribe 1」とリアルタイム版を発表<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Googleは文字起こし特化型モデル「Gemini Transcribe 1」およびリアルタイム用の「Gemini Transcribe Live 1」を発表した。実環境音声での認識精度向上とAPI料金の引き下げを実現し、開発者・企業向けAPIのほかGeminiアプリやYouTube自動字幕にも導入する。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 雑音環境を含むリアルタイム音声認識の精度向上と低コスト化により、音声入力インターフェースや議事録自動化の実装ハードルが下がります。</p>
+          <p class="field"><strong>概要:</strong> Googleは実世界の音声に対応した文字起こし特化AIモデル「Gemini Transcribe 1」およびリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者・企業向け提供とあわせてGeminiアプリやYouTube自動字幕にも導入する。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 高精度かつ低コストなバッチ・リアルタイム音声認識APIとして、議事録作成や音声インターフェースの置き換え候補になる。</p>
           
           <div class="pharm-box">
-            <strong>薬局視点:</strong> 服薬指導の録音文字起こしや薬歴作成支援への応用が期待されますが、患者の要配慮個人情報を含む音声データをクラウドAPIへ送信する際の安全管理措置の確認が必要です。
+            <strong>薬局視点:</strong> 服薬指導やオンライン服薬相談の記録効率化に活用し得るが、患者の要配慮個人情報を含む音声データをクラウドAPIへ送信する際の安全管理と同意・規約確認が必須となる。
           </div>
           
           <div class="card-footer">
@@ -159,20 +159,18 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Anthropicが常時稼働AIエージェント「Claude Duet」の研究プレビューを終了、日本でも有料プランで提供開始<span class="date-pill">(12/11)</span></h3>
+            <h3 class="card-title">Anthropicが常時稼働型AIエージェント「Claude Duet」の一般提供を開始<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Anthropicは常時稼働型AIエージェント「Claude Duet」の待機リストを撤廃し、日本を含む150以上の国と地域でPro・Max・Ultra向けに提供を開始した（Teamプランは12月17日有効化）。ユーザーへの承認要求頻度を約3分の1削減し、外部機能との連携も強化している。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 常時稼働型エージェントが一般有料プランで即時利用可能となり、承認フロー設計を含む実務ワークフローへの組み込み検証が進みます。</p>
+          <p class="field"><strong>概要:</strong> Anthropicは常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃して日本を含む150以上の国と地域でPro・Max・Ultra向けに提供を開始した。承認頻度を約3分の1に削減し機能連携も強化しており、Teamプランでも12月17日に有効化される。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 利用中の承認負担が軽減されたことで、開発や定型業務における自律エージェントのチーム導入が現実的な段階に入っている。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
-              
-              <span class="badge-tag">#基盤</span>
               
             </div>
             <div class="card-links">
@@ -192,24 +190,57 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Google Cloudが「Geminiエージェント」を日本含むグローバルで提供開始、Microsoft Entra ID連携に対応<span class="date-pill">(12/11)</span></h3>
+            <h3 class="card-title">Google Cloudが「Geminiエージェント」を日本含むグローバルで提供開始<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Google Cloudは「Geminiエージェント」の日本を含むグローバル提供を開始した。Gemini 4 Neonへの最適化や特化型AI「minis」の実装に加え、Microsoft Entra ID連携などのガバナンス機能を強化している。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 既存のID管理基盤と連携したガバナンス制御が可能になったことで、企業環境でのAIエージェント統制の選択肢が広がります。</p>
+          <p class="field"><strong>概要:</strong> Google Cloudは「Geminiエージェント」のグローバル提供を開始し、「Gemini 4 Neon」への最適化や特化型AI「minis」を提供している。あわせてMicrosoft Entra ID連携などのガバナンス機能も強化された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 既存のID基盤と連携した企業向けエージェント統制の選択肢が増え、Microsoft環境との併用が容易になる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
               
-              <span class="badge-tag">#規約・安全</span>
+              <span class="badge-tag">#基盤</span>
               
             </div>
             <div class="card-links">
               <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html" target="_blank" rel="noopener noreferrer" title="もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Microsoft「MAI Code 2.1」がコーディング性能でGPT-6.2 Astra並み・約10分の1のコストと評価<span class="date-pill">(12/11)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Artificial Analysisの検証において、MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能がOpenAIの「GPT-6.2 Astra」並みであると報告された。タスクあたりのコストは約10分の1に抑えられている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> コーディング支援用途におけるコストパフォーマンス競争が激化しており、用途別のモデル使い分けによるAPI費用削減の余地が広がる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/" target="_blank" rel="noopener noreferrer" title="MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1">
                 元記事を参照 ↗
               </a>
             </div>
@@ -230,46 +261,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">MiniMax M4が暗号解読能力への懸念からウェイト公開を保留、DeepSeekも同様の措置を検討<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">llama.cppがDeepSeek41最適化・DSpark対応やVulkan・RPC修正を含む複数リリースを公開<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> MiniMaxは暗号解読（Codebreaking）能力に関する安全上の懸念を理由に「MiniMax M4」のオープンウェイト公開を保留し、DeepSeekも同様の制限措置を検討していると報じられた。</p>
-          <p class="field"><strong>影響/ポイント:</strong> フロンティア級のオープンモデルでもセキュリティ能力を理由にウェイト非公開化する動きが出ており、オンプレミス利用前提のモデル調達計画に影響する可能性があります。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTFVtMkF0Umk1LVlzMHpfUERoZ2dTLS1iRkl4UWk5bVhZWmUwb3dYaS1zT2ZOY2w3OWM1MXFkM04yLWpMeGw1OXJfZ2dfUGdpZG1Ldi1fcGQzRUE4SkloQk5yYVJUV2JyVTJldWxFSm9kcjMzNzZvZ1JiWVAtSk52c0dGNVBjZG9CN0hSN3NsUHZMa1FGNEVsVkNFbmVpTEhoOW5mWnZRUG9FekRBdDZkZlBOOTNKZEFfVnpVRkxoV3I4SWxGNmxZaVNmNHFoUEhrd2RR?oc=5" target="_blank" rel="noopener noreferrer" title="MiniMax M4 Weights Go on Hold as the Lab Fences Off Its Codebreaking Skills, and DeepSeek Weighs the Same Move - Hardware Busters">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">llama.cppが「deepseek41」最適化・DSpark対応およびVulkan非fp16環境サポートを追加<span class="date-pill">(12/11)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> llama.cppの最新ビルド群（b13145〜b13171）において、deepseek41のプロンプト処理最適化やDSparkモデル対応、MoEキャッシュ改善が実装された。さらにfp16非対応デバイス向けVulkan LIGHTNING_INDEXER対応や、RPCサーバーでのカスタム演算クラッシュ修正も行われている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 新規モデルアーキテクチャへの迅速な追従と多様なハードウェアでの推論安定化により、ローカル実行環境の互換性が一段と向上しました。</p>
+          <p class="field"><strong>概要:</strong> llama.cppの連続リリース（b13145〜b13171）にて、DeepSeek41のプロンプト処理最適化とDSparkモデル対応、MoEキャッシュのグラフ内参照が追加された。またfp16非対応デバイス向けVulkan LIGHTNING_INDEXER対応や、RPCサーバーでカスタムopがクラッシュする不具合の修正も行われている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 最新オープンモデル推論の高速化と安定性向上に直結するため、ローカル推論基盤や分散RPC環境を運用している場合はビルド更新の検証が望ましい。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -296,17 +294,46 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Datasette向けローカルLLM連携プラグイン公開、Qwen 3.5 4BやQwen 4 35B-A3Bを単一コマンドで実行可能に<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">サイコムがNVIDIA GB10搭載の小型AIスパコン「GIGABYTE AI TOP ATOM」を約198万円で発売<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> llama.cppのllama-serverをサブプロセスとして起動し、OpenAI互換APIでローカルモデルを扱う「datasette-llama-server」とmacOS向けバイナリ同梱プラグインが公開された。Qwen 3.5 4B（2.7 GB）やQwen 4 35B-A3B（58.8 GB）を用いたローカルデータ分析やアプリ構築が可能となる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 外部APIへデータを送信せず単一コマンドでローカルLLMとデータベース分析環境を立ち上げられるため、機密データの検証に適しています。</p>
+          <p class="field"><strong>概要:</strong> サイコムはGIGABYTEの「AI TOP PC」取り扱いを開始し、NVIDIA GB10を搭載した小型AIスーパーコンピューター「GIGABYTE AI TOP ATOM」を1,981,280円で発売した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> オンプレミス環境で大規模なローカルLLMを運用・検証するためのデスクサイド向けハードウェアの選択肢が国内でも入手しやすくなる。</p>
           
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 調剤実績や内部業務データを外部クラウドに出さずにローカル環境で集計・分析する際の、低コストかつ安全な実行パターンの参考になります。
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2164190.html" target="_blank" rel="noopener noreferrer" title="価格は約198万円。サイコム、小型AIスパコン「GIGABYTE AI TOP ATOM」発売">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">datasette-graphql 3.2a0が公開、Datasette Agentとの連携でSQLiteクエリ構築を支援<span class="date-pill">(12/12)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> SQLiteデータベースにGraphQLエンドポイントを追加するプラグイン「datasette-graphql 3.2a0」がリリースされた。新たにDatasette Agentとの連携に対応し、エージェントがGraphQLクエリの作成やテストを行うためのツールを提供する。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローカルのSQLiteデータを扱う軽量なAIエージェントワークフローにおいて、構造化データ取得の実装例として参考になる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -317,7 +344,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://simonwillison.net/2026/Dec/9/running-local-llms/" target="_blank" rel="noopener noreferrer" title="Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)`">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/11/datasette-graphql/" target="_blank" rel="noopener noreferrer" title="datasette-graphql 3.2a0">
                 元記事を参照 ↗
               </a>
             </div>
@@ -338,13 +365,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Python向けJSONライブラリ「orjson」に未修正の重大な脆弱性、別ライブラリへの移行が推奨<span class="date-pill">(12/11)</span></h3>
+            <h3 class="card-title">Python高速JSONライブラリ「orjson」に未修正の重大脆弱性、削除や代替への移行を推奨<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> セキュリティ企業Trail of BitsがPython/C製JSON解析ライブラリ「orjson」に重大な脆弱性を発見したが、メンテナによる修正版が公開されていない。信頼できない外部JSONを処理する用途では利用を停止し、削除またはフォーク版「meteorjson」へ切り替えることが推奨されている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> LLMフレームワークやAPIサーバーで広く依存されている高速パーサーの脆弱性であるため、Python製AI基盤の依存関係監査と即時対応が必要です。</p>
+          <p class="field"><strong>概要:</strong> Trail of BitsによりPython/C製JSONパーサー「orjson」に重大な脆弱性が発見されたが、メンテナーによる修正版がリリースされない状態が続いている。外部の信頼できないJSON入力を処理する用途では、即座にorjsonを削除するかフォーク版のmeteorjson等へ切り替えることが推奨されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 多くのPython製AIフレームワークやAPIサーバーの依存関係に含まれる可能性があるため、SBOMやrequirementsの棚卸しと代替ライブラリへの移行が急務となる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -371,13 +398,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">JPCERT/CCが.NET Frameworkのリモートコード実行脆弱性（CVE-2026-142748）に関する注意喚起を更新<span class="date-pill">(12/11)</span></h3>
+            <h3 class="card-title">JPCERT/CCが.NET FrameworkのRCE脆弱性（CVE-2026-142748）に関する注意喚起を更新<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> JPCERT/CCは、Microsoftの.NET Frameworkにおいてリモートコード実行が可能となる脆弱性（CVE-2026-142748）について注意喚起を更新した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> Windowsベースの業務アプリケーションや開発環境で広範に利用されるランタイムの重大な脆弱性であり、対象環境のパッチ適用状況の確認が急務です。</p>
+          <p class="field"><strong>概要:</strong> JPCERT/CCは、.NET Frameworkにおいてリモートコード実行が可能となる脆弱性（CVE-2026-142748）に関する注意喚起を更新した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Windows環境で稼働する業務システムや社内ツールへの影響を確認し、最新の更新プログラム適用状況を速やかに点検する必要がある。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -386,7 +413,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.jpcert.or.jp/at/2026/at260039.html" target="_blank" rel="noopener noreferrer" title="注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)`">
+              <a class="source-link" href="https://www.jpcert.or.jp/at/2026/at260039.html" target="_blank" rel="noopener noreferrer" title="注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)">
                 元記事を参照 ↗
               </a>
             </div>
@@ -402,16 +429,16 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">厚生労働省が「第12回電子処方箋等検討ワーキンググループ」を開催案内<span class="date-pill">(12/11)</span></h3>
+            <h3 class="card-title">厚生労働省が「第12回電子処方箋等検討ワーキンググループ」の開催を案内<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 厚生労働省は、電子処方箋の運用や制度設計等を議論する「第12回電子処方箋等検討ワーキンググループ」の開催を案内した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 医療DXの基盤となる電子処方箋の運用方針や今後の要件変更に関わるため、医療・調剤向けシステム開発および運用現場での動向注視が必要です。</p>
+          <p class="field"><strong>概要:</strong> 厚生労働省は「第12回電子処方箋等検討ワーキンググループ」の開催案内を公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 医療DXにおける電子処方箋の運用ルールやシステム要件に関する公式議論の場として、関係システムベンダーや医療機関・薬局は動向の注視が必要となる。</p>
           
           <div class="pharm-box">
-            <strong>薬局視点:</strong> 電子処方箋の運用ルール見直しや機能拡充は薬局の受付・調剤フローに直結するため、公開資料および議論の方向性を確認しておく必要があります。
+            <strong>薬局視点:</strong> 電子処方箋の運用見直しや機能追加の方針は調剤薬局の窓口オペレーションやレセコン・電子薬歴の改修要件に直結するため、開催後の資料・議事確認が推奨される。
           </div>
           
           <div class="card-footer">
@@ -439,50 +466,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">調剤薬局チェーン・アポクリートがSpecteeのAIリアルタイム防災・危機管理サービスを導入<span class="date-pill">(12/10)</span></h3>
+            <h3 class="card-title">日立製作所とSakana AIがサイバー防御・ソブリンAI分野で戦略的アライアンスを締結<span class="date-pill">(12/11)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 調剤薬局チェーンを展開するアポクリートが、AIを活用したSpecteeのリアルタイム防災・危機管理サービスを導入した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 複数拠点を持つ医療・小売業において、AIによる災害情報の即時収集を事業継続（BCP）体制に組み込む実践例といえます。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 災害時にも医薬品の供給継続が求められる調剤薬局において、多店舗の被災状況や周辺インフラ情報をAIで迅速に把握するBCP強化策として参考になります。
-          </div>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://news.google.com/rss/articles/CBMiakFVX3lxTE1VUjdRQzJjZzFiME02S0dWS0ZsMmtYNGUwYXJNbjVRelltYmVNVU54bVg1WW01dHZwY0VrTU1iMnNtTEF3cnhnYnh2aTJDeExad2xkNTFYbGcxeVJyUHpYamVuNWh0SlVXUEE?oc=5" target="_blank" rel="noopener noreferrer" title="調剤薬局チェーン・アポクリートが、SpecteeのAIリアルタイム防災・危機管理サービスを導入 - PR TIMES">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">日立製作所とSakana AIがサイバー防御・ソブリンAI分野で協業、フィジカルAIの安全な実装を推進<span class="date-pill">(12/11)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> 日立製作所とSakana AIは12月11日、社会インフラや産業領域におけるフィジカルAIの安全な社会実装を見据え、サイバーセキュリティとソブリンAIに関する戦略的アライアンスを締結した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 国内重要インフラ向けの国産・ソブリンAI開発とサイバー防御の連携が進むことで、高い信頼性が求められる産業分野でのAI採用が加速します。</p>
+          <p class="field"><strong>概要:</strong> 日立製作所とSakana AIは、フィジカルAIを社会インフラや産業領域へ安全に実装することを見据え、サイバーセキュリティおよびソブリンAIに関する戦略的アライアンスを締結した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 国内の重要インフラや産業分野における国産・ソブリンAIのセキュリティ確保に向けた具体的な協業事例として注目される。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -505,7 +495,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-12 19:57 JST</span>
+      <span>最終ビルド: 2026-12-12 21:20 JST</span>
       <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
     </footer>
   </div>
