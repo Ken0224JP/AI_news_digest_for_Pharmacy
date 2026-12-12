@@ -1,7 +1,7 @@
 {
-  "fetched_at_jst": "2026-12-13T07:50:21.189397+09:00",
+  "fetched_at_jst": "2026-12-13T08:28:33.420533+09:00",
   "lookback_hours": 48,
-  "count": 65,
+  "count": 61,
   "items": [
     {
       "source": "TechCrunch AI",
@@ -490,38 +490,6 @@
       "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
       "published_jst": "2026-12-11T08:29:13+09:00",
       "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3 . Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then b"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
-      "published_jst": "2026-12-11T08:27:01+09:00",
-      "summary": "Anthropicは、常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃したと発表した。日本を含む150以上の国と地域でProやMax、Ultraなどの有料プラン向けに提供し、Teamプランでも12月17日に有効化する。承認頻度を約3分の1減らし、機能連携も強化した。"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "sqlite-utils 4.3",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-      "published_jst": "2026-12-11T08:17:18+09:00",
-      "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI . Here's an example: sqlite-utils create-table creatures.db \\ creatures id integer name text --pk id -R sqlite-utils add-column creatures.db \\ creatures weight float --reco"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "現場は「もうクタクタ」　サイバー防御、AI時代にどう見直す？　OpenAIと国内IT大手が示す対策",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/",
-      "published_jst": "2026-12-11T08:00:00+09:00",
-      "summary": "AI時代、サイバーセキュリティをどのように見直すべきか。OpenAIと国内IT大手が語った。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "アタックサーフェス管理市場が56.7％増　ITRが指摘する「可視化の次」の役割",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html",
-      "published_jst": "2026-12-11T08:00:00+09:00",
-      "summary": "ITRによると、国内のアタックサーフェスマネジメントサービス市場は2025年度に前年度比56.7％増の72億7000万円に拡大した。企業は何に迫られて導入を進めているのか。同社が指摘する、アタックサーフェスマネジメントサービスに求められる役割の変化とは。"
     }
   ]
 }
