@@ -4,28 +4,65 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AIニュースダイジェスト (2026-12-10 JST)</title>
-  <link rel="stylesheet" href="../assets/style.css" />
-  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/style.css?v=202612121122" />
+  <script src="../assets/theme.js?v=202612121122"></script>
 </head>
 <body>
-  <button id="theme-toggle-btn" class="theme-toggle-float" type="button" aria-label="テーマを切り替え">
-    <span>ダーク</span>
-  </button>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">AI Technology &amp; Pharmacy DX Daily Digest</h1>
+      <nav class="view-switcher" aria-label="表示切替">
+        <a class="switch-tab " href="../index.html" >最新号</a>
+        <a class="switch-tab" href="../search.html">過去記事検索</a>
+      </nav>
+    </div>
+
+    <div class="settings-wrap" id="settings-wrap">
+      <button
+        type="button"
+        class="settings-btn"
+        id="settings-btn"
+        aria-label="設定を開く"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-controls="settings-menu"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      </button>
+
+      <div class="settings-menu" id="settings-menu" role="menu">
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="theme-toggle">テーマ</label>
+            <span class="settings-sub" id="theme-status-text">ライトモード</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="theme-toggle" aria-label="ダークテーマの切り替え" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="notify-toggle">通知オン/オフ</label>
+            <span class="settings-sub">準備中・次回実装予定</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="notify-toggle" aria-label="通知オン/オフ" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
 
   <div class="container">
-    <header class="site-header">
-      <div class="header-top">
-        <span class="eyebrow">AI Technology &amp; Pharmacy DX Daily Digest</span>
-        <nav class="view-switcher" aria-label="表示切替">
-          <a class="switch-tab " href="../index.html" >最新号</a>
-          <a class="switch-tab" href="../search.html">過去記事検索</a>
-        </nav>
-      </div>
-      <h1>本日のAIニュースダイジェスト（2026-12-10 JST）</h1>
-      <div class="header-meta">
-        掲載: 8件 / 除外: 103件（重複統合: 5件）
-      </div>
-    </header>
+    <div class="meta-bar">
+      アーカイブ: 2026-12-10 JST / 掲載: 8件 / 除外: 103件（重複統合: 5件）
+    </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
@@ -39,17 +76,6 @@
         
       </ul>
     </section>
-
-    <div class="legend" aria-label="重要度アイコンの凡例">
-      <span class="legend-item">
-        <svg class="legend-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-        実務・検証優先（要検証）
-      </span>
-      <span class="legend-item">
-        <svg class="legend-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-        トレンド把握（把握のみ）
-      </span>
-    </div>
 
     
     <section class="category-block">
@@ -68,11 +94,6 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#規約・安全</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> Anthropicは、Claudeを使用して広く使われている暗号を破る新手法や、暗号のセキュリティが依拠する数学的問題を解くコードの開発を禁止する利用規約の改定およびサイバー安全保障の強化を発表した。</p>
           <p class="field"><strong>影響/ポイント:</strong> 安全保障や機密保護の観点から、商用生成AIモデルの利用制限がさらに厳格化されるトレンドを示す。</p>
           
@@ -81,9 +102,16 @@
           </div>
           
           <div class="card-footer">
-            <a class="source-link" href="https://simonwillison.net/2026/Dec/8/anthropic/" target="_blank" rel="noopener noreferrer">
-              出典: Simon Willison's Weblog ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/8/anthropic/" target="_blank" rel="noopener noreferrer" title="Simon Willison's Weblog">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -101,18 +129,20 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#規約・安全</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> OpenAIは、チャット内での警告や会話の強制終了、アカウントの24時間一時利用停止を含む、暴力行為被害を防止するための新たな安全対策をChatGPTに順次導入すると発表した。</p>
           <p class="field"><strong>影響/ポイント:</strong> 生成AIプラットフォーム全体のセーフガード強化が進んでおり、不適切な利用に対する自動検知と制限が厳格化している。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163493.html" target="_blank" rel="noopener noreferrer">
-              出典: インプレス AI Watch ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163493.html" target="_blank" rel="noopener noreferrer" title="インプレス AI Watch">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -135,13 +165,6 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#性能</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> オープンソースの音声認識やローカル推論の分野において、軽量に量子化されたモデルをデバイス上で直接リアルタイム実行する環境整備が進んでいる。</p>
           <p class="field"><strong>影響/ポイント:</strong> クラウドを介さずに機密性の高い音声をローカル環境でテキスト化する手法が現実的になっている。</p>
           
@@ -150,9 +173,18 @@
           </div>
           
           <div class="card-footer">
-            <a class="source-link" href="https://simonwillison.net/2026/Dec/8/earshot/" target="_blank" rel="noopener noreferrer">
-              出典: Simon Willison's Weblog ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/8/earshot/" target="_blank" rel="noopener noreferrer" title="Simon Willison's Weblog">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -170,20 +202,22 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#新機能</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> vLLMプロジェクトは、1700以上のコミットを含む大規模アップデート「v0.35.0」を公開し、NVIDIA BlackwellやAMD MI355Xでの高度な推論最適化や新モデルのサービングに対応した。</p>
           <p class="field"><strong>影響/ポイント:</strong> 大規模なローカル・オープンモデルをオンプレミスや専用クラウドで高速かつ効率的に運用するための基盤が強化された。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" target="_blank" rel="noopener noreferrer">
-              出典: vLLM Releases ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" target="_blank" rel="noopener noreferrer" title="vLLM Releases">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -201,20 +235,22 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#性能</span>
-            
-            <span class="badge-tag">#新機能</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> llama.cppは、プロンプト処理の最適化やマルチubatch SWAマスキングの修正を含んだビルド「b13145」をリリースした。</p>
           <p class="field"><strong>影響/ポイント:</strong> 多様なオープンウェイトモデルをコンシューマーハードウェア上で効率的にローカル実行する精度とパフォーマンスが継続的に向上している。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13145" target="_blank" rel="noopener noreferrer">
-              出典: llama.cpp Releases ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13145" target="_blank" rel="noopener noreferrer" title="llama.cpp Releases">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -237,20 +273,22 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#新機能</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> Google Cloudは、マルチエージェントツール「Geminiエージェント」と業務特化型のAI社員「minis」の本格展開をGoogle Workspace向けに順次開始した。</p>
           <p class="field"><strong>影響/ポイント:</strong> 社内業務の自動化や複数アプリ間の連携基盤として、Google環境を導入する組織への影響が大きい。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163545.html" target="_blank" rel="noopener noreferrer">
-              出典: インプレス AI Watch ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163545.html" target="_blank" rel="noopener noreferrer" title="インプレス AI Watch">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -268,13 +306,6 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#規約・安全</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> ConfluenceやJira向けのModel Context Protocol（MCP）サーバーにおいて、バージョン0.22.0未満にURL検証不備やJQLの非パラメータ化による脆弱性が複数発見され、アップデートが公開された。</p>
           <p class="field"><strong>影響/ポイント:</strong> AIエージェントと外部ツールを連携させるMCP環境において、内部ネットワークへの不正アクセスリスクを検証する必要がある。</p>
           
@@ -283,9 +314,18 @@
           </div>
           
           <div class="card-footer">
-            <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-77245" target="_blank" rel="noopener noreferrer">
-              出典: NVD CVE-2026-77245 ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-77245" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-77245">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -303,20 +343,22 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#基盤</span>
-            
-            <span class="badge-tag">#規約・安全</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> Anthropicをはじめとする主要各社が共同策定した、AIエージェントの認可に関する新標準「WAG」がサポートされ、共有APIキーの排除やエージェント単位での権限管理が可能になる。</p>
           <p class="field"><strong>影響/ポイント:</strong> 複数ツールやAPIにアクセスするAIエージェントのセキュリティガバナンスと追跡性が大幅に改善される。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html" target="_blank" rel="noopener noreferrer">
-              出典: ITmedia AI+ ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html" target="_blank" rel="noopener noreferrer" title="ITmedia AI+">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -325,7 +367,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-12 07:06 JST</span>
+      <span>最終ビルド: 2026-12-12 11:22 JST</span>
       <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
     </footer>
   </div>

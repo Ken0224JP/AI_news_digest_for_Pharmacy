@@ -4,28 +4,65 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AIニュースダイジェスト (2026-12-09 JST)</title>
-  <link rel="stylesheet" href="../assets/style.css" />
-  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/style.css?v=202612121122" />
+  <script src="../assets/theme.js?v=202612121122"></script>
 </head>
 <body>
-  <button id="theme-toggle-btn" class="theme-toggle-float" type="button" aria-label="テーマを切り替え">
-    <span>ダーク</span>
-  </button>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">AI Technology &amp; Pharmacy DX Daily Digest</h1>
+      <nav class="view-switcher" aria-label="表示切替">
+        <a class="switch-tab " href="../index.html" >最新号</a>
+        <a class="switch-tab" href="../search.html">過去記事検索</a>
+      </nav>
+    </div>
+
+    <div class="settings-wrap" id="settings-wrap">
+      <button
+        type="button"
+        class="settings-btn"
+        id="settings-btn"
+        aria-label="設定を開く"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-controls="settings-menu"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      </button>
+
+      <div class="settings-menu" id="settings-menu" role="menu">
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="theme-toggle">テーマ</label>
+            <span class="settings-sub" id="theme-status-text">ライトモード</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="theme-toggle" aria-label="ダークテーマの切り替え" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="notify-toggle">通知オン/オフ</label>
+            <span class="settings-sub">準備中・次回実装予定</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="notify-toggle" aria-label="通知オン/オフ" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
 
   <div class="container">
-    <header class="site-header">
-      <div class="header-top">
-        <span class="eyebrow">AI Technology &amp; Pharmacy DX Daily Digest</span>
-        <nav class="view-switcher" aria-label="表示切替">
-          <a class="switch-tab " href="../index.html" >最新号</a>
-          <a class="switch-tab" href="../search.html">過去記事検索</a>
-        </nav>
-      </div>
-      <h1>本日のAIニュースダイジェスト（2026-12-09 JST）</h1>
-      <div class="header-meta">
-        掲載: 1件 / 除外: 0件（重複統合: 0件）
-      </div>
-    </header>
+    <div class="meta-bar">
+      アーカイブ: 2026-12-09 JST / 掲載: 1件 / 除外: 0件（重複統合: 0件）
+    </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
@@ -37,17 +74,6 @@
         
       </ul>
     </section>
-
-    <div class="legend" aria-label="重要度アイコンの凡例">
-      <span class="legend-item">
-        <svg class="legend-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-        実務・検証優先（要検証）
-      </span>
-      <span class="legend-item">
-        <svg class="legend-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-        トレンド把握（把握のみ）
-      </span>
-    </div>
 
     
     <section class="category-block">
@@ -66,13 +92,6 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#新機能</span>
-            
-            <span class="badge-tag">#コスト</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> これはフェーズ1のWeb表示を確認するためのサンプル記事です。本番実行時はsources.yamlで収集した実ニュースがここに表示されます。</p>
           <p class="field"><strong>影響/ポイント:</strong> カテゴリ別表示やフィルタUI、アーカイブ遷移の動作を事前に検証できます。</p>
           
@@ -81,9 +100,18 @@
           </div>
           
           <div class="card-footer">
-            <a class="source-link" href="https://github.com/" target="_blank" rel="noopener noreferrer">
-              出典: GitHub Actions 動作確認サンプル ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/" target="_blank" rel="noopener noreferrer" title="GitHub Actions 動作確認サンプル">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -92,7 +120,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-12 07:06 JST</span>
+      <span>最終ビルド: 2026-12-12 11:22 JST</span>
       <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
     </footer>
   </div>

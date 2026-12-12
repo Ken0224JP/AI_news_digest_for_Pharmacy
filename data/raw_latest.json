@@ -1,8 +1,48 @@
 {
-  "fetched_at_jst": "2026-12-12T07:04:58.515812+09:00",
+  "fetched_at_jst": "2026-12-12T11:21:25.636170+09:00",
   "lookback_hours": 72,
-  "count": 127,
+  "count": 123,
   "items": [
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "published_jst": "2026-12-12T09:26:31+09:00",
+      "summary": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "published_jst": "2026-12-12T09:11:21+09:00",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "published_jst": "2026-12-12T08:52:35+09:00",
+      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql a"
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "published_jst": "2026-12-12T07:30:41+09:00",
+      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: G"
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "published_jst": "2026-12-12T06:16:05+09:00",
+      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql"
+    },
     {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
@@ -41,15 +81,7 @@
       "title": "Jensen Huang had another bad day in Congress",
       "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
       "published_jst": "2026-12-12T00:59:27+09:00",
-      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ?oc=5",
-      "published_jst": "2026-12-12T00:50:17+09:00",
-      "summary": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks &nbsp;&nbsp; WSJ"
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
     },
     {
       "source": "Google DeepMind Blog",
@@ -524,14 +556,6 @@
       "summary": "新人が、生成AIによるメール文面をそのまま顧客に送信し、クレームが届いた……。本人は「AIがそう言ったので」の一点張り。AIを禁止すべきなのか。"
     },
     {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "なぜ、リスクを把握していても生データを入力するのか？　生成AI利用に関する実態調査",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news023.html",
-      "published_jst": "2026-12-11T07:00:00+09:00",
-      "summary": "インターグの調査によると、業務で生成AIを使う人の58％が、会社の許可を得ずに外部の生成AIを使う「シャドーAI」を経験していた。伏せ字にしても情報漏えいのリスクは残ると答えた人も、63％は社内情報を加工せずに入力していた。無許可で使う最多の理由は何か。"
-    },
-    {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
@@ -716,14 +740,6 @@
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users."
     },
     {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "MiniMax M4 Weights Go on Hold as the Lab Fences Off Its Codebreaking Skills, and DeepSeek Weighs the Same Move - Hardware Busters",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTFVtMkF0Umk1LVlzMHpfUERoZ2dTLS1iRkl4UWk5bVhZWmUwb3dYaS1zT2ZOY2w3OWM1MXFkM04yLWpMeGw1OXJfZ2dfUGdpZG1Ldi1fcGQzRUE4SkloQk5yYVJUV2JyVTJldWxFSm9kcjMzNzZvZ1JiWVAtSk52c0dGNVBjZG9CN0hSN3NsUHZMa1FGNEVsVkNFbmVpTEhoOW5mWnZRUG9FekRBdDZkZlBOOTNKZEFfVnpVRkxoV3I4SWxGNmxZaVNmNHFoUEhrd2RR?oc=5",
-      "published_jst": "2026-12-10T19:09:33+09:00",
-      "summary": "MiniMax M4 Weights Go on Hold as the Lab Fences Off Its Codebreaking Skills, and DeepSeek Weighs the Same Move &nbsp;&nbsp; Hardware Busters"
-    },
-    {
       "source": "インプレス AI Watch",
       "category_hint": "横断・エコシステム",
       "title": "NTTデータ経研、Microsoft環境でのAIエージェント導入を支援 AIコンサルサービス「SPARK」第3弾「Agentic AI Adoption Practice」",
@@ -778,14 +794,6 @@
       "url": "https://www.mhlw.go.jp/stf/newpage_77952.html",
       "published_jst": "2026-12-10T14:00:00+09:00",
       "summary": ""
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "published_jst": "2026-12-10T11:00:00+09:00",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
     },
     {
       "source": "Simon Willison's Weblog",
@@ -978,46 +986,6 @@
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBWR092cTUtUnowV3l6RkNrejd4cEl5OUZ3SUJHdUdEWU00RGVJYUwtcGxBZWVvVVo5bGNqdWtnSUprd1Q5azJMODlR0gFPQVVfeXFMTlUtYmoyYkxjOVNSVkJobHFTNjg0N0VfRy1ZXzZsVTBNUFhyUkw1bmJLaGhKeW12bkNPUDRpUmtNcUlhOWlFbkQ2WWtvMFF4NA?oc=5",
       "published_jst": "2026-12-09T11:59:00+09:00",
       "summary": "AIネイティブ怖い &nbsp;&nbsp; PHARMACY NEWSBREAK"
-    },
-    {
-      "source": "JPCERT/CC 注意喚起",
-      "category_hint": "横断・エコシステム",
-      "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261209.html",
-      "published_jst": "2026-12-09T09:30:00+09:00",
-      "summary": "JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性"
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "published_jst": "2026-12-09T09:00:00+09:00",
-      "summary": ""
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "The Datasette JSON API (Datasette Advent Day 8)",
-      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-      "published_jst": "2026-12-09T08:58:28+09:00",
-      "summary": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions. Tags: json , youtube , datasette"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Earshot: speech to text that stays on your device",
-      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
-      "published_jst": "2026-12-09T07:38:00+09:00",
-      "summary": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser... ... or so I thought. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantize it to 4 bits, reducing it in size t"
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-77631",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-77631",
-      "published_jst": "2026-12-09T07:19:39.310000+09:00",
-      "summary": "SQLite MCP Server is a Model Context Protocol server that provides SQLite database operations over stdio or Streamable HTTP. Prior to 1.1.0, the create_table tool passed user-supplied SQL to validateCreateTableQuery, which verified that the text started with CREATE TABLE but did not call queryHasMultipleStatements. An unauthenticated remote client of a Streamable HTTP deployment could append additional statements after a valid CREATE TABLE statement, allowing arbitrary SQL to read, modify, or de"
     }
   ]
 }

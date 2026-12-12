@@ -71,79 +71,43 @@ body {
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-/* Floating Theme Toggle (Top-Right) */
-.theme-toggle-float {
-  position: fixed;
-  top: 14px;
-  right: 16px;
-  z-index: 100;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 7px 12px;
-  border-radius: 999px;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-  color: var(--float-text);
-  background: var(--float-bg);
-  border: 1px solid var(--float-border);
-  box-shadow: var(--shadow-float);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  cursor: pointer;
-  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
-}
-
-.theme-toggle-float:hover {
-  border-color: var(--accent);
-  transform: translateY(-1px);
-}
-
-.theme-toggle-float svg {
-  width: 14px;
-  height: 14px;
-  display: block;
-  flex-shrink: 0;
-}
-
-.container {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 20px 16px 64px;
-}
-
-/* Header & Segmented View Switcher */
+/* 上部ヘッダーリボン（横幅100%・border-radius: 0） */
 .site-header {
+  position: relative;
+  width: 100%;
   background: var(--header-bg);
   color: #f8fafc;
-  border-radius: 16px;
-  padding: 22px 24px;
-  margin-bottom: 22px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0;
+  padding: 18px 16px 16px;
+  margin: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.header-top {
+.header-inner {
+  max-width: 900px;
+  margin: 0 auto;
   display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
+  flex-direction: column;
   align-items: center;
   gap: 12px;
-  margin-bottom: 14px;
 }
 
-.eyebrow {
-  font-size: 11.5px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  opacity: 0.78;
+.site-title {
+  margin: 0;
+  padding: 0 44px;
+  font-size: clamp(16px, 2.6vw, 22px);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+  text-align: center;
+  color: #ffffff;
 }
 
 .view-switcher {
   display: inline-flex;
   align-items: center;
   padding: 3px;
-  border-radius: 10px;
+  border-radius: 999px;
   background: rgba(0, 0, 0, 0.28);
   border: 1px solid rgba(255, 255, 255, 0.14);
 }
@@ -152,8 +116,8 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 6px 15px;
-  border-radius: 7px;
+  padding: 6px 18px;
+  border-radius: 999px;
   font-size: 12.5px;
   font-weight: 600;
   color: rgba(248, 250, 252, 0.78);
@@ -171,19 +135,157 @@ body {
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.22);
 }
 
-.site-header h1 {
-  margin: 0 0 6px;
-  font-size: clamp(19px, 3vw, 25px);
-  line-height: 1.35;
-  color: #ffffff;
+/* 右上端: 設定ボタン & ドロップダウンメニュー */
+.settings-wrap {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  z-index: 100;
 }
 
-.header-meta {
-  font-size: 13px;
-  opacity: 0.84;
+.settings-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #f8fafc;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
-/* Highlights (Editorial Briefing Box - Distinct from Article Cards) */
+.settings-btn:hover,
+.settings-btn[aria-expanded="true"] {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.settings-btn svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.settings-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 248px;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-float);
+  padding: 8px 14px;
+  display: none;
+}
+
+.settings-menu.open {
+  display: block;
+}
+
+.settings-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 10px 0;
+}
+
+.settings-item + .settings-item {
+  border-top: 1px solid var(--border);
+}
+
+.settings-label-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.settings-label {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-strong);
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.settings-sub {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.3;
+}
+
+/* トグルスイッチ（ON/OFFスライダー） */
+.toggle-switch {
+  position: relative;
+  display: inline-block;
+  width: 42px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+.toggle-slider {
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  background: var(--border);
+  cursor: pointer;
+  transition: background-color 0.18s ease;
+}
+
+.toggle-slider::before {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 3px;
+  top: 3px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+  transition: transform 0.18s ease;
+}
+
+.toggle-switch input:checked + .toggle-slider {
+  background: var(--accent);
+}
+
+.toggle-switch input:checked + .toggle-slider::before {
+  transform: translateX(18px);
+}
+
+.toggle-switch input:focus-visible + .toggle-slider {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* メインコンテナ & メタ情報バー */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 16px 16px 64px;
+}
+
+.meta-bar {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin: 0 0 14px;
+  padding: 0 2px;
+}
+
+/* Highlights */
 .highlights {
   background: var(--highlights-bg);
   border: 1px solid var(--highlights-border);
@@ -215,33 +317,7 @@ body {
   margin-bottom: 0;
 }
 
-/* Icon Legend */
-.legend {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 16px;
-  font-size: 12.5px;
-  color: var(--muted);
-  margin: 0 0 8px;
-  padding: 0 2px;
-}
-
-.legend-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.legend-icon {
-  width: 15px;
-  height: 15px;
-  display: inline-block;
-  color: var(--muted);
-  flex-shrink: 0;
-}
-
-/* Section Heading */
+/* Section Heading & Article Card */
 .section-title {
   font-size: 17px;
   font-weight: 700;
@@ -251,7 +327,6 @@ body {
   border-bottom: 2px solid var(--border);
 }
 
-/* Article Card */
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -261,10 +336,10 @@ body {
   box-shadow: var(--shadow);
 }
 
-/* High-Contrast Title Header Band */
+/* 2行以上のタイトルでも左アイコンを上下中央揃え */
 .card-header {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 10px;
   background: var(--card-header-bg);
   color: var(--card-header-text);
@@ -279,7 +354,6 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  margin-top: 2px;
   color: var(--card-header-icon);
 }
 
@@ -312,24 +386,22 @@ body {
 }
 
 .card-body {
-  padding: 12px 18px 16px;
+  padding: 12px 18px 10px;
 }
 
-/* Right-Aligned Tags Below Title */
 .tag-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: flex-end;
   gap: 6px;
-  margin-bottom: 12px;
+  margin-bottom: 0;
 }
 
 .badge-cat {
   font-size: 11.5px;
   font-weight: 600;
   color: var(--muted);
-  margin-right: auto;
+  margin-right: 4px;
 }
 
 .badge-tag {
@@ -344,7 +416,7 @@ body {
 }
 
 .field {
-  margin: 0 0 8px;
+  margin: 0 0 6px;
   font-size: 14.5px;
 }
 
@@ -357,7 +429,7 @@ body {
   border: 1px solid var(--pharm-border);
   border-radius: 8px;
   padding: 10px 13px;
-  margin: 10px 0 12px;
+  margin: 8px 0 6px;
   font-size: 14px;
   color: var(--pharm-text);
 }
@@ -368,7 +440,17 @@ body {
   justify-content: space-between;
   align-items: center;
   gap: 8px;
-  margin-top: 10px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.card-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
 }
 
 .source-link {
@@ -536,15 +618,18 @@ footer {
   gap: 8px;
 }
 
-@media (max-width: 1080px) {
-  .container {
-    padding-top: 56px;
-  }
-}
-
 @media (max-width: 600px) {
   .site-header {
-    padding: 18px 16px;
+    padding: 16px 12px 14px;
+  }
+
+  .settings-wrap {
+    top: 10px;
+    right: 10px;
+  }
+
+  .site-title {
+    padding: 0 42px;
   }
 
   .card-header {
@@ -552,6 +637,6 @@ footer {
   }
 
   .card-body {
-    padding: 12px 14px 14px;
+    padding: 10px 14px 10px;
   }
 }

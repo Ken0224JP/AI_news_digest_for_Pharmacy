@@ -4,28 +4,65 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AIニュースダイジェスト (2026-12-11 JST)</title>
-  <link rel="stylesheet" href="../assets/style.css" />
-  <script src="../assets/theme.js"></script>
+  <link rel="stylesheet" href="../assets/style.css?v=202612121122" />
+  <script src="../assets/theme.js?v=202612121122"></script>
 </head>
 <body>
-  <button id="theme-toggle-btn" class="theme-toggle-float" type="button" aria-label="テーマを切り替え">
-    <span>ダーク</span>
-  </button>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">AI Technology &amp; Pharmacy DX Daily Digest</h1>
+      <nav class="view-switcher" aria-label="表示切替">
+        <a class="switch-tab " href="../index.html" >最新号</a>
+        <a class="switch-tab" href="../search.html">過去記事検索</a>
+      </nav>
+    </div>
+
+    <div class="settings-wrap" id="settings-wrap">
+      <button
+        type="button"
+        class="settings-btn"
+        id="settings-btn"
+        aria-label="設定を開く"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-controls="settings-menu"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      </button>
+
+      <div class="settings-menu" id="settings-menu" role="menu">
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="theme-toggle">テーマ</label>
+            <span class="settings-sub" id="theme-status-text">ライトモード</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="theme-toggle" aria-label="ダークテーマの切り替え" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="notify-toggle">通知オン/オフ</label>
+            <span class="settings-sub">準備中・次回実装予定</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="notify-toggle" aria-label="通知オン/オフ" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
 
   <div class="container">
-    <header class="site-header">
-      <div class="header-top">
-        <span class="eyebrow">AI Technology &amp; Pharmacy DX Daily Digest</span>
-        <nav class="view-switcher" aria-label="表示切替">
-          <a class="switch-tab " href="../index.html" >最新号</a>
-          <a class="switch-tab" href="../search.html">過去記事検索</a>
-        </nav>
-      </div>
-      <h1>本日のAIニュースダイジェスト（2026-12-11 JST）</h1>
-      <div class="header-meta">
-        掲載: 12件 / 除外: 24件（重複統合: 12件）
-      </div>
-    </header>
+    <div class="meta-bar">
+      アーカイブ: 2026-12-11 JST / 掲載: 12件 / 除外: 24件（重複統合: 12件）
+    </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
@@ -39,17 +76,6 @@
         
       </ul>
     </section>
-
-    <div class="legend" aria-label="重要度アイコンの凡例">
-      <span class="legend-item">
-        <svg class="legend-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-        実務・検証優先（要検証）
-      </span>
-      <span class="legend-item">
-        <svg class="legend-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-        トレンド把握（把握のみ）
-      </span>
-    </div>
 
     
     <section class="category-block">
@@ -68,20 +94,22 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#新機能</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> Anthropicは常時稼働型AIエージェント「Claude Duet」の研究プレビューを終了し、待機リストを撤廃して日本を含む150以上の国と地域でPro・Max・Ultra向けに提供を開始した。12月17日にはTeamプランでも有効化され、承認頻度を約3分の1削減したほか機能連携も強化している。</p>
           <p class="field"><strong>影響/ポイント:</strong> 自律型エージェントの承認負荷が下がり有料プランで即時試用可能になったため、業務ワークフローへの組み込み可否を検証すべき段階に入った。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/11/2000003939/" target="_blank" rel="noopener noreferrer">
-              出典: Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/11/2000003939/" target="_blank" rel="noopener noreferrer" title="Anthropic、常時稼働AIエージェント「Claude Duet」の研究プレビューを終了　日本でも有料プランで利用可能に">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -99,13 +127,6 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#性能</span>
-            
-            <span class="badge-tag">#コスト</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> Googleは音声文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表し、精度向上とAPI料金の引き下げを実現した。開発者や企業向け提供に加え、同日からGeminiアプリやYouTubeの自動字幕に導入しChromeなどにも展開する。</p>
           <p class="field"><strong>影響/ポイント:</strong> 実環境音声の文字起こし精度向上とAPI単価低下により、音声議事録や通話解析システムのコスト対効果が改善する。</p>
           
@@ -114,9 +135,18 @@
           </div>
           
           <div class="card-footer">
-            <a class="source-link" href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/" target="_blank" rel="noopener noreferrer">
-              出典: Accurate, robust transcription for real-world audio ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/" target="_blank" rel="noopener noreferrer" title="Accurate, robust transcription for real-world audio">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -134,20 +164,22 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#新機能</span>
-            
-            <span class="badge-tag">#規約・安全</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> Google Cloudは「Geminiエージェント」のグローバル提供を日本を含め開始し、「Gemini 4 Neon」への最適化や特化型AI「minis」を搭載した。Microsoft Entra ID連携などのエンタープライズ向けガバナンス機能も強化している。</p>
           <p class="field"><strong>影響/ポイント:</strong> 既存のID管理基盤であるEntra IDと連携してエージェントを統制できるため、企業におけるガバナンス担保と導入ハードル低下につながる。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html" target="_blank" rel="noopener noreferrer">
-              出典: もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？ ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html" target="_blank" rel="noopener noreferrer" title="もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -165,20 +197,22 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#性能</span>
-            
-            <span class="badge-tag">#コスト</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> Artificial Analysisの報告によると、MicrosoftのAIモデル「MAI Code 2.1」はコーディング性能でOpenAIの「GPT-6.2 Astra」と同等水準に達しつつ、コストは約10分の1に抑えられている。</p>
           <p class="field"><strong>影響/ポイント:</strong> コーディング支援や開発エージェントのバックエンド選定において、同等の開発生産性を維持しながらAPIコストを大幅に削減できる選択肢となる。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/" target="_blank" rel="noopener noreferrer">
-              出典: MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1 ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/" target="_blank" rel="noopener noreferrer" title="MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -201,13 +235,6 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#新機能</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> Cohere Transcript 2 Nano（元サイズ933MB）をONNX形式へ移植し4bit量子化を施すことで、WebAssembly上のブラウザ内でリアルタイム動作するオンデバイス音声文字起こしツール「Earshot」が実現された。</p>
           <p class="field"><strong>影響/ポイント:</strong> クラウドへ音声データを送信せずにブラウザだけで高精度なリアルタイム文字起こしを組み込めるため、プライバシー重視のローカルAI開発に有用となる。</p>
           
@@ -216,9 +243,18 @@
           </div>
           
           <div class="card-footer">
-            <a class="source-link" href="https://simonwillison.net/2026/Dec/8/earshot/" target="_blank" rel="noopener noreferrer">
-              出典: Earshot: speech to text that stays on your device ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/8/earshot/" target="_blank" rel="noopener noreferrer" title="Earshot: speech to text that stays on your device">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -236,20 +272,22 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#性能</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> 571人の貢献者による1,709コミットを含むvLLM v0.35.0がリリースされ、Kimi K3.1 Pro、マルチモーダル対応のTencent HY4およびHY4 Flash、1Mコンテキスト対応のThinking Machines Inkling 2 Small（594B-A17B）をサポートした。NVIDIA BlackwellおよびAMD MI355X向けの最適化やP/D分離も強化されている。</p>
           <p class="field"><strong>影響/ポイント:</strong> 最新の大規模オープンウェイトモデルや超長文コンテキストモデルを本番環境で効率よくサービングするための実行基盤が整う。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" target="_blank" rel="noopener noreferrer">
-              出典: vllm-project/vllm v0.35.0 ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/vllm-project/vllm/releases/tag/v0.35.0" target="_blank" rel="noopener noreferrer" title="vllm-project/vllm v0.35.0">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -267,20 +305,22 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#性能</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> llama.cppの最新リリース群（b13145〜b13171）により、deepseek41のプロンプト処理最適化とDSparkモデル対応、MoEキャッシュのグラフ内処理、さらにFP16非対応デバイスでのVulkan LIGHTNING_INDEXER実行やRPCサーバーの安全性修正が追加された。</p>
           <p class="field"><strong>影響/ポイント:</strong> エッジ端末や多様なGPU環境における最新オープンモデルのローカル推論性能と安定性が継続的に向上している。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13171" target="_blank" rel="noopener noreferrer">
-              出典: ggml-org/llama.cpp b13171 ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13171" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13171">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -298,20 +338,22 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#新機能</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> llama.cppのllama-serverをサブプロセスで起動するDatasette用プラグインが公開され、Qwen 3.5 4B（2.7GB）やQwen 4 35B-A3B（58.8GB）などのローカルLLMを用いたデータ分析とアプリ構築が可能になった。macOS向けバイナリを同梱したワンライナー起動用パッケージも提供されている。</p>
           <p class="field"><strong>影響/ポイント:</strong> SQLiteデータベースとオープンモデルを組み合わせたローカル完結型のデータ探索・業務アプリのプロトタイピングが容易になる。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://simonwillison.net/2026/Dec/9/running-local-llms/" target="_blank" rel="noopener noreferrer">
-              出典: Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)  ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/9/running-local-llms/" target="_blank" rel="noopener noreferrer" title="Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) ">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -334,20 +376,22 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#規約・安全</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> Trail of BitsがPython/C製JSON解析ライブラリ「orjson」に重大な脆弱性を発見したが、メンテナから修正版がリリースされていないことが報告された。信頼できないソースからのJSON処理に利用している場合は、即時削除またはフォーク版の「meteorjson」への切り替えが推奨されている。</p>
           <p class="field"><strong>影響/ポイント:</strong> LLMのAPIレスポンス処理やPython製AIエージェント基盤の多くが依存している可能性が高く、依存関係の棚卸しと緊急対応が必要となる。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" target="_blank" rel="noopener noreferrer">
-              出典: Unpatched critical vulnerabilities in orjson ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/" target="_blank" rel="noopener noreferrer" title="Unpatched critical vulnerabilities in orjson">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -365,18 +409,20 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#規約・安全</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> JPCERT/CCは、.NET Frameworkにおいてリモートコード実行が可能となる脆弱性（CVE-2026-142748）に関する注意喚起を更新し公開した。</p>
           <p class="field"><strong>影響/ポイント:</strong> Windowsベースの業務アプリケーションや社内システムを運用している開発・情シス部門は、パッチ適用状況を速やかに確認する必要がある。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://www.jpcert.or.jp/at/2026/at260039.html" target="_blank" rel="noopener noreferrer">
-              出典: 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)  ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.jpcert.or.jp/at/2026/at260039.html" target="_blank" rel="noopener noreferrer" title="注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新) ">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -394,13 +440,6 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#規約・安全</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> 厚生労働省は12月11日、「第12回電子処方箋等検討ワーキンググループ」を開催する旨の開催案内を新着情報として公開した。</p>
           <p class="field"><strong>影響/ポイント:</strong> 医療DXの中核である電子処方箋の制度設計や運用ルールの最新動向を追う上で重要な会議体となる。</p>
           
@@ -409,9 +448,18 @@
           </div>
           
           <div class="card-footer">
-            <a class="source-link" href="https://www.mhlw.go.jp/stf/newpage_77876.html" target="_blank" rel="noopener noreferrer">
-              出典: 「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内） ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.mhlw.go.jp/stf/newpage_77876.html" target="_blank" rel="noopener noreferrer" title="「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内）">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -429,20 +477,22 @@
         </div>
 
         <div class="card-body">
-          <div class="tag-row">
-            
-            <span class="badge-tag">#新機能</span>
-            
-            <span class="badge-tag">#基盤</span>
-            
-          </div>
           <p class="field"><strong>概要:</strong> アドビはMetaの中小企業向けAIエージェント「Muse」向けにPhotoshopやAcrobat等を直接操作できるコネクタを米国から提供開始した。あわせてMicrosoft Copilot向けコネクタの活用や、AnthropicのClaude向けコネクタにおける画像編集機能の拡充も発表している。</p>
           <p class="field"><strong>影響/ポイント:</strong> 主要AIエージェントのチャットUI上から既存のクリエイティブ・PDF業務ツールを呼び出せるエコシステム連携が加速している。</p>
           
           <div class="card-footer">
-            <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163985.html" target="_blank" rel="noopener noreferrer">
-              出典: アドビ、Museと連携。チャットからPhotoshopやAcrobatを直接操作 ↗
-            </a>
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2163985.html" target="_blank" rel="noopener noreferrer" title="アドビ、Museと連携。チャットからPhotoshopやAcrobatを直接操作">
+                元記事を参照 ↗
+              </a>
+            </div>
           </div>
         </div>
       </article>
@@ -451,7 +501,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-12 07:06 JST</span>
+      <span>最終ビルド: 2026-12-12 11:22 JST</span>
       <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
     </footer>
   </div>

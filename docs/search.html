@@ -4,28 +4,65 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>過去記事検索 | AIニュースダイジェスト</title>
-  <link rel="stylesheet" href="./assets/style.css" />
-  <script src="./assets/theme.js"></script>
+  <link rel="stylesheet" href="./assets/style.css?v=202612121122" />
+  <script src="./assets/theme.js?v=202612121122"></script>
 </head>
 <body>
-  <button id="theme-toggle-btn" class="theme-toggle-float" type="button" aria-label="テーマを切り替え">
-    <span>ダーク</span>
-  </button>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">AI Technology &amp; Pharmacy DX Daily Digest</h1>
+      <nav class="view-switcher" aria-label="表示切替">
+        <a class="switch-tab" href="./index.html">最新号</a>
+        <a class="switch-tab active" href="./search.html" aria-current="page">過去記事検索</a>
+      </nav>
+    </div>
+
+    <div class="settings-wrap" id="settings-wrap">
+      <button
+        type="button"
+        class="settings-btn"
+        id="settings-btn"
+        aria-label="設定を開く"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-controls="settings-menu"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      </button>
+
+      <div class="settings-menu" id="settings-menu" role="menu">
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="theme-toggle">テーマ</label>
+            <span class="settings-sub" id="theme-status-text">ライトモード</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="theme-toggle" aria-label="ダークテーマの切り替え" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="notify-toggle">通知オン/オフ</label>
+            <span class="settings-sub">準備中・次回実装予定</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="notify-toggle" aria-label="通知オン/オフ" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
 
   <div class="container">
-    <header class="site-header">
-      <div class="header-top">
-        <span class="eyebrow">AI Technology &amp; Pharmacy DX Archive Search</span>
-        <nav class="view-switcher" aria-label="表示切替">
-          <a class="switch-tab" href="./index.html">最新号</a>
-          <a class="switch-tab active" href="./search.html" aria-current="page">過去記事検索</a>
-        </nav>
-      </div>
-      <h1>過去記事の検索</h1>
-      <div class="header-meta">
-        収録アーカイブ: 4日分 / 合計 33記事
-      </div>
-    </header>
+    <div class="meta-bar">
+      過去記事の検索 収録アーカイブ: 4日分 / 合計 33記事
+    </div>
 
     <section class="search-panel">
       <div class="search-row">
@@ -87,7 +124,7 @@
     <div id="results-container"></div>
 
     <footer>
-      <span>最終ビルド: 2026-12-12 07:06 JST</span>
+      <span>最終ビルド: 2026-12-12 11:22 JST</span>
       <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
     </footer>
   </div>
@@ -194,20 +231,22 @@
                 </div>
               </div>
               <div class="card-body">
-                <div class="tag-row">
-                  <span class="badge-cat">${escapeHtml(item.category)}</span>
-                  ${tagsHtml}
-                </div>
                 <p class="field"><strong>概要:</strong> ${escapeHtml(item.summary)}</p>
                 <p class="field"><strong>影響/ポイント:</strong> ${escapeHtml(item.impact)}</p>
                 ${pharmHtml}
                 <div class="card-footer">
-                  <a class="source-link" href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener noreferrer">
-                    出典: ${escapeHtml(item.source_title)} ↗
-                  </a>
-                  <a class="issue-link" href="./archive/${escapeHtml(item.digest_date)}.html">
-                    収録号: ${escapeHtml(item.digest_date)} →
-                  </a>
+                  <div class="tag-row">
+                    <span class="badge-cat">${escapeHtml(item.category)}</span>
+                    ${tagsHtml}
+                  </div>
+                  <div class="card-links">
+                    <a class="source-link" href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(item.source_title)}">
+                      元記事を参照 ↗
+                    </a>
+                    <a class="issue-link" href="./archive/${escapeHtml(item.digest_date)}.html">
+                      収録号: ${escapeHtml(item.digest_date)} →
+                    </a>
+                  </div>
                 </div>
               </div>
             </article>
