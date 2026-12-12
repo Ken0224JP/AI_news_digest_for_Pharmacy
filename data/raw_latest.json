@@ -1,7 +1,7 @@
 {
-  "fetched_at_jst": "2026-12-13T07:10:33.185315+09:00",
+  "fetched_at_jst": "2026-12-13T07:50:21.189397+09:00",
   "lookback_hours": 48,
-  "count": 68,
+  "count": 65,
   "items": [
     {
       "source": "TechCrunch AI",
@@ -522,30 +522,6 @@
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html",
       "published_jst": "2026-12-11T08:00:00+09:00",
       "summary": "ITRによると、国内のアタックサーフェスマネジメントサービス市場は2025年度に前年度比56.7％増の72億7000万円に拡大した。企業は何に迫られて導入を進めているのか。同社が指摘する、アタックサーフェスマネジメントサービスに求められる役割の変化とは。"
-    },
-    {
-      "source": "Anthropic News (Google News補完)",
-      "category_hint": "企業・クローズドAI",
-      "title": "Recursive Self-Improvement and the Pace of AI Progress - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVW9wU3RLckR1emhmVnU4bE5JZlZFbzZmOG5obzAwZERmQm1wanZZZUpmRUNUTzFxSEhPLVQwMnNRckdwM2xSSmFoUm1SekVKQUJEWDBJMXJDRXdlWi0wdHJuSkVHSmVDXzhhWG5oNW1mcFBQU0RTS2RCd29idGlrdVIyYXdQaC1xVkp6NGYyVVBBQmxmMldUMXlNUXpfNTlxYnNLSUFRS2x1Z251RGx3RjVpcUxmaGc?oc=5",
-      "published_jst": "2026-12-11T07:24:25+09:00",
-      "summary": "Recursive Self-Improvement and the Pace of AI Progress &nbsp;&nbsp; Anthropic"
-    },
-    {
-      "source": "Anthropic News (Google News補完)",
-      "category_hint": "企業・クローズドAI",
-      "title": "Recursive Self-Improvement and the Pace of AI Progress - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rVWF0cTZXOWViN2dSTUs5MVlnMkw0OFc1ZFpFN1dfOWJRQU1pbFJUVWI2MFo2cFVjM3p2d3YtbE5Jdmkzd0V6aFZoLWwzS3NyYURPanZXVGVTZUVhMU9GTUFqeURtbXFx?oc=5",
-      "published_jst": "2026-12-11T07:13:54+09:00",
-      "summary": "Recursive Self-Improvement and the Pace of AI Progress &nbsp;&nbsp; Anthropic"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
-      "published_jst": "2026-12-11T07:11:07+09:00",
-      "summary": "TIME誌は、2026年の「今年の人」にAnthropicのダリオ・アモデイCEOを選出した。同氏は2025年の「AIの設計者たち」の1人でもあり、2年連続で表紙を飾る。「今年の人」は、良くも悪くもその年に大きな影響を与えた人物を選ぶものだ。特集では、AIの危険性を警告しながら開発競争を主導する同氏の矛盾にも焦点を当てた。"
     }
   ]
 }

@@ -4,8 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AIニュースダイジェスト (2026-12-10 JST)</title>
-  <link rel="stylesheet" href="../assets/style.css?v=202612130711" />
-  <script src="../assets/theme.js?v=202612130711"></script>
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="stylesheet" href="../assets/style.css?v=202612130751" />
+  <script src="../assets/theme.js?v=202612130751"></script>
+  <script src="../assets/push.js?v=202612130751" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -48,7 +50,7 @@
         <div class="settings-item">
           <div class="settings-label-group">
             <label class="settings-label" for="notify-toggle">通知オン/オフ</label>
-            <span class="settings-sub">準備中・次回実装予定</span>
+            <span class="settings-sub" id="notify-status-text">確認中...</span>
           </div>
           <label class="toggle-switch">
             <input type="checkbox" id="notify-toggle" aria-label="通知オン/オフ" />
@@ -367,8 +369,8 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-13 07:11 JST</span>
-      <span>Powered by GitHub Actions + Gemini API + GitHub Pages</span>
+      <span>最終ビルド: 2026-12-13 07:51 JST</span>
+      <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>
 </body>
