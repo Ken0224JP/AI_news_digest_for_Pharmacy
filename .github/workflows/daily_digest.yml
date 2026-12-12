@@ -3,7 +3,7 @@ name: Daily AI News Digest
 on:
   schedule:
     # 毎日 06:00 JST (= 21:00 UTC) に自動実行
-    - cron: "0 21 * * *"
+    - cron: "0 7 * * *"
   workflow_dispatch:
 
 permissions:
@@ -28,6 +28,7 @@ jobs:
       - name: Fetch latest AI & medical DX news
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LOOKBACK_HOURS: 48
         run: python src/fetch.py
 
       - name: Summarize & classify with Gemini API
