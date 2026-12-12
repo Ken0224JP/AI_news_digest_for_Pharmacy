@@ -41,14 +41,6 @@ jobs:
       - name: Render static Web pages
         run: python src/render_web.py
         
-      # --- フェーズ2（LINE通知を後から追加する場所） ---
-      # - name: Send LINE Flex Message
-      #   env:
-      #     LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
-      #     LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
-      #     WEB_BASE_URL: "https://<あなたのGitHubユーザー名>.github.io/<リポジトリ名>/"
-      #   run: python src/notify_line.py
-
       - name: Commit & push updated digest
         run: |
           git config user.name "github-actions[bot]"
@@ -56,3 +48,28 @@ jobs:
           git add data/ docs/
           git diff --staged --quiet || git commit -m "Update daily AI news digest"
           git push
+
+      - name: Wait for Cloudflare Pages deploy and send WebPush notification
+        env:
+          CF_NOTIFY_URL: ${{ secrets.CF_NOTIFY_URL }}
+          CF_NOTIFY_TOKEN: ${{ secrets.CF_NOTIFY_TOKEN }}
+        run: |
+          sleep 75
+          PAYLOAD=$(python3 - <<'EOF'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("data/latest.json").read_text(encoding="utf-8"))
+          date_jst = data.get("date_jst", "")
+          highlights = data.get("highlights") or []
+          body = highlights[0] if highlights else "本日の最新号が公開されました。"
+          print(json.dumps({
+              "title": f"AIニュースダイジェスト ({date_jst})",
+              "body": body,
+              "url": "/"
+          }, ensure_ascii=False))
+          EOF
+          )
+          curl --fail-with-body -sS -X POST "$CF_NOTIFY_URL" \
+            -H "Authorization: Bearer $CF_NOTIFY_TOKEN" \
+            -H "Content-Type: application/json" \
+            -d "$PAYLOAD"
