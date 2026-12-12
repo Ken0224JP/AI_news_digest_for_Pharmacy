@@ -42,7 +42,3 @@ ai-news-digest/
 
 ### 5. 巡回先のカスタマイズ
 `sources.yaml` を編集するだけで、RSSフィードの追加・削除や `lookback_hours`（収集対象時間、初期値72時間）を変更できます。
-
-## フェーズ2（LINEプッシュ通知）を後から追加する方法
-
-本構成では要約結果が毎回 `data/latest.json` に保存されます。後からLINE通知を追加する場合は、`data/latest.json` を読み込んで LINE Messaging API の Flex Message を送信する `src/notify_line.py` を1ファイル追加し、`.github/workflows/daily_digest.yml` のコメントアウト箇所を有効化するだけで連携できます。
