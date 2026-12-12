@@ -11,6 +11,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 JST = timezone(timedelta(hours=9))
 ROOT_DIR = Path(__file__).resolve().parent.parent
+ROOT_STATIC_FILES = {"sw.js", "manifest.json"}
 DIGESTS_DIR = ROOT_DIR / "data" / "digests"
 LATEST_PATH = ROOT_DIR / "data" / "latest.json"
 TEMPLATES_DIR = ROOT_DIR / "templates"
@@ -46,13 +47,16 @@ def load_archive_dates() -> list[str]:
 
 
 def sync_static_assets() -> None:
-    """static/ 内のCSS・JSを docs/assets/ へコピーする."""
+    """static/ 内のCSS・JSを docs/assets/ へ、SW・manifestは docs/ 直下へコピーする."""
     ASSETS_DOCS_DIR.mkdir(parents=True, exist_ok=True)
     if STATIC_DIR.exists():
         for src_file in STATIC_DIR.iterdir():
-            if src_file.is_file():
+            if not src_file.is_file():
+                continue
+            if src_file.name in ROOT_STATIC_FILES:
+                shutil.copy2(src_file, DOCS_DIR / src_file.name)
+            else:
                 shutil.copy2(src_file, ASSETS_DOCS_DIR / src_file.name)
-
 
 def main() -> None:
     if not LATEST_PATH.exists():
