@@ -1,201 +1,186 @@
 {
   "date_jst": "2026-12-13",
   "highlights": [
-    "OpenAIが動画・音声の直接理解と1日以上の自律稼働に対応した「GPT-6.3 Astra」を発表し、Googleも「Geminiエージェント」や音声文字起こし特化「Gemini Transcribe 1」を展開するなどマルチモーダル・自律エージェント競争が加速。",
-    "AnthropicがAI研究開発自動化のリスク評価を「不確実」へ引き上げて次期モデルの事前学習を1月に延期したほか、MCP認可の権限昇格（CVE-2026-150030）やorjson未修正脆弱性など安全面の要検証事項が浮上。",
-    "ローカル・国内動向ではllama.cpp b13170のRPCクラッシュ修正やNVIDIA GB10搭載小型AIスパコンの発売に加え、日立とSakana AIのソブリンAI・サイバー防御協業が進展。"
+    "AnthropicがAI研究開発自動化のリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期するとともにRSIによる能力急加速の予測論文を公開。",
+    "PostizのOAuth承認・MCPクライアント連携において、承認者の権限に関わらず組織管理者権限が付与され退職後もトークンが失効しない脆弱性（CVE-2026-150030）が公開。",
+    "AWSのKarpenter v1.15やRedshiftタイムトラベル、llama.cppのRISC-V向けF8_E4M3対応、ウェアラブル音声デバイスPlaud OneやLINE WORKS AiStudioの価格改定など基盤・業務ツールが更新。"
   ],
   "items": [
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "OpenAIが動画・音声を直接理解する「GPT-6.3 Astra」をリリース、同料金で前世代比約3倍利用可能",
-      "published_mmdd": "12/12",
-      "tags": [
-        "性能",
-        "新機能"
-      ],
-      "summary": "OpenAIは最上位モデル「GPT-6.3 Astra」を発表し、動画・音声の直接理解や1日以上自律稼働する「Persistent mode」を導入した。ChatGPT同料金枠内で6.2比約3倍利用でき、API料金据え置きのままTerminal-Bench 4.1でGemini 4 NeonやClaude Fable 5.2を上回る性能（Fable比1/10のタスク単価）を示した。",
-      "impact": "エージェント開発やマルチモーダル処理のコスト効率が大きく変わるため、既存ワークロードのベンチマークとAPI移行検証を優先すべきである。",
-      "pharmacy_perspective": null,
-      "source_title": "Introducing GPT‑6.3 Astra",
-      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "Google Cloudが「Geminiエージェント」を日本含むグローバルで提供開始",
-      "published_mmdd": "12/11",
-      "tags": [
-        "新機能",
-        "規約・安全"
-      ],
-      "summary": "Google Cloudは企業向け「Geminiエージェント」のグローバル提供を開始し、「Gemini 4 Neon」への最適化や特化型AI「minis」を搭載した。Microsoft Entra ID連携などエンタープライズ向けのガバナンス機能も強化されている。",
-      "impact": "日本の企業環境でもID連携を前提とした部門別AIエージェントの試験導入と権限設計の検証が可能になった。",
-      "pharmacy_perspective": null,
-      "source_title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
-      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "要検証",
-      "pharmacy_flag": true,
-      "title": "Google、音声文字起こし特化「Gemini Transcribe 1」とリアルタイム版を発表",
-      "published_mmdd": "12/11",
-      "tags": [
-        "性能",
-        "コスト"
-      ],
-      "summary": "Googleは音声文字起こし特化モデル「Gemini Transcribe 1」およびリアルタイム用の「Gemini Transcribe Live 1」を発表し、精度向上とAPI料金引き下げを実現した。開発者・企業向けAPIのほか、GeminiアプリやYouTube自動字幕にも順次導入される。",
-      "impact": "音声書き起こしAPIの単価低下と高精度化により、議事録や応対記録パイプラインのコスト最適化と置き換え検討が進む。",
-      "pharmacy_perspective": "服薬指導や多職種連携の記録・薬歴下書き作成における音声認識活用の選択肢が広がる一方、クラウドAPIへ患者の要配慮個人情報を送信する際の同意取得や利用規約（学習除外設定）の確認が不可欠となる。",
-      "source_title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "llama.cpp b13170でRPCサーバーのカスタム演算によるクラッシュ不具合を修正",
-      "published_mmdd": "12/11",
+      "title": "AnthropicがAI研究自動化のリスク評価を「不確実」へ引き上げ、次期モデル事前学習を延期",
+      "published_mmdd": "12/13",
       "tags": [
         "規約・安全",
-        "基盤"
+        "性能"
       ],
-      "summary": "llama.cpp b13170において、クライアント側ポインタを参照するカスタム演算（qwen4exp等の内部演算）をRPCサーバーが読み取りクラッシュする不具合が修正された。サーバー・クライアント双方でカスタム演算を非対応として扱い、GRAPH_COMPUTEでの実行を拒否する仕様に変更された。",
-      "impact": "分散ローカル推論（RPCモード）を運用している環境では、異常終了や不正メモリアクセス回避のためb13170以降へのアップデート確認が推奨される。",
+      "summary": "AnthropicはAI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日公開の経済モデル分析では、AIが後継AIを作る再帰的自己改善（RSI）により2028年末までに能力が急加速するとの予測を示した。",
+      "impact": "最先端モデルのリリース遅延による導入計画への影響に加え、安全性評価の枠組み変化を注視する必要がある。",
       "pharmacy_perspective": null,
-      "source_title": "ggml-org/llama.cpp b13170",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13170"
+      "source_title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981"
     },
     {
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "MCPクライアント等のOAuth認可に管理者権限付与と失効漏れがある脆弱性（CVE-2026-150030）",
+      "title": "PostizのOAuth・MCPクライアント連携に組織管理者権限付与とトークン失効漏れの脆弱性（CVE-2026-150030）",
       "published_mmdd": "12/11",
       "tags": [
         "規約・安全",
         "基盤"
       ],
-      "summary": "Postizにおいて、メンバーが承認したMCPクライアント等のOAuthアプリに対し、承認者の権限に関わらず組織の管理者権限が付与される脆弱性（CVE-2026-150030）が公表された。さらにメンバー削除や無効化後も当該トークンが失効せずAPI操作が可能となっていた。",
-      "impact": "MCPや自動化ツールと連携するSaaS基盤では、OAuthトークンの権限スコープ制限と退職者・削除ユーザーに紐づく認可失効の仕組みを点検する必要がある。",
+      "summary": "Postizにおいて、メンバーが自動化ツールやMCPクライアント等のOAuthアプリを承認すると、承認者のロールに関わらず組織の管理者権限が付与される脆弱性（CVE-2026-150030）が報告された。メンバーの削除・無効化後も承認済みトークンが失効せず、公開API経由でアクセスが維持される。",
+      "impact": "MCPクライアントや外部自動化ツールにOAuth連携を許可する際は、権限スコープの分離と退職・削除時のトークン失効設計を徹底する必要がある。",
       "pharmacy_perspective": null,
       "source_title": "NVD CVE-2026-150030",
       "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150030"
     },
     {
-      "category": "横断・エコシステム",
-      "importance": "要検証",
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Python高速JSONパーサ「orjson」に未修正の重大な脆弱性、削除やmeteorjsonへの移行を推奨",
+      "title": "AWS Karpenter v1.15が公開、GPUトポロジー対応プロビジョニングやスマートノード修復を追加",
       "published_mmdd": "12/11",
       "tags": [
-        "規約・安全",
-        "基盤"
+        "基盤",
+        "新機能"
       ],
-      "summary": "Trail of BitsがPython/C製のJSONライブラリ「orjson」に重大な脆弱性を発見したものの、メンテナによる修正版が公開されていないことが報告された。外部からの信頼できないJSONを扱う環境では、ライブラリを削除するかフォーク「meteorjson」へ移行することが推奨されている。",
-      "impact": "FastAPIやAIエージェント基盤の依存関係にorjsonが含まれるケースが多いため、SBOM確認と代替ライブラリへの差し替え検証が急務である。",
+      "summary": "Karpenter v1.15では、GPUトポロジーとデバイスを考慮したノードプロビジョニング、PDB対応のスマートなノード修復、Pod削除コスト管理などの機能が追加された。AI/MLワークロードを含む本番Kubernetes環境の運用効率を高める。",
+      "impact": "クラウド上でGPU推論・学習クラスタを自動スケールさせる際のノード配置最適化と可用性向上に寄与する。",
       "pharmacy_perspective": null,
-      "source_title": "Unpatched critical vulnerabilities in orjson",
-      "source_url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "JPCERT/CC、.NET Frameworkのリモートコード実行脆弱性（CVE-2026-142748）の注意喚起を更新",
-      "published_mmdd": "12/11",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "JPCERT/CCは.NET Frameworkにおいてリモートコード実行が可能となる脆弱性（CVE-2026-142748）に関する注意喚起を更新した。",
-      "impact": "Windows環境や.NET Frameworkベースの業務サーバー・クライアントを運用している組織は最新のパッチ適用状況を確認すべきである。",
-      "pharmacy_perspective": null,
-      "source_title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新) ",
-      "source_url": "https://www.jpcert.or.jp/at/2026/at260039.html"
+      "source_title": "Karpenter v1.15: GPU 対応プロビジョニング、スマートなノード修復、その他の新機能",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/karpenter-v1-15-gpu-aware-provisioning-smarter-node-repair-and-more"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "AnthropicがAI研究開発自動化のリスク評価を「不確実」へ引き上げ、次期モデル事前学習を1月へ延期",
+      "title": "Amazon RedshiftがApache Icebergのタイムトラベルに対応、AIエージェントの変更監査等を支援",
+      "published_mmdd": "12/11",
+      "tags": [
+        "基盤",
+        "新機能"
+      ],
+      "summary": "Amazon RedshiftでAS OF TIMESTAMP句を用い、Apache Icebergテーブルの過去スナップショットをクエリ可能になった。誤った書き込みからの復旧や変更分の同期に加え、AIエージェントによるデータ変更の監査などが活用例として挙げられている。",
+      "impact": "自律型AIエージェントにデータ基盤を連携させる際の変更追跡やロールバック体制の構築が容易になる。",
+      "pharmacy_perspective": null,
+      "source_title": "Amazon Redshift で Apache Iceberg テーブルのタイムトラベルが可能に",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/time-travel-for-apache-iceberg-tables-in-amazon-redshift"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Google DeepMind、電力網の混雑をミリ秒単位で緩和する「CANOS-PST」「CANOS-Switch」を発表",
+      "published_mmdd": "12/11",
+      "tags": [
+        "性能",
+        "新機能"
+      ],
+      "summary": "Google DeepMindは、送電網の運用者が電力網の混雑をミリ秒単位で緩和できるようにするAIシステム「CANOS-PST」および「CANOS-Switch」を発表した。",
+      "impact": "AIデータセンター拡大で課題となる電力インフラの制御領域へ、リアルタイム最適化技術の適用が進んでいる。",
+      "pharmacy_perspective": null,
+      "source_title": "Easing power grid congestion",
+      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Datasette向けAT Protocol認証プラグイン「datasette-auth-atproto 0.1」公開",
+      "published_mmdd": "12/13",
+      "tags": [
+        "基盤",
+        "新機能"
+      ],
+      "summary": "Datasetteの任意のインスタンスにBlueskyアカウントや互換のAT Protocol識別子でサインインできる認証プラグイン「datasette-auth-atproto 0.1」が公開された。OAuthプロバイダの事前設定を不要とし、URL形式のハンドルを識別子として利用できる。",
+      "impact": "ローカルや小規模チーム向けのDatasette＋AIデータ分析環境で認証導入の手間を削減できる。",
+      "pharmacy_perspective": null,
+      "source_title": "datasette-auth-atproto 0.1",
+      "source_url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13159公開、CPU向けにRISC-V VectorのF16・F8_E4M3ドット積演算を追加",
+      "published_mmdd": "12/11",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "llama.cppのリリースb13159において、ggml-cpuバックエンドにRISC-V Vector（RVV）を用いたF16およびF8_E4M3形式のドット積演算が追加された。",
+      "impact": "RISC-V系エッジCPU環境での半精度・8bit量子化モデルのローカル推論性能向上が見込まれる。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13159",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13159"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI・Anthropicの元安全性担当者がフロンティアAI開発減速の法制化を議会に要請",
       "published_mmdd": "12/13",
       "tags": [
         "規約・安全"
       ],
-      "summary": "AnthropicはAI研究開発の自動化に関するリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日公開された経済モデル論文では、再帰的自己改善（RSI）により2028年末までにAI能力が急加速するとの予測を示している。",
-      "impact": "安全性評価を理由としたフロンティアモデルのリリース時期変動と、自律AI研究に対する各社の安全基準強化を把握しておく必要がある。",
+      "summary": "OpenAIおよびAnthropicの元安全性担当社員らが、競争圧力によって各社内部のAI安全性確保の取り組みが損なわれているとして、フロンティアAI開発を減速させる法整備を議員らに働きかけている。",
+      "impact": "開発競争の過熱に伴い、今後フロンティアAIの安全性規制や法的要件が強化される可能性を念頭に置く必要がある。",
       "pharmacy_perspective": null,
-      "source_title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/"
+      "source_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
     },
     {
-      "category": "ローカル・オープンAI",
+      "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": true,
-      "title": "サイコム、NVIDIA GB10搭載の小型AIスパコン「GIGABYTE AI TOP ATOM」を約198万円で発売",
+      "title": "会話型ウェアラブルAIデバイス「Plaud One」が12月14日発売、スマホ不要で会議を記録・整理",
       "published_mmdd": "12/11",
-      "tags": [
-        "基盤",
-        "コスト"
-      ],
-      "summary": "サイコムはGIGABYTE「AI TOP PC」の取り扱いを開始し、NVIDIA GB10を搭載した小型AIスーパーコンピューター「GIGABYTE AI TOP ATOM」を1,981,280円で発売した。",
-      "impact": "デスクトップサイズの専用機で約200万円帯からローカルAI検証・推論環境を構築できるハードウェア選択肢が増えた。",
-      "pharmacy_perspective": "患者の要配慮個人情報を外部クラウドへ送信せずにローカルLLMで文書処理を行いたい薬局本部や地域連携拠点において、オンプレミス閉域運用のハードウェア候補として参考になる。",
-      "source_title": "価格は約198万円。サイコム、小型AIスパコン「GIGABYTE AI TOP ATOM」発売",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164190.html"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "datasette-graphql 3.2a0が公開、Datasette AgentによるGraphQLクエリ作成支援に対応",
-      "published_mmdd": "12/12",
       "tags": [
         "新機能",
-        "基盤"
+        "コスト"
       ],
-      "summary": "SQLite向けにGraphQLエンドポイントを提供するdatasette-graphql 3.2a0が公開され、Datasette Agentとの任意連携機能が追加された。併用することでAIエージェントがGraphQLクエリの組み立てやテストを支援できるようになる。",
-      "impact": "ローカルのSQLiteデータを自然言語ベースでエージェントに探索・集計させるオープンソース開発パターンの参考事例となる。",
-      "pharmacy_perspective": null,
-      "source_title": "datasette-graphql 3.2a0",
-      "source_url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/"
+      "summary": "PLAUDは、スマートフォン不要で会議を記録・整理できる会話型ウェアラブルAIデバイス「Plaud One」を12月14日に発売すると発表した。価格は36,300円。",
+      "impact": "ハンズフリーで音声記録からテキスト整理までを完結できる専用ハードウェアの選択肢が広がっている。",
+      "pharmacy_perspective": "服薬指導や申し送り・カンファレンスの音声記録効率化に活用できる可能性がある一方、要配慮個人情報の録音同意やクラウド送信時の安全管理基準の確認が不可欠。",
+      "source_title": "スマホ不要で会議を記録・整理。会話型ウェアラブルAIデバイス「Plaud One」12月14日発売",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164045.html"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "日立製作所とSakana AI、サイバー防御およびソブリンAI分野で戦略的アライアンスを締結",
+      "title": "LINE WORKS「AiStudio」が料金刷新で月額9,800円から、機能アップデートも実施",
       "published_mmdd": "12/11",
       "tags": [
-        "基盤",
-        "規約・安全"
-      ],
-      "summary": "日立製作所とSakana AIは、フィジカルAIを社会インフラや産業領域へ安全に実装するため、サイバーセキュリティとソブリンAIに関する戦略的アライアンスを締結した。",
-      "impact": "国内インフラや重要産業向けに、国産・主権管理を重視したAIセキュリティ基盤の整備が進む動向として注視される。",
-      "pharmacy_perspective": null,
-      "source_title": "日立とSakana AI、サイバー防御やソブリンAI分野で協業 フィジカルAIの安全な社会実装を推進",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164135.html"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "アドビがMeta「Muse」向けコネクタを提供開始、ClaudeやCopilot向け連携も拡充",
-      "published_mmdd": "12/11",
-      "tags": [
+        "コスト",
         "新機能"
       ],
-      "summary": "アドビはMetaのAIエージェント「Muse」からPhotoshopやAcrobatを直接操作できるコネクタを米国から提供開始した。あわせてMicrosoft Copilot向けコネクタの活用や、AnthropicのClaude向けコネクタにおける画像編集機能の拡充も発表した。",
-      "impact": "主要AIエージェントからPDF処理や画像編集ツールを直接呼び出すエコシステム連携が標準化しつつある。",
+      "summary": "LINE WORKSは12月11日、「LINE WORKS」と連携可能な生成AIプラットフォーム「LINE WORKS AiStudio」の料金プランを月額9,800円からに刷新し、機能アップデートを実施したと発表した。",
+      "impact": "既存のビジネスチャット基盤と連携した生成AIの導入ハードルが下がり、中小規模組織での検証が進めやすくなる。",
       "pharmacy_perspective": null,
-      "source_title": "アドビ、Museと連携。チャットからPhotoshopやAcrobatを直接操作",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2163985.html"
+      "source_title": "LINE WORKS「AiStudio」が料金刷新、月額9,800円から",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164105.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "NTTデータ、しんきん共同センターに共同利用型生成AI「LITRON Generative Assistant」を提供し42金庫が利用",
+      "published_mmdd": "12/11",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "NTTデータはしんきん共同センターへ共同利用型生成AIサービス「LITRON Generative Assistant on finposs」を提供開始し、11月16日の提供開始を経て12月1日時点で42信用金庫が利用している。",
+      "impact": "高セキュリティ要件が求められる金融業界において、共同利用型アーキテクチャによる生成AIの横展開が進んでいる。",
+      "pharmacy_perspective": null,
+      "source_title": "NTTデータ、しんきん共同センターに共同利用型生成AIサービスを提供 「LITRON Generative Assistant on finposs」",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164175.html"
     }
   ],
-  "excluded_count": 34,
-  "merged_count": 6
+  "excluded_count": 37,
+  "merged_count": 2
 }

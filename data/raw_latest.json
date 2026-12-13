@@ -1,13 +1,13 @@
 {
-  "fetched_at_jst": "2026-12-13T11:08:06.362502+09:00",
+  "fetched_at_jst": "2026-12-13T11:22:08.556080+09:00",
   "lookback_hours": 48,
-  "count": 52,
+  "count": 50,
   "items": [
     {
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky",
       "published_jst": "2026-12-13T08:54:53+09:00",
       "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a "
     },
@@ -15,7 +15,7 @@
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "datasette-auth-atproto 0.1",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto",
       "published_jst": "2026-12-13T08:35:39+09:00",
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kic"
     },
@@ -23,7 +23,7 @@
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
       "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
-      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981",
       "published_jst": "2026-12-13T07:57:07+09:00",
       "summary": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。"
     },
@@ -31,7 +31,7 @@
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
       "published_jst": "2026-12-13T05:50:56+09:00",
       "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China."
     },
@@ -39,7 +39,7 @@
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
       "published_jst": "2026-12-13T03:00:00+09:00",
       "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
     },
@@ -47,7 +47,7 @@
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
       "published_jst": "2026-12-13T02:27:55+09:00",
       "summary": "OpenAI reportedly missed most of its revenue targets in November."
     },
@@ -55,7 +55,7 @@
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
       "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
-      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979",
       "published_jst": "2026-12-12T09:26:31+09:00",
       "summary": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。"
     },
@@ -63,7 +63,7 @@
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
       "published_jst": "2026-12-12T09:11:21+09:00",
       "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
     },
@@ -71,7 +71,7 @@
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
       "published_jst": "2026-12-12T08:52:35+09:00",
       "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql a"
     },
@@ -79,7 +79,7 @@
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "GPT-6.3 Astra",
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
       "published_jst": "2026-12-12T07:30:41+09:00",
       "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: G"
     },
@@ -87,7 +87,7 @@
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "datasette-graphql 3.2a0",
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
       "published_jst": "2026-12-12T06:16:05+09:00",
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql"
     },
@@ -95,7 +95,7 @@
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
       "published_jst": "2026-12-12T05:57:05+09:00",
       "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
     },
@@ -111,7 +111,7 @@
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
       "published_jst": "2026-12-12T01:10:27+09:00",
       "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
     },
@@ -119,7 +119,7 @@
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
       "published_jst": "2026-12-12T01:05:06+09:00",
       "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
     },
@@ -127,7 +127,7 @@
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "Jensen Huang had another bad day in Congress",
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
       "published_jst": "2026-12-12T00:59:27+09:00",
       "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
     },
@@ -135,7 +135,7 @@
       "source": "Google DeepMind Blog",
       "category_hint": "企業・クローズドAI",
       "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
       "published_jst": "2026-12-11T23:59:34+09:00",
       "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
     },
@@ -151,7 +151,7 @@
       "source": "AWS Japan News Blog",
       "category_hint": "企業・クローズドAI",
       "title": "Well-Architected Foundations Accelerator と継続的なアセスメント",
-      "url": "https://aws.amazon.com/jp/blogs/news/well-architected-foundations-accelerator-and-ongoing-assessment-jp/",
+      "url": "https://aws.amazon.com/jp/blogs/news/well-architected-foundations-accelerator-and-ongoing-assessment-jp",
       "published_jst": "2026-12-11T21:19:53+09:00",
       "summary": "クラウド基盤のガバナンスを確立・維持するための2つのリソース、ハンズオンワークショップ「Well-Architected Foundations Accelerator」と、組織の成熟度を評価するオープンソースツール「Well-Architected Foundations Assessment」を紹介します。"
     },
@@ -175,7 +175,7 @@
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
       "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966",
       "published_jst": "2026-12-11T19:05:53+09:00",
       "summary": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。"
     },
@@ -207,7 +207,7 @@
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "Unpatched critical vulnerabilities in orjson",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
       "published_jst": "2026-12-11T17:30:19+09:00",
       "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. "
     },
@@ -231,7 +231,7 @@
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
       "published_jst": "2026-12-11T16:41:20+09:00",
       "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
     },
@@ -255,7 +255,7 @@
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
       "title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959",
       "published_jst": "2026-12-11T16:00:03+09:00",
       "summary": ""
     },
@@ -335,7 +335,7 @@
       "source": "AWS Japan News Blog",
       "category_hint": "企業・クローズドAI",
       "title": "Amazon Redshift で Apache Iceberg テーブルのタイムトラベルが可能に",
-      "url": "https://aws.amazon.com/jp/blogs/news/time-travel-for-apache-iceberg-tables-in-amazon-redshift/",
+      "url": "https://aws.amazon.com/jp/blogs/news/time-travel-for-apache-iceberg-tables-in-amazon-redshift",
       "published_jst": "2026-12-11T12:36:43+09:00",
       "summary": "Amazon Redshift で、AS OF TIMESTAMP 句を使って Apache Iceberg テーブルの過去のスナップショットをクエリできるようになりました。本記事では、Iceberg タイムトラベルの仕組みと構文を説明し、誤った書き込みからの復旧、変更分の同期、AI エージェントによる変更の監査といった活用例を紹介します。"
     },
@@ -343,7 +343,7 @@
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
       "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953",
       "published_jst": "2026-12-11T12:32:56+09:00",
       "summary": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。"
     },
@@ -367,7 +367,7 @@
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
       "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900",
       "published_jst": "2026-12-11T12:00:00+09:00",
       "summary": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。"
     },
@@ -375,7 +375,7 @@
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
       "title": "キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に　「中傷控えて」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949",
       "published_jst": "2026-12-11T11:40:18+09:00",
       "summary": "キヤノンマーケティングジャパンは、「第60回キヤノンフォトコンテスト」の入賞作品について、生成AIを利用したものではないとする声明を出した。"
     },
@@ -383,7 +383,7 @@
       "source": "AWS Japan News Blog",
       "category_hint": "企業・クローズドAI",
       "title": "Aurora DSQL クラスターをポイントインタイムリカバリで保護する",
-      "url": "https://aws.amazon.com/jp/blogs/news/protect-aurora-dsql-clusters-with-point-in-time-recovery/",
+      "url": "https://aws.amazon.com/jp/blogs/news/protect-aurora-dsql-clusters-with-point-in-time-recovery",
       "published_jst": "2026-12-11T11:32:48+09:00",
       "summary": "Amazon Aurora DSQL がネイティブのポイントインタイムリカバリ (PITR) に対応しました。1〜35 日の復旧期間内の任意のナノ秒時点に復元でき、1 TB のクラスターでも約 5 分で復元できます。本記事では、PITR の仕組み、有効化と復元の方法、IAM によるアクセス制御、料金を説明します。"
     },
@@ -391,7 +391,7 @@
       "source": "AWS Japan News Blog",
       "category_hint": "企業・クローズドAI",
       "title": "Karpenter v1.15: GPU 対応プロビジョニング、スマートなノード修復、その他の新機能",
-      "url": "https://aws.amazon.com/jp/blogs/news/karpenter-v1-15-gpu-aware-provisioning-smarter-node-repair-and-more/",
+      "url": "https://aws.amazon.com/jp/blogs/news/karpenter-v1-15-gpu-aware-provisioning-smarter-node-repair-and-more",
       "published_jst": "2026-12-11T11:28:44+09:00",
       "summary": "Karpenter v1.15 では、GPU トポロジーとデバイスを考慮したノードプロビジョニング、PDB 対応のスマートなノード修復、コンソリデーション効率を高める Pod 削除コスト管理など、AI/ML ワークロードを含む本番 Kubernetes 環境向けの主要機能が追加されました。"
     },
@@ -402,22 +402,6 @@
       "url": "https://ai.watch.impress.co.jp/docs/news/2163901.html",
       "published_jst": "2026-12-11T11:23:51+09:00",
       "summary": "サーティファイは、2027年1月の大学入学共通テストを前に、国内の大学入試や大学の定期試験、企業の採用・昇格試験、資格試験などにおける不正の実態を把握するため、会場試験経験者1,334名、オンライン試験経験者452名を対象としたインターネット調査を実施した。調査期間は12月4日〜12月8日。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "Meta、AIエージェント「Muse」でAdobeと連携　PhotoshopやAcrobatの機能を呼び出し可能に（まずは米国で）",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-      "published_jst": "2026-12-11T11:14:25+09:00",
-      "summary": "Metaは、中小企業向けAI機能「Muse for Small Business」にAdobeなど7社のサービスと連携するコネクタを発表した。Adobeは米国を皮切りに「Adobe for Muse」を提供し、PhotoshopやAcrobatなどをMuseから呼び出せるようにする。同社はClaude向け画像編集やCopilot向け連携も拡充した。"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Flutter UKI における Amazon Redshift の 10 年",
-      "url": "https://aws.amazon.com/jp/blogs/news/a-decade-of-amazon-redshift-at-flutter-uki/",
-      "published_jst": "2026-12-11T11:13:04+09:00",
-      "summary": "Flutter UKI は 10 年以上にわたり、ミッションクリティカルなワークロードを Amazon Redshift で運用してきました。本記事では、DC1 から RA3、データ共有、Redshift Serverless、そして Graviton ベースの RG インスタンスへと、本番ワークロードのリプレイによる検証を重ねて進めてきたアーキテクチャの進化を紹介します。RG への移行ではプロデューサークラスターの合計クエリ時間が 77%、キュー待ち時間が 87% 短縮されました。"
     }
   ]
 }
