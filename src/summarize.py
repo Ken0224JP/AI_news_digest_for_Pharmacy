@@ -10,7 +10,7 @@ from collections import Counter, defaultdict, deque
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Literal
-
+from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 from pydantic import BaseModel, Field
 
 JST = timezone(timedelta(hours=9))
@@ -18,7 +18,6 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 RAW_PATH = ROOT_DIR / "data" / "raw_latest.json"
 DIGESTS_DIR = ROOT_DIR / "data" / "digests"
 LATEST_PATH = ROOT_DIR / "data" / "latest.json"
-
 RETRYABLE_STATUS_CODES = {429, 500, 503, 504}
 CATEGORY_BUCKETS = [
     "企業・クローズドAI",
@@ -26,7 +25,20 @@ CATEGORY_BUCKETS = [
     "医療・薬局DX",
     "横断・エコシステム",
 ]
-
+DEDUP_URL_DAYS = 7
+DEDUP_TITLE_DAYS = 5
+TRACKING_QUERY_KEYS = {
+    "fbclid",
+    "gclid",
+    "dclid",
+    "msclkid",
+    "mc_cid",
+    "mc_eid",
+    "igshid",
+    "ref",
+    "ref_src",
+    "ref_url",
+}
 
 class NewsItem(BaseModel):
     category: Literal[
@@ -87,8 +99,72 @@ SYSTEM_INSTRUCTION = """あなたはAI技術動向および医療・調剤薬局
 - 各カテゴリ内では「要検証」を「把握のみ」より前に配置し、全体で重要度の高い8〜12件に絞り込む。
 - pharmacy_flag=true（薬局視点の追加）は、要配慮個人情報・機密保持・ローカル実行・掲示物や文書作成・音声認識・医療/薬局ガイドライン等に明確に関連する記事のみ付与し、無関係な記事へ無理に結びつけない。
 - 専門用語（API、VRAM、量子化、MCP、PQC等）は正確にそのまま使用する。
+- プロンプトに「直近の掲載済み記事タイトル一覧」が渡された場合、別メディアによる同一ニュースの再掲・焼き直しは原則除外し、`excluded_count` に含める。ただし、パッチ公開・正式リリース・新たな被害拡大・大幅な仕様変更など明確な続報・新情報がある場合のみ採用する。
 """
 
+def normalize_url(url: str) -> str:
+    """トラッキングパラメータとフラグメントを除いた正規化URLを返す."""
+    parsed = urlparse((url or "").strip())
+    filtered_query = [
+        (k, v)
+        for k, v in parse_qsl(parsed.query, keep_blank_values=True)
+        if not k.lower().startswith("utm_") and k.lower() not in TRACKING_QUERY_KEYS
+    ]
+    clean_path = parsed.path.rstrip("/") or "/"
+    clean = parsed._replace(
+        scheme=parsed.scheme.lower(),
+        netloc=parsed.netloc.lower(),
+        path=clean_path,
+        query=urlencode(filtered_query, doseq=True),
+        fragment="",
+    )
+    return urlunparse(clean)
+
+
+def load_recent_published(
+    today_jst: str,
+    url_days: int = DEDUP_URL_DAYS,
+    title_days: int = DEDUP_TITLE_DAYS,
+) -> tuple[set[str], list[str]]:
+    """当日より前の過去ダイジェストから、掲載済み正規化URL集合と直近タイトル一覧を返す."""
+    if not DIGESTS_DIR.exists():
+        return set(), []
+
+    today_dt = datetime.strptime(today_jst, "%Y-%m-%d").date()
+    url_cutoff = today_dt - timedelta(days=url_days)
+    title_cutoff = today_dt - timedelta(days=title_days)
+
+    published_urls: set[str] = set()
+    recent_titles: list[str] = []
+
+    for path in sorted(DIGESTS_DIR.glob("*.json"), reverse=True):
+        try:
+            file_date = datetime.strptime(path.stem, "%Y-%m-%d").date()
+        except ValueError:
+            continue
+        # 当日分および未来日付はスキップ（同日再実行時の自己除外を防止）
+        if file_date >= today_dt:
+            continue
+        if file_date < url_cutoff and file_date < title_cutoff:
+            break
+
+        try:
+            digest = json.loads(path.read_text(encoding="utf-8"))
+        except Exception as exc:
+            print(f"[WARN] 過去ダイジェスト読込失敗 ({path.name}): {exc}")
+            continue
+
+        for item in digest.get("items", []):
+            if file_date >= url_cutoff:
+                src_url = item.get("source_url")
+                if src_url:
+                    published_urls.add(normalize_url(src_url))
+            if file_date >= title_cutoff:
+                title = (item.get("title") or "").strip()
+                if title:
+                    recent_titles.append(f"[{path.stem}] {title}")
+
+    return published_urls, recent_titles
 
 def select_balanced_items(items: list[dict], max_total: int) -> list[dict]:
     """カテゴリとソースの偏りを防ぎつつ、新しい記事を優先して最大max_total件を抽出する."""
@@ -266,18 +342,45 @@ def main() -> None:
         if not items:
             raise RuntimeError("収集記事が0件のため要約を中断しました。")
 
+        # 第1段階：過去7日分の掲載済みURLと一致する記事を機械的に除外
+        published_urls, recent_titles = load_recent_published(today_jst)
+        deduped_items: list[dict] = []
+        pre_excluded_count = 0
+        for item in items:
+            if normalize_url(item.get("url", "")) in published_urls:
+                pre_excluded_count += 1
+                continue
+            deduped_items.append(item)
+
+        print(
+            f"[INFO] 過去掲載URLによる機械的除外: {pre_excluded_count}件 "
+            f"(残り {len(deduped_items)}件 / 参照過去URL: {len(published_urls)}件)"
+        )
+        if not deduped_items:
+            raise RuntimeError("過去掲載記事の除外後に残った記事が0件のため要約を中断しました。")
+
         # 入力負荷を抑えつつカテゴリ・ソース間の偏りを防いで最大60件を抽出
         max_input_items = int(os.getenv("MAX_INPUT_ITEMS", "60"))
-        trimmed_items = select_balanced_items(items, max_input_items)
+        trimmed_items = select_balanced_items(deduped_items, max_input_items)
         counts = Counter(item.get("category_hint", "未分類") for item in trimmed_items)
         breakdown = ", ".join(f"{k}: {v}件" for k, v in counts.items())
         print(f"[INFO] 入力記事の内訳 ({len(trimmed_items)}件): {breakdown}")
 
         primary_model = os.getenv("GEMINI_MODEL", "gemini-4-hydrogen")
 
+        # 第2段階：直近5日分の掲載済みタイトル一覧をプロンプトへ渡す
+        recent_titles_block = ""
+        if recent_titles:
+            titles_text = "\n".join(f"- {t}" for t in recent_titles)
+            recent_titles_block = (
+                f"\n# 直近{DEDUP_TITLE_DAYS}日間の掲載済み記事タイトル一覧（重複・再掲除外の参考）\n"
+                f"{titles_text}\n"
+            )
+
         user_prompt = (
             f"本日（基準日・JST）: {today_jst}\n"
             f"入力記事数: {len(trimmed_items)}件\n"
+            f"{recent_titles_block}\n"
             "以下の収集記事リストからダイジェストJSONを生成してください。\n\n"
             + json.dumps(trimmed_items, ensure_ascii=False)
         )
@@ -289,6 +392,10 @@ def main() -> None:
         )
         digest_dict = digest_obj.model_dump()
         digest_dict["date_jst"] = today_jst
+        # 機械的除外件数を excluded_count に加算
+        digest_dict["excluded_count"] = (
+            int(digest_dict.get("excluded_count", 0)) + pre_excluded_count
+        )
 
     # 各カテゴリ内で「要検証」を先頭に並べる
     importance_rank = {"要検証": 0, "把握のみ": 1}
