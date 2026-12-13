@@ -19,6 +19,8 @@ STATIC_DIR = ROOT_DIR / "static"
 DOCS_DIR = ROOT_DIR / "docs"
 ASSETS_DOCS_DIR = DOCS_DIR / "assets"
 ARCHIVE_DOCS_DIR = DOCS_DIR / "archive"
+ICONS_STATIC_DIR = STATIC_DIR / "icons"
+ICONS_DOCS_DIR = DOCS_DIR / "icons"
 
 CATEGORIES = [
     ("企業・クローズドAI", "1. 企業・クローズドAI"),
@@ -47,7 +49,7 @@ def load_archive_dates() -> list[str]:
 
 
 def sync_static_assets() -> None:
-    """static/ 内のCSS・JSを docs/assets/ へ、SW・manifestは docs/ 直下へコピーする."""
+    """static/ 内のCSS・JSを docs/assets/ へ、SW・manifestは docs/ 直下へ、iconsは docs/icons/ へコピーする."""
     ASSETS_DOCS_DIR.mkdir(parents=True, exist_ok=True)
     if STATIC_DIR.exists():
         for src_file in STATIC_DIR.iterdir():
@@ -57,6 +59,8 @@ def sync_static_assets() -> None:
                 shutil.copy2(src_file, DOCS_DIR / src_file.name)
             else:
                 shutil.copy2(src_file, ASSETS_DOCS_DIR / src_file.name)
+    if ICONS_STATIC_DIR.exists():
+        shutil.copytree(ICONS_STATIC_DIR, ICONS_DOCS_DIR, dirs_exist_ok=True)
 
 def main() -> None:
     if not LATEST_PATH.exists():
