@@ -8,7 +8,7 @@ import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlparse, urlunparse
+from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 import feedparser
 import requests
@@ -19,18 +19,39 @@ JST = timezone(timedelta(hours=9))
 ROOT_DIR = Path(__file__).resolve().parent.parent
 SOURCES_PATH = ROOT_DIR / "sources.yaml"
 OUTPUT_PATH = ROOT_DIR / "data" / "raw_latest.json"
-
 HEADERS = {
     "User-Agent": "ai-news-digest-bot/1.0 (+https://github.com/)",
 }
-
+TRACKING_QUERY_KEYS = {
+    "fbclid",
+    "gclid",
+    "dclid",
+    "msclkid",
+    "mc_cid",
+    "mc_eid",
+    "igshid",
+    "ref",
+    "ref_src",
+    "ref_url",
+}
 
 def normalize_url(url: str) -> str:
-    """トラッキングパラメータを除いた正規化URLを返す."""
+    """トラッキングパラメータとフラグメントを除いた正規化URLを返す."""
     parsed = urlparse(url.strip())
-    clean = parsed._replace(fragment="")
+    filtered_query = [
+        (k, v)
+        for k, v in parse_qsl(parsed.query, keep_blank_values=True)
+        if not k.lower().startswith("utm_") and k.lower() not in TRACKING_QUERY_KEYS
+    ]
+    clean_path = parsed.path.rstrip("/") or "/"
+    clean = parsed._replace(
+        scheme=parsed.scheme.lower(),
+        netloc=parsed.netloc.lower(),
+        path=clean_path,
+        query=urlencode(filtered_query, doseq=True),
+        fragment="",
+    )
     return urlunparse(clean)
-
 
 def strip_html(text: str, max_len: int = 400) -> str:
     """簡易的にHTMLタグを除去して長さを丸める."""
