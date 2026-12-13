@@ -1,8 +1,24 @@
 {
-  "fetched_at_jst": "2026-12-13T08:52:12.530991+09:00",
+  "fetched_at_jst": "2026-12-13T11:08:06.362502+09:00",
   "lookback_hours": 48,
-  "count": 61,
+  "count": 52,
   "items": [
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "published_jst": "2026-12-13T08:54:53+09:00",
+      "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a "
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "published_jst": "2026-12-13T08:35:39+09:00",
+      "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kic"
+    },
     {
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
@@ -402,94 +418,6 @@
       "url": "https://aws.amazon.com/jp/blogs/news/a-decade-of-amazon-redshift-at-flutter-uki/",
       "published_jst": "2026-12-11T11:13:04+09:00",
       "summary": "Flutter UKI は 10 年以上にわたり、ミッションクリティカルなワークロードを Amazon Redshift で運用してきました。本記事では、DC1 から RA3、データ共有、Redshift Serverless、そして Graviton ベースの RG インスタンスへと、本番ワークロードのリプレイによる検証を重ねて進めてきたアーキテクチャの進化を紹介します。RG への移行ではプロデューサークラスターの合計クエリ時間が 77%、キュー待ち時間が 87% 短縮されました。"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "米国フェニックスの AWS Quick ユーザーグループがエージェンティック AI を実践形式で体験",
-      "url": "https://aws.amazon.com/jp/blogs/news/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
-      "published_jst": "2026-12-11T10:34:37+09:00",
-      "summary": "Phoenix Area AWS Quick User Group が開催した、ライブのハンズオンワークショップの開催報告です。セッションとワークショップ、Quick のアップデート、参加者のフィードバック、ユーザーグループへの参加方法を紹介します。"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "組織全体で AWS Quick と Kiro の利用状況と定着状況を監視する",
-      "url": "https://aws.amazon.com/jp/blogs/news/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
-      "published_jst": "2026-12-11T10:34:27+09:00",
-      "summary": "AWS Quick と Kiro の利用状況と導入状況を、利用状況データセットで監視する方法を説明します。ガイド付きのセットアップスクリプトでログを Amazon S3 に配信し、データセットとダッシュボードを作成して、Kiro のデータや組織データで拡張します。"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "ダッシュボード、データセット、エージェントを AWS Quick の 1 つの会話に統合する",
-      "url": "https://aws.amazon.com/jp/blogs/news/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation/",
-      "published_jst": "2026-12-11T10:34:19+09:00",
-      "summary": "ダッシュボード、データセット、エージェントを 1 つの会話に統合する、AWS Quick のアーキテクチャを紹介します。リモートの MCP サーバーへの接続、データアクセスと ID、ガバナンス、成果と得られた教訓を説明します。"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Microsoft Copilot のエージェントを AWS Quick に移行する",
-      "url": "https://aws.amazon.com/jp/blogs/news/migrate-your-microsoft-copilot-agents-to-aws-quick/",
-      "published_jst": "2026-12-11T10:34:10+09:00",
-      "summary": "Microsoft Copilot のエージェントを、AWS Quick のスキルやエージェントに移行する方法を紹介します。Agent To Quick Skill ワークフローを利用し、移行元の構成の取得、ナレッジソースとツールの対応付け、代表的なプロンプトによる評価までを説明します。"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "エージェンティック OS: AWS Quick におけるエージェントの実行と連携の仕組み",
-      "url": "https://aws.amazon.com/jp/blogs/news/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
-      "published_jst": "2026-12-11T10:34:00+09:00",
-      "summary": "AWS Quick がエージェントを実行し調整する仕組みを、コンピューターのオペレーティングシステムになぞらえて説明します。ワーカーとセッション、1 つのランタイムで複数のサーフェスを動かす構成、ディープリサーチの事例を紹介します。"
-    },
-    {
-      "source": "厚生労働省 新着情報",
-      "category_hint": "医療・薬局DX",
-      "title": "「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内）",
-      "url": "https://www.mhlw.go.jp/stf/newpage_77876.html",
-      "published_jst": "2026-12-11T10:00:00+09:00",
-      "summary": ""
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Nvidia’s stock gives back its Huang bump entirely",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "published_jst": "2026-12-11T09:55:42+09:00",
-      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
-      "published_jst": "2026-12-11T09:38:05+09:00",
-      "summary": "Artificial Analysisは、MicrosoftのAIモデル「MAI Code 2.1」のコーディング性能が、OpenAIの「GPT-6.2 Astra」並みだと報告した。"
-    },
-    {
-      "source": "OpenAI News",
-      "category_hint": "企業・クローズドAI",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "published_jst": "2026-12-11T09:00:00+09:00",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "published_jst": "2026-12-11T09:00:00+09:00",
-      "summary": ""
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "published_jst": "2026-12-11T09:00:00+09:00",
-      "summary": ""
     }
   ]
 }
