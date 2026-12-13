@@ -60,8 +60,11 @@ jobs:
           from pathlib import Path
           data = json.loads(Path("data/latest.json").read_text(encoding="utf-8"))
           date_jst = data.get("date_jst", "")
-          highlights = data.get("highlights") or []
-          body = highlights[0] if highlights else "本日の最新号が公開されました。"
+          published_count = len(data.get("items") or [])
+          excluded_count = int(data.get("excluded_count", 0))
+          merged_count = int(data.get("merged_count", 0))
+          total_count = published_count + excluded_count + merged_count
+          body = f"一覧を更新しました。{published_count}件のニュースを掲載。（{total_count}件のニュースから選定しました）"
           print(json.dumps({
               "title": f"AIニュースダイジェスト ({date_jst})",
               "body": body,
@@ -73,5 +76,3 @@ jobs:
             -H "Authorization: Bearer $CF_NOTIFY_TOKEN" \
             -H "Content-Type: application/json" \
             -d "$PAYLOAD"
-
-      
