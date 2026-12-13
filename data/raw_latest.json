@@ -1,8 +1,16 @@
 {
-  "fetched_at_jst": "2026-12-13T11:22:08.556080+09:00",
+  "fetched_at_jst": "2026-12-13T15:11:43.125258+09:00",
   "lookback_hours": 48,
-  "count": 50,
+  "count": 36,
   "items": [
+    {
+      "source": "調剤薬局・医療生成AI (Google News)",
+      "category_hint": "医療・薬局DX",
+      "title": "大阪の薬剤師が多言語問診AIを開発 13言語対応で訪日外国人の服薬事故防止へ（週刊大阪日日新聞） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RenRwRlRuNU9kZ2twNUVhZ3h5UnNWZzZyYlM1bzhvbGVMbnpaVHZtVmdxemp2ZnZXZVZWdF9USVBQWC1Mb1phMGRudGJsUEFDNlc3MTBiOGRHY1F6UmFGeElDS0NMdm14UTZZVFpQYWZnTTJoVDBDcFE3TDFodjA?oc=5",
+      "published_jst": "2026-12-13T12:03:57+09:00",
+      "summary": "大阪の薬剤師が多言語問診AIを開発 13言語対応で訪日外国人の服薬事故防止へ（週刊大阪日日新聞） &nbsp;&nbsp; Yahoo!ニュース"
+    },
     {
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
@@ -282,126 +290,6 @@
       "url": "https://ai.watch.impress.co.jp/docs/news/2164084.html",
       "published_jst": "2026-12-11T15:11:57+09:00",
       "summary": "三井不動産は12月10日、警備ロボットとAIカメラを活用した新たな警備体制を、日本橋三井タワー・三井二号館をはじめとする8拠点で順次導入すると発表した。今後は他のオフィスビルへも導入拠点を拡大する。"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13170",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13170",
-      "published_jst": "2026-12-11T14:58:04+09:00",
-      "summary": "rpc : do not run custom ops on the server (#34302) The op params of a custom op are client pointers: a function and its userdata, or the id string of an internal op. The server called the backend supports_op on them, and the CPU backend read the id string of ggml_internal_top_k_rows (qwen4exp) at a client address: the server crashed in test-llama-archs --rpc. The server now reports custom ops as unsupported and refuses them in GRAPH_COMPUTE; the client reports them as unsupported without a reque"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13159",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13159",
-      "published_jst": "2026-12-11T14:25:54+09:00",
-      "summary": "ggml-cpu : add RVV dot products for F16 and F8_E4M3 (#33440) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13159/llama-b13159-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [macOS Intel (x64)](https://github.com/ggml-org/llama.cpp/releases/download/b13159/llama-b13159-bin-macos-x64.tar.gz) - ["
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "スマホ不要で会議を記録・整理。会話型ウェアラブルAIデバイス「Plaud One」12月14日発売",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164045.html",
-      "published_jst": "2026-12-11T14:21:47+09:00",
-      "summary": "PLAUDは12月14日、会話型ウェアラブルAIデバイス「Plaud One（プラウド ワン）」を発売する。価格は36,300円。"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "クアルコムが日本にロボット開発拠点「Qualcomm Japan Robotics Center」を開設へ 開所を記念してメディアカンファレンスを開催",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164004.html",
-      "published_jst": "2026-12-11T14:20:11+09:00",
-      "summary": "クアルコムが日本にロボット開発拠点「Qualcomm Japan Robotics Center」（以下、QJRC）を開設することが決定し、12月1日にQJRC開所記念のメディアカンファレンスとオープニングセレモニーが開催された。セレモニーには多くの来賓が参加し、パートナー企業によるブース展示も行なわれたので、その様子をレポートする。QJRCは、クアルコムの半導体やAI技術と、日本企業が培ってきたロボティクスやものづくりの知見を融合させ、フィジカルAIの社会実装を加速するための研究開発拠点だ。なお、具体的な拠点の場所については現在選定中であり、2027年初頭までの開設を予定している。"
-    },
-    {
-      "source": "JPCERT/CC 注意喚起",
-      "category_hint": "横断・エコシステム",
-      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
-      "published_jst": "2026-12-11T13:30:00+09:00",
-      "summary": ""
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "RSCとソフトバンクロボティクス、実証実験を経て全館へ拡大 サンシャインシティがSBX AI警備を本格導入　LLMで映像解析",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164021.html",
-      "published_jst": "2026-12-11T13:08:10+09:00",
-      "summary": "アール・エス・シー（以下、RSC）とソフトバンクロボティクスは、東京・池袋の大型複合施設「サンシャインシティ」において、AI警備システム「SBX AI警備 Powered by ICETANA AI」の本格運用を12月より開始した。両社は2025年11月に締結した資本業務提携に基づき、2026年4月から一部エリアで実証実験を進めており、今回その対象を施設全体へと拡大した。"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Amazon Redshift で Apache Iceberg テーブルのタイムトラベルが可能に",
-      "url": "https://aws.amazon.com/jp/blogs/news/time-travel-for-apache-iceberg-tables-in-amazon-redshift",
-      "published_jst": "2026-12-11T12:36:43+09:00",
-      "summary": "Amazon Redshift で、AS OF TIMESTAMP 句を使って Apache Iceberg テーブルの過去のスナップショットをクエリできるようになりました。本記事では、Iceberg タイムトラベルの仕組みと構文を説明し、誤った書き込みからの復旧、変更分の同期、AI エージェントによる変更の監査といった活用例を紹介します。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "Google、音声文字起こし特化の「Gemini Transcribe 1」発表　YouTubeの字幕も高精度に",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953",
-      "published_jst": "2026-12-11T12:32:56+09:00",
-      "summary": "Googleは、文字起こし特化型AIモデル「Gemini Transcribe 1」とリアルタイム用の「Gemini Transcribe Live 1」を発表した。精度向上とAPI料金の引き下げを実現し、開発者や企業向けに提供する。一般向けには同日からGeminiアプリとYouTubeの自動字幕に導入し、Chromeなどにも展開する。"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "アドビ、Museと連携。チャットからPhotoshopやAcrobatを直接操作",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2163985.html",
-      "published_jst": "2026-12-11T12:26:16+09:00",
-      "summary": "アドビは12月11日、MetaのAIエージェント「Muse」向けに、クリエイティブツールおよび生産性向上ツールを利用できる「Muse向けアドビコネクタ」の提供を開始した。あわせて、「Microsoft Copilot向けアドビコネクタ」の活用や、Anthropicの「Claude」向けアドビコネクタにおける画像編集機能の拡充も発表した。"
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-150030",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150030",
-      "published_jst": "2026-12-11T12:20:26.323000+09:00",
-      "summary": "Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the organization through the public API. The backend accepted such a token as long as it had not been revoked, and gave it administrator rights in the organization regardless of the role of the member who approved it. It did not check whether that member was still part of the organization, and removing a member did not revoke the tokens they had approved. A member who was removed or disabl"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "AI活用で浮いた時間、休憩・余暇に回らず　85％が別の仕事に　デンマーク2.5万人対象、2025年の調査",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900",
-      "published_jst": "2026-12-11T12:00:00+09:00",
-      "summary": "米シカゴ大学とデンマークのコペンハーゲン大学に所属する研究者らが2025年5月に発表した論文「Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI」は、生成AIの普及が労働者の賃金や労働時間、業務内容に与える影響を検証した研究報告だ。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "キヤノンフォトコン入賞作に“AI疑惑”→公式が否定する事態に　「中傷控えて」",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949",
-      "published_jst": "2026-12-11T11:40:18+09:00",
-      "summary": "キヤノンマーケティングジャパンは、「第60回キヤノンフォトコンテスト」の入賞作品について、生成AIを利用したものではないとする声明を出した。"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Aurora DSQL クラスターをポイントインタイムリカバリで保護する",
-      "url": "https://aws.amazon.com/jp/blogs/news/protect-aurora-dsql-clusters-with-point-in-time-recovery",
-      "published_jst": "2026-12-11T11:32:48+09:00",
-      "summary": "Amazon Aurora DSQL がネイティブのポイントインタイムリカバリ (PITR) に対応しました。1〜35 日の復旧期間内の任意のナノ秒時点に復元でき、1 TB のクラスターでも約 5 分で復元できます。本記事では、PITR の仕組み、有効化と復元の方法、IAM によるアクセス制御、料金を説明します。"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Karpenter v1.15: GPU 対応プロビジョニング、スマートなノード修復、その他の新機能",
-      "url": "https://aws.amazon.com/jp/blogs/news/karpenter-v1-15-gpu-aware-provisioning-smarter-node-repair-and-more",
-      "published_jst": "2026-12-11T11:28:44+09:00",
-      "summary": "Karpenter v1.15 では、GPU トポロジーとデバイスを考慮したノードプロビジョニング、PDB 対応のスマートなノード修復、コンソリデーション効率を高める Pod 削除コスト管理など、AI/ML ワークロードを含む本番 Kubernetes 環境向けの主要機能が追加されました。"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "オンライン試験、3人に1人が不正経験。最多手法は「生成AI」利用",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2163901.html",
-      "published_jst": "2026-12-11T11:23:51+09:00",
-      "summary": "サーティファイは、2027年1月の大学入学共通テストを前に、国内の大学入試や大学の定期試験、企業の採用・昇格試験、資格試験などにおける不正の実態を把握するため、会場試験経験者1,334名、オンライン試験経験者452名を対象としたインターネット調査を実施した。調査期間は12月4日〜12月8日。"
     }
   ]
 }
