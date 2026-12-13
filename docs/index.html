@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AIニュースダイジェスト (2026-12-13 JST)</title>
+  <title>AIニュースダイジェスト (2026-12-14 JST)</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="./assets/style.css?v=202612131535" />
-  <script src="./assets/theme.js?v=202612131535"></script>
-  <script src="./assets/push.js?v=202612131535" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=202612140600" />
+  <script src="./assets/theme.js?v=202612140600"></script>
+  <script src="./assets/push.js?v=202612140600" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -65,18 +65,18 @@
 
   <div class="container">
     <div class="meta-bar">
-      最終更新: 2026/12/13 15:35 JST / 掲載: 11件 / 除外: 20件（重複統合: 4件）
+      最終更新: 2026/12/14 06:00 JST / 掲載: 9件 / 除外: 10件（重複統合: 2件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>OpenAIが動画・音声直接理解や長期自律稼働に対応した「GPT-6.3 Astra」をリリースし、Google Cloudも「Geminiエージェント」を日本含むグローバルで展開</li>
+        <li>MCP関連ツール（NextCRM、fastCRW、chrome-devtools-axi）で認証や権限検証の不備による脆弱性（CVE）が3件公開され、要検証</li>
         
-        <li>AnthropicがAI研究開発自動化リスク評価を「不確実」へ引き上げて次期モデルの事前学習を延期し、元安全担当者らによる法制化要請など安全性・規制議論が加速</li>
+        <li>AnthropicがClaudeおよびClaude Codeユーザー490,074人に調査を実施し、最多の要望はAIの安全性であることが判明</li>
         
-        <li>Python向け高速JSONライブラリ「orjson」に未修正の重大な脆弱性が判明したほか、大阪の薬剤師による13言語対応の多言語問診AI開発など実務・開発双方で重要動向</li>
+        <li>AWSのFinOpsエージェントやMWAAとDuckDBの分析構成、OSSのDatasette Agent向けGraphQL連携など開発・運用基盤が更新</li>
         
       </ul>
     </section>
@@ -88,93 +88,29 @@
       <article class="card">
         <div class="card-header">
           
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">OpenAIが「GPT-6.3 Astra」をリリース、動画・音声直接理解や1日以上の自律稼働に対応<span class="date-pill">(12/12)</span></h3>
+            <h3 class="card-title">AWS Ops Agent for FinOpsがデータハブ（プレビュー）経由のコスト照会に対応<span class="date-pill">(12/13)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> OpenAIは最上位モデル「GPT-6.3 Astra」を発表し、動画・音声の直接理解や1日以上自律稼働するPersistent modeを導入した。標準速度ではChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置かれたほか、Terminal-Bench 4.1でGemini 4 NeonやClaude Fable 5.2を上回るスコアを記録した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> APIコスト据え置きのまま利用可能枠拡大と長時間エージェント稼働が可能になり、開発や専門業務の自動化適用範囲が広がる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#性能</span>
-              
-              <span class="badge-tag">#新機能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://openai.com/index/introducing-gpt-6-3-astra" target="_blank" rel="noopener noreferrer" title="Introducing GPT‑6.3 Astra">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">AnthropicがAI研究自動化のリスク評価を「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期<span class="date-pill">(12/11)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Anthropicは8月のリスク報告書を更新し、AI研究開発の自動化リスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、AIが後継AIを作る再帰的自己改善（RSI）により2028年末までに能力が急加速すると予測する経済モデルの分析論文も公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> フロンティアモデルの安全評価基準が厳格化されており、今後の新モデル提供スケジュールや安全ガイドラインの変化を注視する必要がある。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5" target="_blank" rel="noopener noreferrer" title="Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Google Cloudが「Geminiエージェント」を日本含め提供開始、Gemini 4 Neon最適化とガバナンス強化<span class="date-pill">(12/11)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Google Cloudは「Geminiエージェント」のグローバル提供を日本を含めて開始した。「Gemini 4 Neon」への最適化に加え、特化型AIの「minis」やMicrosoft Entra ID連携などのガバナンス機能を強化している。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 既存のID管理基盤と連携したエンタープライズ向けAIエージェントの国内導入・検証が進めやすくなる。</p>
+          <p class="field"><strong>概要:</strong> AWS Billing and Cost Managementのデータハブ（プレビュー）を活用し、AWS Ops Agent for FinOpsへリソースレベルのコストを質問する手順がAWS公式ブログで紹介された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> クラウド上のリソース単位の運用コストやAI関連費用の可視化を対話型エージェント経由で効率化できる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
               
-              <span class="badge-tag">#規約・安全</span>
+              <span class="badge-tag">#コスト</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html" target="_blank" rel="noopener noreferrer" title="もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/aws-cloud-financial-management-ask-aws-finops-agent-resource-level-cost-questions-with-aws-billing-and-cost-management-data-hub-preview" target="_blank" rel="noopener noreferrer" title="AWS Billing and Cost Management のデータハブ (プレビュー) を使って、AWS Ops Agent for FinOps にリソースレベルのコストを質問する">
                 元記事を参照 ↗
               </a>
             </div>
@@ -190,24 +126,55 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">LINE WORKSが「AiStudio」の料金プランを刷新、月額9,800円から提供<span class="date-pill">(12/11)</span></h3>
+            <h3 class="card-title">AWS、Amazon MWAAとDuckDBによる共有推論サービスのコスト配分分析パイプラインを紹介<span class="date-pill">(12/13)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> LINE WORKSは、LINE WORKSと連携可能な生成AIプラットフォーム「LINE WORKS AiStudio」の料金プランを月額9,800円からへと刷新し、機能アップデートを実施した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> すでにLINE WORKSを導入している中小規模組織において、生成AI活用の初期導入コストを見積もりやすくなる。</p>
+          <p class="field"><strong>概要:</strong> Amazon MWAA Provisioned環境のAirflowタスク内でDuckDBを実行し、共有推論サービスのショーバックを例にS3のParquetデータをAmazon S3 TablesのApache Icebergテーブルへ変換・発行する構成が公開された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 単一ワーカーで処理できるSQL中心の小〜中規模な推論利用量集計や分析ワークロードを軽量にオーケストレーションできる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#コスト</span>
+              <span class="badge-tag">#基盤</span>
               
-              <span class="badge-tag">#新機能</span>
+              <span class="badge-tag">#コスト</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2164105.html" target="_blank" rel="noopener noreferrer" title="LINE WORKS「AiStudio」が料金刷新、月額9,800円から">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/orchestrate-duckdb-analytics-pipelines-with-amazon-mwaa" target="_blank" rel="noopener noreferrer" title="Amazon MWAA で DuckDB 分析パイプラインをオーケストレーションする">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropicが約49万人のClaude利用者に意識調査、最多の要望はAIの安全性<span class="date-pill">(12/14)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AnthropicがClaudeおよびClaude Codeのユーザー490,074人を対象に生活への影響や同社への要望を調査したところ、最も多かった要求はAIの安全性であった。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 開発者や実務利用者の間でも安全性への関心が高く、今後の商用モデル提供におけるガバナンス重視の姿勢を裏付ける結果となっている。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety" target="_blank" rel="noopener noreferrer" title="Claude users’ biggest request is AI safety">
                 元記事を参照 ↗
               </a>
             </div>
@@ -223,95 +190,62 @@
       <article class="card">
         <div class="card-header">
           
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Python向け高速JSONライブラリ「orjson」に未修正の重大な脆弱性、削除やフォーク移行が推奨<span class="date-pill">(12/11)</span></h3>
+            <h3 class="card-title">Datasette向けGraphQLプラグインが「Datasette Agent」と連携、AIによるクエリ構築に対応<span class="date-pill">(12/12)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Trail of BitsによりPython/C製のJSONパーサライブラリ「orjson」に重大な脆弱性が発見されたが、メンテナによる修正版がリリースされていない。信頼できない外部由来のJSONを処理する用途では、利用の停止またはフォークである「meteorjson」への移行が推奨されている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 多くのPython製LLMツールやAPIバックエンドで依存関係に含まれやすいため、直ちに利用有無の棚卸しと代替対応が必要となる。</p>
+          <p class="field"><strong>概要:</strong> SQLite向けにGraphQLエンドポイントを追加する「datasette-graphql 3.2a0」が公開され、Datasette Agentとの統合によりAIの支援を受けながらGraphQLクエリの作成とテストが可能になった。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローカルやセルフホスト環境でSQLiteデータを扱う際、AIエージェントを活用したデータ抽出とAPI検証の手間を削減できる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/11/datasette-graphql" target="_blank" rel="noopener noreferrer" title="datasette-graphql 3.2a0">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Datasette向けにBluesky/AT Protocol認証プラグイン「datasette-auth-atproto 0.1」が公開<span class="date-pill">(12/13)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OSSデータツールDatasette向けの認証プラグイン「datasette-auth-atproto 0.1」がリリースされ、事前のOAuthプロバイダ設定なしでBlueskyやAT Protocol識別子によるサインインと権限管理に対応した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> セルフホスト型のデータ基盤やローカルAI連携ツールを公開する際の認証実装とアクセス制御を簡素化できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
               
               <span class="badge-tag">#規約・安全</span>
               
-              <span class="badge-tag">#基盤</span>
-              
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson" target="_blank" rel="noopener noreferrer" title="Unpatched critical vulnerabilities in orjson">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">サイコムがNVIDIA GB10搭載の小型AIスパコン「GIGABYTE AI TOP ATOM」を約198万円で発売<span class="date-pill">(12/11)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> サイコムはGIGABYTEの「AI TOP PC」の取り扱いを開始し、NVIDIA GB10を搭載した小型AIスーパーコンピューター「GIGABYTE AI TOP ATOM」を税込1,981,280円で発売した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> オンプレミスでローカルLLMを運用・検証したい組織向けの小型専用ハードウェアの選択肢が国内市場に増えた。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-              <span class="badge-tag">#コスト</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2164190.html" target="_blank" rel="noopener noreferrer" title="価格は約198万円。サイコム、小型AIスパコン「GIGABYTE AI TOP ATOM」発売">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">llama.cpp b13171が公開、fp16非対応デバイスでのVulkan向けLIGHTNING_INDEXERに対応<span class="date-pill">(12/11)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> ローカル推論基盤llama.cppのリリースb13171では、Vulkanバックエンドにおいてfp16非対応デバイスでのLIGHTNING_INDEXERサポートや共有メモリ最適化、1D k_tileの実装が追加された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 多様なGPU環境におけるローカルLLMの推論互換性とシェーダー処理効率が継続的に改善されている。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-              <span class="badge-tag">#性能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13171" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13171">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto" target="_blank" rel="noopener noreferrer" title="datasette-auth-atproto 0.1">
                 元記事を参照 ↗
               </a>
             </div>
@@ -332,79 +266,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">大阪の薬剤師が13言語対応の多言語問診AIを開発、訪日外国人の服薬事故防止へ<span class="date-pill">(12/13)</span></h3>
+            <h3 class="card-title">OSSのCRM「NextCRM」のMCPプロジェクトツールに権限検証不備の脆弱性（CVE-2026-102347）<span class="date-pill">(12/12)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 大阪の薬剤師が、訪日外国人患者の服薬事故を防ぐ目的で13言語に対応した多言語問診AIを開発した。言語の壁による聞き取り漏れや誤解を低減し、適切な服薬指導につなげる取り組みとなっている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 医療現場の課題起点で多言語対応の専用AIツールを実装・活用する実践例として注目される。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 訪日外国人患者への聞き取りや服薬指導時の意思疎通ミスを防ぐツールとして有用だが、実際の運用では要配慮個人情報の取り扱いと薬剤師による最終確認体制の確保が不可欠となる。
-          </div>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9RenRwRlRuNU9kZ2twNUVhZ3h5UnNWZzZyYlM1bzhvbGVMbnpaVHZtVmdxemp2ZnZXZVZWdF9USVBQWC1Mb1phMGRudGJsUEFDNlc3MTBiOGRHY1F6UmFGeElDS0NMdm14UTZZVFpQYWZnTTJoVDBDcFE3TDFodjA?oc=5" target="_blank" rel="noopener noreferrer" title="大阪の薬剤師が多言語問診AIを開発 13言語対応で訪日外国人の服薬事故防止へ（週刊大阪日日新聞） - Yahoo!ニュース">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">OpenAIとAnthropicの元安全担当者らがフロンティアAI開発減速の法制化を議員に要請<span class="date-pill">(12/13)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> OpenAIおよびAnthropicの元安全性担当従業員らが、企業間の競争圧力によって社内の安全対策が損なわれているとの懸念から、フロンティアAI開発を減速・規制する法制化を求めて議員へ働きかけを行っている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 主要AIラボの内部事情を知る関係者による規制推進の動きは、今後の法規制やコンプライアンス要件の強化につながる可能性がある。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers" target="_blank" rel="noopener noreferrer" title="Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">日立とSakana AIがサイバー防御・ソブリンAI分野で戦略的協業、フィジカルAIの安全実装へ<span class="date-pill">(12/11)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> 日立製作所とSakana AIは、フィジカルAIを社会インフラや産業領域へ安全に社会実装することを見据え、サイバーセキュリティおよび国産ソブリンAIに関する戦略的アライアンスを締結した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 国内の重要インフラや産業分野において、安全性とデータ主権を確保した国産AI基盤の整備が進む見通し。</p>
+          <p class="field"><strong>概要:</strong> NextCRM 0.18.0未満において、MCPツールがボード書き込み認可に読み取り用の判定を誤用する等の不備があり、MCP APIトークンを持つ低権限ユーザーが閲覧共有されたボードを改変・論理削除できる脆弱性が公開された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> MCP経由で業務データを操作する構成ではツール単位の読み書き認可分離が不可欠であり、該当環境は0.18.0以降への更新が求められる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -415,7 +283,73 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2164135.html" target="_blank" rel="noopener noreferrer" title="日立とSakana AI、サイバー防御やソブリンAI分野で協業 フィジカルAIの安全な社会実装を推進">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-102347" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-102347">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">AIエージェント向けMCPサーバー「fastCRW」に認証バイパスの脆弱性（CVE-2026-102288）<span class="date-pill">(12/12)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Rust製Webスクレイパー兼MCPサーバー「fastCRW」の0.26.1未満で、APIキー認証がAPIルータのみに適用され、サーキットブレーカーリセットやメトリクス取得エンドポイントが無認証で露出する脆弱性が報告された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 無認証の第三者による可用性妨害や内部テレメトリ漏洩のリスクがあるため、利用環境では0.26.1以降へのアップデートが必要となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-102288" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-102288">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">「chrome-devtools-mcp」ラッパーに無認証ループバックブリッジの脆弱性（CVE-2026-102343）<span class="date-pill">(12/12)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> chrome-devtools-mcpのAXI準拠ラッパー「chrome-devtools-axi」0.1.27未満で、常駐ループバックHTTPブリッジが認証やHost/Origin検証なしでChrome DevTools Protocolツールを公開・呼び出し可能にする脆弱性が公表された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローカル開発環境でブラウザ操作系MCPサーバーを稼働させる場合、不正なツール実行を防ぐため0.1.27以降への更新を確認する必要がある。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-102343" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-102343">
                 元記事を参照 ↗
               </a>
             </div>
@@ -431,22 +365,22 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">NTTデータがしんきん共同センターに共同利用型生成AIを提供、42信用金庫が利用開始<span class="date-pill">(12/11)</span></h3>
+            <h3 class="card-title">テトリス等のビデオゲームがAIによるサイバー攻撃の阻害に有効との研究報告<span class="date-pill">(12/14)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> NTTデータは、しんきん共同センター向けに共同利用型生成AIサービス「LITRON Generative Assistant on finposs」の提供を開始し、12月1日時点で42の信用金庫が同サービスを利用している。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 厳格なセキュリティが求められる金融業界において、業界共同利用型プラットフォームによる生成AI導入が実運用フェーズへ移行している。</p>
+          <p class="field"><strong>概要:</strong> 研究者らが、増加するAI駆動のサイバー攻撃に対抗する異色の手段として、テトリスのようなビデオゲームが攻撃を妨害する効果を持つことを報告した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 自律型AIエージェントによる攻撃手法に対する非従来型の防御アプローチとして今後の検証動向が注目される。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#基盤</span>
+              <span class="badge-tag">#規約・安全</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2164175.html" target="_blank" rel="noopener noreferrer" title="NTTデータ、しんきん共同センターに共同利用型生成AIサービスを提供 「LITRON Generative Assistant on finposs」">
+              <a class="source-link" href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks" target="_blank" rel="noopener noreferrer" title="Researchers found that video games like Tetris can hinder AI cyberattacks">
                 元記事を参照 ↗
               </a>
             </div>
@@ -458,7 +392,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-13 15:35 JST</span>
+      <span>最終ビルド: 2026-12-14 06:00 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>

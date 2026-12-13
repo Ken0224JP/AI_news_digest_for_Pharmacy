@@ -1,0 +1,154 @@
+{
+  "date_jst": "2026-12-14",
+  "highlights": [
+    "MCP関連ツール（NextCRM、fastCRW、chrome-devtools-axi）で認証や権限検証の不備による脆弱性（CVE）が3件公開され、要検証",
+    "AnthropicがClaudeおよびClaude Codeユーザー490,074人に調査を実施し、最多の要望はAIの安全性であることが判明",
+    "AWSのFinOpsエージェントやMWAAとDuckDBの分析構成、OSSのDatasette Agent向けGraphQL連携など開発・運用基盤が更新"
+  ],
+  "items": [
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "OSSのCRM「NextCRM」のMCPプロジェクトツールに権限検証不備の脆弱性（CVE-2026-102347）",
+      "published_mmdd": "12/12",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "NextCRM 0.18.0未満において、MCPツールがボード書き込み認可に読み取り用の判定を誤用する等の不備があり、MCP APIトークンを持つ低権限ユーザーが閲覧共有されたボードを改変・論理削除できる脆弱性が公開された。",
+      "impact": "MCP経由で業務データを操作する構成ではツール単位の読み書き認可分離が不可欠であり、該当環境は0.18.0以降への更新が求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-102347",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102347"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "AIエージェント向けMCPサーバー「fastCRW」に認証バイパスの脆弱性（CVE-2026-102288）",
+      "published_mmdd": "12/12",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Rust製Webスクレイパー兼MCPサーバー「fastCRW」の0.26.1未満で、APIキー認証がAPIルータのみに適用され、サーキットブレーカーリセットやメトリクス取得エンドポイントが無認証で露出する脆弱性が報告された。",
+      "impact": "無認証の第三者による可用性妨害や内部テレメトリ漏洩のリスクがあるため、利用環境では0.26.1以降へのアップデートが必要となる。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-102288",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102288"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "「chrome-devtools-mcp」ラッパーに無認証ループバックブリッジの脆弱性（CVE-2026-102343）",
+      "published_mmdd": "12/12",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "chrome-devtools-mcpのAXI準拠ラッパー「chrome-devtools-axi」0.1.27未満で、常駐ループバックHTTPブリッジが認証やHost/Origin検証なしでChrome DevTools Protocolツールを公開・呼び出し可能にする脆弱性が公表された。",
+      "impact": "ローカル開発環境でブラウザ操作系MCPサーバーを稼働させる場合、不正なツール実行を防ぐため0.1.27以降への更新を確認する必要がある。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-102343",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102343"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AWS Ops Agent for FinOpsがデータハブ（プレビュー）経由のコスト照会に対応",
+      "published_mmdd": "12/13",
+      "tags": [
+        "新機能",
+        "コスト"
+      ],
+      "summary": "AWS Billing and Cost Managementのデータハブ（プレビュー）を活用し、AWS Ops Agent for FinOpsへリソースレベルのコストを質問する手順がAWS公式ブログで紹介された。",
+      "impact": "クラウド上のリソース単位の運用コストやAI関連費用の可視化を対話型エージェント経由で効率化できる。",
+      "pharmacy_perspective": null,
+      "source_title": "AWS Billing and Cost Management のデータハブ (プレビュー) を使って、AWS Ops Agent for FinOps にリソースレベルのコストを質問する",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/aws-cloud-financial-management-ask-aws-finops-agent-resource-level-cost-questions-with-aws-billing-and-cost-management-data-hub-preview"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AWS、Amazon MWAAとDuckDBによる共有推論サービスのコスト配分分析パイプラインを紹介",
+      "published_mmdd": "12/13",
+      "tags": [
+        "基盤",
+        "コスト"
+      ],
+      "summary": "Amazon MWAA Provisioned環境のAirflowタスク内でDuckDBを実行し、共有推論サービスのショーバックを例にS3のParquetデータをAmazon S3 TablesのApache Icebergテーブルへ変換・発行する構成が公開された。",
+      "impact": "単一ワーカーで処理できるSQL中心の小〜中規模な推論利用量集計や分析ワークロードを軽量にオーケストレーションできる。",
+      "pharmacy_perspective": null,
+      "source_title": "Amazon MWAA で DuckDB 分析パイプラインをオーケストレーションする",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/orchestrate-duckdb-analytics-pipelines-with-amazon-mwaa"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Anthropicが約49万人のClaude利用者に意識調査、最多の要望はAIの安全性",
+      "published_mmdd": "12/14",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "AnthropicがClaudeおよびClaude Codeのユーザー490,074人を対象に生活への影響や同社への要望を調査したところ、最も多かった要求はAIの安全性であった。",
+      "impact": "開発者や実務利用者の間でも安全性への関心が高く、今後の商用モデル提供におけるガバナンス重視の姿勢を裏付ける結果となっている。",
+      "pharmacy_perspective": null,
+      "source_title": "Claude users’ biggest request is AI safety",
+      "source_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Datasette向けGraphQLプラグインが「Datasette Agent」と連携、AIによるクエリ構築に対応",
+      "published_mmdd": "12/12",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "SQLite向けにGraphQLエンドポイントを追加する「datasette-graphql 3.2a0」が公開され、Datasette Agentとの統合によりAIの支援を受けながらGraphQLクエリの作成とテストが可能になった。",
+      "impact": "ローカルやセルフホスト環境でSQLiteデータを扱う際、AIエージェントを活用したデータ抽出とAPI検証の手間を削減できる。",
+      "pharmacy_perspective": null,
+      "source_title": "datasette-graphql 3.2a0",
+      "source_url": "https://simonwillison.net/2026/Dec/11/datasette-graphql"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Datasette向けにBluesky/AT Protocol認証プラグイン「datasette-auth-atproto 0.1」が公開",
+      "published_mmdd": "12/13",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "OSSデータツールDatasette向けの認証プラグイン「datasette-auth-atproto 0.1」がリリースされ、事前のOAuthプロバイダ設定なしでBlueskyやAT Protocol識別子によるサインインと権限管理に対応した。",
+      "impact": "セルフホスト型のデータ基盤やローカルAI連携ツールを公開する際の認証実装とアクセス制御を簡素化できる。",
+      "pharmacy_perspective": null,
+      "source_title": "datasette-auth-atproto 0.1",
+      "source_url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "テトリス等のビデオゲームがAIによるサイバー攻撃の阻害に有効との研究報告",
+      "published_mmdd": "12/14",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "研究者らが、増加するAI駆動のサイバー攻撃に対抗する異色の手段として、テトリスのようなビデオゲームが攻撃を妨害する効果を持つことを報告した。",
+      "impact": "自律型AIエージェントによる攻撃手法に対する非従来型の防御アプローチとして今後の検証動向が注目される。",
+      "pharmacy_perspective": null,
+      "source_title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks"
+    }
+  ],
+  "excluded_count": 10,
+  "merged_count": 2
+}
