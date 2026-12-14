@@ -25,7 +25,6 @@ jobs:
       - name: Fetch latest AI & medical DX news
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          LOOKBACK_HOURS: 48
         run: python src/fetch.py
 
       - name: Summarize & classify with Gemini API
