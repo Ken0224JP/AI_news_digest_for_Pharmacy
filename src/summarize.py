@@ -40,6 +40,7 @@ TRACKING_QUERY_KEYS = {
     "ref_url",
 }
 
+
 class NewsItem(BaseModel):
     category: Literal[
         "企業・クローズドAI",
@@ -102,6 +103,7 @@ SYSTEM_INSTRUCTION = """あなたはAI技術動向および医療・調剤薬局
 - プロンプトに「直近の掲載済み記事タイトル一覧」が渡された場合、別メディアによる同一ニュースの再掲・焼き直しは原則除外し、`excluded_count` に含める。ただし、パッチ公開・正式リリース・新たな被害拡大・大幅な仕様変更など明確な続報・新情報がある場合のみ採用する。
 """
 
+
 def normalize_url(url: str) -> str:
     """トラッキングパラメータとフラグメントを除いた正規化URLを返す."""
     parsed = urlparse((url or "").strip())
@@ -126,7 +128,7 @@ def load_recent_published(
     url_days: int = DEDUP_URL_DAYS,
     title_days: int = DEDUP_TITLE_DAYS,
 ) -> tuple[set[str], list[str]]:
-    """当日より前の過去ダイジェストから、掲載済み正規化URL集合と直近タイトル一覧を返す."""
+    """当日既存分を含む過去ダイジェストから、掲載済み正規化URL集合と直近タイトル一覧を返す."""
     if not DIGESTS_DIR.exists():
         return set(), []
 
@@ -142,8 +144,8 @@ def load_recent_published(
             file_date = datetime.strptime(path.stem, "%Y-%m-%d").date()
         except ValueError:
             continue
-        # 当日分および未来日付はスキップ（同日再実行時の自己除外を防止）
-        if file_date >= today_dt:
+        # 未来日付のみスキップ（当日既存分は同日複数回実行時の重複除外対象に含める）
+        if file_date > today_dt:
             continue
         if file_date < url_cutoff and file_date < title_cutoff:
             break
@@ -165,6 +167,41 @@ def load_recent_published(
                     recent_titles.append(f"[{path.stem}] {title}")
 
     return published_urls, recent_titles
+
+
+def merge_daily_digest(existing: dict, incoming: dict) -> dict:
+    """同日の既存アーカイブに今回の新着ダイジェストをマージして返す."""
+    seen_urls: set[str] = set()
+    merged_items: list[dict] = []
+
+    # 新着を先に、既存を後に並べてURL重複を排除
+    for item in incoming.get("items", []) + existing.get("items", []):
+        norm = normalize_url(item.get("source_url", ""))
+        if norm and norm in seen_urls:
+            continue
+        if norm:
+            seen_urls.add(norm)
+        merged_items.append(item)
+
+    importance_rank = {"要検証": 0, "把握のみ": 1}
+    merged_items.sort(key=lambda x: importance_rank.get(x.get("importance", ""), 9))
+
+    # ハイライトは新着を先頭に重複排除して統合
+    merged_highlights: list[str] = []
+    for hl in incoming.get("highlights", []) + existing.get("highlights", []):
+        if hl and hl not in merged_highlights:
+            merged_highlights.append(hl)
+
+    return {
+        "date_jst": incoming.get("date_jst") or existing.get("date_jst", ""),
+        "highlights": merged_highlights,
+        "items": merged_items,
+        "excluded_count": int(existing.get("excluded_count", 0))
+        + int(incoming.get("excluded_count", 0)),
+        "merged_count": int(existing.get("merged_count", 0))
+        + int(incoming.get("merged_count", 0)),
+    }
+
 
 def select_balanced_items(items: list[dict], max_total: int) -> list[dict]:
     """カテゴリとソースの偏りを防ぎつつ、新しい記事を優先して最大max_total件を抽出する."""
@@ -342,7 +379,7 @@ def main() -> None:
         if not items:
             raise RuntimeError("収集記事が0件のため要約を中断しました。")
 
-        # 第1段階：過去7日分の掲載済みURLと一致する記事を機械的に除外
+        # 第1段階：過去7日分（当日既存分含む）の掲載済みURLと一致する記事を機械的に除外
         published_urls, recent_titles = load_recent_published(today_jst)
         deduped_items: list[dict] = []
         pre_excluded_count = 0
@@ -402,10 +439,26 @@ def main() -> None:
     digest_dict["items"].sort(key=lambda x: importance_rank.get(x["importance"], 9))
 
     out_dated = DIGESTS_DIR / f"{today_jst}.json"
-    formatted = json.dumps(digest_dict, ensure_ascii=False, indent=2)
-    out_dated.write_text(formatted, encoding="utf-8")
-    LATEST_PATH.write_text(formatted, encoding="utf-8")
-    print(f"[INFO] 要約完了: {len(digest_dict['items'])}件 -> {out_dated}")
+    if not args.mock and out_dated.exists():
+        try:
+            existing_digest = json.loads(out_dated.read_text(encoding="utf-8"))
+            archive_dict = merge_daily_digest(existing_digest, digest_dict)
+        except Exception as exc:
+            print(f"[WARN] 既存当日ファイルのマージに失敗したため上書きします: {exc}")
+            archive_dict = digest_dict
+    else:
+        archive_dict = digest_dict
+
+    out_dated.write_text(
+        json.dumps(archive_dict, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    LATEST_PATH.write_text(
+        json.dumps(digest_dict, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    print(
+        f"[INFO] 要約完了: 最新号 {len(digest_dict['items'])}件 / "
+        f"当日アーカイブ合計 {len(archive_dict['items'])}件 -> {out_dated}"
+    )
 
 
 if __name__ == "__main__":
