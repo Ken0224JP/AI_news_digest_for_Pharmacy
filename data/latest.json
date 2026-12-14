@@ -1,199 +1,184 @@
 {
   "date_jst": "2026-12-14",
   "highlights": [
-    "JPCERT/CCがAIエージェントを用いた.NET Framework脆弱性（CVE-2026-142748）の悪用を警告したほか、PFNの不正アクセスによるPFCP停止やPydantic AI・Agenta・Concord-mcpの脆弱性など、AI基盤・周辺ツールのセキュリティ事案が相次いだ",
-    "AWSがAmazon Bedrockの日本クロスリージョン推論でのClaude Sonnet 5.5提供やOpenAIモデルのWeb検索対応、ISO/IEC 42001監査完了に伴うAIエージェント認証拡大を発表した",
-    "中谷薬局による顧客カルテへの自律型AI実装やNECの200体超AI社員統治センター「AIOC」稼働など、現場接客・企業統治におけるエージェント実運用事例が具体化した"
+    "MCP関連ツール（Homarr、mcp-shell-server）において、未認証でのAPIキー取得や許可リスト回避による外部コマンド実行につながる脆弱性が相次いで公開された。",
+    "オープン領域ではDeepSeekがComputer Use対応・高速化を図った「V4.1-Flash-1214」を公開し、llama.cppも最新ビルドでVulkanやHexagon向けの最適化を進めた。",
+    "企業・産業領域ではAWS東京リージョンでのSAP GROW提供やDeepMindの電力網制御モデル、構造設計AIエージェントなど実業務への組み込みが進展した。"
   ],
   "items": [
     {
-      "category": "企業・クローズドAI",
+      "category": "ローカル・オープンAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "AWS、Bedrock日本クロスリージョン推論でのClaude Sonnet 5.5提供など週間アップデートを発表",
+      "title": "DeepSeekが「V4.1-Flash-1214」を公開、Computer Use対応とエージェント高速化を実現",
       "published_mmdd": "12/14",
       "tags": [
         "新機能",
-        "基盤"
-      ],
-      "summary": "Amazon Bedrockにおいて「Claude Sonnet 5.5」が日本クロスリージョン推論で利用可能になり、bedrock-runtimeエンドポイントのOpenAI GPTモデルがWeb Searchに対応した。あわせてBedrock新コンソールやAWS Quickの音声会話プレビュー、Amazon SESのAIメール返信機能「Autonomous Replies」などが発表された。",
-      "impact": "日本国内環境からClaude Sonnet 5.5のクロスリージョン推論やOpenAIモデルのWeb検索連携を直接利用できるため、本番RAGやエージェント構成の選択肢が広がります。",
-      "pharmacy_perspective": null,
-      "source_title": "週刊AWS – 2026/12/07週",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261207"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "OSSエージェント基盤「Pydantic AI」にローカルURL取得やS3読み取りを誘発する脆弱性（CVE-2026-149781）",
-      "published_mmdd": "12/12",
-      "tags": [
-        "規約・安全",
-        "基盤"
-      ],
-      "summary": "Pydantic AIにおいてツール返却値やCodeModeスニペットなどのデータ形状からファイル型へ復元する処理に脆弱性が見つかった。第三者が制御するデータを通じて、アプリケーションのローカルネットワーク上のURLダウンロードや認証情報を用いたs3://オブジェクト読み取りを誘発し得る。",
-      "impact": "Pydantic AIで外部ツールやコード実行を扱うエージェントを運用している場合、SSRFやクラウド認証情報悪用を防ぐため直ちに修正バージョンや対策状況の確認が必要です。",
-      "pharmacy_perspective": null,
-      "source_title": "NVD CVE-2026-149781",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149781"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "LLMOpsプラットフォーム「Agenta」のVertex AI認証処理にSSRF脆弱性（CVE-2026-150261）",
-      "published_mmdd": "12/12",
-      "tags": [
-        "規約・安全",
-        "基盤"
-      ],
-      "summary": "Agentaのバージョン0.119.0以上0.133.3未満において、LLMゲートウェイのVertex AI認証でサービスアカウントのtoken_uri検証が1度しか行われないSSRF脆弱性が報告された。認証済みワークスペースユーザーがリダイレクトやDNSリバインディングを悪用し、内部ネットワークやクラウドメタデータサービスへアクセスさせる恐れがある。",
-      "impact": "セルフホスト等でAgentaを利用している開発環境では、メタデータ漏えいを防ぐためバージョン0.133.3以降へのアップデートが推奨されます。",
-      "pharmacy_perspective": null,
-      "source_title": "NVD CVE-2026-150261",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150261"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "JPCERT/CCが警告：AIエージェントを用いた.NET Framework脆弱性（CVE-2026-142748）の悪用事例を確認",
-      "published_mmdd": "12/14",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "JPCERTコーディネーションセンターは、リモートコード実行が可能な.NET Frameworkの脆弱性（CVE-2026-142748）について、AIエージェントを用いた探索や実際の悪用が確認されていると警告した。同センターは早急な対策の実施を呼びかけている。",
-      "impact": "AIエージェントによる脆弱性探索・攻撃の自動化が現実化しており、Windowsおよび.NET Framework稼働端末のパッチ適用を優先的に確認する必要があります。",
-      "pharmacy_perspective": null,
-      "source_title": "AIエージェントを用い.NET Frameworkの脆弱性を攻撃する悪用事例が明らかに",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164672.html"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "Preferred Networksに不正アクセス、ソースコードや顧客情報漏えいの懸念で法人向けAIクラウド「PFCP」停止",
-      "published_mmdd": "12/14",
-      "tags": [
-        "規約・安全",
-        "基盤"
-      ],
-      "summary": "Preferred Networks（PFN）は開発者向けシステムのアカウントが第三者に不正取得され、ソースコードや顧客情報が漏えいした可能性があるとして法人向けAIクラウド「PFCP」を停止した。",
-      "impact": "国内AI計算基盤の利用企業・取引先はPFCP停止に伴う業務影響や情報漏えいの範囲、アカウント認証管理の再点検が求められます。",
-      "pharmacy_perspective": null,
-      "source_title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止",
-      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "MCP対応ツール「Concord-mcp」に暗号化ダウングレード脆弱性（CVE-2026-150263）、平文送信のリスク",
-      "published_mmdd": "12/12",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "Concord-mcpのバージョン0.3.0以上0.7.2未満に、悪意あるConcordサーバーがルーム情報の応答でe2ee=falseを返すことでエンドツーエンド暗号化を無効化できる脆弱性が存在する。concord_join等の実行時に暗号化IDが上書きされ、以降のメッセージやファイルが平文で送信される恐れがある。",
-      "impact": "MCP経由で機密データをやり取りする構成では、サーバー側の応答を盲信しない暗号化検証と0.7.2以降への更新が不可欠です。",
-      "pharmacy_perspective": null,
-      "source_title": "NVD CVE-2026-150263",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150263"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "AWS、ISO/IEC 42001:2023監査を指摘事項なしで完了し「AWS DevOps Agent」「Kiro」を認証対象に追加",
-      "published_mmdd": "12/14",
-      "tags": [
-        "規約・安全",
-        "基盤"
-      ],
-      "summary": "AWSは2026年11月にAIマネジメントシステム規格ISO/IEC 42001:2023の2回目サーベイランス審査を指摘事項なしで完了し、AWS DevOps Agentを認証対象へ追加した。さらにISO各規格およびCSA STAR CCM v4.0の認証範囲にもAWS DevOps AgentとKiroの2サービスが新たに加わった。",
-      "impact": "クラウド上のAIエージェントや開発支援ツールを企業導入する際のコンプライアンス確認・セキュリティ審査で参照できる公式証跡が拡充されました。",
-      "pharmacy_perspective": null,
-      "source_title": "AWS が ISO/IEC 42001:2023 (AI マネジメントシステム) の 2 回目のサーベイランス審査を完了",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/aws-completed-its-second-iso-iec-420012023-surveillance-audit"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "OpenAI、未公開AIモデルでリーマン予想やabc予想の証明を試みた論文原稿12本を公開",
-      "published_mmdd": "12/14",
-      "tags": [
         "性能"
       ],
-      "summary": "OpenAIはGitHubの「openai/math」リポジトリを更新し、未公開の社内AIモデルが「拡張リーマン予想」「abc予想」「シャヌエル予想」などの証明を試みたとする論文原稿12本とLeanによる形式化資料を公開した。同社はこれらを完成論文ではなく生の研究データと位置付けている。",
-      "impact": "AIによる数学的推論とLean形式検証の自動化が未解決問題の研究領域に踏み込みつつあり、今後の検証結果がフロンティアモデルの推論能力評価に影響します。",
+      "summary": "DeepSeekは新たに「DeepSeek V4.1-Flash-1214」をリリースし、PC操作を行うComputer Use機能に対応するとともに、エージェントタスクの完了速度を向上させたと発表した。",
+      "impact": "オープン系・軽量モデルのComputer Use対応と推論高速化により、自律型エージェントの運用コストや応答速度の改善が期待できる。",
       "pharmacy_perspective": null,
-      "source_title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992"
+      "source_title": "DeepSeek Releases V4.1-Flash-1214 with Computer Use Support - Unite.AI",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWl0ZHU0cVdNXzhSR3VOOVlMMFBGRXc1M1l6eDlSX09ZSUlJX0hOWm1EQjhFZVZPbm8zaVcwMHU4OTBYQUdSb3AzR2lMSVJsY2F3bU9lcGtzVTBBRE9JN0M3blB2N0JOUTZnYnFnc3VCRUtScjc0YkNxLW5kWVUtdGFKQW1oSzFV?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13265公開、VulkanのオンデマンドシェーダコンパイルやHexagon HVX最適化に対応",
+      "published_mmdd": "12/14",
+      "tags": [
+        "基盤",
+        "性能"
+      ],
+      "summary": "llama.cppの最新リリースb13263〜b13265が公開され、b13265ではShadercを用いたVulkanシェーダのオンデマンドコンパイルおよびSPIR-Vのパイプライン間キャッシュに対応した。またb13264ではHexagon HVX向けのINT8演算やFlash Attention最適化、b13263ではTurnip Adreno 6xx環境でのq8_1行列積の不具合回避が実装された。",
+      "impact": "Vulkan環境やQualcomm Hexagon搭載エッジデバイスにおけるローカルLLM推論の起動効率、演算性能、安定性の向上が見込まれる。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13265",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13265"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "HomarrにMCP OAuth認可のCSRF脆弱性（CVE-2026-72002）、未認証でAPIキー取得の恐れ",
+      "published_mmdd": "12/12",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Homarr 1.65.0以降2.5.0未満において、MCP OAuth認可エンドポイント（GET /api/mcp/oauth/authorize）が同意確認やOrigin検証を行わずに認可コードを発行し、動的クライアント登録も未認証で可能なため、未認証の攻撃者がログイン済みユーザーに紐づく永続APIキーを取得できるCSRF脆弱性（CVE-2026-72002）が報告された。",
+      "impact": "HomarrをMCP連携環境で利用している場合は早急に2.5.0以降へのアップデートと発行済みAPIキーの棚卸しが必要となる。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-72002",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72002"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "「mcp-shell-server」にGit引数検証バイパスの脆弱性（CVE-2026-85735）、外部コマンド実行のリスク",
+      "published_mmdd": "12/12",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "コマンドの許可リスト制御を行うMCPサーバー「mcp-shell-server」の1.1.2未満において、gitコマンドが許可されている場合にgit -cのcore.fsmonitorやdiff.externalなどの設定キーを検証が防ぎきれず、外部コマンドを起動できてしまう脆弱性（CVE-2026-85735）が公開された。",
+      "impact": "AIエージェントに限定的なシェル実行権限を付与する構成では、1.1.2以降への更新とALLOW_COMMANDSでのgit許可設定の見直しが不可欠である。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-85735",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85735"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Anthropic、Claudeユーザー約49万人へのAIインタビュー結果公開——先進地域で「より安全なAI」が最多要望",
+      "title": "SAPのクラウドERP「SAP GROW」がAWS東京リージョンで提供開始、MCP連携シナリオも紹介",
       "published_mmdd": "12/14",
       "tags": [
-        "規約・安全"
+        "基盤",
+        "新機能"
       ],
-      "summary": "Anthropicは180カ国のClaudeおよびClaude Codeユーザー490,074人を対象に実施した大規模AIインタビュー調査の結果を公開した。同社への要望では北米・欧州・東アジアで「より安全なAI」が最多となった一方、アフリカ・中南米では料金引き下げなどアクセス改善が首位となった。",
-      "impact": "地域によって安全性重視とコスト・アクセス重視のニーズが二分されており、AIベンダーのモデル設計や価格戦略の方向性を読み解く参考になります。",
+      "summary": "SAPのパブリッククラウドERP「SAP GROW」がAWSアジアパシフィック（東京）リージョンで一般提供を開始し、APJ 12市場向けに低レイテンシーと複数AZによる高い回復性を実現した。あわせてAmazon SESやAWS IoT SiteWise、AWS for SAP MCP Serverとの連携を含む導入シナリオも公開された。",
+      "impact": "国内インフラ上でのERP稼働とMCPサーバー連携により、日本企業の基幹業務データと生成AIエージェントの統合運用を検討しやすくなる。",
       "pharmacy_perspective": null,
-      "source_title": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986"
+      "source_title": "SAP のパブリッククラウド ERP「SAP GROW」が AWS アジアパシフィック（東京）リージョンで利用可能に",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/sap-grow-saps-public-cloud-erp-is-now-available-on-aws-in-the-asia-pacific-tokyo-region"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Google DeepMind、電力網の混雑をミリ秒単位で緩和する「CANOS-PST」「CANOS-Switch」を発表",
+      "published_mmdd": "12/11",
+      "tags": [
+        "新機能",
+        "性能"
+      ],
+      "summary": "Google DeepMindは、電力系統の運用者が送電網の混雑をミリ秒単位で解消できるよう支援する「CANOS-PST」および「CANOS-Switch」を発表した。",
+      "impact": "高速なリアルタイム制御が求められるエネルギーインフラ領域において、AIモデルの産業実装が前進した事例として注目される。",
+      "pharmacy_perspective": null,
+      "source_title": "Easing power grid congestion",
+      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "オープンソースCLI「shot-scraper」がvideoコマンドを追加、AIエージェントの操作動画をYAMLで自動録画",
-      "published_mmdd": "12/14",
+      "title": "Datasette向け「datasette-graphql 3.2a0」公開、Datasette Agentによるクエリ作成支援に対応",
+      "published_mmdd": "12/12",
       "tags": [
         "新機能",
         "基盤"
       ],
-      "summary": "Simon Willison氏が開発するWebページ操作・スクリーンショット用CLIツール「shot-scraper」に「shot-scraper video」コマンドが追加された。Webサイトに対する一連の操作手順をYAML形式で記述することで、AIエージェントなどが作業内容を動画として自動記録できる。",
-      "impact": "ブラウザ操作を伴うAIエージェントの動作確認やE2Eテストの証跡を残す軽量なローカルツールとして開発現場で活用できます。",
+      "summary": "SQLiteデータ向けにGraphQLエンドポイントを提供するプラグイン「datasette-graphql 3.2a0」がリリースされ、Datasette Agentと併用することでAIエージェントがGraphQLクエリの作成とテストを支援するツール群が追加された。",
+      "impact": "ローカルおよび小規模データベースに対する自然言語からのクエリ構築・検証ワークフローの自動化に役立つ。",
       "pharmacy_perspective": null,
-      "source_title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "source_url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video"
+      "source_title": "datasette-graphql 3.2a0",
+      "source_url": "https://simonwillison.net/2026/Dec/11/datasette-graphql"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
-      "pharmacy_flag": true,
-      "title": "中谷薬局が顧客カルテに自律型AIを実装、蓄積データの活用で対面接客を強化",
+      "pharmacy_flag": false,
+      "title": "アクセンチュア、AIエージェントの権限逸脱を「新たな経営リスク」と指摘",
+      "published_mmdd": "12/14",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "アクセンチュアのAI事業責任者である保科学世氏は、マルチベンダーのAIエージェント活用においてガバナンスが不十分な場合に生じる権限逸脱、情報漏えい、予算超過を「新たな経営リスク」と位置づけ、統制の重要性を解説した。",
+      "impact": "業務へのエージェント導入拡大に伴い、技術的な権限分離とコスト・アクセス管理のガバナンス設計が経営課題として顕在化している。",
+      "pharmacy_perspective": null,
+      "source_title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "FAI、設計変更とシミュレーションを自律反復する構造設計AIエージェント「Φ-DesignAgent」を発表",
       "published_mmdd": "12/14",
       "tags": [
         "新機能"
       ],
-      "summary": "中谷薬局の代表取締役・薬剤師である池嶋謙氏は、顧客カルテに自律型AIを実装し、蓄積された顧客データの活用によって対面接客の質を高める取り組みを進めている。",
-      "impact": "薬局現場の既存カルテ資産と自律型AIを組み合わせ、対面コミュニケーションの補助に活かす実践例として参考になります。",
-      "pharmacy_perspective": "顧客カルテや要配慮個人情報を自律型AIに連携させる際は、外部送信の有無やアクセス権限管理など医療情報システムの安全管理基準に沿った運用設計が前提となります。",
-      "source_title": "中谷薬局 代表取締役・薬剤師 池嶋謙氏、顧客カルテに自律型AIを実装～蓄積データの活用で対面接客に磨き - 週刊粧業オンライン",
-      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mY0xhQlkxbXA0QnBIU2lKbjdBU3YzQUoxVG13cWNYeE1VUkdyOG1aNWd3dGNiWGs2OGJUYW9Tc1NWR0hpQkZKTHZ0YmlCVFVKVDhmbGZnMlRSdw?oc=5"
+      "summary": "FAIは構造設計向けAIエージェント「Φ-DesignAgent」を発表し、既存CADデータと要件書を基にAIが設計変更とシミュレーションを反復して複数案を生成し、製法制約を考慮した編集可能なCADデータと考察レポートを出力できるとした。",
+      "impact": "テキストやコード生成にとどまらず、シミュレーション検証ループを組み込んだ専門エンジニアリング領域へのエージェント適用が広がっている。",
+      "pharmacy_perspective": null,
+      "source_title": "AIが性能を確かめながらCADを修正",
+      "source_url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "NEC、200体超のAI社員を人が統治する「AIOC」を稼働——新規商談額4.1倍の成果",
+      "title": "GitHub「2026年版Octoverseレポート」、AI定着を背景に日本の開発者数が世界第5位規模へ増加",
       "published_mmdd": "12/14",
       "tags": [
-        "新機能",
-        "規約・安全"
+        "基盤"
       ],
-      "summary": "NECは12月14日、8月設立の「コーポレートAI・Workforce部門」において200体超に拡大したAI社員を人が統治する専門組織「AIOC」を新設し、12月から運用開始したと発表した。AIがAI社員を生む仕組みも取り入れ、新規商談額4.1倍の成果を上げている。",
-      "impact": "多数の自律型AIエージェントを業務部門へ展開する際に、人間側が統治・監視する運用センター（AIOC）を置くガバナンスモデルの実践例となります。",
+      "summary": "GitHubは「2026年版Octoverseレポート」を発表し、AI活用の定着によりソフトウェア開発者の裾野が広がり、日本国内のGitHub利用開発者数が大幅に増加して世界第5位の規模に達したと報告した。",
+      "impact": "AI支援開発の普及が国内の開発人口拡大を牽引しており、企業内での内製化や開発ワークフロー整備の重要性がさらに高まっている。",
       "pharmacy_perspective": null,
-      "source_title": "NEC、200体超のAI社員を人が統治する「AIOC」を稼働 新規商談額4.1倍の成果、AIがAI社員を生む仕組みも",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164602.html"
+      "source_title": "AI使用が定着し誰もがソフトウェア開発者に！ GitHubを利用する日本の開発者数が劇的に増加し世界第5位の規模に",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164581.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "米国雇用データ分析論文：生成AIの影響が大きい職種で初任給が11%減少",
+      "published_mmdd": "12/14",
+      "tags": [
+        "コスト"
+      ],
+      "summary": "スペインのナバーラ大学などの研究チームによる米国雇用データの分析論文「The Wage Effects of Generative AI」において、生成AIへの曝露度が高い職種ではChatGPT公開後に初任給が11%減少し、転職の減少や賃金交渉での企業側優位化が見られたことが報告された。",
+      "impact": "生成AIの普及が労働市場の採用単価や人材流動性に具体的な構造変化をもたらしている定量的データとして参照できる。",
+      "pharmacy_perspective": null,
+      "source_title": "生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950"
     }
   ],
-  "excluded_count": 50,
-  "merged_count": 2
+  "excluded_count": 56,
+  "merged_count": 4
 }

@@ -8,9 +8,9 @@
   <link rel="manifest" href="../manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="../assets/style.css?v=202612142043" />
-  <script src="../assets/theme.js?v=202612142043"></script>
-  <script src="../assets/push.js?v=202612142043" defer></script>
+  <link rel="stylesheet" href="../assets/style.css?v=202612142224" />
+  <script src="../assets/theme.js?v=202612142224"></script>
+  <script src="../assets/push.js?v=202612142224" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -66,12 +66,18 @@
 
   <div class="container">
     <div class="meta-bar">
-      アーカイブ: 2026-12-14 JST / 掲載: 12件 / 除外: 50件（重複統合: 2件）
+      アーカイブ: 2026-12-14 JST / 掲載: 23件 / 除外: 106件（重複統合: 6件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
+        
+        <li>MCP関連ツール（Homarr、mcp-shell-server）において、未認証でのAPIキー取得や許可リスト回避による外部コマンド実行につながる脆弱性が相次いで公開された。</li>
+        
+        <li>オープン領域ではDeepSeekがComputer Use対応・高速化を図った「V4.1-Flash-1214」を公開し、llama.cppも最新ビルドでVulkanやHexagon向けの最適化を進めた。</li>
+        
+        <li>企業・産業領域ではAWS東京リージョンでのSAP GROW提供やDeepMindの電力網制御モデル、構造設計AIエージェントなど実業務への組み込みが進展した。</li>
         
         <li>JPCERT/CCがAIエージェントを用いた.NET Framework脆弱性（CVE-2026-142748）の悪用を警告したほか、PFNの不正アクセスによるPFCP停止やPydantic AI・Agenta・Concord-mcpの脆弱性など、AI基盤・周辺ツールのセキュリティ事案が相次いだ</li>
         
@@ -112,6 +118,72 @@
             </div>
             <div class="card-links">
               <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/aws-weekly-20261207" target="_blank" rel="noopener noreferrer" title="週刊AWS – 2026/12/07週">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">SAPのクラウドERP「SAP GROW」がAWS東京リージョンで提供開始、MCP連携シナリオも紹介<span class="date-pill">(12/14)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> SAPのパブリッククラウドERP「SAP GROW」がAWSアジアパシフィック（東京）リージョンで一般提供を開始し、APJ 12市場向けに低レイテンシーと複数AZによる高い回復性を実現した。あわせてAmazon SESやAWS IoT SiteWise、AWS for SAP MCP Serverとの連携を含む導入シナリオも公開された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 国内インフラ上でのERP稼働とMCPサーバー連携により、日本企業の基幹業務データと生成AIエージェントの統合運用を検討しやすくなる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/sap-grow-saps-public-cloud-erp-is-now-available-on-aws-in-the-asia-pacific-tokyo-region" target="_blank" rel="noopener noreferrer" title="SAP のパブリッククラウド ERP「SAP GROW」が AWS アジアパシフィック（東京）リージョンで利用可能に">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Google DeepMind、電力網の混雑をミリ秒単位で緩和する「CANOS-PST」「CANOS-Switch」を発表<span class="date-pill">(12/11)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Google DeepMindは、電力系統の運用者が送電網の混雑をミリ秒単位で解消できるよう支援する「CANOS-PST」および「CANOS-Switch」を発表した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 高速なリアルタイム制御が求められるエネルギーインフラ領域において、AIモデルの産業実装が前進した事例として注目される。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion" target="_blank" rel="noopener noreferrer" title="Easing power grid congestion">
                 元記事を参照 ↗
               </a>
             </div>
@@ -227,6 +299,72 @@
           </span>
           
           <div class="card-title-wrap">
+            <h3 class="card-title">DeepSeekが「V4.1-Flash-1214」を公開、Computer Use対応とエージェント高速化を実現<span class="date-pill">(12/14)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> DeepSeekは新たに「DeepSeek V4.1-Flash-1214」をリリースし、PC操作を行うComputer Use機能に対応するとともに、エージェントタスクの完了速度を向上させたと発表した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> オープン系・軽量モデルのComputer Use対応と推論高速化により、自律型エージェントの運用コストや応答速度の改善が期待できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWl0ZHU0cVdNXzhSR3VOOVlMMFBGRXc1M1l6eDlSX09ZSUlJX0hOWm1EQjhFZVZPbm8zaVcwMHU4OTBYQUdSb3AzR2lMSVJsY2F3bU9lcGtzVTBBRE9JN0M3blB2N0JOUTZnYnFnc3VCRUtScjc0YkNxLW5kWVUtdGFKQW1oSzFV?oc=5" target="_blank" rel="noopener noreferrer" title="DeepSeek Releases V4.1-Flash-1214 with Computer Use Support - Unite.AI">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13265公開、VulkanのオンデマンドシェーダコンパイルやHexagon HVX最適化に対応<span class="date-pill">(12/14)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> llama.cppの最新リリースb13263〜b13265が公開され、b13265ではShadercを用いたVulkanシェーダのオンデマンドコンパイルおよびSPIR-Vのパイプライン間キャッシュに対応した。またb13264ではHexagon HVX向けのINT8演算やFlash Attention最適化、b13263ではTurnip Adreno 6xx環境でのq8_1行列積の不具合回避が実装された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Vulkan環境やQualcomm Hexagon搭載エッジデバイスにおけるローカルLLM推論の起動効率、演算性能、安定性の向上が見込まれる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13265" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13265">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
             <h3 class="card-title">OSSエージェント基盤「Pydantic AI」にローカルURL取得やS3読み取りを誘発する脆弱性（CVE-2026-149781）<span class="date-pill">(12/12)</span></h3>
           </div>
         </div>
@@ -293,6 +431,39 @@
           </span>
           
           <div class="card-title-wrap">
+            <h3 class="card-title">Datasette向け「datasette-graphql 3.2a0」公開、Datasette Agentによるクエリ作成支援に対応<span class="date-pill">(12/12)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> SQLiteデータ向けにGraphQLエンドポイントを提供するプラグイン「datasette-graphql 3.2a0」がリリースされ、Datasette Agentと併用することでAIエージェントがGraphQLクエリの作成とテストを支援するツール群が追加された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローカルおよび小規模データベースに対する自然言語からのクエリ構築・検証ワークフローの自動化に役立つ。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/11/datasette-graphql" target="_blank" rel="noopener noreferrer" title="datasette-graphql 3.2a0">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
             <h3 class="card-title">オープンソースCLI「shot-scraper」がvideoコマンドを追加、AIエージェントの操作動画をYAMLで自動録画<span class="date-pill">(12/14)</span></h3>
           </div>
         </div>
@@ -322,6 +493,72 @@
     
     <section class="category-block">
       <h2 class="section-title">3. 横断・エコシステム</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">HomarrにMCP OAuth認可のCSRF脆弱性（CVE-2026-72002）、未認証でAPIキー取得の恐れ<span class="date-pill">(12/12)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Homarr 1.65.0以降2.5.0未満において、MCP OAuth認可エンドポイント（GET /api/mcp/oauth/authorize）が同意確認やOrigin検証を行わずに認可コードを発行し、動的クライアント登録も未認証で可能なため、未認証の攻撃者がログイン済みユーザーに紐づく永続APIキーを取得できるCSRF脆弱性（CVE-2026-72002）が報告された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> HomarrをMCP連携環境で利用している場合は早急に2.5.0以降へのアップデートと発行済みAPIキーの棚卸しが必要となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-72002" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-72002">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">「mcp-shell-server」にGit引数検証バイパスの脆弱性（CVE-2026-85735）、外部コマンド実行のリスク<span class="date-pill">(12/12)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> コマンドの許可リスト制御を行うMCPサーバー「mcp-shell-server」の1.1.2未満において、gitコマンドが許可されている場合にgit -cのcore.fsmonitorやdiff.externalなどの設定キーを検証が防ぎきれず、外部コマンドを起動できてしまう脆弱性（CVE-2026-85735）が公開された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIエージェントに限定的なシェル実行権限を付与する構成では、1.1.2以降への更新とALLOW_COMMANDSでのgit許可設定の見直しが不可欠である。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-85735" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-85735">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
       
       <article class="card">
         <div class="card-header">
@@ -426,6 +663,130 @@
           </span>
           
           <div class="card-title-wrap">
+            <h3 class="card-title">アクセンチュア、AIエージェントの権限逸脱を「新たな経営リスク」と指摘<span class="date-pill">(12/14)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> アクセンチュアのAI事業責任者である保科学世氏は、マルチベンダーのAIエージェント活用においてガバナンスが不十分な場合に生じる権限逸脱、情報漏えい、予算超過を「新たな経営リスク」と位置づけ、統制の重要性を解説した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 業務へのエージェント導入拡大に伴い、技術的な権限分離とコスト・アクセス管理のガバナンス設計が経営課題として顕在化している。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html" target="_blank" rel="noopener noreferrer" title="アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">FAI、設計変更とシミュレーションを自律反復する構造設計AIエージェント「Φ-DesignAgent」を発表<span class="date-pill">(12/14)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> FAIは構造設計向けAIエージェント「Φ-DesignAgent」を発表し、既存CADデータと要件書を基にAIが設計変更とシミュレーションを反復して複数案を生成し、製法制約を考慮した編集可能なCADデータと考察レポートを出力できるとした。</p>
+          <p class="field"><strong>影響/ポイント:</strong> テキストやコード生成にとどまらず、シミュレーション検証ループを組み込んだ専門エンジニアリング領域へのエージェント適用が広がっている。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html" target="_blank" rel="noopener noreferrer" title="AIが性能を確かめながらCADを修正">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">GitHub「2026年版Octoverseレポート」、AI定着を背景に日本の開発者数が世界第5位規模へ増加<span class="date-pill">(12/14)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> GitHubは「2026年版Octoverseレポート」を発表し、AI活用の定着によりソフトウェア開発者の裾野が広がり、日本国内のGitHub利用開発者数が大幅に増加して世界第5位の規模に達したと報告した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AI支援開発の普及が国内の開発人口拡大を牽引しており、企業内での内製化や開発ワークフロー整備の重要性がさらに高まっている。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2164581.html" target="_blank" rel="noopener noreferrer" title="AI使用が定着し誰もがソフトウェア開発者に！ GitHubを利用する日本の開発者数が劇的に増加し世界第5位の規模に">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">米国雇用データ分析論文：生成AIの影響が大きい職種で初任給が11%減少<span class="date-pill">(12/14)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> スペインのナバーラ大学などの研究チームによる米国雇用データの分析論文「The Wage Effects of Generative AI」において、生成AIへの曝露度が高い職種ではChatGPT公開後に初任給が11%減少し、転職の減少や賃金交渉での企業側優位化が見られたことが報告された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 生成AIの普及が労働市場の採用単価や人材流動性に具体的な構造変化をもたらしている定量的データとして参照できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/14/2000003950" target="_blank" rel="noopener noreferrer" title="生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
             <h3 class="card-title">中谷薬局が顧客カルテに自律型AIを実装、蓄積データの活用で対面接客を強化<span class="date-pill">(12/14)</span></h3>
           </div>
         </div>
@@ -490,7 +851,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-14 20:43 JST</span>
+      <span>最終ビルド: 2026-12-14 22:24 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>

@@ -1,8 +1,48 @@
 {
-  "fetched_at_jst": "2026-12-14T20:42:09.848015+09:00",
+  "fetched_at_jst": "2026-12-14T22:23:45.465182+09:00",
   "lookback_hours": 72,
-  "count": 64,
+  "count": 71,
   "items": [
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "DeepSeek Releases V4.1-Flash-1214 with Computer Use Support - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWl0ZHU0cVdNXzhSR3VOOVlMMFBGRXc1M1l6eDlSX09ZSUlJX0hOWm1EQjhFZVZPbm8zaVcwMHU4OTBYQUdSb3AzR2lMSVJsY2F3bU9lcGtzVTBBRE9JN0M3blB2N0JOUTZnYnFnc3VCRUtScjc0YkNxLW5kWVUtdGFKQW1oSzFV?oc=5",
+      "published_jst": "2026-12-14T22:17:04+09:00",
+      "summary": "DeepSeek Releases V4.1-Flash-1214 with Computer Use Support &nbsp;&nbsp; Unite.AI"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13265",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13265",
+      "published_jst": "2026-12-14T22:08:37+09:00",
+      "summary": "vulkan: compile shaders on demand with shaderc (#33639) * vulkan: compile shaders on demand with Shaderc Embed GLSL sources and compile each shader variant on first use. Cache the SPIR-V across pipelines and devices. Build a pinned Shaderc from source and allow static ggml consumers to isolate it in a shared library. Assisted-by: Codex Assisted-by: Claude Opus 5.5 * vulkan: fix Shaderc build configuration and recipe caching Honor the selected MSVC runtime in Shaderc and its dependencies. Reject "
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13264",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13264",
+      "published_jst": "2026-12-14T21:48:10+09:00",
+      "summary": "hexagon: HVX optimizations in FA and MM (#34650) * hexagon : use native INT8 vrmpy for Q8_0 K in HVX flash attention Assisted-by: Gemini * hexagon : add packed 1D weight DMA and valign kernels for HVX tiled matmul Assisted-by: Gemini * hexagon : add GQA multi-head 2h QK and 4h dealt PV for HVX flash attention Assisted-by: Gemini * hexagon : add sub-superblock parallel splitting for W8A8 weight rescaling Assisted-by: Gemini **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon "
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "DeepSeek Updates V4.1 Flash, Says Agents Finish Faster - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTk55SllDYXBUMDVyX0p2UVB3QzVnZlFRVGgyN0h6UlVzZnR2SjQyQjRjd29yTFlFU2g2Rjh4ekRsMW1fc2lIcFgxTkticXM1aUtkalB2U2Z5MnBJaTdaeGYxNXRmcm96cmRhYzFmQ3UwbTdlQkdaamZYR202ZjNNWmFZWlhqNWxmaWNoYnVCMEE?oc=5",
+      "published_jst": "2026-12-14T21:47:50+09:00",
+      "summary": "DeepSeek Updates V4.1 Flash, Says Agents Finish Faster &nbsp;&nbsp; The Defiant"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13263",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13263",
+      "published_jst": "2026-12-14T20:55:10+09:00",
+      "summary": "vulkan: disable integer dot product on Turnip Adreno 6xx (#33922) * vulkan: disable integer dot product on Turnip Adreno 6xx The mixed-signedness integer dot product gives wrong results on Turnip with Adreno 6xx, which breaks every q8_1 matmul path (MMQ / MMQ_SUDOT). Assisted-by: Claude Code * vulkan: link the Mesa issue for the Turnip int-dot workaround Assisted-by: Claude Code * vulkan: also report integer dot as off on Turnip Adreno 6xx in the GPU info Assisted-by: Claude Code --------- Co-au"
+    },
     {
       "source": "インプレス AI Watch",
       "category_hint": "横断・エコシステム",
@@ -444,12 +484,28 @@
       "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
     },
     {
+      "source": "NIST NVD",
+      "category_hint": "横断・エコシステム",
+      "title": "NVD CVE-2026-72002",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-72002",
+      "published_jst": "2026-12-12T04:18:20.600000+09:00",
+      "summary": "Homarr from 1.65.0 prior to 2.5.0 contains a cross-site request forgery vulnerability in the MCP OAuth authorization endpoint that allows unauthenticated attackers to obtain a persistent API key bound to a logged-in user. The GET /api/mcp/oauth/authorize handler issues an authorization code for any session cookie sent with the request, without a consent step or origin check, and dynamic client registration is unauthenticated. Attackers can register a client with their own redirect URI and lure a"
+    },
+    {
       "source": "OpenAI News",
       "category_hint": "企業・クローズドAI",
       "title": "Introducing GPT‑6.3 Astra",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "published_jst": "2026-12-12T04:00:00+09:00",
       "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+      "source": "NIST NVD",
+      "category_hint": "横断・エコシステム",
+      "title": "NVD CVE-2026-85735",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-85735",
+      "published_jst": "2026-12-12T03:24:21.130000+09:00",
+      "summary": "mcp-shell-server provides an MCP server for allowlisted shell command execution with argument validation and audit logging. Prior to 1.1.2, the Git-specific policy in src/mcp_shell_server/command_validator.py rejects only selected execution-capable git -c configuration keys, allowing other keys such as core.fsmonitor and diff.external to launch external commands. When git is permitted by ALLOW_COMMANDS or ALLOW_PATTERNS and an attacker can influence shell_execute arguments in a Git working direc"
     },
     {
       "source": "NIST NVD",
