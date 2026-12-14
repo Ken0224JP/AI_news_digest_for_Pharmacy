@@ -19,11 +19,18 @@ self.addEventListener("push", (event) => {
   }
 
   event.waitUntil(
-    self.registration.showNotification(data.title, {
-      body: data.body,
-      icon: "/icons/icon-192.png",
-      data: { url: data.url },
-    })
+    Promise.all([
+      self.registration.showNotification(data.title, {
+        body: data.body,
+        icon: "/icons/icon-192.png",
+        data: { url: data.url },
+      }),
+      clients.matchAll({ type: "window", includeUncontrolled: true }).then((clientList) => {
+        for (const client of clientList) {
+          client.postMessage({ type: "DIGEST_UPDATED" });
+        }
+      }),
+    ])
   );
 });
 
@@ -37,7 +44,11 @@ self.addEventListener("notificationclick", (event) => {
   event.waitUntil(
     clients.matchAll({ type: "window", includeUncontrolled: true }).then((clientList) => {
       for (const client of clientList) {
-        if (client.url === targetUrl && "focus" in client) {
+        if ("navigate" in client) {
+          return client.navigate(targetUrl).then((c) => (c && "focus" in c ? c.focus() : null));
+        }
+        if ("focus" in client) {
+          client.postMessage({ type: "DIGEST_UPDATED" });
           return client.focus();
         }
       }
