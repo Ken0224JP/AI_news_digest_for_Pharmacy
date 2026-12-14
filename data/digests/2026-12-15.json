@@ -1,0 +1,198 @@
+{
+  "date_jst": "2026-12-15",
+  "highlights": [
+    "OpenAIが音声やテキスト指示でMacの画面をリアルタイム認識・操作する高速Computer Use機能「Skydive」を発表。",
+    "llama.cppが旧世代NVIDIA GPUでの最大30倍高速化やKVキャッシュ量子化に対応し、DeepSeekのNvidia・Huawei併用学習も判明。",
+    "NextCRM、fastCRW、chrome-devtools-axiなどMCP連携ツール3件の認証・認可不備に関する脆弱性（CVE）がNVDで公開。"
+  ],
+  "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "OpenAI、音声やテキストでMacをリアルタイム操作する「Skydive」を発表",
+      "published_mmdd": "12/15",
+      "tags": [
+        "新機能",
+        "性能"
+      ],
+      "summary": "OpenAIは、ChatGPTがMacの画面をリアルタイムで見て操作できる新機能「Skydive」を発表した。テキスト入力に加えて音声での直接指示にも対応し、高速なComputer Use機能として作業中も指示を出しながら自律操作を誘導できる。",
+      "impact": "音声指示によるデスクトップ操作の自動化が現実的になる一方、画面情報の外部送信や誤操作リスクに対する権限管理の検証が求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "Meet Skydive",
+      "source_url": "https://openai.com/index/meet-skydive"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13267〜b13269公開、旧世代NVIDIA GPUで最大30倍高速化やKVキャッシュ量子化に対応",
+      "published_mmdd": "12/15",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "llama.cpp b13269でMMA非対応のMaxwell・Pascal・Volta世代NVIDIA GPUにSIMT implicit GEMM conv2dが導入され、従来フォールバック比5〜30倍の高速化を実現した。またb13267ではRDNA3/RDNA4向けタイルカーネルでのq4_0・q8_0 KVキャッシュ量子化に対応し、b13263ではTurnip Adreno 6xxのVulkan不具合を回避している。",
+      "impact": "旧世代GPUの延命とKVキャッシュの量子化によるVRAM消費削減が可能となり、ローカル推論環境のコスト最適化に直結する。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13269",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13269"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "OSSのCRM「NextCRM」のMCPプロジェクトツールに権限認可不備の脆弱性（CVE-2026-102347）",
+      "published_mmdd": "12/12",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "NextCRM 0.18.0未満において、lib/mcp/tools/projects.ts内のMCPツールが読み取り権限用のuserBoardWhere()判定を書込操作に誤用し、一部操作で親ボード・タスクの認可検証も欠落していた。MCP APIトークンを持つ低権限ユーザーが共有ボードの改変や論理削除を行える恐れがある。",
+      "impact": "AIエージェント経由でCRMデータを操作する環境では、意図しないデータ改ざん・削除を防ぐため0.18.0以降への更新確認が必須となる。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-102347",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102347"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "MCP対応Rustクローラ「fastCRW」に管理エンドポイント未認証の脆弱性（CVE-2026-102288）",
+      "published_mmdd": "12/12",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "AIエージェント用MCPサーバーを搭載した高速Webクローラ「fastCRW」0.26.1未満で、APIキー認証がAPIルーターのみに適用され、ベースルーター上のPOST /admin/breakers/resetやGET /metrics等が未認証で公開されていた。未認証の第三者がサーキットブレーカーのリセットや内部テレメトリ取得を行える状態にあった。",
+      "impact": "エージェント連携クローラ基盤の可用性妨害や情報漏えいを防ぐため、利用バージョンが0.26.1未満でないか確認とアップデートが必要。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-102288",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102288"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "「chrome-devtools-axi」に無認証・Origin検証なしのHTTPブリッジ脆弱性（CVE-2026-102343）",
+      "published_mmdd": "12/12",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "chrome-devtools-mcpのラッパー「chrome-devtools-axi」0.1.27未満において、src/bridge.tsの常駐ループバックHTTPブリッジが認証およびHost・Origin検証を行わずにChrome DevTools Protocolツールを公開していた。GET /toolsやPOST /callを通じて任意のツールが実行される恐れがある。",
+      "impact": "ローカル開発環境でブラウザ操作系MCPを利用している場合、外部サイト経由の不正操作を防ぐため0.1.27以降への更新確認が求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-102343",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102343"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": true,
+      "title": "AWS、電子カルテのクラウド移行における「7つの選択肢」とクラウドネイティブ化を解説",
+      "published_mmdd": "12/15",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "AWSジャパンのヘルスケア担当ソリューションアーキテクトが、電子カルテのクラウド移行に向けた7つの選択肢（7R）とクラウドネイティブ移行のアプローチを解説した。オンプレミスからの段階的な移行検討ポイントを整理している。",
+      "impact": "医療分野のレガシーシステムをクラウドへ移行する際のアーキテクチャ選定の指針として参考になる。",
+      "pharmacy_perspective": "薬局システムや電子薬歴のクラウド移行を検討する際も、医療情報ガイドラインを踏まえた移行方式選定と要配慮個人情報の保護設計に活用できる。",
+      "source_title": "第 3 回: 電子カルテのクラウド移行 7 つの選択肢、そしてクラウドネイティブへ",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/emr-cloud-migration-7r-japan"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Apple、「Siri Recap」と「Live Rewind」の最新ソフトウェアアップデートでの搭載を見送り",
+      "published_mmdd": "12/15",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "Appleは、最新のソフトウェアアップデートに「Siri Recap」および「Live Rewind」を含めないことを明らかにした。同社はAudio Intelligence機能のさらなる改善を継続しつつ、新たなSiri AIツールの展開を進めるとしている。",
+      "impact": "Appleエコシステムの音声・要約AI機能に依存した業務フローを想定している場合、正式提供時期の遅延を織り込む必要がある。",
+      "pharmacy_perspective": null,
+      "source_title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "source_url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "DeepSeek、V4.1-FlashをNvidiaとHuawei両社のチップで学習しAscend向けベンチマークも構築",
+      "published_mmdd": "12/15",
+      "tags": [
+        "基盤",
+        "性能"
+      ],
+      "summary": "DeepSeekがオープンウェイトモデル「V4.1-Flash」をNvidia製GPUとHuawei製NPUの両方を用いて学習させたことが明らかになった。さらにHuawei Ascend 950DTアクセラレータ向けのコード生成能力を測る社内ベンチマークも構築している。",
+      "impact": "米国製GPU一極依存から脱却し複数ベンダーのAIチップを組み合わせる学習・最適化手法の実用化動向として注目される。",
+      "pharmacy_perspective": null,
+      "source_title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs - The Register",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSkpiSk5uMk1walNqeVk5UFE0SFdRUzQyVnlSaGw4UzA0RHBFMzdmUW5MZjR0Mm1pdXp0akNPRGRSTlFQRzh6MWlWS01RWmhLUXBNcjhMRmx5YkV5SEtVV1JlMnRKZ0JaZVFtTWpXcC1BVjR5cjZtSEJGdGxiYmNFM3ZVTDNUQ0NhakRNV0RUUGlqNnRJb2xiNEJhTDZYMi1vVGJ5RVpKWjNEZFhjZDBYX3VGSVZaZ0ZqeHBGRG5rYXpRMTNnZXhVdWpnMzRwbkdMWHFDZ0JQb2dwNms?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Ollama v0.40.23-rc0が公開、MLXランナーでのQwen4・3.8 flash処理やOpenAPI仕様を改善",
+      "published_mmdd": "12/15",
+      "tags": [
+        "基盤",
+        "性能"
+      ],
+      "summary": "Ollamaのプレリリースv0.40.23-rc0が公開され、mlxrunnerにおいてQwen4および3.8 flashの次期PLE行をMLXスレッド外でホストファイルからステージングする処理が追加された。またopenapi.yamlのChatStreamEvent項目補完やエラーメッセージ拡充、Teamsドキュメント追加も行われている。",
+      "impact": "Apple Silicon上でMLXバックエンドを用いてQwen4系モデルを動かす際のスレッド処理効率改善の検証対象となる。",
+      "pharmacy_perspective": null,
+      "source_title": "ollama/ollama v0.40.23",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Datasette向けにBluesky/AT Protocol認証プラグイン「datasette-auth-atproto 0.1」公開",
+      "published_mmdd": "12/13",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "オープンソースのデータ探索ツールDatasette向けに、OAuthプロバイダの事前設定なしでBlueskyまたはAT Protocolの識別子によるサインインを可能にするプラグイン「datasette-auth-atproto 0.1」が公開された。",
+      "impact": "ローカルや小規模環境でDatasetteを運用する際のユーザー認証導入コストを大幅に下げられる。",
+      "pharmacy_perspective": null,
+      "source_title": "datasette-auth-atproto 0.1",
+      "source_url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "三井不動産とRISE-A、日本橋に理研参画のフィジカルAI・量子共創拠点を2027年度内に開設",
+      "published_mmdd": "12/14",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "三井不動産とRISE-Aは12月11日、日本橋での半導体・フィジカルAI分野の産業集積加速と量子領域の新規取り組み「RISE-A Quantum Initiative」を始動したと発表した。2027年度内に東京ミッドタウン日本橋へ理研参画の新たな共創拠点を開設する計画である。",
+      "impact": "国内におけるフィジカルAIおよび量子技術の研究開発・産業連携拠点の拡大動向として把握しておきたい。",
+      "pharmacy_perspective": null,
+      "source_title": "三井不動産とRISE-A、日本橋に理研参画のフィジカルAI拠点 2027年度内に東京ミッドタウン日本橋に新たな共創拠点を開設",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164724.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "DNPとアトム、国産ヒューマノイド開発で基本合意——フィジカルAIやセキュリティ領域で共創",
+      "published_mmdd": "12/14",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "大日本印刷（DNP）とアトムは12月14日、国産ヒューマノイドロボットの開発・製造・社会実装に向けた基本合意書を締結した。フィジカルAI、部材、セキュリティの3領域で共創を進める。",
+      "impact": "国内製造・印刷大手によるフィジカルAIとセキュリティ統合の社会実装に向けた動きとして注目される。",
+      "pharmacy_perspective": null,
+      "source_title": "DNPとアトム、国産ヒューマノイドの開発・社会実装で基本合意 フィジカルAI、部材、セキュリティの3領域で共創",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164415.html"
+    }
+  ],
+  "excluded_count": 64,
+  "merged_count": 9
+}
