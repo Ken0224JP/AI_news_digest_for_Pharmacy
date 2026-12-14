@@ -161,6 +161,13 @@ def main() -> None:
         build_id=build_id,
     )
     (DOCS_DIR / "index.html").write_text(index_html, encoding="utf-8")
+    (DOCS_DIR / "version.json").write_text(
+        json.dumps(
+            {"build_id": build_id, "updated_at": updated_at},
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
     print(
         f"[INFO] Webページ・検索インデックス生成完了: {len(archive_dates)}日分 / {len(search_articles)}記事"
