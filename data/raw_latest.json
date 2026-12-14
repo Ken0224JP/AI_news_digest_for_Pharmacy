@@ -1,8 +1,232 @@
 {
-  "fetched_at_jst": "2026-12-14T06:00:14.395068+09:00",
-  "lookback_hours": 48,
-  "count": 21,
+  "fetched_at_jst": "2026-12-14T15:00:19.831769+09:00",
+  "lookback_hours": 72,
+  "count": 68,
   "items": [
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "アクセンチュアが「新たな経営リスク」と呼ぶ、AIエージェントの権限逸脱　どう統制する？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+      "published_jst": "2026-12-14T14:20:00+09:00",
+      "summary": "マルチベンダーのAIエージェント活用にはガバナンスが十分に効いていることが大前提だ。権限逸脱や情報漏えい、予算超過などの「新たな経営リスク」を防ぐためにどうすればよいか。アクセンチュアのAI事業責任者である保科学世氏に聞いてみた。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "OpenAI、音声と動画を直接認識する新モデル「GPT-6.3 Astra」 API速度も25%向上、長時間自律作業の「持続モード」搭載",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164540.html",
+      "published_jst": "2026-12-14T14:03:36+09:00",
+      "summary": "OpenAIは、新たなフラッグシップモデル「GPT-6.3 Astra」を発表した。ChatGPTおよびCodexの有料プラン（Plus、Pro、Business、Edu、Enterprise）向けに順次提供を開始し、APIでも同等の料金（100万トークンあたり入力8ドル、キャッシュ入力0.40ドル、出力40ドル）で展開する。APIの提供速度は従来比で25%向上し、有料プランの利用枠もGPT-6.2 Astraの3倍に拡大した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "AIが性能を確かめながらCADを修正",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+      "published_jst": "2026-12-14T14:00:00+09:00",
+      "summary": "FAIは、構造設計向けAIエージェント「Φ-DesignAgent」について発表した。既存のCADデータと要件書を基に、AIが設計変更とシミュレーションを繰り返し、設計要件を満たす複数の設計案を生成する。製法ごとの制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察をまとめたレポートも出力できる。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "「Instagram」「Muse」などで障害か　不具合の報告相次ぐ",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002",
+      "published_jst": "2026-12-14T13:56:28+09:00",
+      "summary": "米Metaが提供する「Instagram」やAIサービス「Muse」などで不具合が生じているとの報告が、12月14日午後1時ごろからX上で相次いでいる。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "みんなの競輪、AI予想にワンボタンで投票できる「AIのっかり投票」を正式リリース",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164526.html",
+      "published_jst": "2026-12-14T13:32:15+09:00",
+      "summary": "JPFは12月14日、競輪投票サービス「みんなの競輪」において、9月から試験運用していた「AIのっかり投票」機能を正式リリースした。"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "【開催報告】OpenAI on AWS Day Japan ― Amazon Bedrock で広がる OpenAI モデルの企業活用",
+      "url": "https://aws.amazon.com/jp/blogs/news/%E3%80%90%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A%E3%80%91openai-on-aws-day-japan-%E2%80%95-amazon-bedrock-%E3%81%A7%E5%BA%83%E3%81%8C%E3%82%8B-openai-%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BC%81",
+      "published_jst": "2026-12-14T13:29:25+09:00",
+      "summary": "はじめに 皆様こんにちは。アマゾン ウェブ サービス ジャパン合同会社 AI/ML パートナースペシャリストの […]"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998",
+      "published_jst": "2026-12-14T13:14:43+09:00",
+      "summary": "開発者向けシステムのアカウントが第三者に不正取得され、情報を窃取されたという。"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "週刊生成AI with AWS – 2026/12/7 週",
+      "url": "https://aws.amazon.com/jp/blogs/news/weekly-genai-20261207",
+      "published_jst": "2026-12-14T13:06:30+09:00",
+      "summary": "みなさん、こんにちは。AWS ソリューションアーキテクトの野間です。今週も生成 AI に関する 1 週間のアッ […]"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "カスタム請求ビューのソースビューとして AWS Billing Conductor と AWS Billing Transfer のビューを利用可能に",
+      "url": "https://aws.amazon.com/jp/blogs/news/introducing-aws-billing-conductor-and-aws-billing-transfer-views-as-source-views-for-custom-billing-views",
+      "published_jst": "2026-12-14T13:00:30+09:00",
+      "summary": "本記事は 2026 年 11 月 10 日に公開された「Introducing AWS Billing Con […]"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "株式会社マーブル様の新入社員 50 名が Kiro で挑戦したハッカソ ン研修",
+      "url": "https://aws.amazon.com/jp/blogs/news/genai-case-study-marble",
+      "published_jst": "2026-12-14T12:26:16+09:00",
+      "summary": "本ブログは株式会社マーブル 様と Amazon Web Services Japan 合同会社が共同で執筆いた […]"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "AI用語の基礎知識 【第35回】「グラウンディング」とは――AIの回答を『検証可能な根拠』に結びつける考え方",
+      "url": "https://ai.watch.impress.co.jp/docs/serial/glossary/2164472.html",
+      "published_jst": "2026-12-14T12:02:00+09:00",
+      "summary": "Web検索と連携するAIや、社内文書を参照して答えるAIが身近になり、AIの回答に出典リンクが付くケースも増えてきました。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950",
+      "published_jst": "2026-12-14T12:00:00+09:00",
+      "summary": "スペインのナバーラ大学などに所属する研究者らが発表した論文「The Wage Effects of Generative AI *」は、生成AIの影響を受けやすい（曝露度が高い）職種で、ChatGPT公開後に賃金や転職行動がどう変化したかを米国のデータで分析した研究報告だ。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "アビリブ、宿泊施設向けツールにAI翻訳機能を搭載。自然な多言語案内を実現",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164465.html",
+      "published_jst": "2026-12-14T11:54:26+09:00",
+      "summary": "アビリブは12月14日、宿泊施設向けDX館内案内ツール「アビAiコンシェルジュ」において、従来の機械翻訳に代わる、AIを活用した新しい翻訳機能「AI翻訳」をリリースしたと発表した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992",
+      "published_jst": "2026-12-14T11:31:32+09:00",
+      "summary": "OpenAIは、GitHubの「openai/math」リポジトリを更新し、「拡張リーマン予想」や「abc予想」「シャヌエル予想」などを証明したとする論文原稿12本と、Leanによる形式化資料を追加した。未公開の社内AIモデルが「算術的テンソル幾何」などを用いて生成したもので、同社は完成論文ではなく生の研究データと位置付けている。"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "AWS が ISO/IEC 42001:2023 (AI マネジメントシステム) の 2 回目のサーベイランス審査を完了",
+      "url": "https://aws.amazon.com/jp/blogs/news/aws-completed-its-second-iso-iec-420012023-surveillance-audit",
+      "published_jst": "2026-12-14T11:07:16+09:00",
+      "summary": "2026 年 11 月、AWS は ISO/IEC 42001:2023 に基づく AI マネジメントシステム (AIMS) の 2 回目のサーベイランス審査を指摘事項なしで完了しました。また、AWS DevOps Agent を認証プログラムの対象に新たに追加しました。2024 年 11 月に Amazon Bedrock や Amazon Q Business などを対象とする認証の取得を発表しました。AWS は責任ある AI への取り組みを通じて、お客様が AWS のサービスを使い、責任ある方法で AI アプリケーションを構築・運用できるよう支援しています。"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "2026 年の ISO および CSA STAR 認証書を提供開始、AWS DevOps Agent と Kiro の 2 サービスを認証対象に追加",
+      "url": "https://aws.amazon.com/jp/blogs/news/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services",
+      "published_jst": "2026-12-14T11:06:55+09:00",
+      "summary": "本記事では、Amazon Web Services (AWS) が ISO 9001:2015、27001:2022、27017:2015、27018:2019、27701:2019、20000-1:2018、22301:2019、および Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0 のオンボーディング監査を、指摘事項なしで完了したことを紹介します。EY Certify Point の監査人が 2026 年 8 月 24 日に認証書を再発行し、AWS DevOps Agent と Kiro の 2 つのサービスが新たに認証の対象範囲へ追加されました。認証書には、AWS マネジメントコンソールで AWS Artifact を通じてアクセスできます。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "AIがお出かけ先を提案。子連れお出かけ検索サービス「あそぶっぺ」公開 授乳室・おむつ替え・ベビーカーでの行きやすさが一目でわかる",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164417.html",
+      "published_jst": "2026-12-14T10:34:09+09:00",
+      "summary": "ニコラとBUSCAは、子どもとのおでかけ先を探せるWebサービス「あそぶっぺ」を共同開発し、12月1日に公開した。利用料金は無料。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "DNPとアトム、国産ヒューマノイドの開発・社会実装で基本合意 フィジカルAI、部材、セキュリティの3領域で共創",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164415.html",
+      "published_jst": "2026-12-14T10:30:00+09:00",
+      "summary": "大日本印刷（DNP）とアトムは12月14日、アトムが開発する国産ヒューマノイド（人型）ロボットの開発・製造・社会実装に向けた基本合意書（MOU）を締結したと発表した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ　第三者機関の性能評価は",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988",
+      "published_jst": "2026-12-14T09:21:51+09:00",
+      "summary": "OpenAIのプロダクト責任者、ティボー・ソティオ氏（通称Tibo）は自身のXで、「GPT-6.3 Astra」をlowかmediumで使うよう勧めた。"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "AWS クラウド財務管理: FinOps の実践を加速させる 2026 年 re:Invent の主要な発表",
+      "url": "https://aws.amazon.com/jp/blogs/news/aws-cloud-financial-management-key-2026-reinvent-launches-to-turbocharge-your-finops-practice",
+      "published_jst": "2026-12-14T09:17:15+09:00",
+      "summary": "本記事は 2026 年 12 月 8 日に公開された「AWS Cloud Financial Manageme […]"
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+      "published_jst": "2026-12-14T08:45:15+09:00",
+      "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "AWS Billing and Cost Management の AI コストガバナンスを発表",
+      "url": "https://aws.amazon.com/jp/blogs/news/ai-cost-governance",
+      "published_jst": "2026-12-14T08:43:39+09:00",
+      "summary": "本記事は 2026 年 12 月 8 日に公開された「Announcing AI cost governanc […]"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986",
+      "published_jst": "2026-12-14T07:52:31+09:00",
+      "summary": "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した。Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き下げなどアクセスの改善が首位となった。開発速度や労働代替への期待にも地域差が見られた"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "AVEVAが産業用AIビジョンを発表、自動車やデータセンター4分野への参入強化",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html",
+      "published_jst": "2026-12-14T07:30:00+09:00",
+      "summary": "AVEVAは事業戦略と産業用AIビジョンを発表した。データ基盤CONNECTを軸に、BASFのプラント自律運転などの事例を紹介。日本市場では2027年に向け、食品やデータセンターなど新規4領域への注力を進める。"
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "published_jst": "2026-12-14T07:16:51+09:00",
+      "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/14/news017.html",
+      "published_jst": "2026-12-14T07:00:00+09:00",
+      "summary": "AI時代、日本の競争力をどう伸ばせばよいのか。経産省の担当者が「5年、10年後の競争力を決める」「競争力の大きな差になる」と語ったものとは。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "【12月第2週のAIニュース】Gemini agent法人展開など実務直結のAI更新まとめ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/14/2000003958",
+      "published_jst": "2026-12-14T07:00:00+09:00",
+      "summary": "2026年12月第2週は、複数ツールを横断して業務を代行するGoogle Cloudの「Gemini agent」が展開を開始した他、チームで共同操作できるCursorのクラウドエージェントなどが登場した。日本語対応した「Sheets canvas」や管理コンソールの新仕様を含め、情シスやIT担当者が押さえるべきニュースをピックアップ。重要度順に要点を整理する。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "published_jst": "2026-12-14T06:51:05+09:00",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+    },
     {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
@@ -132,22 +356,6 @@
       "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql a"
     },
     {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-102347",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102347",
-      "published_jst": "2026-12-12T08:17:48.080000+09:00",
-      "summary": "NextCRM is open-source customer relationship management (CRM) software. Prior to 0.18.0, MCP project tools in lib/mcp/tools/projects.ts incorrectly use the read-like userBoardWhere() predicate, including sharedWith, to authorize board writes, and omit parent board or task authorization for several section, task, comment, and document-link operations. A low-privileged authenticated user with an MCP API token can alter or soft-delete boards shared for read access, create or change sections and tas"
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-102288",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102288",
-      "published_jst": "2026-12-12T08:17:46.913000+09:00",
-      "summary": "fastCRW is a fast, lightweight Rust web scraper, crawler, and search API with an MCP server for AI agents. Prior to 0.26.1, crw-server applies API-key authentication only to the API router, leaving POST /admin/breakers/reset, GET /metrics, and GET /metrics/renderer-breakers on the unauthenticated base router even when API keys are configured. An unauthenticated caller can reset renderer circuit breakers and read internal telemetry, causing availability tampering and information disclosure. A per"
-    },
-    {
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "GPT-6.3 Astra",
@@ -156,20 +364,188 @@
       "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: G"
     },
     {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-102343",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102343",
-      "published_jst": "2026-12-12T07:18:12.730000+09:00",
-      "summary": "chrome-devtools-axi is an AXI-compliant wrapper for chrome-devtools-mcp. Prior to 0.1.27, the persistent loopback HTTP bridge in src/bridge.ts exposes Chrome DevTools Protocol tools without authentication or Host or Origin validation. createBridgeServer forwards requests directly to handleBridgeRequest, which routes by method and path; GET /health and GET /tools are unprotected, and POST /call reaches handleCallRequest to invoke a caller-selected tool with supplied arguments. parseBridgeCallPayl"
-    },
-    {
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "datasette-graphql 3.2a0",
       "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
       "published_jst": "2026-12-12T06:16:05+09:00",
       "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+      "published_jst": "2026-12-12T05:57:05+09:00",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
+    },
+    {
+      "source": "OpenAI News",
+      "category_hint": "企業・クローズドAI",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published_jst": "2026-12-12T04:00:00+09:00",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+      "published_jst": "2026-12-12T01:10:27+09:00",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "published_jst": "2026-12-12T01:05:06+09:00",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
+      "published_jst": "2026-12-12T00:59:27+09:00",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
+    },
+    {
+      "source": "Google DeepMind Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "published_jst": "2026-12-11T23:59:34+09:00",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
+    },
+    {
+      "source": "Anthropic News (Google News補完)",
+      "category_hint": "企業・クローズドAI",
+      "title": "Inside Anthropic \\ Episode 1 - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5nM2lWZGJrSkhNdTh2MlVoc0pFZElGZmpxN2hGY3hqQjFpWGVjdk1pdFViMVhuSFRVeEw4c0E4Um1salBoWG9SS1NJMGdHWUtqWDJ5a2JYZ1JwdE5IUUJLS1Z5Nkk?oc=5",
+      "published_jst": "2026-12-11T23:04:16+09:00",
+      "summary": "Inside Anthropic \\ Episode 1 &nbsp;&nbsp; Anthropic"
+    },
+    {
+      "source": "Anthropic News (Google News補完)",
+      "category_hint": "企業・クローズドAI",
+      "title": "Inside Anthropic \\ Our new podcast - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xMWIyUWxOU050WjNLeXFEZ1VqMS1sSjVzV3FYdEszRGQ3c2ltMThpbktoVlBCTHVwbFVPWmNEV1lndTVwaGlKOA?oc=5",
+      "published_jst": "2026-12-11T22:58:45+09:00",
+      "summary": "Inside Anthropic \\ Our new podcast &nbsp;&nbsp; Anthropic"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "リコー、独自のロボット開発技術を有する米Noble Machinesに出資 フィジカルAIとヒューマノイドロボット活用で産業DX実現へ",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164228.html",
+      "published_jst": "2026-12-11T19:27:29+09:00",
+      "summary": "リコーは12月10日、CVC（コーポレート・ベンチャー・キャピタル）ファンド「RICOH Innovation Fund II」を通じて、米国のNoble Machinesへ出資したと発表した。フィジカルAIとヒューマノイドロボットを活用し、産業分野のDX実現を目指す取り組みとなる。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "赤ちゃんが泣き出したら、AIが自動再生するサウンドマシン「N20」",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164216.html",
+      "published_jst": "2026-12-11T19:14:39+09:00",
+      "summary": "Glocusentは、AI搭載サウンドマシン「N20 Baby CrySense」を発売した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966",
+      "published_jst": "2026-12-11T19:05:53+09:00",
+      "summary": "成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "価格は約198万円。サイコム、小型AIスパコン「GIGABYTE AI TOP ATOM」発売",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164190.html",
+      "published_jst": "2026-12-11T18:26:02+09:00",
+      "summary": "サイコムは12月11日、GIGABYTEの「AI TOP PC」の取り扱いを開始し、NVIDIA GB10搭載の小型AIスーパーコンピューター「GIGABYTE AI TOP ATOM」の販売を開始した。価格は1,981,280円。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "NTTデータ、しんきん共同センターに共同利用型生成AIサービスを提供 「LITRON Generative Assistant on finposs」",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164175.html",
+      "published_jst": "2026-12-11T18:17:49+09:00",
+      "summary": "NTTデータは、しんきん共同センターに、共同利用型生成AIサービス「LITRON Generative Assistant on finposs」の提供を開始した。しんきん共同センターは、11月16日にしんきん共同システム利用金庫に対し同サービスの提供を開始し、12月1日時点で42信用金庫が同サービスを利用している。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "published_jst": "2026-12-11T18:00:00+09:00",
+      "summary": "Google Cloudは、「Geminiエージェント」のグローバル提供を開始した。「Gemini 4 Neon」への最適化や特化型AI「minis」、Microsoft Entra ID連携などのガバナンス機能を強化している。"
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "published_jst": "2026-12-11T17:30:19+09:00",
+      "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. "
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "日立とSakana AI、サイバー防御やソブリンAI分野で協業 フィジカルAIの安全な社会実装を推進",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164135.html",
+      "published_jst": "2026-12-11T16:52:16+09:00",
+      "summary": "日立製作所とSakana AIは12月11日、フィジカルAIを社会インフラや産業領域へ安全かつ信頼性高く実装することを見据え、サイバーセキュリティおよびソブリンAIに関する戦略的アライアンスを締結したと発表した。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "Zuora、見積から入金までの業務を担うAIエージェント群",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164136.html",
+      "published_jst": "2026-12-11T16:51:37+09:00",
+      "summary": "Zuoraは、見積から入金までの一連の業務を担うAIエージェント群「Zuora Agentic Workforce」を発表した。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+      "published_jst": "2026-12-11T16:41:20+09:00",
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+    },
+    {
+      "source": "Anthropic News (Google News補完)",
+      "category_hint": "企業・クローズドAI",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5",
+      "published_jst": "2026-12-11T16:22:11+09:00",
+      "summary": "Updating the alignment and AI R&amp;D risk assessments from our August Risk Report &nbsp;&nbsp; Anthropic"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "LINE WORKS「AiStudio」が料金刷新、月額9,800円から",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164105.html",
+      "published_jst": "2026-12-11T16:04:56+09:00",
+      "summary": "LINE WORKSは12月11日、「LINE WORKS」と連携可能な生成AIプラットフォーム「LINE WORKS AiStudio」の料金プランを刷新するとともに、機能アップデートを実施したことを発表した。"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13171",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171",
+      "published_jst": "2026-12-11T15:49:18+09:00",
+      "summary": "vulkan : support LIGHTNING_INDEXER on devices without fp16 (#33937) * vulkan : support LIGHTNING_INDEXER on devices without fp16 Assisted-by: Claude Opus 5.5 * vulkan : compute the exact lightning indexer shared memory size Assisted-by: Claude Opus 5.5 * vulkan : use FLOAT16 and FLOAT_TYPEV4 in the lightning indexer shader Assisted-by: Claude Opus 5.5 * vulkan : use a 1D k_tile in the lightning indexer shader Same layout and size as k_tile[BK][K_STRIDE], but indexing the 2D array made the kernel"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "三井不動産、AI・ロボットと人で業務を高度化　新警備体制を導入",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164084.html",
+      "published_jst": "2026-12-11T15:11:57+09:00",
+      "summary": "三井不動産は12月10日、警備ロボットとAIカメラを活用した新たな警備体制を、日本橋三井タワー・三井二号館をはじめとする8拠点で順次導入すると発表した。今後は他のオフィスビルへも導入拠点を拡大する。"
     }
   ]
 }

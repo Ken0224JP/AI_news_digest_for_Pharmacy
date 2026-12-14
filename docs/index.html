@@ -7,9 +7,9 @@
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="./assets/style.css?v=202612140600" />
-  <script src="./assets/theme.js?v=202612140600"></script>
-  <script src="./assets/push.js?v=202612140600" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=202612141501" />
+  <script src="./assets/theme.js?v=202612141501"></script>
+  <script src="./assets/push.js?v=202612141501" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -65,18 +65,18 @@
 
   <div class="container">
     <div class="meta-bar">
-      最終更新: 2026/12/14 06:00 JST / 掲載: 9件 / 除外: 10件（重複統合: 2件）
+      最終更新: 2026/12/14 15:01 JST / 掲載: 11件 / 除外: 53件（重複統合: 4件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>MCP関連ツール（NextCRM、fastCRW、chrome-devtools-axi）で認証や権限検証の不備による脆弱性（CVE）が3件公開され、要検証</li>
+        <li>PFNで開発者向けアカウントへの不正アクセスが発生し、ソースコードや顧客情報漏えいの懸念から法人向けAIクラウド「PFCP」が停止</li>
         
-        <li>AnthropicがClaudeおよびClaude Codeユーザー490,074人に調査を実施し、最多の要望はAIの安全性であることが判明</li>
+        <li>OpenAIが「拡張リーマン予想」や「abc予想」などの証明を主張するAI生成論文12本とLean形式化資料を公開、Anthropicは49万人調査で「より安全なAI」要望が最多と報告</li>
         
-        <li>AWSのFinOpsエージェントやMWAAとDuckDBの分析構成、OSSのDatasette Agent向けGraphQL連携など開発・運用基盤が更新</li>
+        <li>構造設計向けAIエージェント「Φ-DesignAgent」やOSS「Datasette Agent」のGraphQL連携など、実務・開発向けエージェントの実装が進展</li>
         
       </ul>
     </section>
@@ -88,29 +88,29 @@
       <article class="card">
         <div class="card-header">
           
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AWS Ops Agent for FinOpsがデータハブ（プレビュー）経由のコスト照会に対応<span class="date-pill">(12/13)</span></h3>
+            <h3 class="card-title">OpenAI、「拡張リーマン予想」や「abc予想」の証明を主張するAI生成論文12本を公開<span class="date-pill">(12/14)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> AWS Billing and Cost Managementのデータハブ（プレビュー）を活用し、AWS Ops Agent for FinOpsへリソースレベルのコストを質問する手順がAWS公式ブログで紹介された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> クラウド上のリソース単位の運用コストやAI関連費用の可視化を対話型エージェント経由で効率化できる。</p>
+          <p class="field"><strong>概要:</strong> OpenAIはGitHubの「openai/math」リポジトリを更新し、未公開の社内AIモデルが「拡張リーマン予想」や「abc予想」「シャヌエル予想」などを証明したとする論文原稿12本とLeanによる形式化資料を追加した。同社はこれらを完成論文ではなく生の研究データと位置付けている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 高度な数学推論とLean形式検証を組み合わせた研究支援の実用性と、AI生成証明の妥当性を確認する上で注目される。</p>
           
           <div class="card-footer">
             <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
               
               <span class="badge-tag">#新機能</span>
               
-              <span class="badge-tag">#コスト</span>
-              
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/aws-cloud-financial-management-ask-aws-finops-agent-resource-level-cost-questions-with-aws-billing-and-cost-management-data-hub-preview" target="_blank" rel="noopener noreferrer" title="AWS Billing and Cost Management のデータハブ (プレビュー) を使って、AWS Ops Agent for FinOps にリソースレベルのコストを質問する">
+              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/14/2000003992" target="_blank" rel="noopener noreferrer" title="OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開">
                 元記事を参照 ↗
               </a>
             </div>
@@ -126,24 +126,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AWS、Amazon MWAAとDuckDBによる共有推論サービスのコスト配分分析パイプラインを紹介<span class="date-pill">(12/13)</span></h3>
+            <h3 class="card-title">AWSがISO/IEC 42001審査を完了、「AWS DevOps Agent」と「Kiro」を各種認証対象に追加<span class="date-pill">(12/14)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Amazon MWAA Provisioned環境のAirflowタスク内でDuckDBを実行し、共有推論サービスのショーバックを例にS3のParquetデータをAmazon S3 TablesのApache Icebergテーブルへ変換・発行する構成が公開された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 単一ワーカーで処理できるSQL中心の小〜中規模な推論利用量集計や分析ワークロードを軽量にオーケストレーションできる。</p>
+          <p class="field"><strong>概要:</strong> AWSは2026年11月にISO/IEC 42001:2023に基づくAIマネジメントシステムの2回目サーベイランス審査を指摘事項なしで完了し、AWS DevOps Agentを認証対象に追加した。またISO各種規格およびCSA STAR CCM v4.0の認証書でも、AWS DevOps AgentとKiroが対象範囲へ加えられた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> エンタープライズ環境でAIエージェントや開発支援ツールを導入する際のコンプライアンス要件確認に直結する更新となる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#基盤</span>
+              <span class="badge-tag">#規約・安全</span>
               
-              <span class="badge-tag">#コスト</span>
+              <span class="badge-tag">#基盤</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/orchestrate-duckdb-analytics-pipelines-with-amazon-mwaa" target="_blank" rel="noopener noreferrer" title="Amazon MWAA で DuckDB 分析パイプラインをオーケストレーションする">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/aws-completed-its-second-iso-iec-420012023-surveillance-audit" target="_blank" rel="noopener noreferrer" title="AWS が ISO/IEC 42001:2023 (AI マネジメントシステム) の 2 回目のサーベイランス審査を完了">
                 元記事を参照 ↗
               </a>
             </div>
@@ -159,13 +159,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Anthropicが約49万人のClaude利用者に意識調査、最多の要望はAIの安全性<span class="date-pill">(12/14)</span></h3>
+            <h3 class="card-title">Anthropicが180カ国・約49万人のClaudeユーザー調査を公開、日米欧で「より安全なAI」が最多要望<span class="date-pill">(12/14)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> AnthropicがClaudeおよびClaude Codeのユーザー490,074人を対象に生活への影響や同社への要望を調査したところ、最も多かった要求はAIの安全性であった。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 開発者や実務利用者の間でも安全性への関心が高く、今後の商用モデル提供におけるガバナンス重視の姿勢を裏付ける結果となっている。</p>
+          <p class="field"><strong>概要:</strong> Anthropicは180カ国のClaudeユーザー約49万人を対象としたAIインタビュー調査を公開した。要望では北米・欧州・東アジアで「より安全なAI」が最多となった一方、アフリカや中南米では料金引き下げなどアクセス改善が首位となった。</p>
+          <p class="field"><strong>影響/ポイント:</strong> モデル提供側の安全設計と地域ごとの価格・アクセス要求のバランスを見極める参考データとして有用である。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -174,7 +174,40 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety" target="_blank" rel="noopener noreferrer" title="Claude users’ biggest request is AI safety">
+              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/14/2000003986" target="_blank" rel="noopener noreferrer" title="Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Google DeepMind、電力網の混雑をミリ秒単位で緩和するAIモデル「CANOS-PST」「CANOS-Switch」を発表<span class="date-pill">(12/11)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Google DeepMindは、系統運用者が電力網の混雑をミリ秒単位で解消・緩和できるよう支援するモデル「CANOS-PST」および「CANOS-Switch」を発表した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIデータセンター増設などで逼迫する電力インフラの制御領域におけるAI活用の具体例として押さえておきたい。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion" target="_blank" rel="noopener noreferrer" title="Easing power grid congestion">
                 元記事を参照 ↗
               </a>
             </div>
@@ -190,18 +223,18 @@
       <article class="card">
         <div class="card-header">
           
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Datasette向けGraphQLプラグインが「Datasette Agent」と連携、AIによるクエリ構築に対応<span class="date-pill">(12/12)</span></h3>
+            <h3 class="card-title">Datasette向け「datasette-graphql 3.2a0」公開、AIエージェントによるGraphQLクエリ構築に対応<span class="date-pill">(12/12)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> SQLite向けにGraphQLエンドポイントを追加する「datasette-graphql 3.2a0」が公開され、Datasette Agentとの統合によりAIの支援を受けながらGraphQLクエリの作成とテストが可能になった。</p>
-          <p class="field"><strong>影響/ポイント:</strong> ローカルやセルフホスト環境でSQLiteデータを扱う際、AIエージェントを活用したデータ抽出とAPI検証の手間を削減できる。</p>
+          <p class="field"><strong>概要:</strong> SQLiteデータにGraphQLエンドポイントを追加するプラグイン「datasette-graphql 3.2a0」がリリースされ、Datasette Agentとのオプション連携に対応した。併用することでエージェントがGraphQLクエリの作成とテストを行うツールを利用できる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローカルや小規模環境のSQLiteデータに対して自然言語ベースで柔軟にクエリを組み立てる開発・検証用途で活用できる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -228,13 +261,46 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Datasette向けにBluesky/AT Protocol認証プラグイン「datasette-auth-atproto 0.1」が公開<span class="date-pill">(12/13)</span></h3>
+            <h3 class="card-title">OSS「shot-scraper video」がYAML形式での動画記録に対応、AIエージェントの動作記録を支援<span class="date-pill">(12/14)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> OSSデータツールDatasette向けの認証プラグイン「datasette-auth-atproto 0.1」がリリースされ、事前のOAuthプロバイダ設定なしでBlueskyやAT Protocol識別子によるサインインと権限管理に対応した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> セルフホスト型のデータ基盤やローカルAI連携ツールを公開する際の認証実装とアクセス制御を簡素化できる。</p>
+          <p class="field"><strong>概要:</strong> ターミナルからWebページのスクリーンショット取得や操作を行うCLIツール「shot-scraper」の「shot-scraper video」コマンドで、YAML形式でWeb操作手順を記述して動画を記録する機能が紹介された。AIエージェントが自身の作業結果を動画化する用途を想定している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ヘッドレスブラウザを扱うAIエージェントの自動テストや実行結果の可視化・監査ログ作成に転用しやすい。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/13/shot-scraper-video" target="_blank" rel="noopener noreferrer" title="shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) ">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Datasette向けAT Protocol認証プラグイン「datasette-auth-atproto 0.1」公開<span class="date-pill">(12/13)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> BlueskyなどのAT Protocol識別子を使ってDatasetteインスタンスへサインインできる新プラグイン「datasette-auth-atproto 0.1」が公開された。事前のOAuthプロバイダ設定を行わずに認証を導入できる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> オープンなデータ公開・分析基盤を構築する際の認証実装コストを下げる選択肢となる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -266,13 +332,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">OSSのCRM「NextCRM」のMCPプロジェクトツールに権限検証不備の脆弱性（CVE-2026-102347）<span class="date-pill">(12/12)</span></h3>
+            <h3 class="card-title">PFNに不正アクセスで開発者アカウント奪取、法人向けAIクラウド「PFCP」を停止<span class="date-pill">(12/14)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> NextCRM 0.18.0未満において、MCPツールがボード書き込み認可に読み取り用の判定を誤用する等の不備があり、MCP APIトークンを持つ低権限ユーザーが閲覧共有されたボードを改変・論理削除できる脆弱性が公開された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> MCP経由で業務データを操作する構成ではツール単位の読み書き認可分離が不可欠であり、該当環境は0.18.0以降への更新が求められる。</p>
+          <p class="field"><strong>概要:</strong> Preferred Networks（PFN）は開発者向けシステムのアカウントが第三者に不正取得されて情報を窃取されたと発表し、法人向けAIクラウド「PFCP」を停止した。ソースコードや顧客情報が漏えいした可能性がある。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AI開発基盤や外部GPUクラウドを利用する組織において、開発者アカウントの認証管理と委託先インシデント時の影響範囲精査が急務となる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -283,7 +349,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-102347" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-102347">
+              <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998" target="_blank" rel="noopener noreferrer" title="PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止">
                 元記事を参照 ↗
               </a>
             </div>
@@ -299,57 +365,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AIエージェント向けMCPサーバー「fastCRW」に認証バイパスの脆弱性（CVE-2026-102288）<span class="date-pill">(12/12)</span></h3>
+            <h3 class="card-title">構造設計向けAIエージェント「Φ-DesignAgent」発表、CAD変更とシミュレーションを反復し複数案を生成<span class="date-pill">(12/14)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Rust製Webスクレイパー兼MCPサーバー「fastCRW」の0.26.1未満で、APIキー認証がAPIルータのみに適用され、サーキットブレーカーリセットやメトリクス取得エンドポイントが無認証で露出する脆弱性が報告された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 無認証の第三者による可用性妨害や内部テレメトリ漏洩のリスクがあるため、利用環境では0.26.1以降へのアップデートが必要となる。</p>
+          <p class="field"><strong>概要:</strong> FAIは既存CADデータと要件書を基に設計変更とシミュレーションを繰り返し、要件を満たす複数の設計案を生成する構造設計向けAIエージェント「Φ-DesignAgent」を発表した。製法制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察のレポートも出力する。</p>
+          <p class="field"><strong>影響/ポイント:</strong> テキスト生成にとどまらず、物理シミュレーションを伴う専門業務での自律的エージェント実装が具体化している点に注目したい。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#規約・安全</span>
+              <span class="badge-tag">#新機能</span>
               
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-102288" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-102288">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">「chrome-devtools-mcp」ラッパーに無認証ループバックブリッジの脆弱性（CVE-2026-102343）<span class="date-pill">(12/12)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> chrome-devtools-mcpのAXI準拠ラッパー「chrome-devtools-axi」0.1.27未満で、常駐ループバックHTTPブリッジが認証やHost/Origin検証なしでChrome DevTools Protocolツールを公開・呼び出し可能にする脆弱性が公表された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> ローカル開発環境でブラウザ操作系MCPサーバーを稼働させる場合、不正なツール実行を防ぐため0.1.27以降への更新を確認する必要がある。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-              <span class="badge-tag">#基盤</span>
+              <span class="badge-tag">#性能</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-102343" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-102343">
+              <a class="source-link" href="https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html" target="_blank" rel="noopener noreferrer" title="AIが性能を確かめながらCADを修正">
                 元記事を参照 ↗
               </a>
             </div>
@@ -365,13 +398,44 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">テトリス等のビデオゲームがAIによるサイバー攻撃の阻害に有効との研究報告<span class="date-pill">(12/14)</span></h3>
+            <h3 class="card-title">生成AIの影響が大きい職種で初任給が11%減、転職減で企業側有利に＝米国雇用データ分析<span class="date-pill">(12/14)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 研究者らが、増加するAI駆動のサイバー攻撃に対抗する異色の手段として、テトリスのようなビデオゲームが攻撃を妨害する効果を持つことを報告した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 自律型AIエージェントによる攻撃手法に対する非従来型の防御アプローチとして今後の検証動向が注目される。</p>
+          <p class="field"><strong>概要:</strong> ナバーラ大学などの研究者らが米国の雇用データを分析した論文で、ChatGPT公開後に生成AIへの曝露度が高い職種では初任給が11%減少し、中途採用や転職も減って賃金交渉で企業側が有利になっていると報告された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AI導入による労働市場や若手採用・賃金構造の中長期的な変化を把握する上で重要な定量的知見となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/14/2000003950" target="_blank" rel="noopener noreferrer" title="生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">テトリス等のビデオゲームがAIによるサイバー攻撃を妨害する可能性、防御研究で判明<span class="date-pill">(12/14)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AIを活用したサイバー攻撃の脅威が高まる中、テトリスのようなビデオゲームがAIによるサイバー攻撃を妨害する防御ツールとして機能し得ることを研究者らが発見した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 自律型AIエージェントによる自動攻撃を混乱・遅延させる新たなセキュリティ防御アプローチの動向として押さえておきたい。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -392,7 +456,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-14 06:00 JST</span>
+      <span>最終ビルド: 2026-12-14 15:01 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>
