@@ -12,7 +12,65 @@
     return outputArray;
   }
 
-  document.addEventListener("DOMContentLoaded", async function () {
+  function initDigestUpdateBanner() {
+    const buildMeta = document.querySelector('meta[name="digest-build-id"]');
+    const banner = document.getElementById("update-banner");
+    const reloadBtn = document.getElementById("update-reload-btn");
+    const dismissBtn = document.getElementById("update-dismiss-btn");
+    if (!buildMeta || !banner) return;
+
+    const currentBuildId = buildMeta.getAttribute("content");
+    let lastCheckedAt = Date.now();
+    const CHECK_INTERVAL_MS = 30 * 1000;
+
+    function showBanner() {
+      banner.hidden = false;
+    }
+
+    if (reloadBtn) {
+      reloadBtn.addEventListener("click", function () {
+        window.location.reload();
+      });
+    }
+    if (dismissBtn) {
+      dismissBtn.addEventListener("click", function () {
+        banner.hidden = true;
+      });
+    }
+
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.addEventListener("message", function (event) {
+        if (event.data && event.data.type === "DIGEST_UPDATED") {
+          showBanner();
+        }
+      });
+    }
+
+    async function checkForUpdate() {
+      const now = Date.now();
+      if (now - lastCheckedAt < CHECK_INTERVAL_MS) return;
+      lastCheckedAt = now;
+      try {
+        const res = await fetch("/version.json", { cache: "no-store" });
+        if (!res.ok) return;
+        const data = await res.json();
+        if (data.build_id && data.build_id !== currentBuildId) {
+          showBanner();
+        }
+      } catch (_) {
+        // オフライン時などは無視
+      }
+    }
+
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "visible") {
+        checkForUpdate();
+      }
+    });
+  }
+
+   document.addEventListener("DOMContentLoaded", async function () {
+    initDigestUpdateBanner();
     const toggle = document.getElementById("notify-toggle");
     const statusText = document.getElementById("notify-status-text");
     if (!toggle || !statusText) return;
