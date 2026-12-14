@@ -1,55 +1,86 @@
 {
   "date_jst": "2026-12-14",
   "highlights": [
-    "PFNで開発者向けアカウントへの不正アクセスが発生し、ソースコードや顧客情報漏えいの懸念から法人向けAIクラウド「PFCP」が停止",
-    "OpenAIが「拡張リーマン予想」や「abc予想」などの証明を主張するAI生成論文12本とLean形式化資料を公開、Anthropicは49万人調査で「より安全なAI」要望が最多と報告",
-    "構造設計向けAIエージェント「Φ-DesignAgent」やOSS「Datasette Agent」のGraphQL連携など、実務・開発向けエージェントの実装が進展"
+    "JPCERT/CCがAIエージェントを用いた.NET Framework脆弱性（CVE-2026-142748）の悪用を警告したほか、PFNの不正アクセスによるPFCP停止やPydantic AI・Agenta・Concord-mcpの脆弱性など、AI基盤・周辺ツールのセキュリティ事案が相次いだ",
+    "AWSがAmazon Bedrockの日本クロスリージョン推論でのClaude Sonnet 5.5提供やOpenAIモデルのWeb検索対応、ISO/IEC 42001監査完了に伴うAIエージェント認証拡大を発表した",
+    "中谷薬局による顧客カルテへの自律型AI実装やNECの200体超AI社員統治センター「AIOC」稼働など、現場接客・企業統治におけるエージェント実運用事例が具体化した"
   ],
   "items": [
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "OpenAI、「拡張リーマン予想」や「abc予想」の証明を主張するAI生成論文12本を公開",
+      "title": "AWS、Bedrock日本クロスリージョン推論でのClaude Sonnet 5.5提供など週間アップデートを発表",
       "published_mmdd": "12/14",
       "tags": [
-        "性能",
-        "新機能"
+        "新機能",
+        "基盤"
       ],
-      "summary": "OpenAIはGitHubの「openai/math」リポジトリを更新し、未公開の社内AIモデルが「拡張リーマン予想」や「abc予想」「シャヌエル予想」などを証明したとする論文原稿12本とLeanによる形式化資料を追加した。同社はこれらを完成論文ではなく生の研究データと位置付けている。",
-      "impact": "高度な数学推論とLean形式検証を組み合わせた研究支援の実用性と、AI生成証明の妥当性を確認する上で注目される。",
+      "summary": "Amazon Bedrockにおいて「Claude Sonnet 5.5」が日本クロスリージョン推論で利用可能になり、bedrock-runtimeエンドポイントのOpenAI GPTモデルがWeb Searchに対応した。あわせてBedrock新コンソールやAWS Quickの音声会話プレビュー、Amazon SESのAIメール返信機能「Autonomous Replies」などが発表された。",
+      "impact": "日本国内環境からClaude Sonnet 5.5のクロスリージョン推論やOpenAIモデルのWeb検索連携を直接利用できるため、本番RAGやエージェント構成の選択肢が広がります。",
       "pharmacy_perspective": null,
-      "source_title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992"
+      "source_title": "週刊AWS – 2026/12/07週",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261207"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "Datasette向け「datasette-graphql 3.2a0」公開、AIエージェントによるGraphQLクエリ構築に対応",
+      "title": "OSSエージェント基盤「Pydantic AI」にローカルURL取得やS3読み取りを誘発する脆弱性（CVE-2026-149781）",
       "published_mmdd": "12/12",
       "tags": [
-        "新機能",
+        "規約・安全",
         "基盤"
       ],
-      "summary": "SQLiteデータにGraphQLエンドポイントを追加するプラグイン「datasette-graphql 3.2a0」がリリースされ、Datasette Agentとのオプション連携に対応した。併用することでエージェントがGraphQLクエリの作成とテストを行うツールを利用できる。",
-      "impact": "ローカルや小規模環境のSQLiteデータに対して自然言語ベースで柔軟にクエリを組み立てる開発・検証用途で活用できる。",
+      "summary": "Pydantic AIにおいてツール返却値やCodeModeスニペットなどのデータ形状からファイル型へ復元する処理に脆弱性が見つかった。第三者が制御するデータを通じて、アプリケーションのローカルネットワーク上のURLダウンロードや認証情報を用いたs3://オブジェクト読み取りを誘発し得る。",
+      "impact": "Pydantic AIで外部ツールやコード実行を扱うエージェントを運用している場合、SSRFやクラウド認証情報悪用を防ぐため直ちに修正バージョンや対策状況の確認が必要です。",
       "pharmacy_perspective": null,
-      "source_title": "datasette-graphql 3.2a0",
-      "source_url": "https://simonwillison.net/2026/Dec/11/datasette-graphql"
+      "source_title": "NVD CVE-2026-149781",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149781"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "LLMOpsプラットフォーム「Agenta」のVertex AI認証処理にSSRF脆弱性（CVE-2026-150261）",
+      "published_mmdd": "12/12",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Agentaのバージョン0.119.0以上0.133.3未満において、LLMゲートウェイのVertex AI認証でサービスアカウントのtoken_uri検証が1度しか行われないSSRF脆弱性が報告された。認証済みワークスペースユーザーがリダイレクトやDNSリバインディングを悪用し、内部ネットワークやクラウドメタデータサービスへアクセスさせる恐れがある。",
+      "impact": "セルフホスト等でAgentaを利用している開発環境では、メタデータ漏えいを防ぐためバージョン0.133.3以降へのアップデートが推奨されます。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-150261",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150261"
     },
     {
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "PFNに不正アクセスで開発者アカウント奪取、法人向けAIクラウド「PFCP」を停止",
+      "title": "JPCERT/CCが警告：AIエージェントを用いた.NET Framework脆弱性（CVE-2026-142748）の悪用事例を確認",
+      "published_mmdd": "12/14",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "JPCERTコーディネーションセンターは、リモートコード実行が可能な.NET Frameworkの脆弱性（CVE-2026-142748）について、AIエージェントを用いた探索や実際の悪用が確認されていると警告した。同センターは早急な対策の実施を呼びかけている。",
+      "impact": "AIエージェントによる脆弱性探索・攻撃の自動化が現実化しており、Windowsおよび.NET Framework稼働端末のパッチ適用を優先的に確認する必要があります。",
+      "pharmacy_perspective": null,
+      "source_title": "AIエージェントを用い.NET Frameworkの脆弱性を攻撃する悪用事例が明らかに",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164672.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Preferred Networksに不正アクセス、ソースコードや顧客情報漏えいの懸念で法人向けAIクラウド「PFCP」停止",
       "published_mmdd": "12/14",
       "tags": [
         "規約・安全",
         "基盤"
       ],
-      "summary": "Preferred Networks（PFN）は開発者向けシステムのアカウントが第三者に不正取得されて情報を窃取されたと発表し、法人向けAIクラウド「PFCP」を停止した。ソースコードや顧客情報が漏えいした可能性がある。",
-      "impact": "AI開発基盤や外部GPUクラウドを利用する組織において、開発者アカウントの認証管理と委託先インシデント時の影響範囲精査が急務となる。",
+      "summary": "Preferred Networks（PFN）は開発者向けシステムのアカウントが第三者に不正取得され、ソースコードや顧客情報が漏えいした可能性があるとして法人向けAIクラウド「PFCP」を停止した。",
+      "impact": "国内AI計算基盤の利用企業・取引先はPFCP停止に伴う業務影響や情報漏えいの範囲、アカウント認証管理の再点検が求められます。",
       "pharmacy_perspective": null,
       "source_title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止",
       "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998"
@@ -58,30 +89,29 @@
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "構造設計向けAIエージェント「Φ-DesignAgent」発表、CAD変更とシミュレーションを反復し複数案を生成",
-      "published_mmdd": "12/14",
+      "title": "MCP対応ツール「Concord-mcp」に暗号化ダウングレード脆弱性（CVE-2026-150263）、平文送信のリスク",
+      "published_mmdd": "12/12",
       "tags": [
-        "新機能",
-        "性能"
+        "規約・安全"
       ],
-      "summary": "FAIは既存CADデータと要件書を基に設計変更とシミュレーションを繰り返し、要件を満たす複数の設計案を生成する構造設計向けAIエージェント「Φ-DesignAgent」を発表した。製法制約を考慮した編集可能なCADデータに加え、シミュレーション結果と考察のレポートも出力する。",
-      "impact": "テキスト生成にとどまらず、物理シミュレーションを伴う専門業務での自律的エージェント実装が具体化している点に注目したい。",
+      "summary": "Concord-mcpのバージョン0.3.0以上0.7.2未満に、悪意あるConcordサーバーがルーム情報の応答でe2ee=falseを返すことでエンドツーエンド暗号化を無効化できる脆弱性が存在する。concord_join等の実行時に暗号化IDが上書きされ、以降のメッセージやファイルが平文で送信される恐れがある。",
+      "impact": "MCP経由で機密データをやり取りする構成では、サーバー側の応答を盲信しない暗号化検証と0.7.2以降への更新が不可欠です。",
       "pharmacy_perspective": null,
-      "source_title": "AIが性能を確かめながらCADを修正",
-      "source_url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html"
+      "source_title": "NVD CVE-2026-150263",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150263"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "AWSがISO/IEC 42001審査を完了、「AWS DevOps Agent」と「Kiro」を各種認証対象に追加",
+      "title": "AWS、ISO/IEC 42001:2023監査を指摘事項なしで完了し「AWS DevOps Agent」「Kiro」を認証対象に追加",
       "published_mmdd": "12/14",
       "tags": [
         "規約・安全",
         "基盤"
       ],
-      "summary": "AWSは2026年11月にISO/IEC 42001:2023に基づくAIマネジメントシステムの2回目サーベイランス審査を指摘事項なしで完了し、AWS DevOps Agentを認証対象に追加した。またISO各種規格およびCSA STAR CCM v4.0の認証書でも、AWS DevOps AgentとKiroが対象範囲へ加えられた。",
-      "impact": "エンタープライズ環境でAIエージェントや開発支援ツールを導入する際のコンプライアンス要件確認に直結する更新となる。",
+      "summary": "AWSは2026年11月にAIマネジメントシステム規格ISO/IEC 42001:2023の2回目サーベイランス審査を指摘事項なしで完了し、AWS DevOps Agentを認証対象へ追加した。さらにISO各規格およびCSA STAR CCM v4.0の認証範囲にもAWS DevOps AgentとKiroの2サービスが新たに加わった。",
+      "impact": "クラウド上のAIエージェントや開発支援ツールを企業導入する際のコンプライアンス確認・セキュリティ審査で参照できる公式証跡が拡充されました。",
       "pharmacy_perspective": null,
       "source_title": "AWS が ISO/IEC 42001:2023 (AI マネジメントシステム) の 2 回目のサーベイランス審査を完了",
       "source_url": "https://aws.amazon.com/jp/blogs/news/aws-completed-its-second-iso-iec-420012023-surveillance-audit"
@@ -90,96 +120,80 @@
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Anthropicが180カ国・約49万人のClaudeユーザー調査を公開、日米欧で「より安全なAI」が最多要望",
+      "title": "OpenAI、未公開AIモデルでリーマン予想やabc予想の証明を試みた論文原稿12本を公開",
       "published_mmdd": "12/14",
       "tags": [
-        "規約・安全"
+        "性能"
       ],
-      "summary": "Anthropicは180カ国のClaudeユーザー約49万人を対象としたAIインタビュー調査を公開した。要望では北米・欧州・東アジアで「より安全なAI」が最多となった一方、アフリカや中南米では料金引き下げなどアクセス改善が首位となった。",
-      "impact": "モデル提供側の安全設計と地域ごとの価格・アクセス要求のバランスを見極める参考データとして有用である。",
+      "summary": "OpenAIはGitHubの「openai/math」リポジトリを更新し、未公開の社内AIモデルが「拡張リーマン予想」「abc予想」「シャヌエル予想」などの証明を試みたとする論文原稿12本とLeanによる形式化資料を公開した。同社はこれらを完成論文ではなく生の研究データと位置付けている。",
+      "impact": "AIによる数学的推論とLean形式検証の自動化が未解決問題の研究領域に踏み込みつつあり、今後の検証結果がフロンティアモデルの推論能力評価に影響します。",
       "pharmacy_perspective": null,
-      "source_title": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986"
+      "source_title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Google DeepMind、電力網の混雑をミリ秒単位で緩和するAIモデル「CANOS-PST」「CANOS-Switch」を発表",
-      "published_mmdd": "12/11",
+      "title": "Anthropic、Claudeユーザー約49万人へのAIインタビュー結果公開——先進地域で「より安全なAI」が最多要望",
+      "published_mmdd": "12/14",
       "tags": [
-        "性能",
-        "基盤"
+        "規約・安全"
       ],
-      "summary": "Google DeepMindは、系統運用者が電力網の混雑をミリ秒単位で解消・緩和できるよう支援するモデル「CANOS-PST」および「CANOS-Switch」を発表した。",
-      "impact": "AIデータセンター増設などで逼迫する電力インフラの制御領域におけるAI活用の具体例として押さえておきたい。",
+      "summary": "Anthropicは180カ国のClaudeおよびClaude Codeユーザー490,074人を対象に実施した大規模AIインタビュー調査の結果を公開した。同社への要望では北米・欧州・東アジアで「より安全なAI」が最多となった一方、アフリカ・中南米では料金引き下げなどアクセス改善が首位となった。",
+      "impact": "地域によって安全性重視とコスト・アクセス重視のニーズが二分されており、AIベンダーのモデル設計や価格戦略の方向性を読み解く参考になります。",
       "pharmacy_perspective": null,
-      "source_title": "Easing power grid congestion",
-      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+      "source_title": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "OSS「shot-scraper video」がYAML形式での動画記録に対応、AIエージェントの動作記録を支援",
+      "title": "オープンソースCLI「shot-scraper」がvideoコマンドを追加、AIエージェントの操作動画をYAMLで自動録画",
       "published_mmdd": "12/14",
       "tags": [
         "新機能",
         "基盤"
       ],
-      "summary": "ターミナルからWebページのスクリーンショット取得や操作を行うCLIツール「shot-scraper」の「shot-scraper video」コマンドで、YAML形式でWeb操作手順を記述して動画を記録する機能が紹介された。AIエージェントが自身の作業結果を動画化する用途を想定している。",
-      "impact": "ヘッドレスブラウザを扱うAIエージェントの自動テストや実行結果の可視化・監査ログ作成に転用しやすい。",
+      "summary": "Simon Willison氏が開発するWebページ操作・スクリーンショット用CLIツール「shot-scraper」に「shot-scraper video」コマンドが追加された。Webサイトに対する一連の操作手順をYAML形式で記述することで、AIエージェントなどが作業内容を動画として自動記録できる。",
+      "impact": "ブラウザ操作を伴うAIエージェントの動作確認やE2Eテストの証跡を残す軽量なローカルツールとして開発現場で活用できます。",
       "pharmacy_perspective": null,
-      "source_title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) ",
+      "source_title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
       "source_url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video"
     },
     {
-      "category": "ローカル・オープンAI",
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": true,
+      "title": "中谷薬局が顧客カルテに自律型AIを実装、蓄積データの活用で対面接客を強化",
+      "published_mmdd": "12/14",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "中谷薬局の代表取締役・薬剤師である池嶋謙氏は、顧客カルテに自律型AIを実装し、蓄積された顧客データの活用によって対面接客の質を高める取り組みを進めている。",
+      "impact": "薬局現場の既存カルテ資産と自律型AIを組み合わせ、対面コミュニケーションの補助に活かす実践例として参考になります。",
+      "pharmacy_perspective": "顧客カルテや要配慮個人情報を自律型AIに連携させる際は、外部送信の有無やアクセス権限管理など医療情報システムの安全管理基準に沿った運用設計が前提となります。",
+      "source_title": "中谷薬局 代表取締役・薬剤師 池嶋謙氏、顧客カルテに自律型AIを実装～蓄積データの活用で対面接客に磨き - 週刊粧業オンライン",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mY0xhQlkxbXA0QnBIU2lKbjdBU3YzQUoxVG13cWNYeE1VUkdyOG1aNWd3dGNiWGs2OGJUYW9Tc1NWR0hpQkZKTHZ0YmlCVFVKVDhmbGZnMlRSdw?oc=5"
+    },
+    {
+      "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Datasette向けAT Protocol認証プラグイン「datasette-auth-atproto 0.1」公開",
-      "published_mmdd": "12/13",
+      "title": "NEC、200体超のAI社員を人が統治する「AIOC」を稼働——新規商談額4.1倍の成果",
+      "published_mmdd": "12/14",
       "tags": [
         "新機能",
         "規約・安全"
       ],
-      "summary": "BlueskyなどのAT Protocol識別子を使ってDatasetteインスタンスへサインインできる新プラグイン「datasette-auth-atproto 0.1」が公開された。事前のOAuthプロバイダ設定を行わずに認証を導入できる。",
-      "impact": "オープンなデータ公開・分析基盤を構築する際の認証実装コストを下げる選択肢となる。",
+      "summary": "NECは12月14日、8月設立の「コーポレートAI・Workforce部門」において200体超に拡大したAI社員を人が統治する専門組織「AIOC」を新設し、12月から運用開始したと発表した。AIがAI社員を生む仕組みも取り入れ、新規商談額4.1倍の成果を上げている。",
+      "impact": "多数の自律型AIエージェントを業務部門へ展開する際に、人間側が統治・監視する運用センター（AIOC）を置くガバナンスモデルの実践例となります。",
       "pharmacy_perspective": null,
-      "source_title": "datasette-auth-atproto 0.1",
-      "source_url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "生成AIの影響が大きい職種で初任給が11%減、転職減で企業側有利に＝米国雇用データ分析",
-      "published_mmdd": "12/14",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "ナバーラ大学などの研究者らが米国の雇用データを分析した論文で、ChatGPT公開後に生成AIへの曝露度が高い職種では初任給が11%減少し、中途採用や転職も減って賃金交渉で企業側が有利になっていると報告された。",
-      "impact": "AI導入による労働市場や若手採用・賃金構造の中長期的な変化を把握する上で重要な定量的知見となる。",
-      "pharmacy_perspective": null,
-      "source_title": "生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "テトリス等のビデオゲームがAIによるサイバー攻撃を妨害する可能性、防御研究で判明",
-      "published_mmdd": "12/14",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "AIを活用したサイバー攻撃の脅威が高まる中、テトリスのようなビデオゲームがAIによるサイバー攻撃を妨害する防御ツールとして機能し得ることを研究者らが発見した。",
-      "impact": "自律型AIエージェントによる自動攻撃を混乱・遅延させる新たなセキュリティ防御アプローチの動向として押さえておきたい。",
-      "pharmacy_perspective": null,
-      "source_title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks"
+      "source_title": "NEC、200体超のAI社員を人が統治する「AIOC」を稼働 新規商談額4.1倍の成果、AIがAI社員を生む仕組みも",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164602.html"
     }
   ],
-  "excluded_count": 53,
-  "merged_count": 4
+  "excluded_count": 50,
+  "merged_count": 2
 }
