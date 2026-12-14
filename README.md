@@ -72,7 +72,7 @@ ai_news_digest_for_pharmacy/
 
 | 変数名 | デフォルト値 | 用途 |
 | --- | --- | --- |
-| `LOOKBACK_HOURS` | `72`（ワークフロー上は `48`） | ニュース収集の対象期間（時間） |
+| `LOOKBACK_HOURS` | `72` | ニュース収集の対象期間（時間） |
 | `GEMINI_MODEL` | `gemini-4-hydrogen` | 要約に使用する優先モデル名 |
 | `GEMINI_FALLBACK_MODELS` | `gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.8-flash` | 一時エラー時のフォールバック候補モデル（カンマ区切り） |
 | `MAX_INPUT_ITEMS` | `60`（ワークフロー上は `120`） | Gemini API へ渡す最大記事数 |
