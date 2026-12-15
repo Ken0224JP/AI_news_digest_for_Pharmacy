@@ -1,8 +1,272 @@
 {
-  "fetched_at_jst": "2026-12-15T06:00:17.751770+09:00",
+  "fetched_at_jst": "2026-12-15T15:00:25.016756+09:00",
   "lookback_hours": 72,
-  "count": 85,
+  "count": 95,
   "items": [
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "AWS でエージェントのデータ活用能力を最大化",
+      "url": "https://aws.amazon.com/jp/blogs/news/aws-helps-agents-do-more-with-your-data",
+      "published_jst": "2026-12-15T14:55:36+09:00",
+      "summary": "データベース、分析、ビジネスコンテキストにおける新しい AWS イノベーションは、エージェントがアプリケーショ […]"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzBnOHN6Y3dVdE9FTkU3b1RlYWhSM1J2WmY1QkZkcUNvaC1oRmNzV2dMb1BQSnluUzNyMGtFX0xzcno1d0ZWLWNtRFQyTVczZ3JwcWpCTV9kM2h3QlRXREppZmhKc2NZaEczb2puZkN0cU1nRFFDNnVMalk5LTRObG9HeEc3ZHlvaFJxS1NPb1czRlRGdnU0QkJVZUZ3R0tvZ05mbXJOeUdtckpIUEE?oc=5",
+      "published_jst": "2026-12-15T14:49:00+09:00",
+      "summary": "China’s DeepSeek Releases AI Model Upgrade Trained on Nvidia, Huawei Chips &nbsp;&nbsp; WSJ"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "Mac版ChatGPT、PCをリアルタイム操作する新機能「Skydive」を追加",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164905.html",
+      "published_jst": "2026-12-15T14:42:15+09:00",
+      "summary": "OpenAIは12月15日、Mac版ChatGPTにおける新機能「Skydive（スカイダイブ）」を発表した。ChatGPT Pro（Pro 100、Pro 200、Pro 500）およびChatGPT BusinessのPremiumシートのユーザーを対象に、Mac版ChatGPTデスクトップアプリで順次提供開始。"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "[AI-Driven Modernization] 仕様書とアプリの動きからAIエージェントがE2Eテストを作る「E2E Testing Skill」を公開しました",
+      "url": "https://aws.amazon.com/jp/blogs/news/announce-aidm-ets",
+      "published_jst": "2026-12-15T14:21:56+09:00",
+      "summary": "みなさんこんにちは。ソリューションアーキテクトの加藤です。 AI-Driven Modernizationのこ […]"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き　「カメラワークやばい」「AIアニメもここまで来たか」",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038",
+      "published_jst": "2026-12-15T14:02:52+09:00",
+      "summary": "各作品では、ダイナミックなカメラワークと大胆で疾走感のある動き、日本風バトルアニメのテンポ感などが再現され、キャラの崩れも少ないことなどが注目され、その表現力に驚きの声が出ている。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039",
+      "published_jst": "2026-12-15T13:43:58+09:00",
+      "summary": "Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」を発表した。"
+    },
+    {
+      "source": "JPCERT/CC 注意喚起",
+      "category_hint": "横断・エコシステム",
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "published_jst": "2026-12-15T13:43:00+09:00",
+      "summary": ""
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "会話の中から能動的にさまざまな用事をこなしてくれる「Gemini agent」 Gemini Liveにもエージェント機能を追加！",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164882.html",
+      "published_jst": "2026-12-15T13:18:23+09:00",
+      "summary": "Googleは、Geminiの新たな機能「Gemini agent」を米国、カナダ、オーストラリア、韓国から順次提供を開始した。来年初頭にはさらに多くの国へ拡大する予定。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "蓄積された2D図面をAIで3Dモデル化",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html",
+      "published_jst": "2026-12-15T13:00:00+09:00",
+      "summary": "丸紅情報システムズは、AI自動3Dデータ変換サービス「theia」のサブスクリプション販売を開始すると発表した。AIが2D図面の投影図や寸法を自動認識し、最短1時間で製造に活用できる3Dモデルを生成する。STEP形式に加え、各種パラメトリック3D CADのネイティブファイル形式でのデータ取得にも対応する。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "ドコモ、dカードの不正利用調査にAI導入。判定業務を簡素化し迅速な対応へ",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164871.html",
+      "published_jst": "2026-12-15T12:47:48+09:00",
+      "summary": "NTTドコモ・フィナンシャルグループ（以下、ドコモFG）はNTTドコモと協業し、「dカード」の不正利用調査業務の一部にAIを活用した新たな仕組みを導入したことを12月15日に発表した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
+      "published_jst": "2026-12-15T12:45:00+09:00",
+      "summary": "テックタッチは、AIエージェントが業務画面を通じてシステムを操作する「Techtouch UI Agent」を発表した。APIがないWebシステムでも改修不要で入力から添付までを自動実行できる。"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Liang Wenfeng Kept It Secret for 2 Months – DeepSeek Officially Launches V4.1-Flash-1214 AI Model - eu.36kr.com",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQTU4yZF9fNDZPOEg4cjc3clR4Y2lKdkFtQWcwLUpyblNLZlZkNVBYT3I1N2R2RlJLVEl2NExrdXJtQ3NwVmZNbjV5V0c1M3E1RHE0?oc=5",
+      "published_jst": "2026-12-15T12:44:17+09:00",
+      "summary": "Liang Wenfeng Kept It Secret for 2 Months – DeepSeek Officially Launches V4.1-Flash-1214 AI Model &nbsp;&nbsp; eu.36kr.com"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "「DeepSeek-V4.1-Flash-1214」公開、自律性と速度を向上",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164860.html",
+      "published_jst": "2026-12-15T12:32:42+09:00",
+      "summary": "DeepSeekは、新モデル「DeepSeek-V4.1-Flash-1214」を公開し、Web、アプリ、APIでの提供およびHugging FaceとModelScopeでのオープンソース公開を開始した。APIの呼び出し方法に変更はない。"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "MiniMax Deploys DeepSeek V4.1 Flash 1214 - remio",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNSmRPbmswMlRFZkg5Mmx6enU1MC02dUJKSjJndG1XUkMzSTBfUzZ0dHIxRWE2ekl1d1Qtdm5BdUlyMlB6MVRRcEw0WVhDdWVkcUJiYUpBa1k0Y2tPaXJDMlFCRy1BdHZJSFdKaDZTZF8xcFZQaWk5Y0NR?oc=5",
+      "published_jst": "2026-12-15T12:20:13+09:00",
+      "summary": "MiniMax Deploys DeepSeek V4.1 Flash 1214 &nbsp;&nbsp; remio"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "倒産は過去最多の水準　「街の不動産屋」をAIはどう変えるのか",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004034",
+      "published_jst": "2026-12-15T12:00:00+09:00",
+      "summary": "アナログな不動産業界にも、AI活用による生産性向上の波が来つつある。アナログだったからこそ、ハイテクの活用は業界の生産性を飛躍的に向上させる可能性もある。アナログな不動産業界のフシギとAIをテーマに、その可能性をひも解く。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "Claudeで「自分用スマホウィジェット」すぐ作れる　iPhone、Android対応",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035",
+      "published_jst": "2026-12-15T11:42:40+09:00",
+      "summary": "Claudeを使えば、ユーザー個々のニーズに応じたウィジェットを素早く作成可能だ。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "Red Hat、自律型エージェント対応を強化したエンタープライズAI基盤「Red Hat AI 3.6」を発表",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2164785.html",
+      "published_jst": "2026-12-15T11:38:18+09:00",
+      "summary": "Red Hatは、エンタープライズAIプラットフォームの最新バージョン「Red Hat AI 3.6」を発表した。12月下旬に一般提供予定。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "Google、Muse対抗「Geminiエージェント」無料公開　日本はまだ　既存の「Tasks」と違いは",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031",
+      "published_jst": "2026-12-15T10:35:41+09:00",
+      "summary": "Googleは既存のエージェント機能を再編し、GmailやGoogleカレンダーなど膨大なユーザーを抱える自社サービスとの連携を強みに対抗する。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+      "published_jst": "2026-12-15T09:46:47+09:00",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13304",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13304",
+      "published_jst": "2026-12-15T09:46:15+09:00",
+      "summary": "vulkan: add n-first quantized matmul for faster AMD GCN prompt processing (#34197) * vulkan: add n-first matmul mode for AMD GCN * fix larger ubatch, tune quants * remove unnecessary check **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13304/llama-b13304-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework]("
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13302",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13302",
+      "published_jst": "2026-12-15T09:30:01+09:00",
+      "summary": "cuda : compute the hc_pre weights inside the hc_pre kernel (#34207) When the MUL -> ADD -> SIGMOID -> SCALE weights chain feeds only DSV4_HC_PRE, the hc_pre kernel now computes the weights itself, so the dsv4_hc_weights launch for that chain goes away. F32 only, like the weights fusion. Assisted-by: Claude Code Signed-off-by: Van Lee **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13302/llama-b13302-bin-ma"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13299",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13299",
+      "published_jst": "2026-12-15T09:15:20+09:00",
+      "summary": "ggml-hrx : add elementwise ops, CONCAT and PAD (#34243) * ggml-hrx : add elementwise ops, CONCAT and PAD Add F32 ADD, SUB, MUL, DIV, SCALE, UNARY, SWIGLU, CONCAT and PAD kernels to the HRX backend, tests for the PAD perf shapes and the HRX column of the ops table. * ggml-hrx : share the launch helpers and check the launch limits Move ggml_hrx_span, ggml_hrx_fits_i32 and ggml_hrx_launch_strides to ggml-hrx-common.h. Add the x workgroup count limit to the arch table and report a tiled CONCAT whose"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13298",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13298",
+      "published_jst": "2026-12-15T08:58:06+09:00",
+      "summary": "models: qwen35/qwen35moe: move inp_out_ids crop before wo in last layer (#34046) Advance the ggml_get_rows(..., inp_out_ids) crop of the last layer to run right after build_attn, before sigmoid(gate), mul and the output projection wo, in qwen35.cpp and qwen35moe.cpp. sigmoid, mul and wo operate strictly row-wise without mixing positions or touching the KV cache, so advancing the crop is mathematically equivalent and saves (n_tokens - n_outputs) rows in the last layer during prefill. Qcur_full an"
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables",
+      "published_jst": "2026-12-15T08:52:55+09:00",
+      "summary": "Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more feature"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "AWS CLI、SDK、MCP で AWS のサインインセッションを最大 90 日間に延長",
+      "url": "https://aws.amazon.com/jp/blogs/news/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp",
+      "published_jst": "2026-12-15T08:45:42+09:00",
+      "summary": "AWS CLI の aws login、その認証情報を使用する AWS SDK、MCP クライアントなどの OAuth 対応アプリケーションで、再認証が必要になるまで最大 90 日間サインインした状態を維持できるようになりました。OAuth アクセストークンや一時的なセキュリティ認証情報は、引き続き短期間だけ有効です。本記事では、IAM ユーザーおよびロールに設定する Sign-In Duration の仕組みと設定方法を紹介します。あわせて、アクティブなサインインセッションの一覧表示と取り消し、サービスコントロールポリシー (SCP) による組織レベルの制御、AWS CloudTrail でのモニタリングも解説します。"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "Security Architect Agent for AWS (SA3) の紹介: AWS SRA に沿ったセキュリティ設計を支援する MCP サーバー",
+      "url": "https://aws.amazon.com/jp/blogs/news/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment",
+      "published_jst": "2026-12-15T08:42:43+09:00",
+      "summary": "本記事では、AI コーディングアシスタントから AWS Security Reference Architecture (AWS SRA) のベストプラクティスを参照し、関連ツールを利用できるようにするオープンソースの MCP サーバー、Security Architect Agent for AWS (SA3) を紹介します。SA3 は AWS Organizations の組織構造や、Amazon GuardDuty、AWS CloudTrail などの設定を読み取り、組織を AWS SRA と比較します。そのうえで、統合開発環境 (IDE) を離れることなく、組織に合わせた設計と実装計画を 1 回のセッションで作成します。デプロイ手順、Kiro を使用したセッション例、利用時の重要な考慮事項も解説します。"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "AWS Organizations が組織への招待の承諾にワンタイムパスコード (OTP) 検証を追加",
+      "url": "https://aws.amazon.com/jp/blogs/news/aws-organizations-adds-one-time-verification-code-to-organization-invitations",
+      "published_jst": "2026-12-15T08:41:55+09:00",
+      "summary": "AWS Organizations で組織への招待を承諾する際に、ワンタイムパスコード (OTP) 検証を利用できるようになりました。OTP が必要な招待を承諾するには、招待されたアカウントの IAM アクセス許可だけでなく、そのアカウントのプライマリ E メールアドレスに届く OTP の入力も必要です。この仕組みは、アカウントが組織間で不正に移動されるのを防ぐのに役立ちます。本記事では、招待 E メール、Organizations コンソール、AWS CLI からの承諾手順、自動化スクリプトの更新方法、OTP が届かない場合の再リクエスト方法を紹介します。"
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner",
+      "published_jst": "2026-12-15T08:01:10+09:00",
+      "summary": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed."
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils",
+      "published_jst": "2026-12-15T07:41:58+09:00",
+      "summary": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils "
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027",
+      "published_jst": "2026-12-15T07:25:53+09:00",
+      "summary": "OpenAIは、ChatGPTの対話機能「Chat」と業務向け「Work」を統合すると発表した。タブの切り替えが不要になり、1つの会話内で質問から資料作成、ブラウザ操作まで完結できる。Plus、Pro、Businessではコーディングエージェント「Codex」と利用枠を共通化するが、利用枠を使い切っても「Instant」でのテキスト対話は引き続き無制限で利用できる。"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "published_jst": "2026-12-15T06:49:44+09:00",
+      "summary": ""
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表　従来のAI操作より最大26倍高速に",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025",
+      "published_jst": "2026-12-15T06:49:14+09:00",
+      "summary": "OpenAIは、音声やテキストでMacをリアルタイム操作できる新機能「Skydive」を発表した。画面のライブ映像と音声を「GPT-6.1 Terra」に直接入力することで、従来のスクリーンショット方式より最大26倍高速に応答する。同日からProやBusiness Premium向けに段階的に提供し、Windows版も近く公開予定だ。"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "DeepSeek releases V4.1-Flash-1214 with better computer use - TestingCatalog AI News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQk1OaHR1SmJ2NVhremtJV0F2NVRsTlE2Y2xZMC1ocHhVNDVyUTctZFJuRWlTSF85d081N1lzNTBaQ3licnVLNkw3TmFEUkdDR0dudlM1SVRMR3l5X3ZFc1RpMEs0ZnZuTUhPdUhUMDcyeFVjRFE3YmtMQzU5djFVaV9PWHZ1WWxyZ3h4c0VmOXZHYTR4?oc=5",
+      "published_jst": "2026-12-15T06:07:22+09:00",
+      "summary": "DeepSeek releases V4.1-Flash-1214 with better computer use &nbsp;&nbsp; TestingCatalog AI News"
+    },
     {
       "source": "Ollama Releases",
       "category_hint": "ローカル・オープンAI",
@@ -14,7 +278,7 @@
     {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
-      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
       "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
       "published_jst": "2026-12-15T05:41:52+09:00",
       "summary": "Perplexity's pivot to enterprise AI is working."
@@ -60,20 +324,20 @@
       "summary": "CUDA: use the SIMT implicit GEMM conv2d on NVIDIA without MMA (#34625) The implicit GEMM path of CONV_2D ran only on devices with MMA, on MUSA and on AMD without WMMA. NVIDIA GPUs older than Turing (Maxwell, Pascal, Volta) fell back to the direct kernel, 5 to 30x slower on real shapes. Take the SIMT tiling there too, with the same reduction threshold as AMD. **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b"
     },
     {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls - MarkTechPost",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVDlQQ0RPUU5WSjNNLXRzWHZnbTRUN2dIY1dQM1p4VWpSYzVHd3BQTHlvWVFOUWNpSlQ5T1ZRNnBMZWVWWHRJWmtEbmlYenZiMVp5NThmWkZFY3U3MDNvcmsxSTVLUi12TkpYVGEyTEJuclppd3FlMWM3dTNSOWRGQThxR2LSAYQBQVVfeXFMTVQ5UENET1FOVkozTS10c1h2Z200VDdnSGNXUDNaeFVqUmM1R3dwUEx5b1lRTlFjaUpUOU9WUTZwTGVlVlh0SVprRG5pWHp2YjFaeTU4ZlpGRWN1NzAzb3JrMUk1S1Itdk5KWFRhMkxCbnJaaXdxZTFjN3UzUjlkRkE4cUdi?oc=5",
-      "published_jst": "2026-12-15T03:23:33+09:00",
-      "summary": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls &nbsp;&nbsp; MarkTechPost"
-    },
-    {
       "source": "OpenAI News",
       "category_hint": "企業・クローズドAI",
       "title": "Meet Skydive",
       "url": "https://openai.com/index/meet-skydive",
       "published_jst": "2026-12-15T03:00:00+09:00",
       "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works."
+    },
+    {
+      "source": "OpenAI News",
+      "category_hint": "企業・クローズドAI",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published_jst": "2026-12-15T03:00:00+09:00",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs."
     },
     {
       "source": "Open Models (Google News補完)",
@@ -86,18 +350,18 @@
     {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds",
+      "published_jst": "2026-12-15T02:00:00+09:00",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
       "title": "Google’s new Gemini agent takes on Muse and Instinct",
       "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct",
       "published_jst": "2026-12-15T02:00:00+09:00",
       "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek’s New V4.1-Flash Model Can Now Use Your Computer - أراجيك - Arageek",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNclR4NTZFTi1pNTh5djlMVVBDOEVtWENsNWpYaGpsX25YX2daZWZzY2x1aV9FaExDN2x3YTIyVTh2RXpJeEk1ZmxkY3hZdlpwSmQzNzkyTi1qS1hJazNwaXBYbzhRQW9ULUpaanB3TlhkcnZsdElkaEZILTlCRjR6V05kdDlLcVhuQW13?oc=5",
-      "published_jst": "2026-12-15T01:54:59+09:00",
-      "summary": "DeepSeek’s New V4.1-Flash Model Can Now Use Your Computer &nbsp;&nbsp; أراجيك - Arageek"
     },
     {
       "source": "Open Models (Google News補完)",
@@ -148,28 +412,20 @@
       "summary": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price &nbsp;&nbsp; Fello AI"
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13267",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13267",
-      "published_jst": "2026-12-15T00:03:36+09:00",
-      "summary": "CUDA: use q4_0 and q8_0 K/V in the tile kernel (#31234) * CUDA: use q4_0 and q8_0 K/V in the tile kernel Generate tile instances for q4_0 and q8_0 K/V combinations. Dequantize each K/V block in flash_attn_load_tile_dequant into shared memory, and leave the tile math unchanged. Select the tile kernel on RDNA4 and RDNA3 for tuned GQA shapes with head sizes 64, 128 and 256 and no logit softcap. Convert K/V to FP16 on the host above 64 Q columns per KV head. * tests: cover quantized KV in FLASH_ATTN"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek releases V4.1 Flash, trained on both Nvidia and Huawei chips - Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNempJNEdQUFQxTjZtaERUVWptdEl4cG9SX3lUcnVRaWlSbXVCQ0NQT08xQ1NTUDM3ZHJ2aHptbllhSEx0dVFocUNscFczNjZSQ21Odl9NUFMxRmZVdnpYaXZlcXR3WlBWMXJwWkszR0FhUlFrSE4zQjVwVUtSVjNuRUJZSGhURE9scXMwU2RRRlpWSXJnSHFoWlIxdw?oc=5",
-      "published_jst": "2026-12-14T23:13:55+09:00",
-      "summary": "DeepSeek releases V4.1 Flash, trained on both Nvidia and Huawei chips &nbsp;&nbsp; Startup Fortune"
-    },
-    {
       "source": "Open Models (Google News補完)",
       "category_hint": "ローカル・オープンAI",
       "title": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPb0ZYLVhHQ25JSUw2NVA4d2xUcjZUVjJpd05BRWtEbXdrWWpoQnFtM2UyMTJhZHYzaHh2eGZKcW1zdTJXemJsZ2NfRXliZGpyT09QUlJOQnRXSldZQnVPTlptWkI3dHZZeEo0UExrdktURUlLNUxhLU1TMS1BbXhpOEg5QVo3bkxnM1JNc0tRcjdCMWEzVWlWZElBSmtOdUoxdFZYZGJWeWxHaTI0dmg0?oc=5",
       "published_jst": "2026-12-14T22:49:09+09:00",
       "summary": "DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips &nbsp;&nbsp; Bloomberg"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "DeepSeek Updates V4.1 Flash, Says Agents Finish Faster - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTk55SllDYXBUMDVyX0p2UVB3QzVnZlFRVGgyN0h6UlVzZnR2SjQyQjRjd29yTFlFU2g2Rjh4ekRsMW1fc2lIcFgxTkticXM1aUtkalB2U2Z5MnBJaTdaeGYxNXRmcm96cmRhYzFmQ3UwbTdlQkdaamZYR202ZjNNWmFZWlhqNWxmaWNoYnVCMEE?oc=5",
+      "published_jst": "2026-12-14T22:46:43+09:00",
+      "summary": "DeepSeek Updates V4.1 Flash, Says Agents Finish Faster &nbsp;&nbsp; The Defiant"
     },
     {
       "source": "Open Models (Google News補完)",
@@ -182,42 +438,18 @@
     {
       "source": "Open Models (Google News補完)",
       "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek V4.1 Flash Update Brings Computer Use, Faster Agents - SQ Magazine",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjaTBQRHB4Sk5reWoxS1RtRjJPMUMwZHZTTzZjQ01RZDdZaENvYnYxUFgydHppaUQzTGI4ODhEMTJWZk9LR3RvY0Y4R2xDQlcwV29BbDBpOFVsZVRGdXQ3cDVLendER2tVM1l5eHRncWk?oc=5",
-      "published_jst": "2026-12-14T22:44:08+09:00",
-      "summary": "DeepSeek V4.1 Flash Update Brings Computer Use, Faster Agents &nbsp;&nbsp; SQ Magazine"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
       "title": "DeepSeek Releases V4.1-Flash-1214 with Computer Use Support - Unite.AI",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWl0ZHU0cVdNXzhSR3VOOVlMMFBGRXc1M1l6eDlSX09ZSUlJX0hOWm1EQjhFZVZPbm8zaVcwMHU4OTBYQUdSb3AzR2lMSVJsY2F3bU9lcGtzVTBBRE9JN0M3blB2N0JOUTZnYnFnc3VCRUtScjc0YkNxLW5kWVUtdGFKQW1oSzFV?oc=5",
       "published_jst": "2026-12-14T22:17:04+09:00",
       "summary": "DeepSeek Releases V4.1-Flash-1214 with Computer Use Support &nbsp;&nbsp; Unite.AI"
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13265",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13265",
-      "published_jst": "2026-12-14T22:08:37+09:00",
-      "summary": "vulkan: compile shaders on demand with shaderc (#33639) * vulkan: compile shaders on demand with Shaderc Embed GLSL sources and compile each shader variant on first use. Cache the SPIR-V across pipelines and devices. Build a pinned Shaderc from source and allow static ggml consumers to isolate it in a shared library. Assisted-by: Codex Assisted-by: Claude Opus 5.5 * vulkan: fix Shaderc build configuration and recipe caching Honor the selected MSVC runtime in Shaderc and its dependencies. Reject "
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13264",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13264",
-      "published_jst": "2026-12-14T21:48:10+09:00",
-      "summary": "hexagon: HVX optimizations in FA and MM (#34650) * hexagon : use native INT8 vrmpy for Q8_0 K in HVX flash attention Assisted-by: Gemini * hexagon : add packed 1D weight DMA and valign kernels for HVX tiled matmul Assisted-by: Gemini * hexagon : add GQA multi-head 2h QK and 4h dealt PV for HVX flash attention Assisted-by: Gemini * hexagon : add sub-superblock parallel splitting for W8A8 weight rescaling Assisted-by: Gemini **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon "
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13263",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13263",
-      "published_jst": "2026-12-14T20:55:10+09:00",
-      "summary": "vulkan: disable integer dot product on Turnip Adreno 6xx (#33922) * vulkan: disable integer dot product on Turnip Adreno 6xx The mixed-signedness integer dot product gives wrong results on Turnip with Adreno 6xx, which breaks every q8_1 matmul path (MMQ / MMQ_SUDOT). Assisted-by: Claude Code * vulkan: link the Mesa issue for the Turnip int-dot workaround Assisted-by: Claude Code * vulkan: also report integer dot as off on Turnip Adreno 6xx in the GPU info Assisted-by: Claude Code --------- Co-au"
+      "source": "OpenAI News",
+      "category_hint": "企業・クローズドAI",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published_jst": "2026-12-14T21:00:00+09:00",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement."
     },
     {
       "source": "インプレス AI Watch",
@@ -266,14 +498,6 @@
       "url": "https://aws.amazon.com/jp/blogs/news/sap-grow-saps-public-cloud-erp-is-now-available-on-aws-in-the-asia-pacific-tokyo-region",
       "published_jst": "2026-12-14T17:04:47+09:00",
       "summary": "SAP のパブリッククラウド ERP である SAP GROW が、AWS アジアパシフィック（東京）リージョンで一般提供されました。日本国内の AWS インフラストラクチャ上で稼働することで、APJ 12 市場のユーザーに低レイテンシーと複数アベイラビリティーゾーンによる高い回復性を提供します。本ブログでは、Amazon SES や AWS IoT SiteWise、AWS for SAP MCP Server との連携を含む導入シナリオ、RISE with SAP と組み合わせた 2 層 ERP、計画時の考慮事項を紹介します。"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek Updates V4.1 Flash, Says Agents Finish Faster - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTk55SllDYXBUMDVyX0p2UVB3QzVnZlFRVGgyN0h6UlVzZnR2SjQyQjRjd29yTFlFU2g2Rjh4ekRsMW1fc2lIcFgxTkticXM1aUtkalB2U2Z5MnBJaTdaeGYxNXRmcm96cmRhYzFmQ3UwbTdlQkdaamZYR202ZjNNWmFZWlhqNWxmaWNoYnVCMEE?oc=5",
-      "published_jst": "2026-12-14T15:46:43+09:00",
-      "summary": "DeepSeek Updates V4.1 Flash, Says Agents Finish Faster &nbsp;&nbsp; The Defiant"
     },
     {
       "source": "インプレス AI Watch",
@@ -364,22 +588,6 @@
       "summary": "みなさん、こんにちは。AWS ソリューションアーキテクトの野間です。今週も生成 AI に関する 1 週間のアッ […]"
     },
     {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "カスタム請求ビューのソースビューとして AWS Billing Conductor と AWS Billing Transfer のビューを利用可能に",
-      "url": "https://aws.amazon.com/jp/blogs/news/introducing-aws-billing-conductor-and-aws-billing-transfer-views-as-source-views-for-custom-billing-views",
-      "published_jst": "2026-12-14T13:00:30+09:00",
-      "summary": "本記事は 2026 年 11 月 10 日に公開された「Introducing AWS Billing Con […]"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "株式会社マーブル様の新入社員 50 名が Kiro で挑戦したハッカソ ン研修",
-      "url": "https://aws.amazon.com/jp/blogs/news/genai-case-study-marble",
-      "published_jst": "2026-12-14T12:26:16+09:00",
-      "summary": "本ブログは株式会社マーブル 様と Amazon Web Services Japan 合同会社が共同で執筆いた […]"
-    },
-    {
       "source": "インプレス AI Watch",
       "category_hint": "横断・エコシステム",
       "title": "AI用語の基礎知識 【第35回】「グラウンディング」とは――AIの回答を『検証可能な根拠』に結びつける考え方",
@@ -404,14 +612,6 @@
       "summary": "アビリブは12月14日、宿泊施設向けDX館内案内ツール「アビAiコンシェルジュ」において、従来の機械翻訳に代わる、AIを活用した新しい翻訳機能「AI翻訳」をリリースしたと発表した。"
     },
     {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992",
-      "published_jst": "2026-12-14T11:31:32+09:00",
-      "summary": "OpenAIは、GitHubの「openai/math」リポジトリを更新し、「拡張リーマン予想」や「abc予想」「シャヌエル予想」などを証明したとする論文原稿12本と、Leanによる形式化資料を追加した。未公開の社内AIモデルが「算術的テンソル幾何」などを用いて生成したもので、同社は完成論文ではなく生の研究データと位置付けている。"
-    },
-    {
       "source": "調剤薬局・医療生成AI (Google News)",
       "category_hint": "医療・薬局DX",
       "title": "中谷薬局 代表取締役・薬剤師 池嶋謙氏、顧客カルテに自律型AIを実装～蓄積データの活用で対面接客に磨き - 週刊粧業オンライン",
@@ -420,52 +620,12 @@
       "summary": "中谷薬局 代表取締役・薬剤師 池嶋謙氏、顧客カルテに自律型AIを実装～蓄積データの活用で対面接客に磨き &nbsp;&nbsp; 週刊粧業オンライン"
     },
     {
-      "source": "AWS Japan News Blog",
+      "source": "OpenAI News",
       "category_hint": "企業・クローズドAI",
-      "title": "AWS が ISO/IEC 42001:2023 (AI マネジメントシステム) の 2 回目のサーベイランス審査を完了",
-      "url": "https://aws.amazon.com/jp/blogs/news/aws-completed-its-second-iso-iec-420012023-surveillance-audit",
-      "published_jst": "2026-12-14T11:07:16+09:00",
-      "summary": "2026 年 11 月、AWS は ISO/IEC 42001:2023 に基づく AI マネジメントシステム (AIMS) の 2 回目のサーベイランス審査を指摘事項なしで完了しました。また、AWS DevOps Agent を認証プログラムの対象に新たに追加しました。2024 年 11 月に Amazon Bedrock や Amazon Q Business などを対象とする認証の取得を発表しました。AWS は責任ある AI への取り組みを通じて、お客様が AWS のサービスを使い、責任ある方法で AI アプリケーションを構築・運用できるよう支援しています。"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "2026 年の ISO および CSA STAR 認証書を提供開始、AWS DevOps Agent と Kiro の 2 サービスを認証対象に追加",
-      "url": "https://aws.amazon.com/jp/blogs/news/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services",
-      "published_jst": "2026-12-14T11:06:55+09:00",
-      "summary": "本記事では、Amazon Web Services (AWS) が ISO 9001:2015、27001:2022、27017:2015、27018:2019、27701:2019、20000-1:2018、22301:2019、および Cloud Security Alliance (CSA) STAR Cloud Controls Matrix (CCM) v4.0 のオンボーディング監査を、指摘事項なしで完了したことを紹介します。EY Certify Point の監査人が 2026 年 8 月 24 日に認証書を再発行し、AWS DevOps Agent と Kiro の 2 つのサービスが新たに認証の対象範囲へ追加されました。認証書には、AWS マネジメントコンソールで AWS Artifact を通じてアクセスできます。"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "AIがお出かけ先を提案。子連れお出かけ検索サービス「あそぶっぺ」公開 授乳室・おむつ替え・ベビーカーでの行きやすさが一目でわかる",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164417.html",
-      "published_jst": "2026-12-14T10:34:09+09:00",
-      "summary": "ニコラとBUSCAは、子どもとのおでかけ先を探せるWebサービス「あそぶっぺ」を共同開発し、12月1日に公開した。利用料金は無料。"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "DNPとアトム、国産ヒューマノイドの開発・社会実装で基本合意 フィジカルAI、部材、セキュリティの3領域で共創",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164415.html",
-      "published_jst": "2026-12-14T10:30:00+09:00",
-      "summary": "大日本印刷（DNP）とアトムは12月14日、アトムが開発する国産ヒューマノイド（人型）ロボットの開発・製造・社会実装に向けた基本合意書（MOU）を締結したと発表した。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "GPT-6.3 Astraは「lowかmedium」で使ってみて――OpenAIプロダクト責任者がおすすめ　第三者機関の性能評価は",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988",
-      "published_jst": "2026-12-14T09:21:51+09:00",
-      "summary": "OpenAIのプロダクト責任者、ティボー・ソティオ氏（通称Tibo）は自身のXで、「GPT-6.3 Astra」をlowかmediumで使うよう勧めた。"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "AWS クラウド財務管理: FinOps の実践を加速させる 2026 年 re:Invent の主要な発表",
-      "url": "https://aws.amazon.com/jp/blogs/news/aws-cloud-financial-management-key-2026-reinvent-launches-to-turbocharge-your-finops-practice",
-      "published_jst": "2026-12-14T09:17:15+09:00",
-      "summary": "本記事は 2026 年 12 月 8 日に公開された「AWS Cloud Financial Manageme […]"
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "published_jst": "2026-12-14T09:00:00+09:00",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week."
     },
     {
       "source": "OpenAI News",
@@ -476,6 +636,14 @@
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
     },
     {
+      "source": "OpenAI News",
+      "category_hint": "企業・クローズドAI",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "published_jst": "2026-12-14T09:00:00+09:00",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes."
+    },
+    {
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -484,44 +652,12 @@
       "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be"
     },
     {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986",
-      "published_jst": "2026-12-14T07:52:31+09:00",
-      "summary": "Anthropicは、180カ国のClaudeユーザー約49万人を対象にした大規模AIインタビュー調査の結果を公開した。Anthropicに望むことでは、北米や欧州、東アジアで「より安全なAI」が最多だった一方、アフリカや中南米では料金引き下げなどアクセスの改善が首位となった。開発速度や労働代替への期待にも地域差が見られた"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "AVEVAが産業用AIビジョンを発表、自動車やデータセンター4分野への参入強化",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html",
-      "published_jst": "2026-12-14T07:30:00+09:00",
-      "summary": "AVEVAは事業戦略と産業用AIビジョンを発表した。データ基盤CONNECTを軸に、BASFのプラント自律運転などの事例を紹介。日本市場では2027年に向け、食品やデータセンターなど新規4領域への注力を進める。"
-    },
-    {
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
       "published_jst": "2026-12-14T07:16:51+09:00",
       "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "経産省「日本の競争力を決める」――5年後、10年後の“差”を生むものとは",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/14/news017.html",
-      "published_jst": "2026-12-14T07:00:00+09:00",
-      "summary": "AI時代、日本の競争力をどう伸ばせばよいのか。経産省の担当者が「5年、10年後の競争力を決める」「競争力の大きな差になる」と語ったものとは。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "【12月第2週のAIニュース】Gemini agent法人展開など実務直結のAI更新まとめ",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/14/2000003958",
-      "published_jst": "2026-12-14T07:00:00+09:00",
-      "summary": "2026年12月第2週は、複数ツールを横断して業務を代行するGoogle Cloudの「Gemini agent」が展開を開始した他、チームで共同操作できるCursorのクラウドエージェントなどが登場した。日本語対応した「Sheets canvas」や管理コンソールの新仕様を含め、情シスやIT担当者が押さえるべきニュースをピックアップ。重要度順に要点を整理する。"
     },
     {
       "source": "TechCrunch AI",
@@ -542,7 +678,7 @@
     {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
-      "title": "There’s more to the AI viking slop that’s circulating on the internet",
+      "title": "There’s more to the AI Viking slop that’s circulating on the internet",
       "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet",
       "published_jst": "2026-12-14T01:00:00+09:00",
       "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
@@ -588,14 +724,6 @@
       "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kic"
     },
     {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
-      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981",
-      "published_jst": "2026-12-13T07:57:07+09:00",
-      "summary": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。"
-    },
-    {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "Google may have paused its work with data-labeling startup Mercor",
@@ -620,68 +748,20 @@
       "summary": "OpenAI reportedly missed most of its revenue targets in November."
     },
     {
-      "source": "ITmedia AI+",
+      "source": "NIST NVD",
       "category_hint": "横断・エコシステム",
-      "title": "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える",
-      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979",
-      "published_jst": "2026-12-12T09:26:31+09:00",
-      "summary": "OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能も高めた。"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
-      "published_jst": "2026-12-12T09:11:21+09:00",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette",
-      "published_jst": "2026-12-12T08:52:35+09:00",
-      "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql a"
+      "title": "NVD CVE-2026-92614",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92614",
+      "published_jst": "2026-12-12T19:19:08.010000+09:00",
+      "summary": "The Events Manager – Calendar, Bookings, Tickets, and more! plugin for WordPress is vulnerable to Missing Authorization leading to Account Takeover in all versions up to, and including, 7.4.3 The vulnerability exists because the bundled OAuth 2.0 authorization server allows unauthenticated dynamic client registration with no host allow-list on redirect URIs, and the consent screen's `collect_params` function passes the attacker-supplied `client_name` parameter through `Support::guess_app_name()`"
     },
     {
       "source": "NIST NVD",
       "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-102347",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102347",
-      "published_jst": "2026-12-12T08:17:48.080000+09:00",
-      "summary": "NextCRM is open-source customer relationship management (CRM) software. Prior to 0.18.0, MCP project tools in lib/mcp/tools/projects.ts incorrectly use the read-like userBoardWhere() predicate, including sharedWith, to authorize board writes, and omit parent board or task authorization for several section, task, comment, and document-link operations. A low-privileged authenticated user with an MCP API token can alter or soft-delete boards shared for read access, create or change sections and tas"
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-102288",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102288",
-      "published_jst": "2026-12-12T08:17:46.913000+09:00",
-      "summary": "fastCRW is a fast, lightweight Rust web scraper, crawler, and search API with an MCP server for AI agents. Prior to 0.26.1, crw-server applies API-key authentication only to the API router, leaving POST /admin/breakers/reset, GET /metrics, and GET /metrics/renderer-breakers on the unauthenticated base router even when API keys are configured. An unauthenticated caller can reset renderer circuit breakers and read internal telemetry, causing availability tampering and information disclosure. A per"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "GPT-6.3 Astra",
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra",
-      "published_jst": "2026-12-12T07:30:41+09:00",
-      "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: G"
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-102343",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102343",
-      "published_jst": "2026-12-12T07:18:12.730000+09:00",
-      "summary": "chrome-devtools-axi is an AXI-compliant wrapper for chrome-devtools-mcp. Prior to 0.1.27, the persistent loopback HTTP bridge in src/bridge.ts exposes Chrome DevTools Protocol tools without authentication or Host or Origin validation. createBridgeServer forwards requests directly to handleBridgeRequest, which routes by method and path; GET /health and GET /tools are unprotected, and POST /call reaches handleCallRequest to invoke a caller-selected tool with supplied arguments. parseBridgeCallPayl"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "datasette-graphql 3.2a0",
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql",
-      "published_jst": "2026-12-12T06:16:05+09:00",
-      "summary": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql"
+      "title": "NVD CVE-2026-5744",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5744",
+      "published_jst": "2026-12-12T15:19:01.147000+09:00",
+      "summary": "A heap buffer overflow was found in QEMU's UEFI variable service emulation. When writing back an MM command response via the PIO path, the memcpy in uefi_vars_cmd_mm() copies more bytes than the buffer can hold, overflowing by 24 bytes. A malicious guest can trigger this to crash the QEMU process, resulting in a denial of service."
     }
   ]
 }

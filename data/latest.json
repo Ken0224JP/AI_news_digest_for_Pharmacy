@@ -1,198 +1,185 @@
 {
   "date_jst": "2026-12-15",
   "highlights": [
-    "OpenAIが音声やテキスト指示でMacの画面をリアルタイム認識・操作する高速Computer Use機能「Skydive」を発表。",
-    "llama.cppが旧世代NVIDIA GPUでの最大30倍高速化やKVキャッシュ量子化に対応し、DeepSeekのNvidia・Huawei併用学習も判明。",
-    "NextCRM、fastCRW、chrome-devtools-axiなどMCP連携ツール3件の認証・認可不備に関する脆弱性（CVE）がNVDで公開。"
+    "OpenAIがChatGPTの「Chat」と「Work」を統合しCodexとの利用枠共通化に踏み切る一方、Googleも「Gemini agent」の4カ国展開を開始しエージェント統合競争が加速",
+    "AWSがCLI・SDK・MCPのサインインセッションを最大90日へ延長したほか、SRA準拠設計支援のOSS MCPサーバー「SA3」やSakana AIの「Sakana Code」など開発・運用基盤が拡充",
+    "llama.cpp b13298〜b13304でAMD GCNやQwen3.5系の推論最適化が進む一方、WordPressプラグイン（CVE-2026-92614）やQEMU（CVE-2026-5744）の脆弱性点検が必要"
   ],
   "items": [
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "OpenAI、音声やテキストでMacをリアルタイム操作する「Skydive」を発表",
+      "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合しCodexとの利用枠も共通化",
       "published_mmdd": "12/15",
       "tags": [
         "新機能",
-        "性能"
+        "コスト"
       ],
-      "summary": "OpenAIは、ChatGPTがMacの画面をリアルタイムで見て操作できる新機能「Skydive」を発表した。テキスト入力に加えて音声での直接指示にも対応し、高速なComputer Use機能として作業中も指示を出しながら自律操作を誘導できる。",
-      "impact": "音声指示によるデスクトップ操作の自動化が現実的になる一方、画面情報の外部送信や誤操作リスクに対する権限管理の検証が求められる。",
+      "summary": "OpenAIはChatGPTの対話機能「Chat」と業務向け「Work」を統合し、1つの会話内で質問から資料作成やブラウザ操作まで完結できるようにした。Plus・Pro・Businessではコーディングエージェント「Codex」と利用枠を共通化する一方、上限到達後も「Instant」でのテキスト対話は無制限で利用できる。",
+      "impact": "業務利用時のタブ切り替えが不要になるほか、Codexとの合算による利用枠の消費ペースをチームで把握・管理する必要がある。",
       "pharmacy_perspective": null,
-      "source_title": "Meet Skydive",
-      "source_url": "https://openai.com/index/meet-skydive"
+      "source_title": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "AWS、CLI・SDK・MCPのサインインセッションを最大90日間に延長",
+      "published_mmdd": "12/15",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "AWS CLIのaws loginやAWS SDK、MCPクライアントなどのOAuth対応アプリケーションで、再認証不要のサインイン維持期間を最大90日間まで延長可能になった。アクセストークン自体は短期間のまま維持しつつ、Sign-In Duration設定やSCP制御、CloudTrail監査を組み合わせられる。",
+      "impact": "MCPクライアント連携時の頻繁な再認証の手間を削減できる一方、組織のセキュリティポリシーに応じた最大期間やセッション取り消し運用の見直しが求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "AWS CLI、SDK、MCP で AWS のサインインセッションを最大 90 日間に延長",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "llama.cpp b13267〜b13269公開、旧世代NVIDIA GPUで最大30倍高速化やKVキャッシュ量子化に対応",
+      "pharmacy_flag": true,
+      "title": "llama.cpp b13298〜b13304が公開、AMD GCN向けVulkan高速化やQwen3.5系のPrefill最適化を実装",
       "published_mmdd": "12/15",
       "tags": [
         "性能",
         "基盤"
       ],
-      "summary": "llama.cpp b13269でMMA非対応のMaxwell・Pascal・Volta世代NVIDIA GPUにSIMT implicit GEMM conv2dが導入され、従来フォールバック比5〜30倍の高速化を実現した。またb13267ではRDNA3/RDNA4向けタイルカーネルでのq4_0・q8_0 KVキャッシュ量子化に対応し、b13263ではTurnip Adreno 6xxのVulkan不具合を回避している。",
-      "impact": "旧世代GPUの延命とKVキャッシュの量子化によるVRAM消費削減が可能となり、ローカル推論環境のコスト最適化に直結する。",
-      "pharmacy_perspective": null,
-      "source_title": "ggml-org/llama.cpp b13269",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13269"
+      "summary": "llama.cppのb13298〜b13304が公開され、b13304ではVulkanバックエンドにAMD GCN世代のPrompt処理（Prefill）を高速化するn-first量子化行列積を追加した。またb13298のQwen3.5/Qwen3.5-MoE向け最終層クロップ最適化や、b13302のCUDAカーネル融合、b13299のHRXバックエンド演算追加も行われた。",
+      "impact": "ローカル推論で負荷が高いPrefill処理や既存GPUの推論効率が改善され、幅広いハードウェアでの実用性が向上している。",
+      "pharmacy_perspective": "患者の要配慮個人情報を外部クラウドへ送信せずに扱うローカルLLM環境において、既存PCや省電力GPUでの応答速度改善に直結するアップデートとして検証価値が高い。",
+      "source_title": "ggml-org/llama.cpp b13304",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13304"
     },
     {
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "OSSのCRM「NextCRM」のMCPプロジェクトツールに権限認可不備の脆弱性（CVE-2026-102347）",
+      "title": "WordPress「Events Manager」に未認証アカウント乗っ取りの脆弱性（CVE-2026-92614）",
       "published_mmdd": "12/12",
       "tags": [
         "規約・安全"
       ],
-      "summary": "NextCRM 0.18.0未満において、lib/mcp/tools/projects.ts内のMCPツールが読み取り権限用のuserBoardWhere()判定を書込操作に誤用し、一部操作で親ボード・タスクの認可検証も欠落していた。MCP APIトークンを持つ低権限ユーザーが共有ボードの改変や論理削除を行える恐れがある。",
-      "impact": "AIエージェント経由でCRMデータを操作する環境では、意図しないデータ改ざん・削除を防ぐため0.18.0以降への更新確認が必須となる。",
+      "summary": "WordPress用プラグイン「Events Manager」のバージョン7.4.3以下において、同梱のOAuth 2.0認可サーバーでリダイレクトURIの許可リスト検証なしに未認証の動的クライアント登録を許す認可不備（CVE-2026-92614）が公表された。悪用されるとアカウント乗っ取りに至る恐れがある。",
+      "impact": "予約・イベント管理用プラグインとして広く使われており、該当バージョンを運用中のサイトでは早急なアップデートやOAuth設定の点検が必要となる。",
       "pharmacy_perspective": null,
-      "source_title": "NVD CVE-2026-102347",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102347"
+      "source_title": "NVD CVE-2026-92614",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92614"
     },
     {
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "MCP対応Rustクローラ「fastCRW」に管理エンドポイント未認証の脆弱性（CVE-2026-102288）",
+      "title": "QEMUのUEFI変数サービスにヒープバッファオーバーフローの脆弱性（CVE-2026-5744）",
       "published_mmdd": "12/12",
       "tags": [
-        "規約・安全"
-      ],
-      "summary": "AIエージェント用MCPサーバーを搭載した高速Webクローラ「fastCRW」0.26.1未満で、APIキー認証がAPIルーターのみに適用され、ベースルーター上のPOST /admin/breakers/resetやGET /metrics等が未認証で公開されていた。未認証の第三者がサーキットブレーカーのリセットや内部テレメトリ取得を行える状態にあった。",
-      "impact": "エージェント連携クローラ基盤の可用性妨害や情報漏えいを防ぐため、利用バージョンが0.26.1未満でないか確認とアップデートが必要。",
-      "pharmacy_perspective": null,
-      "source_title": "NVD CVE-2026-102288",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102288"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "「chrome-devtools-axi」に無認証・Origin検証なしのHTTPブリッジ脆弱性（CVE-2026-102343）",
-      "published_mmdd": "12/12",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "chrome-devtools-mcpのラッパー「chrome-devtools-axi」0.1.27未満において、src/bridge.tsの常駐ループバックHTTPブリッジが認証およびHost・Origin検証を行わずにChrome DevTools Protocolツールを公開していた。GET /toolsやPOST /callを通じて任意のツールが実行される恐れがある。",
-      "impact": "ローカル開発環境でブラウザ操作系MCPを利用している場合、外部サイト経由の不正操作を防ぐため0.1.27以降への更新確認が求められる。",
-      "pharmacy_perspective": null,
-      "source_title": "NVD CVE-2026-102343",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102343"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": true,
-      "title": "AWS、電子カルテのクラウド移行における「7つの選択肢」とクラウドネイティブ化を解説",
-      "published_mmdd": "12/15",
-      "tags": [
+        "規約・安全",
         "基盤"
       ],
-      "summary": "AWSジャパンのヘルスケア担当ソリューションアーキテクトが、電子カルテのクラウド移行に向けた7つの選択肢（7R）とクラウドネイティブ移行のアプローチを解説した。オンプレミスからの段階的な移行検討ポイントを整理している。",
-      "impact": "医療分野のレガシーシステムをクラウドへ移行する際のアーキテクチャ選定の指針として参考になる。",
-      "pharmacy_perspective": "薬局システムや電子薬歴のクラウド移行を検討する際も、医療情報ガイドラインを踏まえた移行方式選定と要配慮個人情報の保護設計に活用できる。",
-      "source_title": "第 3 回: 電子カルテのクラウド移行 7 つの選択肢、そしてクラウドネイティブへ",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/emr-cloud-migration-7r-japan"
+      "summary": "QEMUのUEFI変数サービスエミュレーションにおいて、uefi_vars_cmd_mm()のmemcpy処理がバッファ長を超過して24バイト溢れるヒープバッファオーバーフロー（CVE-2026-5744）が報告された。悪意あるゲストOSからPIO経路で引き起こされ、QEMUプロセスのクラッシュ（DoS）を招く。",
+      "impact": "AIエージェントのサンドボックスやクラウド仮想基盤でQEMUを利用している場合、ゲストからのホスト側プロセス停止リスクに備えパッチ適用状況の確認が必要である。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-5744",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5744"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Apple、「Siri Recap」と「Live Rewind」の最新ソフトウェアアップデートでの搭載を見送り",
+      "title": "Google、能動的タスク実行の「Gemini agent」を米国など4カ国で提供開始",
       "published_mmdd": "12/15",
       "tags": [
         "新機能"
       ],
-      "summary": "Appleは、最新のソフトウェアアップデートに「Siri Recap」および「Live Rewind」を含めないことを明らかにした。同社はAudio Intelligence機能のさらなる改善を継続しつつ、新たなSiri AIツールの展開を進めるとしている。",
-      "impact": "Appleエコシステムの音声・要約AI機能に依存した業務フローを想定している場合、正式提供時期の遅延を織り込む必要がある。",
+      "summary": "Googleは会話の中から能動的に用事をこなす「Gemini agent」を米国・カナダ・オーストラリア・韓国で無料公開し、Gemini Liveにもエージェント機能を追加した。GmailやGoogleカレンダー等の自社サービスと連携し、日本を含むさらなる提供拡大は来年初頭に予定している。",
+      "impact": "個人の日程調整やメール連携を音声・対話ベースで自動化する動きが加速しており、日本展開後の業務・個人タスクの自動化範囲に注目が集まる。",
       "pharmacy_perspective": null,
-      "source_title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "source_url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update"
+      "source_title": "会話の中から能動的にさまざまな用事をこなしてくれる「Gemini agent」 Gemini Liveにもエージェント機能を追加！",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164882.html"
     },
     {
-      "category": "ローカル・オープンAI",
+      "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "DeepSeek、V4.1-FlashをNvidiaとHuawei両社のチップで学習しAscend向けベンチマークも構築",
+      "title": "AWS、SRA準拠のセキュリティ設計を支援するOSSのMCPサーバー「SA3」を公開",
       "published_mmdd": "12/15",
       "tags": [
-        "基盤",
-        "性能"
+        "新機能",
+        "規約・安全"
       ],
-      "summary": "DeepSeekがオープンウェイトモデル「V4.1-Flash」をNvidia製GPUとHuawei製NPUの両方を用いて学習させたことが明らかになった。さらにHuawei Ascend 950DTアクセラレータ向けのコード生成能力を測る社内ベンチマークも構築している。",
-      "impact": "米国製GPU一極依存から脱却し複数ベンダーのAIチップを組み合わせる学習・最適化手法の実用化動向として注目される。",
+      "summary": "AWSは、AIコーディングアシスタントからAWS Security Reference Architecture（AWS SRA）を参照し設計支援を受けられるオープンソースのMCPサーバー「Security Architect Agent for AWS（SA3）」を紹介した。OrganizationsやGuardDuty、CloudTrailの設定を読み取り、IDE内で1回のセッションで設計と実装計画を作成できる。",
+      "impact": "KiroなどのIDE連携ツールから自組織の実環境設定を直接診断・設計できるため、クラウド構築時のセキュリティ基準準拠の工数削減に役立つ。",
       "pharmacy_perspective": null,
-      "source_title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs - The Register",
-      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSkpiSk5uMk1walNqeVk5UFE0SFdRUzQyVnlSaGw4UzA0RHBFMzdmUW5MZjR0Mm1pdXp0akNPRGRSTlFQRzh6MWlWS01RWmhLUXBNcjhMRmx5YkV5SEtVV1JlMnRKZ0JaZVFtTWpXcC1BVjR5cjZtSEJGdGxiYmNFM3ZVTDNUQ0NhakRNV0RUUGlqNnRJb2xiNEJhTDZYMi1vVGJ5RVpKWjNEZFhjZDBYX3VGSVZaZ0ZqeHBGRG5rYXpRMTNnZXhVdWpnMzRwbkdMWHFDZ0JQb2dwNms?oc=5"
+      "source_title": "Security Architect Agent for AWS (SA3) の紹介: AWS SRA に沿ったセキュリティ設計を支援する MCP サーバー",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment"
     },
     {
-      "category": "ローカル・オープンAI",
+      "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Ollama v0.40.23-rc0が公開、MLXランナーでのQwen4・3.8 flash処理やOpenAPI仕様を改善",
-      "published_mmdd": "12/15",
+      "title": "OpenAI、AI研究の人間主導を維持し完全な再帰的自己改善を行わない方針を表明",
+      "published_mmdd": "12/14",
       "tags": [
-        "基盤",
-        "性能"
+        "規約・安全"
       ],
-      "summary": "Ollamaのプレリリースv0.40.23-rc0が公開され、mlxrunnerにおいてQwen4および3.8 flashの次期PLE行をMLXスレッド外でホストファイルからステージングする処理が追加された。またopenapi.yamlのChatStreamEvent項目補完やエラーメッセージ拡充、Teamsドキュメント追加も行われている。",
-      "impact": "Apple Silicon上でMLXバックエンドを用いてQwen4系モデルを動かす際のスレッド処理効率改善の検証対象となる。",
+      "summary": "OpenAIは超知能時代においても人間の理解を保つため、AI研究を人間の監督・指示下に置き続ける方針を示した。同社は人間の制御を外れる完全な再帰的自己改善（recursive self-improvement）を追求しないとしている。",
+      "impact": "フロンティアAI開発の自動化リスクが議論される中、主要ベンダーとしてのガバナンス姿勢と安全性の開発境界線を明確にした形となる。",
       "pharmacy_perspective": null,
-      "source_title": "ollama/ollama v0.40.23",
-      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0"
+      "source_title": "Preserving human understanding in the age of superintelligence",
+      "source_url": "https://openai.com/index/preserving-human-understanding"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Datasette向けにBluesky/AT Protocol認証プラグイン「datasette-auth-atproto 0.1」公開",
-      "published_mmdd": "12/13",
+      "title": "Sakana AI、オープンソースのエージェントハーネス「Sakana Code」を公開",
+      "published_mmdd": "12/15",
       "tags": [
         "新機能",
         "基盤"
       ],
-      "summary": "オープンソースのデータ探索ツールDatasette向けに、OAuthプロバイダの事前設定なしでBlueskyまたはAT Protocolの識別子によるサインインを可能にするプラグイン「datasette-auth-atproto 0.1」が公開された。",
-      "impact": "ローカルや小規模環境でDatasetteを運用する際のユーザー認証導入コストを大幅に下げられる。",
+      "summary": "Sakana AIは、オープンソースのコーディングエージェントおよびエージェントハーネス「Sakana Code」を発表・公開した。先着で10ドル分のクレジット無料提供も実施している。",
+      "impact": "エージェント制御基盤がOSSとして公開されたことで、独自の開発ワークフローへの組み込みや検証を進めやすくなる。",
       "pharmacy_perspective": null,
-      "source_title": "datasette-auth-atproto 0.1",
-      "source_url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto"
+      "source_title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "三井不動産とRISE-A、日本橋に理研参画のフィジカルAI・量子共創拠点を2027年度内に開設",
-      "published_mmdd": "12/14",
+      "title": "Red Hat、自律型エージェント対応を強化した「Red Hat AI 3.6」を発表",
+      "published_mmdd": "12/15",
       "tags": [
+        "新機能",
         "基盤"
       ],
-      "summary": "三井不動産とRISE-Aは12月11日、日本橋での半導体・フィジカルAI分野の産業集積加速と量子領域の新規取り組み「RISE-A Quantum Initiative」を始動したと発表した。2027年度内に東京ミッドタウン日本橋へ理研参画の新たな共創拠点を開設する計画である。",
-      "impact": "国内におけるフィジカルAIおよび量子技術の研究開発・産業連携拠点の拡大動向として把握しておきたい。",
+      "summary": "Red Hatは、自律型AIエージェントへの対応を強化したエンタープライズ向けAIプラットフォームの最新版「Red Hat AI 3.6」を発表した。一般提供は12月下旬を予定している。",
+      "impact": "企業向けのオンプレミスやハイブリッド環境で自律型エージェントを統制・運用するエンタープライズ基盤の整備が進んでいる。",
       "pharmacy_perspective": null,
-      "source_title": "三井不動産とRISE-A、日本橋に理研参画のフィジカルAI拠点 2027年度内に東京ミッドタウン日本橋に新たな共創拠点を開設",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164724.html"
+      "source_title": "Red Hat、自律型エージェント対応を強化したエンタープライズAI基盤「Red Hat AI 3.6」を発表",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164785.html"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "DNPとアトム、国産ヒューマノイド開発で基本合意——フィジカルAIやセキュリティ領域で共創",
-      "published_mmdd": "12/14",
+      "title": "テックタッチ、APIがない既存Webシステムを操作できる「Techtouch UI Agent」を発表",
+      "published_mmdd": "12/15",
       "tags": [
-        "基盤",
-        "規約・安全"
+        "新機能",
+        "基盤"
       ],
-      "summary": "大日本印刷（DNP）とアトムは12月14日、国産ヒューマノイドロボットの開発・製造・社会実装に向けた基本合意書を締結した。フィジカルAI、部材、セキュリティの3領域で共創を進める。",
-      "impact": "国内製造・印刷大手によるフィジカルAIとセキュリティ統合の社会実装に向けた動きとして注目される。",
+      "summary": "テックタッチは、AIエージェントが業務画面を通じてWebシステムを操作する「Techtouch UI Agent」を発表した。APIが用意されていない既存のWebシステムでも改修不要で入力から添付までの操作を自動実行できる。",
+      "impact": "従来のRPAや画面キャプチャ型CUAとは異なるUI操作アプローチにより、レガシーなWeb業務システムの自動化ハードルを下げる選択肢となる。",
       "pharmacy_perspective": null,
-      "source_title": "DNPとアトム、国産ヒューマノイドの開発・社会実装で基本合意 フィジカルAI、部材、セキュリティの3領域で共創",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164415.html"
+      "source_title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
+      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html"
     }
   ],
-  "excluded_count": 64,
-  "merged_count": 9
+  "excluded_count": 79,
+  "merged_count": 5
 }

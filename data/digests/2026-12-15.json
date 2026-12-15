@@ -1,11 +1,93 @@
 {
   "date_jst": "2026-12-15",
   "highlights": [
+    "OpenAIがChatGPTの「Chat」と「Work」を統合しCodexとの利用枠共通化に踏み切る一方、Googleも「Gemini agent」の4カ国展開を開始しエージェント統合競争が加速",
+    "AWSがCLI・SDK・MCPのサインインセッションを最大90日へ延長したほか、SRA準拠設計支援のOSS MCPサーバー「SA3」やSakana AIの「Sakana Code」など開発・運用基盤が拡充",
+    "llama.cpp b13298〜b13304でAMD GCNやQwen3.5系の推論最適化が進む一方、WordPressプラグイン（CVE-2026-92614）やQEMU（CVE-2026-5744）の脆弱性点検が必要",
     "OpenAIが音声やテキスト指示でMacの画面をリアルタイム認識・操作する高速Computer Use機能「Skydive」を発表。",
     "llama.cppが旧世代NVIDIA GPUでの最大30倍高速化やKVキャッシュ量子化に対応し、DeepSeekのNvidia・Huawei併用学習も判明。",
     "NextCRM、fastCRW、chrome-devtools-axiなどMCP連携ツール3件の認証・認可不備に関する脆弱性（CVE）がNVDで公開。"
   ],
   "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合しCodexとの利用枠も共通化",
+      "published_mmdd": "12/15",
+      "tags": [
+        "新機能",
+        "コスト"
+      ],
+      "summary": "OpenAIはChatGPTの対話機能「Chat」と業務向け「Work」を統合し、1つの会話内で質問から資料作成やブラウザ操作まで完結できるようにした。Plus・Pro・Businessではコーディングエージェント「Codex」と利用枠を共通化する一方、上限到達後も「Instant」でのテキスト対話は無制限で利用できる。",
+      "impact": "業務利用時のタブ切り替えが不要になるほか、Codexとの合算による利用枠の消費ペースをチームで把握・管理する必要がある。",
+      "pharmacy_perspective": null,
+      "source_title": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "AWS、CLI・SDK・MCPのサインインセッションを最大90日間に延長",
+      "published_mmdd": "12/15",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "AWS CLIのaws loginやAWS SDK、MCPクライアントなどのOAuth対応アプリケーションで、再認証不要のサインイン維持期間を最大90日間まで延長可能になった。アクセストークン自体は短期間のまま維持しつつ、Sign-In Duration設定やSCP制御、CloudTrail監査を組み合わせられる。",
+      "impact": "MCPクライアント連携時の頻繁な再認証の手間を削減できる一方、組織のセキュリティポリシーに応じた最大期間やセッション取り消し運用の見直しが求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "AWS CLI、SDK、MCP で AWS のサインインセッションを最大 90 日間に延長",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "llama.cpp b13298〜b13304が公開、AMD GCN向けVulkan高速化やQwen3.5系のPrefill最適化を実装",
+      "published_mmdd": "12/15",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "llama.cppのb13298〜b13304が公開され、b13304ではVulkanバックエンドにAMD GCN世代のPrompt処理（Prefill）を高速化するn-first量子化行列積を追加した。またb13298のQwen3.5/Qwen3.5-MoE向け最終層クロップ最適化や、b13302のCUDAカーネル融合、b13299のHRXバックエンド演算追加も行われた。",
+      "impact": "ローカル推論で負荷が高いPrefill処理や既存GPUの推論効率が改善され、幅広いハードウェアでの実用性が向上している。",
+      "pharmacy_perspective": "患者の要配慮個人情報を外部クラウドへ送信せずに扱うローカルLLM環境において、既存PCや省電力GPUでの応答速度改善に直結するアップデートとして検証価値が高い。",
+      "source_title": "ggml-org/llama.cpp b13304",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13304"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "WordPress「Events Manager」に未認証アカウント乗っ取りの脆弱性（CVE-2026-92614）",
+      "published_mmdd": "12/12",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "WordPress用プラグイン「Events Manager」のバージョン7.4.3以下において、同梱のOAuth 2.0認可サーバーでリダイレクトURIの許可リスト検証なしに未認証の動的クライアント登録を許す認可不備（CVE-2026-92614）が公表された。悪用されるとアカウント乗っ取りに至る恐れがある。",
+      "impact": "予約・イベント管理用プラグインとして広く使われており、該当バージョンを運用中のサイトでは早急なアップデートやOAuth設定の点検が必要となる。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-92614",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92614"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "QEMUのUEFI変数サービスにヒープバッファオーバーフローの脆弱性（CVE-2026-5744）",
+      "published_mmdd": "12/12",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "QEMUのUEFI変数サービスエミュレーションにおいて、uefi_vars_cmd_mm()のmemcpy処理がバッファ長を超過して24バイト溢れるヒープバッファオーバーフロー（CVE-2026-5744）が報告された。悪意あるゲストOSからPIO経路で引き起こされ、QEMUプロセスのクラッシュ（DoS）を招く。",
+      "impact": "AIエージェントのサンドボックスやクラウド仮想基盤でQEMUを利用している場合、ゲストからのホスト側プロセス停止リスクに備えパッチ適用状況の確認が必要である。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-5744",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5744"
+    },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
@@ -82,6 +164,100 @@
       "pharmacy_perspective": null,
       "source_title": "NVD CVE-2026-102343",
       "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-102343"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Google、能動的タスク実行の「Gemini agent」を米国など4カ国で提供開始",
+      "published_mmdd": "12/15",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "Googleは会話の中から能動的に用事をこなす「Gemini agent」を米国・カナダ・オーストラリア・韓国で無料公開し、Gemini Liveにもエージェント機能を追加した。GmailやGoogleカレンダー等の自社サービスと連携し、日本を含むさらなる提供拡大は来年初頭に予定している。",
+      "impact": "個人の日程調整やメール連携を音声・対話ベースで自動化する動きが加速しており、日本展開後の業務・個人タスクの自動化範囲に注目が集まる。",
+      "pharmacy_perspective": null,
+      "source_title": "会話の中から能動的にさまざまな用事をこなしてくれる「Gemini agent」 Gemini Liveにもエージェント機能を追加！",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164882.html"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AWS、SRA準拠のセキュリティ設計を支援するOSSのMCPサーバー「SA3」を公開",
+      "published_mmdd": "12/15",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "AWSは、AIコーディングアシスタントからAWS Security Reference Architecture（AWS SRA）を参照し設計支援を受けられるオープンソースのMCPサーバー「Security Architect Agent for AWS（SA3）」を紹介した。OrganizationsやGuardDuty、CloudTrailの設定を読み取り、IDE内で1回のセッションで設計と実装計画を作成できる。",
+      "impact": "KiroなどのIDE連携ツールから自組織の実環境設定を直接診断・設計できるため、クラウド構築時のセキュリティ基準準拠の工数削減に役立つ。",
+      "pharmacy_perspective": null,
+      "source_title": "Security Architect Agent for AWS (SA3) の紹介: AWS SRA に沿ったセキュリティ設計を支援する MCP サーバー",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI、AI研究の人間主導を維持し完全な再帰的自己改善を行わない方針を表明",
+      "published_mmdd": "12/14",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "OpenAIは超知能時代においても人間の理解を保つため、AI研究を人間の監督・指示下に置き続ける方針を示した。同社は人間の制御を外れる完全な再帰的自己改善（recursive self-improvement）を追求しないとしている。",
+      "impact": "フロンティアAI開発の自動化リスクが議論される中、主要ベンダーとしてのガバナンス姿勢と安全性の開発境界線を明確にした形となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Preserving human understanding in the age of superintelligence",
+      "source_url": "https://openai.com/index/preserving-human-understanding"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Sakana AI、オープンソースのエージェントハーネス「Sakana Code」を公開",
+      "published_mmdd": "12/15",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "Sakana AIは、オープンソースのコーディングエージェントおよびエージェントハーネス「Sakana Code」を発表・公開した。先着で10ドル分のクレジット無料提供も実施している。",
+      "impact": "エージェント制御基盤がOSSとして公開されたことで、独自の開発ワークフローへの組み込みや検証を進めやすくなる。",
+      "pharmacy_perspective": null,
+      "source_title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Red Hat、自律型エージェント対応を強化した「Red Hat AI 3.6」を発表",
+      "published_mmdd": "12/15",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "Red Hatは、自律型AIエージェントへの対応を強化したエンタープライズ向けAIプラットフォームの最新版「Red Hat AI 3.6」を発表した。一般提供は12月下旬を予定している。",
+      "impact": "企業向けのオンプレミスやハイブリッド環境で自律型エージェントを統制・運用するエンタープライズ基盤の整備が進んでいる。",
+      "pharmacy_perspective": null,
+      "source_title": "Red Hat、自律型エージェント対応を強化したエンタープライズAI基盤「Red Hat AI 3.6」を発表",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164785.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "テックタッチ、APIがない既存Webシステムを操作できる「Techtouch UI Agent」を発表",
+      "published_mmdd": "12/15",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "テックタッチは、AIエージェントが業務画面を通じてWebシステムを操作する「Techtouch UI Agent」を発表した。APIが用意されていない既存のWebシステムでも改修不要で入力から添付までの操作を自動実行できる。",
+      "impact": "従来のRPAや画面キャプチャ型CUAとは異なるUI操作アプローチにより、レガシーなWeb業務システムの自動化ハードルを下げる選択肢となる。",
+      "pharmacy_perspective": null,
+      "source_title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
+      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html"
     },
     {
       "category": "企業・クローズドAI",
@@ -193,6 +369,6 @@
       "source_url": "https://ai.watch.impress.co.jp/docs/news/2164415.html"
     }
   ],
-  "excluded_count": 64,
-  "merged_count": 9
+  "excluded_count": 143,
+  "merged_count": 14
 }
