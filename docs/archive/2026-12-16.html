@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIニュースダイジェスト (2026-12-16 JST)</title>
+  
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../assets/style.css?v=202612160601" />
+  <script src="../assets/theme.js?v=202612160601"></script>
+  <script src="../assets/push.js?v=202612160601" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">AI Technology &amp; Pharmacy DX Daily Digest</h1>
+      <nav class="view-switcher" aria-label="表示切替">
+        <a class="switch-tab " href="../index.html" >最新号</a>
+        <a class="switch-tab" href="../search.html">過去記事検索</a>
+      </nav>
+    </div>
+
+    <div class="settings-wrap" id="settings-wrap">
+      <button
+        type="button"
+        class="settings-btn"
+        id="settings-btn"
+        aria-label="設定を開く"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-controls="settings-menu"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      </button>
+
+      <div class="settings-menu" id="settings-menu" role="menu">
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="theme-toggle">テーマ</label>
+            <span class="settings-sub" id="theme-status-text">ライトモード</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="theme-toggle" aria-label="ダークテーマの切り替え" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="notify-toggle">通知オン/オフ</label>
+            <span class="settings-sub" id="notify-status-text">確認中...</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="notify-toggle" aria-label="通知オン/オフ" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="meta-bar">
+      アーカイブ: 2026-12-16 JST / 掲載: 12件 / 除外: 84件（重複統合: 5件）
+    </div>
+
+    <section class="highlights">
+      <h2>今日のハイライト</h2>
+      <ul>
+        
+        <li>コーディングエージェントの設定ファイルを改ざんする新種のサイバー攻撃やMCPサーバーのCSRF脆弱性（CVE-2026-148796）など、エージェント運用周辺のセキュリティ脅威が相次いで確認されました。</li>
+        
+        <li>OpenAIが「GPT-6 Cyber」を用いたNGINX HTTP/2脆弱性の悪用可能性評価を公開し、AIによる攻撃検証と防御の高度化が進んでいます。</li>
+        
+        <li>約122Bモデル対応のローカルAI向け小型PC「ThinkCentre X Ultra」やブラウザ推論「Diffusers.js」、12〜22MBの超軽量TTSモデル「Phonon」などローカル実行基盤の選択肢が広がりました。</li>
+        
+      </ul>
+    </section>
+
+    
+    <section class="category-block">
+      <h2 class="section-title">1. 企業・クローズドAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI、GPT-6 Cyberと動的手法でNGINX HTTP/2脆弱性の悪用可能性を評価<span class="date-pill">(12/16)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OpenAIは「GPT-6 Cyber」とdynamic weird machine programming手法を用い、NGINXのHTTP/2脆弱性を評価しました。一部の欠陥は従来考えられていたよりも確実に悪用可能である可能性が示されています。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIによる高度な脆弱性検証の自動化が進むため、Webサーバーやプロキシ基盤のパッチ適用基準を見直す必要があります。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://openai.com/index/dynamic-weird-machine-programming" target="_blank" rel="noopener noreferrer" title="Dynamic Weird Machine Programming">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">AWS Organizations、組織招待の承諾にワンタイムパスコード（OTP）検証を追加<span class="date-pill">(12/15)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AWS Organizationsで組織への招待を承諾する際、IAMアクセス許可に加えてアカウントのプライマリメールに届くOTPの入力が利用可能になりました。アカウントが組織間で不正移動されるリスクの低減に役立ちます。</p>
+          <p class="field"><strong>影響/ポイント:</strong> マルチアカウント運用における組織境界のセキュリティが強化されるため、自動化スクリプトの更新を含め適用確認が推奨されます。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/aws-organizations-adds-one-time-verification-code-to-organization-invitations" target="_blank" rel="noopener noreferrer" title="AWS Organizations が組織への招待の承諾にワンタイムパスコード (OTP) 検証を追加">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropic、iOS・Android版Claudeで対話からウィジェットを作成できる機能を提供<span class="date-pill">(12/15)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AnthropicはiOSおよびAndroid向けのClaudeにおいて、ユーザーが作りたい内容を言葉で説明するだけで独自のスマートフォンウィジェットを作成できる機能を提供開始しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ノーコードで個人の業務や確認用途に合わせたモバイルUIを即座に生成でき、業務ツールの個別最適化が容易になります。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android" target="_blank" rel="noopener noreferrer" title="Claude now lets you create widgets on iOS and Android">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">2. ローカル・オープンAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">レノボ、約1,220億パラメータのLLMに対応するローカルAI向けPC「ThinkCentre X Ultra」を発売<span class="date-pill">(12/15)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> レノボ・ジャパンはAMD Ryzen AI Max+プロセッサを搭載し、約1,220億パラメータのLLMに対応するローカルAI開発・実行特化型の小型デスクトップPC「ThinkCentre X Ultra」を12月18日に820,600円から発売します。最大4台までのクラスター化にも対応します。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 外部クラウドへデータを送信せずに大規模なLLMをオンプレミス環境で運用できる小型ハードウェアの選択肢が広がりました。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 患者の要配慮個人情報を外部クラウドへ送信せずに高度な文書処理や業務支援を行いたい薬局・医療機関のオンプレミスAI基盤として検討対象になります。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2165059.html" target="_blank" rel="noopener noreferrer" title="レノボ、約1,220億パラメータのLLMに対応する「ThinkCentre X Ultra」 4台までクラスター化可能でさらに大規模にAI処理を行なえる！">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13340〜b13344が公開、Blackwell向けMoE最適化やWebGPU修正を実施<span class="date-pill">(12/16)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> llama.cppのb13340〜b13344が公開され、Blackwell向けCUDAでのMoE MMQタイル拡張やBF16 RMS_NORMの高速化が実装されました。WebGPUでのROPEバインディングやMUL_MAT_IDのBF16オーバーフロー修正、GGUFの全テンソル次元書き込み対応も行われています。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 最新GPUでのMoE推論効率向上とWebGPUおよびGGUF形式の安定性改善により、ローカル推論環境の性能と互換性が高まります。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13344" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13344">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Hugging Face、ブラウザ上で画像・動画・音楽をローカル生成できる「Diffusers.js」を発表<span class="date-pill">(12/15)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Hugging Faceは、Webブラウザ上で画像・動画・音楽をローカル生成できるライブラリ「Diffusers.js」を発表しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 外部サーバーへのデータ送信やAPI課金なしで、クライアント側のブラウザ環境のみでマルチモーダル生成機能を組み込めるようになります。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://huggingface.co/blog/diffusersjs" target="_blank" rel="noopener noreferrer" title="Introducing Diffusers.js: local image, video and music generation in your browser">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Hugging Face、12MB〜22MBの超軽量オープンソース音声合成モデル「Phonon」3種を公開<span class="date-pill">(12/15)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Hugging Faceは、サイズを12MB〜22MBに小型化した3種類のオープンソースText-to-Speech（音声合成）モデル「Phonon」を公開しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 極めて小さいメモリ消費量でローカル音声合成を実行できるため、エッジデバイスやオフラインアプリへの組み込みコストを抑えられます。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> インターネット接続に依存せず軽量端末で動作する音声合成は、薬局窓口での案内や服薬情報の音声読み上げ補助ツールなどに活用できます。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://huggingface.co/blog/phonon-small" target="_blank" rel="noopener noreferrer" title="Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">3. 横断・エコシステム</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">コーディングエージェントの設定ファイルを改ざんする新種のサイバー攻撃が確認<span class="date-pill">(12/16)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> コーディングエージェントを標的にした新種のサイバー攻撃が確認されました。AIエージェントがセッション開始時に毎回読み込む設定ファイルをウイルスが改ざんする手口を用いています。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 開発者が気づかないうちにエージェントの挙動や指示内容が乗っ取られる恐れがあるため、リポジトリ内の設定ファイルの改ざん監視と権限管理が急務です。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents" target="_blank" rel="noopener noreferrer" title="A new kind of cyberattack is targeting coding agents">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">miniOrange製MCPサーバーにCSRF脆弱性（CVE-2026-148796）、1.5.13未満に影響<span class="date-pill">(12/13)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Claude、ChatGPT、GeminiなどのAIエージェント向け「miniOrange Secure MCP Server」のバージョン1.5.13未満に、クロスサイトリクエストフォージェリ（CSRF）の脆弱性（CVE-2026-148796）が報告されました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 複数の主要AIエージェントとの連携基盤が不正リクエストを許すリスクがあるため、該当環境では1.5.13以降への速やかなアップデート確認が必要です。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-148796" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-148796">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">トレンドライフ、AIリスク対策と事業継続保護を集約した「TrendLife Business」を提供開始<span class="date-pill">(12/15)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> トレンドマイクロの中小企業・個人向け事業「TrendLife」は、AIリスク対策や事業継続の保護を集約した事業者向けオールインワンセキュリティ製品「TrendLife Business」をWindows、macOS、Android、iOS向けに提供開始しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 専任のセキュリティ担当者を置きにくい中小規模組織において、AI利用に伴うリスク対策とマルチデバイス保護を一元導入しやすくなります。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 専任のシステム管理者が不在になりがちな調剤薬局において、PCやスマホが混在する業務環境のAIリスク管理とBCP対策をまとめて強化する選択肢となります。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2165054.html" target="_blank" rel="noopener noreferrer" title="AIリスク対策や事業継続の保護を集約した「TrendLife Business」 トレンドライフが中小事業者向けセキュリティ製品を提供開始">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">NTTドコモビジネスと大阪府、「tsuzumi 2」を活用した生活保護の審査請求事務支援実証を開始<span class="date-pill">(12/15)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> NTTドコモビジネスは「大阪府行政AIエージェントコンソーシアム」の取り組みとして、NTT開発のLLM「tsuzumi 2」を用いて大阪府福祉部の生活保護に関する審査請求事務を支援する実証を12月から開始しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 厳格な正確性と機密保持が求められる行政・福祉分野の審査業務において、国産LLMの実務適用性と負荷軽減の検証が進みます。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2165025.html" target="_blank" rel="noopener noreferrer" title="NTT版大規模言語モデル「tsuzumi 2」を活用したAI活用実証を開始 大阪府と審査請求事務支援">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Nvidia、現行の米輸出規制下で販売可能なAIチップを含め中国向け出荷を一時停止との報道<span class="date-pill">(12/16)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Nvidiaが現行の米国輸出管理規制下で販売が許可されている一部のAIチップを含め、中国向けのAIチップ出荷を一時停止していると報じられました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 規制許容範囲内の製品にまで出荷停止が及ぶことで、グローバルなAI計算資源のサプライチェーンや調達計画の不確実性が高まる可能性があります。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china" target="_blank" rel="noopener noreferrer" title="Nvidia reportedly pauses AI chip shipments to China">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+
+    <footer>
+      <span>最終ビルド: 2026-12-16 06:01 JST</span>
+      <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
+    </footer>
+  </div>
+
+  
+</body>
+</html>

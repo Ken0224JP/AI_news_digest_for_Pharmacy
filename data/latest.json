@@ -1,185 +1,200 @@
 {
-  "date_jst": "2026-12-15",
+  "date_jst": "2026-12-16",
   "highlights": [
-    "OpenAIがChatGPTの「Chat」と「Work」を統合しCodexとの利用枠共通化に踏み切る一方、Googleも「Gemini agent」の4カ国展開を開始しエージェント統合競争が加速",
-    "AWSがCLI・SDK・MCPのサインインセッションを最大90日へ延長したほか、SRA準拠設計支援のOSS MCPサーバー「SA3」やSakana AIの「Sakana Code」など開発・運用基盤が拡充",
-    "llama.cpp b13298〜b13304でAMD GCNやQwen3.5系の推論最適化が進む一方、WordPressプラグイン（CVE-2026-92614）やQEMU（CVE-2026-5744）の脆弱性点検が必要"
+    "コーディングエージェントの設定ファイルを改ざんする新種のサイバー攻撃やMCPサーバーのCSRF脆弱性（CVE-2026-148796）など、エージェント運用周辺のセキュリティ脅威が相次いで確認されました。",
+    "OpenAIが「GPT-6 Cyber」を用いたNGINX HTTP/2脆弱性の悪用可能性評価を公開し、AIによる攻撃検証と防御の高度化が進んでいます。",
+    "約122Bモデル対応のローカルAI向け小型PC「ThinkCentre X Ultra」やブラウザ推論「Diffusers.js」、12〜22MBの超軽量TTSモデル「Phonon」などローカル実行基盤の選択肢が広がりました。"
   ],
   "items": [
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "OpenAI、ChatGPTの「Chat」と「Work」を統合しCodexとの利用枠も共通化",
-      "published_mmdd": "12/15",
+      "title": "OpenAI、GPT-6 Cyberと動的手法でNGINX HTTP/2脆弱性の悪用可能性を評価",
+      "published_mmdd": "12/16",
       "tags": [
-        "新機能",
-        "コスト"
+        "規約・安全",
+        "性能"
       ],
-      "summary": "OpenAIはChatGPTの対話機能「Chat」と業務向け「Work」を統合し、1つの会話内で質問から資料作成やブラウザ操作まで完結できるようにした。Plus・Pro・Businessではコーディングエージェント「Codex」と利用枠を共通化する一方、上限到達後も「Instant」でのテキスト対話は無制限で利用できる。",
-      "impact": "業務利用時のタブ切り替えが不要になるほか、Codexとの合算による利用枠の消費ペースをチームで把握・管理する必要がある。",
+      "summary": "OpenAIは「GPT-6 Cyber」とdynamic weird machine programming手法を用い、NGINXのHTTP/2脆弱性を評価しました。一部の欠陥は従来考えられていたよりも確実に悪用可能である可能性が示されています。",
+      "impact": "AIによる高度な脆弱性検証の自動化が進むため、Webサーバーやプロキシ基盤のパッチ適用基準を見直す必要があります。",
       "pharmacy_perspective": null,
-      "source_title": "OpenAI、ChatGPTの「Chat」と「Work」を統合　タブ切り替え不要に、利用枠も変更",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "AWS、CLI・SDK・MCPのサインインセッションを最大90日間に延長",
-      "published_mmdd": "12/15",
-      "tags": [
-        "新機能",
-        "規約・安全"
-      ],
-      "summary": "AWS CLIのaws loginやAWS SDK、MCPクライアントなどのOAuth対応アプリケーションで、再認証不要のサインイン維持期間を最大90日間まで延長可能になった。アクセストークン自体は短期間のまま維持しつつ、Sign-In Duration設定やSCP制御、CloudTrail監査を組み合わせられる。",
-      "impact": "MCPクライアント連携時の頻繁な再認証の手間を削減できる一方、組織のセキュリティポリシーに応じた最大期間やセッション取り消し運用の見直しが求められる。",
-      "pharmacy_perspective": null,
-      "source_title": "AWS CLI、SDK、MCP で AWS のサインインセッションを最大 90 日間に延長",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp"
+      "source_title": "Dynamic Weird Machine Programming",
+      "source_url": "https://openai.com/index/dynamic-weird-machine-programming"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "要検証",
       "pharmacy_flag": true,
-      "title": "llama.cpp b13298〜b13304が公開、AMD GCN向けVulkan高速化やQwen3.5系のPrefill最適化を実装",
+      "title": "レノボ、約1,220億パラメータのLLMに対応するローカルAI向けPC「ThinkCentre X Ultra」を発売",
       "published_mmdd": "12/15",
       "tags": [
-        "性能",
-        "基盤"
+        "基盤",
+        "性能"
       ],
-      "summary": "llama.cppのb13298〜b13304が公開され、b13304ではVulkanバックエンドにAMD GCN世代のPrompt処理（Prefill）を高速化するn-first量子化行列積を追加した。またb13298のQwen3.5/Qwen3.5-MoE向け最終層クロップ最適化や、b13302のCUDAカーネル融合、b13299のHRXバックエンド演算追加も行われた。",
-      "impact": "ローカル推論で負荷が高いPrefill処理や既存GPUの推論効率が改善され、幅広いハードウェアでの実用性が向上している。",
-      "pharmacy_perspective": "患者の要配慮個人情報を外部クラウドへ送信せずに扱うローカルLLM環境において、既存PCや省電力GPUでの応答速度改善に直結するアップデートとして検証価値が高い。",
-      "source_title": "ggml-org/llama.cpp b13304",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13304"
+      "summary": "レノボ・ジャパンはAMD Ryzen AI Max+プロセッサを搭載し、約1,220億パラメータのLLMに対応するローカルAI開発・実行特化型の小型デスクトップPC「ThinkCentre X Ultra」を12月18日に820,600円から発売します。最大4台までのクラスター化にも対応します。",
+      "impact": "外部クラウドへデータを送信せずに大規模なLLMをオンプレミス環境で運用できる小型ハードウェアの選択肢が広がりました。",
+      "pharmacy_perspective": "患者の要配慮個人情報を外部クラウドへ送信せずに高度な文書処理や業務支援を行いたい薬局・医療機関のオンプレミスAI基盤として検討対象になります。",
+      "source_title": "レノボ、約1,220億パラメータのLLMに対応する「ThinkCentre X Ultra」 4台までクラスター化可能でさらに大規模にAI処理を行なえる！",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2165059.html"
     },
     {
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "WordPress「Events Manager」に未認証アカウント乗っ取りの脆弱性（CVE-2026-92614）",
-      "published_mmdd": "12/12",
+      "title": "コーディングエージェントの設定ファイルを改ざんする新種のサイバー攻撃が確認",
+      "published_mmdd": "12/16",
       "tags": [
         "規約・安全"
       ],
-      "summary": "WordPress用プラグイン「Events Manager」のバージョン7.4.3以下において、同梱のOAuth 2.0認可サーバーでリダイレクトURIの許可リスト検証なしに未認証の動的クライアント登録を許す認可不備（CVE-2026-92614）が公表された。悪用されるとアカウント乗っ取りに至る恐れがある。",
-      "impact": "予約・イベント管理用プラグインとして広く使われており、該当バージョンを運用中のサイトでは早急なアップデートやOAuth設定の点検が必要となる。",
+      "summary": "コーディングエージェントを標的にした新種のサイバー攻撃が確認されました。AIエージェントがセッション開始時に毎回読み込む設定ファイルをウイルスが改ざんする手口を用いています。",
+      "impact": "開発者が気づかないうちにエージェントの挙動や指示内容が乗っ取られる恐れがあるため、リポジトリ内の設定ファイルの改ざん監視と権限管理が急務です。",
       "pharmacy_perspective": null,
-      "source_title": "NVD CVE-2026-92614",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92614"
+      "source_title": "A new kind of cyberattack is targeting coding agents",
+      "source_url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents"
     },
     {
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "QEMUのUEFI変数サービスにヒープバッファオーバーフローの脆弱性（CVE-2026-5744）",
-      "published_mmdd": "12/12",
+      "title": "miniOrange製MCPサーバーにCSRF脆弱性（CVE-2026-148796）、1.5.13未満に影響",
+      "published_mmdd": "12/13",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Claude、ChatGPT、GeminiなどのAIエージェント向け「miniOrange Secure MCP Server」のバージョン1.5.13未満に、クロスサイトリクエストフォージェリ（CSRF）の脆弱性（CVE-2026-148796）が報告されました。",
+      "impact": "複数の主要AIエージェントとの連携基盤が不正リクエストを許すリスクがあるため、該当環境では1.5.13以降への速やかなアップデート確認が必要です。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-148796",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148796"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AWS Organizations、組織招待の承諾にワンタイムパスコード（OTP）検証を追加",
+      "published_mmdd": "12/15",
       "tags": [
         "規約・安全",
         "基盤"
       ],
-      "summary": "QEMUのUEFI変数サービスエミュレーションにおいて、uefi_vars_cmd_mm()のmemcpy処理がバッファ長を超過して24バイト溢れるヒープバッファオーバーフロー（CVE-2026-5744）が報告された。悪意あるゲストOSからPIO経路で引き起こされ、QEMUプロセスのクラッシュ（DoS）を招く。",
-      "impact": "AIエージェントのサンドボックスやクラウド仮想基盤でQEMUを利用している場合、ゲストからのホスト側プロセス停止リスクに備えパッチ適用状況の確認が必要である。",
+      "summary": "AWS Organizationsで組織への招待を承諾する際、IAMアクセス許可に加えてアカウントのプライマリメールに届くOTPの入力が利用可能になりました。アカウントが組織間で不正移動されるリスクの低減に役立ちます。",
+      "impact": "マルチアカウント運用における組織境界のセキュリティが強化されるため、自動化スクリプトの更新を含め適用確認が推奨されます。",
       "pharmacy_perspective": null,
-      "source_title": "NVD CVE-2026-5744",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-5744"
+      "source_title": "AWS Organizations が組織への招待の承諾にワンタイムパスコード (OTP) 検証を追加",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/aws-organizations-adds-one-time-verification-code-to-organization-invitations"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Google、能動的タスク実行の「Gemini agent」を米国など4カ国で提供開始",
+      "title": "Anthropic、iOS・Android版Claudeで対話からウィジェットを作成できる機能を提供",
       "published_mmdd": "12/15",
       "tags": [
         "新機能"
       ],
-      "summary": "Googleは会話の中から能動的に用事をこなす「Gemini agent」を米国・カナダ・オーストラリア・韓国で無料公開し、Gemini Liveにもエージェント機能を追加した。GmailやGoogleカレンダー等の自社サービスと連携し、日本を含むさらなる提供拡大は来年初頭に予定している。",
-      "impact": "個人の日程調整やメール連携を音声・対話ベースで自動化する動きが加速しており、日本展開後の業務・個人タスクの自動化範囲に注目が集まる。",
+      "summary": "AnthropicはiOSおよびAndroid向けのClaudeにおいて、ユーザーが作りたい内容を言葉で説明するだけで独自のスマートフォンウィジェットを作成できる機能を提供開始しました。",
+      "impact": "ノーコードで個人の業務や確認用途に合わせたモバイルUIを即座に生成でき、業務ツールの個別最適化が容易になります。",
       "pharmacy_perspective": null,
-      "source_title": "会話の中から能動的にさまざまな用事をこなしてくれる「Gemini agent」 Gemini Liveにもエージェント機能を追加！",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164882.html"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "AWS、SRA準拠のセキュリティ設計を支援するOSSのMCPサーバー「SA3」を公開",
-      "published_mmdd": "12/15",
-      "tags": [
-        "新機能",
-        "規約・安全"
-      ],
-      "summary": "AWSは、AIコーディングアシスタントからAWS Security Reference Architecture（AWS SRA）を参照し設計支援を受けられるオープンソースのMCPサーバー「Security Architect Agent for AWS（SA3）」を紹介した。OrganizationsやGuardDuty、CloudTrailの設定を読み取り、IDE内で1回のセッションで設計と実装計画を作成できる。",
-      "impact": "KiroなどのIDE連携ツールから自組織の実環境設定を直接診断・設計できるため、クラウド構築時のセキュリティ基準準拠の工数削減に役立つ。",
-      "pharmacy_perspective": null,
-      "source_title": "Security Architect Agent for AWS (SA3) の紹介: AWS SRA に沿ったセキュリティ設計を支援する MCP サーバー",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "OpenAI、AI研究の人間主導を維持し完全な再帰的自己改善を行わない方針を表明",
-      "published_mmdd": "12/14",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "OpenAIは超知能時代においても人間の理解を保つため、AI研究を人間の監督・指示下に置き続ける方針を示した。同社は人間の制御を外れる完全な再帰的自己改善（recursive self-improvement）を追求しないとしている。",
-      "impact": "フロンティアAI開発の自動化リスクが議論される中、主要ベンダーとしてのガバナンス姿勢と安全性の開発境界線を明確にした形となる。",
-      "pharmacy_perspective": null,
-      "source_title": "Preserving human understanding in the age of superintelligence",
-      "source_url": "https://openai.com/index/preserving-human-understanding"
+      "source_title": "Claude now lets you create widgets on iOS and Android",
+      "source_url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Sakana AI、オープンソースのエージェントハーネス「Sakana Code」を公開",
+      "title": "llama.cpp b13340〜b13344が公開、Blackwell向けMoE最適化やWebGPU修正を実施",
+      "published_mmdd": "12/16",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "llama.cppのb13340〜b13344が公開され、Blackwell向けCUDAでのMoE MMQタイル拡張やBF16 RMS_NORMの高速化が実装されました。WebGPUでのROPEバインディングやMUL_MAT_IDのBF16オーバーフロー修正、GGUFの全テンソル次元書き込み対応も行われています。",
+      "impact": "最新GPUでのMoE推論効率向上とWebGPUおよびGGUF形式の安定性改善により、ローカル推論環境の性能と互換性が高まります。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13344",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13344"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Hugging Face、ブラウザ上で画像・動画・音楽をローカル生成できる「Diffusers.js」を発表",
       "published_mmdd": "12/15",
       "tags": [
         "新機能",
         "基盤"
       ],
-      "summary": "Sakana AIは、オープンソースのコーディングエージェントおよびエージェントハーネス「Sakana Code」を発表・公開した。先着で10ドル分のクレジット無料提供も実施している。",
-      "impact": "エージェント制御基盤がOSSとして公開されたことで、独自の開発ワークフローへの組み込みや検証を進めやすくなる。",
+      "summary": "Hugging Faceは、Webブラウザ上で画像・動画・音楽をローカル生成できるライブラリ「Diffusers.js」を発表しました。",
+      "impact": "外部サーバーへのデータ送信やAPI課金なしで、クライアント側のブラウザ環境のみでマルチモーダル生成機能を組み込めるようになります。",
       "pharmacy_perspective": null,
-      "source_title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
-      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039"
+      "source_title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "source_url": "https://huggingface.co/blog/diffusersjs"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": true,
+      "title": "Hugging Face、12MB〜22MBの超軽量オープンソース音声合成モデル「Phonon」3種を公開",
+      "published_mmdd": "12/15",
+      "tags": [
+        "新機能",
+        "コスト"
+      ],
+      "summary": "Hugging Faceは、サイズを12MB〜22MBに小型化した3種類のオープンソースText-to-Speech（音声合成）モデル「Phonon」を公開しました。",
+      "impact": "極めて小さいメモリ消費量でローカル音声合成を実行できるため、エッジデバイスやオフラインアプリへの組み込みコストを抑えられます。",
+      "pharmacy_perspective": "インターネット接続に依存せず軽量端末で動作する音声合成は、薬局窓口での案内や服薬情報の音声読み上げ補助ツールなどに活用できます。",
+      "source_title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "source_url": "https://huggingface.co/blog/phonon-small"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": true,
+      "title": "トレンドライフ、AIリスク対策と事業継続保護を集約した「TrendLife Business」を提供開始",
+      "published_mmdd": "12/15",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "トレンドマイクロの中小企業・個人向け事業「TrendLife」は、AIリスク対策や事業継続の保護を集約した事業者向けオールインワンセキュリティ製品「TrendLife Business」をWindows、macOS、Android、iOS向けに提供開始しました。",
+      "impact": "専任のセキュリティ担当者を置きにくい中小規模組織において、AI利用に伴うリスク対策とマルチデバイス保護を一元導入しやすくなります。",
+      "pharmacy_perspective": "専任のシステム管理者が不在になりがちな調剤薬局において、PCやスマホが混在する業務環境のAIリスク管理とBCP対策をまとめて強化する選択肢となります。",
+      "source_title": "AIリスク対策や事業継続の保護を集約した「TrendLife Business」 トレンドライフが中小事業者向けセキュリティ製品を提供開始",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2165054.html"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Red Hat、自律型エージェント対応を強化した「Red Hat AI 3.6」を発表",
+      "title": "NTTドコモビジネスと大阪府、「tsuzumi 2」を活用した生活保護の審査請求事務支援実証を開始",
       "published_mmdd": "12/15",
       "tags": [
-        "新機能",
         "基盤"
       ],
-      "summary": "Red Hatは、自律型AIエージェントへの対応を強化したエンタープライズ向けAIプラットフォームの最新版「Red Hat AI 3.6」を発表した。一般提供は12月下旬を予定している。",
-      "impact": "企業向けのオンプレミスやハイブリッド環境で自律型エージェントを統制・運用するエンタープライズ基盤の整備が進んでいる。",
+      "summary": "NTTドコモビジネスは「大阪府行政AIエージェントコンソーシアム」の取り組みとして、NTT開発のLLM「tsuzumi 2」を用いて大阪府福祉部の生活保護に関する審査請求事務を支援する実証を12月から開始しました。",
+      "impact": "厳格な正確性と機密保持が求められる行政・福祉分野の審査業務において、国産LLMの実務適用性と負荷軽減の検証が進みます。",
       "pharmacy_perspective": null,
-      "source_title": "Red Hat、自律型エージェント対応を強化したエンタープライズAI基盤「Red Hat AI 3.6」を発表",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2164785.html"
+      "source_title": "NTT版大規模言語モデル「tsuzumi 2」を活用したAI活用実証を開始 大阪府と審査請求事務支援",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2165025.html"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "テックタッチ、APIがない既存Webシステムを操作できる「Techtouch UI Agent」を発表",
-      "published_mmdd": "12/15",
+      "title": "Nvidia、現行の米輸出規制下で販売可能なAIチップを含め中国向け出荷を一時停止との報道",
+      "published_mmdd": "12/16",
       "tags": [
-        "新機能",
-        "基盤"
+        "基盤",
+        "規約・安全"
       ],
-      "summary": "テックタッチは、AIエージェントが業務画面を通じてWebシステムを操作する「Techtouch UI Agent」を発表した。APIが用意されていない既存のWebシステムでも改修不要で入力から添付までの操作を自動実行できる。",
-      "impact": "従来のRPAや画面キャプチャ型CUAとは異なるUI操作アプローチにより、レガシーなWeb業務システムの自動化ハードルを下げる選択肢となる。",
+      "summary": "Nvidiaが現行の米国輸出管理規制下で販売が許可されている一部のAIチップを含め、中国向けのAIチップ出荷を一時停止していると報じられました。",
+      "impact": "規制許容範囲内の製品にまで出荷停止が及ぶことで、グローバルなAI計算資源のサプライチェーンや調達計画の不確実性が高まる可能性があります。",
       "pharmacy_perspective": null,
-      "source_title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
-      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html"
+      "source_title": "Nvidia reportedly pauses AI chip shipments to China",
+      "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china"
     }
   ],
-  "excluded_count": 79,
+  "excluded_count": 84,
   "merged_count": 5
 }
