@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AIニュースダイジェスト (2026-12-16 JST)</title>
+  <title>AIニュースダイジェスト (2026-12-17 JST)</title>
   
-  <meta name="digest-build-id" content="202612161501" />
+  <meta name="digest-build-id" content="202612170601" />
   
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="./assets/style.css?v=202612161501" />
-  <script src="./assets/theme.js?v=202612161501"></script>
-  <script src="./assets/push.js?v=202612161501" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=202612170601" />
+  <script src="./assets/theme.js?v=202612170601"></script>
+  <script src="./assets/push.js?v=202612170601" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -68,18 +68,18 @@
 
   <div class="container">
     <div class="meta-bar">
-      最終更新: 2026/12/16 15:01 JST / 掲載: 12件 / 除外: 104件（重複統合: 6件）
+      最終更新: 2026/12/17 06:01 JST / 掲載: 12件 / 除外: 109件（重複統合: 10件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>Googleの「Gemini Decision 2」やNvidia初のオープンウェイト判断モデルが登場し、高速・低コストな意思決定や振り分け処理の選択肢が拡大。</li>
+        <li>MCP関連ツール（gsd-mcp-server、MCPHub、mcp-memory-service）で悪用コード公開済みを含む3件の重大脆弱性が報告され、早急なパッチ適用が求められる</li>
         
-        <li>MCPサーバー「mcp-tinybird」の認証欠如脆弱性（CVE-2026-150741）やSambaの複数脆弱性が報告され、AI連携基盤と社内サーバの点検が急務。</li>
+        <li>AWSがLean 4やVerusを用いた自動推論でAIエージェントやクラウドの安全性証明を強化する一方、AnthropicらはAI悪用の偽求人工作に対処した</li>
         
-        <li>ChatGPT Plusのメール依頼機能やMac版Geminiの操作自動化、厚労省の電子処方箋活用案内など、実務・医療現場に関わる更新が相次いだ。</li>
+        <li>llama.cpp v1.2.0公開やDeepSeekの1-bit量子化モデル報道などローカル推論の効率化が進み、OpenAI調査では企業のAI活用格差が8.1倍へ拡大した</li>
         
       </ul>
     </section>
@@ -96,57 +96,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Google、判断特化型AI「Gemini Decision 2」を発表――料金据え置きで処理時間約4割短縮<span class="date-pill">(12/15)</span></h3>
+            <h3 class="card-title">AWS、Lean 4やVerusを用いた自動推論でAIエージェントやクラウドの安全性を数学的に検証<span class="date-pill">(12/16)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Googleはテキスト・画像・動画に対応した判断特化型モデル「Gemini Decision 2」をリリースし、Google AI StudioやGemini Decisions API、Gemini for businessパブリックプレビューで提供を開始した。料金を入力100万トークン当たり0.1ドルに据え置いたまま精度を高め、処理時間を約4割短縮している。</p>
-          <p class="field"><strong>影響/ポイント:</strong> エージェントのルーティングや多項目の高速判定を低コストで組み込む用途において、既存の汎用モデルからの置き換え候補として検証する価値が高い。</p>
+          <p class="field"><strong>概要:</strong> AmazonはLean言語を開発するLean Focused Research Organizationへの長期支援を発表し、LLMと形式検証器Lean 4やVerus、Tirosを用いてAIエージェントの安全動作やAurora分散プロトコル、IAM認可、ネットワーク設定を数学的に証明する取り組みを公開した。Policy in Amazon Bedrock AgentCoreなどでもLeanが活用され、Verusによる最適化では認可エンジンの効率を3倍に高めている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> エージェントの自律動作やクラウド権限・ネットワーク分離の安全性をテストではなく数学的証明で担保する手法として注目される。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#性能</span>
-              
-              <span class="badge-tag">#コスト</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model" target="_blank" rel="noopener noreferrer" title="Gemini Decision 2: A frontier decision model">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">OpenAI、ChatGPT PlusでAIエージェント「dot」へのメール依頼機能を提供開始<span class="date-pill">(12/16)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> OpenAIはAIエージェント「dot」のメール機能をChatGPT Plusへ段階的に提供し、専用メールアドレス宛ての転送やCCによるタスク依頼、代理での第三者向けメール送信に対応した。あわせて回答の読み上げ音声も改善され、旧音声は2027年1月5日に終了する予定だ。</p>
-          <p class="field"><strong>影響/ポイント:</strong> メール起点で外部送信まで伴う業務自動化が可能になる一方、意図しない代理送信や機密情報の誤転送を防ぐ運用ルールと承認範囲の検証が求められる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
+              <span class="badge-tag">#基盤</span>
               
               <span class="badge-tag">#規約・安全</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/16/2000004074" target="_blank" rel="noopener noreferrer" title="ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/amazon-is-investing-in-the-lean-focused-research-organization" target="_blank" rel="noopener noreferrer" title="Amazon が自動推論を支える Lean 言語を開発する Lean Focused Research Organization を支援">
                 元記事を参照 ↗
               </a>
             </div>
@@ -162,22 +129,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本で無料提供開始<span class="date-pill">(12/16)</span></h3>
+            <h3 class="card-title">GitHub、Copilotでコーディング向けモデル「Kimi K3.1 Pro」を一般提供開始<span class="date-pill">(12/16)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> GoogleはMac版デスクトップ「Gemini」アプリのPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放し、米国向けにはApple純正アプリ連携を追加した。Windows版でも「Alt＋G」で呼び出せるミニチャットやウィンドウ共有機能が導入される。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 無料ユーザーでもデスクトップ操作の自動化を試せるようになり、定型GUI作業の効率化に向けた検証ハードルが下がる。</p>
+          <p class="field"><strong>概要:</strong> GitHubはMoonshot AIが開発したマルチステップのコーディングタスク向けオープンウェイトモデル「Kimi K3.1 Pro」をGitHub Copilotで一般提供した。同モデルはFireworks AI上でホストされ、利用量はMoonshot AIのトークン定価に基づくGitHub AI Creditsで計測される。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Copilot環境でクローズドモデルと並んで高性能なオープンウェイト系コーディングモデルを選択肢としてコスト管理しながら利用できる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
               
+              <span class="badge-tag">#コスト</span>
+              
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/16/2000004070" target="_blank" rel="noopener noreferrer" title="Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2165416.html" target="_blank" rel="noopener noreferrer" title="GitHub、Copilotにコーディング向け「Kimi K3.1 Pro」を追加">
                 元記事を参照 ↗
               </a>
             </div>
@@ -193,24 +162,55 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Google、音楽生成AI「Lyria 4」を発表――鼻歌入力や歌い直し・楽器の部分編集に対応<span class="date-pill">(12/16)</span></h3>
+            <h3 class="card-title">AWS、創薬研究チーム向けの「ライフサイエンス向け AWS Quick」をプレビュー提供<span class="date-pill">(12/16)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Googleは音楽生成AIの最新版「Lyria 4」を発表し、共同制作スタジオ環境「Google Flow Music」やGemini API、Google AI Studio等で順次提供を開始した。最長5分の楽曲を設計図付きで生成でき、鼻歌入力や歌詞・楽器の部分編集、日本語を含む歌詞翻訳に対応する。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 音声・音楽の全体再生成ではなく部分的なリテイクが可能になったことで、プロモーションや動画制作ワークフローへの組み込みが容易になる。</p>
+          <p class="field"><strong>概要:</strong> AWSは創薬研究に特化した「AWS Quick for life sciences」のプレビュー提供を開始した。「Research-Ready Data Foundation」と「Biomarker and Target Discovery」の2機能により、社内データ、ライセンス済みデータ、公開データを単一ワークスペースで横断検索し出典付きで共有できる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 機密性の高い研究データと外部データをセキュアに統合し、根拠付きの探索プロセスをチーム内で標準化できる点が実務上有効である。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
               
-              <span class="badge-tag">#性能</span>
+              <span class="badge-tag">#基盤</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production" target="_blank" rel="noopener noreferrer" title="Lyria 4: Evolving music generation into co-production">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/aws-quick-for-life-sciences-specialized-ai-for-research-teams" target="_blank" rel="noopener noreferrer" title="ライフサイエンス向け AWS Quick: 研究チームに特化した AI">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI、企業のAI利用調査を公開――一般企業の利用量は2倍超も先進企業との格差が8.1倍へ拡大<span class="date-pill">(12/15)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OpenAIは2026年のエンタープライズAI利用調査を公開し、一般企業のAI利用量が過去1年間で2倍以上に増加したことを明らかにした。一方で、上位10%の先進企業と一般企業との利用格差は5月の4.9倍から11月には8.1倍へと拡大している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 単なるチャット利用にとどまらずエージェント活用へ踏み出した企業と一般企業の間で生産性の二極化が急速に進んでいる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://openai.com/index/enterprise-ai-in-2027" target="_blank" rel="noopener noreferrer" title="AI use is accelerating. So is the gap between companies.">
                 元記事を参照 ↗
               </a>
             </div>
@@ -231,13 +231,17 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Nvidia、Jevに対抗する初のオープンウェイト判断モデルを公開<span class="date-pill">(12/16)</span></h3>
+            <h3 class="card-title">llama.cpp v1.2.0公開――MoEキャッシュ拡張やサービスモード、Qwen4-35B-A3B変換修正を実施<span class="date-pill">(12/16)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> NvidiaはJevなどの判断特化型モデルに対抗する同社初のオープンウェイト判断モデル（decision model）を公開した。商用クローズドモデルが先行していた高速判断・意思決定領域にオープンウェイトでの選択肢が加わった形だ。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 外部APIへデータを送らずに自社環境やローカル基盤で低遅延の判定処理を実行したい開発現場にとって、有力な検証対象となる。</p>
+          <p class="field"><strong>概要:</strong> ローカル推論基盤llama.cppのv1.2.0がリリースされ、NVIDIA Nemotron 3.5 Decision 8B BF16やCohere Transcribe 2.0対応に加え、in-graph expert lookupによるMoEキャッシュ拡張やprefill領域のdecode再利用を実装した。`llama-server`のサービスモード（`.sock`制御）や`/models/unload?wait=1`も追加され、後続のb13382等ではQwen4-35B-A3BのDFlash2修正も行われた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> MoEモデルのI/O効率化とサーバー制御APIの拡充により、限られたローカル資源での常駐運用やモデル切替が実用レベルで改善される。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 患者の要配慮個人情報を外部送信せず薬局内のローカル端末でAIを稼働させる際、メモリ解放や音声・文書モデルの常駐切替が安定しやすくなる。
+          </div>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -248,7 +252,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model" target="_blank" rel="noopener noreferrer" title="Nvidia is latest to challenge Jev with its first open weight decision model">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp v1.2.0">
                 元記事を参照 ↗
               </a>
             </div>
@@ -264,13 +268,50 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">NVIDIAとKumo-Labs、LLM向けの表形式インコンテキスト学習モデルを公開<span class="date-pill">(12/16)</span></h3>
+            <h3 class="card-title">DeepSeek最新モデルの1-bit量子化版、64GBメモリ上で動作し91.2%の精度を維持と報道<span class="date-pill">(12/16)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> NVIDIAとKumo-Labsは「Tabular Language Prediction Model」をHugging Faceブログで公開し、LLMに表形式データのインコンテキスト学習能力を組み込むアプローチを示した。構造化テーブルデータの予測タスクをLLMの文脈処理と統合して扱えるようにする。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 業務データベースやCSVなどの表形式データと自然言語処理をシームレスに組み合わせる予測基盤の設計に参考となる。</p>
+          <p class="field"><strong>概要:</strong> DeepSeekの最新モデルの1-bit量子化バージョンが64GBのメモリ環境上で動作し、91.2%の精度を維持したことで推論のハードルを大幅に下げたと報じられた。極端な低ビット量子化でも高いタスク精度を保てる点が特徴である。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 大規模GPUサーバーを持たない環境でも64GBメモリ級の汎用ワークステーションで高精度モデルを動かせる可能性が広がる。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 高価な専用サーバーを導入しにくい調剤薬局でも、店舗PCやワークステーション級ハードウェアでの安全なオフラインAI導入が現実的になる。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMidkFVX3lxTE50QTVhV1NiLUxFWloweUdKU3YzU0FRWnFoLXctNWIwOUZGYzZWbF9sS2JNWTVabnVGaGd5bmFWb3l6bU1lSWdVUkxNMUo4Vy05YXctbUlhYlBIc3JSRnhpSTRBMXVWZlRhM1F4ZTFzWXQwTkdqdlE?oc=5" target="_blank" rel="noopener noreferrer" title="DeepSeek's New Model Runs on 64GB of Memory: 1-bit Quantized Version Retains 91.2% Accuracy, Sharply Lowering the Inference Barrier - BigGo Finance">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Datasette 1.0a49公開――カラム分割抽出機能や新APIエクスプローラーを追加<span class="date-pill">(12/16)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> オープンソースのデータ公開・分析ツールDatasette 1.0a49が公開され、テーブルから1つ以上の列を選択して外部キー参照付きの別テーブルへ切り出す「column extraction」機能が搭載された。あわせて新しいAPIエクスプローラーと権限チェックの追跡・デバッグ機構の改善も盛り込まれている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローカルSQLiteベースのデータベース設計やアクセス権検証がブラウザ上で直感的に行えるようになり、AIエージェント連携時のデータ整備が効率化される。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -281,40 +322,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model" target="_blank" rel="noopener noreferrer" title="NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Datasette Agent向けにFly Sprites 2.0のコード実行サンドボックスプラグインが公開<span class="date-pill">(12/16)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Simon WillisonはFly.ioの「Sprites 2.0」を利用し、Datasette Agentのセッション内で任意のコードやデータクレンジングを隔離実行できるプラグイン「datasette-agent-sandbox-sprites 0.1a0」と抽象化基盤「datasette-agent-sandbox 0.1a0」を公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> AIエージェントが生成した任意コードの実行をホスト環境から隔離するサンドボックス設計の具体的な実装例として活用できる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent" target="_blank" rel="noopener noreferrer" title="Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/16/datasette" target="_blank" rel="noopener noreferrer" title="datasette 1.0a49">
                 元記事を参照 ↗
               </a>
             </div>
@@ -335,24 +343,22 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">MCPサーバー「mcp-tinybird」に認証欠如の脆弱性（CVE-2026-150741）、悪用コード公開済み<span class="date-pill">(12/14)</span></h3>
+            <h3 class="card-title">MCPサーバー「gsd-mcp-server」にパストラバーサルの脆弱性（CVE-2026-150804）、攻撃コード公開済み<span class="date-pill">(12/14)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> tinybirdco製「mcp-tinybird」1.0.0〜1.0.3のSSE Transportコンポーネントにあるmain関数に認証欠如の脆弱性が判明した。リモートから攻撃可能でエクスプロイトが公開されており、すでにメンテナによるサポートが終了している。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 開発・検証環境を含め当該MCPサーバーを利用している場合は直ちに稼働を停止し、代替手段へ移行する必要がある。</p>
+          <p class="field"><strong>概要:</strong> `open-gsd gsd-core`（1.24.0以下）に含まれる`gsd-mcp-server`の`createStateIO`関数に、リモートから悪用可能なパストラバーサルの脆弱性（CVE-2026-150804）が判明した。すでに攻撃コードが公開されており、修正パッチ（コミット`96844df6e5c5e9adab0d9ebd9605bc73e1c52b97`）の適用が強く推奨されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> MCPサーバー経由で意図しないローカルファイルへアクセスされるリスクがあるため、開発環境やエージェント基盤でのバージョン確認とパッチ適用が急務である。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#規約・安全</span>
               
-              <span class="badge-tag">#基盤</span>
-              
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-150741" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-150741">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-150804" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-150804">
                 元記事を参照 ↗
               </a>
             </div>
@@ -368,17 +374,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">JPCERT/CC、Sambaにおける複数の脆弱性をWeekly Reportで報告<span class="date-pill">(12/16)</span></h3>
+            <h3 class="card-title">MCP統合基盤「MCPHub」のSSO処理に不適切な認証の脆弱性（CVE-2026-150769）、悪用コード公開<span class="date-pill">(12/14)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> JPCERT/CCは2026年12月16日公開のWeekly Reportにおいて、ファイル共有ソフトSambaに複数の脆弱性が存在することを報告した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 社内ネットワークやLinuxベースのファイル共有サーバを運用している組織は、影響バージョンの確認とセキュリティパッチ適用を優先的に進める必要がある。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 薬局内の業務文書や患者関連データを共有するサーバでSambaを利用している場合、要配慮個人情報の保護に向けてパッチ適用とアクセス制御の点検が不可欠。
-          </div>
+          <p class="field"><strong>概要:</strong> `samanhappy MCPHub`（1.3.1以下）のBetter Auth SSOセッション解決処理（`resolveBetterAuthUser`関数）に、リモートから悪用可能な不適切な認証の脆弱性（CVE-2026-150769）が報告された。攻撃コードがすでに公開されており、修正済みのバージョン1.3.2へのアップデートが推奨されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 複数のMCPサーバーを束ねるハブ基盤の認証突破につながる恐れがあり、社内や開発チームで運用中の場合は直ちに1.3.2へ更新する必要がある。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -387,7 +389,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.jpcert.or.jp/wr/2026/wr261216.html" target="_blank" rel="noopener noreferrer" title="Weekly Report: Sambaに複数の脆弱性">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-150769" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-150769">
                 元記事を参照 ↗
               </a>
             </div>
@@ -398,88 +400,18 @@
       <article class="card">
         <div class="card-header">
           
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">厚生労働省、電子処方箋による薬の情報管理・共有に関する解説記事を公開<span class="date-pill">(12/16)</span></h3>
+            <h3 class="card-title">MCP用メモリ基盤「mcp-memory-service」に認可不備の脆弱性（CVE-2026-151186）<span class="date-pill">(12/14)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 厚生労働省は12月16日、「薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～」を新着情報として公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 医療DXの基盤となる電子処方箋の普及に向けた公式案内として、現場での情報共有フローの確認に役立つ。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 電子処方箋を活用した薬の情報管理・共有の利便性について、患者への窓口説明や薬局内掲示物の案内内容を最新化する際の根拠資料となる。
-          </div>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-              <span class="badge-tag">#新機能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://www.mhlw.go.jp/stf/newpage_78010.html" target="_blank" rel="noopener noreferrer" title="薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">AWS、自動推論でコーディングベンチマークを構築するOSS「BenchProofer」を公開<span class="date-pill">(12/16)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Amazonは自動推論を用いてリファレンス解答から形式仕様・証明を生成するOSSツール「BenchProofer」を公開した。SWE-Bench Verified全500件へこれらを追加した「SWE-Proof」では、テストに合格したClaude Opus 4.8のパッチの約3件に1件で動作差異が検出された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 従来の単体テストだけでは見逃されるAI生成コードのエッジケースバグを、形式的検証で定量評価できるベンチマーク手法として注目される。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-              <span class="badge-tag">#性能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/benchproofer-formally-verified-coding-benchmarks-on-demand" target="_blank" rel="noopener noreferrer" title="BenchProofer: 自動推論による形式的検証済みのコーディングベンチマークをオンデマンドで構築">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">OpenAI、日本の国家サイバー統括室とサイバーセキュリティ協力の覚書を締結<span class="date-pill">(12/16)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> OpenAIは日本の国家サイバー統括室とサイバーセキュリティに関する協力の覚書を締結したことを発表した。両者はAIの悪用動向やゼロデイ脆弱性に関する情報を共有する。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 国内の公的サイバー防衛機関とフロンティアAI開発元の情報共有枠組みが強化され、AIを悪用した攻撃への早期警戒体制が進展する。</p>
+          <p class="field"><strong>概要:</strong> `mcp-memory-service`（12.4.0以上12.11.0未満）に不適切な認可の脆弱性（CVE-2026-151186）が確認された。特定ストアへの書き込み権限のみを持つクライアントが`auto_extract=true`を指定して`memory_store`を実行することで、権限外のデフォルトストアへメモリを挿入したり既存データを上書きしたりできる恐れがある。</p>
+          <p class="field"><strong>影響/ポイント:</strong> マルチテナントや権限分離を前提にAIエージェントの記憶領域を共有する設計において、記憶汚染や情報改ざんを防ぐため12.11.0以降への更新が不可欠である。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -488,7 +420,69 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059" target="_blank" rel="noopener noreferrer" title="OpenAI、国家サイバー統括室とセキュリティで協力　AIの悪用動向やゼロデイ脆弱性を共有">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-151186" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-151186">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">ロシアの組織がAI悪用の偽求人で戦闘員勧誘、Anthropic・OpenAI・Metaが停止措置<span class="date-pill">(12/16)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Anthropicはロシアの組織がClaudeなどを悪用し、SNS上の偽求人で非戦闘職を装って外国人をロシア軍に勧誘し、監視アプリを導入させていたと発表した。関連活動についてOpenAIとMetaも調査・停止措置を講じ、Metaは約1,400件のアカウント等を削除している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 生成AIがソーシャルエンジニアリングや偽求人・監視アプリの配布工作に組織的に悪用されており、各プラットフォームの不正利用検知と連携強化が進んでいる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/16/2000004062" target="_blank" rel="noopener noreferrer" title="ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘　Anthropic、OpenAI、Metaが対処">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">米4州の司法長官、新法を待たず既存の過失責任・公的不法妨害法でフロンティアAI開発を牽制<span class="date-pill">(12/17)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 米国の4州の司法長官が、新たなAI安全規制法の制定を待つことなく、長年にわたり存在する過失責任法や公的不法妨害法（public nuisance）などを適用して危険性の高いフロンティアAI開発の停止を求める方針を示した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AI専用の法整備前であっても既存の民事・不法行為法を根拠とした法的差し止めリスクが開発事業者に直接及ぶ局面に入っている。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai" target="_blank" rel="noopener noreferrer" title="State AGs say they don’t need new laws to rein in frontier AI">
                 元記事を参照 ↗
               </a>
             </div>
@@ -500,7 +494,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-16 15:01 JST</span>
+      <span>最終ビルド: 2026-12-17 06:01 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>
