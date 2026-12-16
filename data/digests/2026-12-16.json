@@ -1,11 +1,93 @@
 {
   "date_jst": "2026-12-16",
   "highlights": [
+    "Googleの「Gemini Decision 2」やNvidia初のオープンウェイト判断モデルが登場し、高速・低コストな意思決定や振り分け処理の選択肢が拡大。",
+    "MCPサーバー「mcp-tinybird」の認証欠如脆弱性（CVE-2026-150741）やSambaの複数脆弱性が報告され、AI連携基盤と社内サーバの点検が急務。",
+    "ChatGPT Plusのメール依頼機能やMac版Geminiの操作自動化、厚労省の電子処方箋活用案内など、実務・医療現場に関わる更新が相次いだ。",
     "コーディングエージェントの設定ファイルを改ざんする新種のサイバー攻撃やMCPサーバーのCSRF脆弱性（CVE-2026-148796）など、エージェント運用周辺のセキュリティ脅威が相次いで確認されました。",
     "OpenAIが「GPT-6 Cyber」を用いたNGINX HTTP/2脆弱性の悪用可能性評価を公開し、AIによる攻撃検証と防御の高度化が進んでいます。",
     "約122Bモデル対応のローカルAI向け小型PC「ThinkCentre X Ultra」やブラウザ推論「Diffusers.js」、12〜22MBの超軽量TTSモデル「Phonon」などローカル実行基盤の選択肢が広がりました。"
   ],
   "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Google、判断特化型AI「Gemini Decision 2」を発表――料金据え置きで処理時間約4割短縮",
+      "published_mmdd": "12/15",
+      "tags": [
+        "性能",
+        "コスト"
+      ],
+      "summary": "Googleはテキスト・画像・動画に対応した判断特化型モデル「Gemini Decision 2」をリリースし、Google AI StudioやGemini Decisions API、Gemini for businessパブリックプレビューで提供を開始した。料金を入力100万トークン当たり0.1ドルに据え置いたまま精度を高め、処理時間を約4割短縮している。",
+      "impact": "エージェントのルーティングや多項目の高速判定を低コストで組み込む用途において、既存の汎用モデルからの置き換え候補として検証する価値が高い。",
+      "pharmacy_perspective": null,
+      "source_title": "Gemini Decision 2: A frontier decision model",
+      "source_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "OpenAI、ChatGPT PlusでAIエージェント「dot」へのメール依頼機能を提供開始",
+      "published_mmdd": "12/16",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "OpenAIはAIエージェント「dot」のメール機能をChatGPT Plusへ段階的に提供し、専用メールアドレス宛ての転送やCCによるタスク依頼、代理での第三者向けメール送信に対応した。あわせて回答の読み上げ音声も改善され、旧音声は2027年1月5日に終了する予定だ。",
+      "impact": "メール起点で外部送信まで伴う業務自動化が可能になる一方、意図しない代理送信や機密情報の誤転送を防ぐ運用ルールと承認範囲の検証が求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "ChatGPT Plus、AIエージェント「dot」へのメールでの仕事依頼が可能に　読み上げ音声も改善",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Nvidia、Jevに対抗する初のオープンウェイト判断モデルを公開",
+      "published_mmdd": "12/16",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "NvidiaはJevなどの判断特化型モデルに対抗する同社初のオープンウェイト判断モデル（decision model）を公開した。商用クローズドモデルが先行していた高速判断・意思決定領域にオープンウェイトでの選択肢が加わった形だ。",
+      "impact": "外部APIへデータを送らずに自社環境やローカル基盤で低遅延の判定処理を実行したい開発現場にとって、有力な検証対象となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "source_url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "MCPサーバー「mcp-tinybird」に認証欠如の脆弱性（CVE-2026-150741）、悪用コード公開済み",
+      "published_mmdd": "12/14",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "tinybirdco製「mcp-tinybird」1.0.0〜1.0.3のSSE Transportコンポーネントにあるmain関数に認証欠如の脆弱性が判明した。リモートから攻撃可能でエクスプロイトが公開されており、すでにメンテナによるサポートが終了している。",
+      "impact": "開発・検証環境を含め当該MCPサーバーを利用している場合は直ちに稼働を停止し、代替手段へ移行する必要がある。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-150741",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150741"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "JPCERT/CC、Sambaにおける複数の脆弱性をWeekly Reportで報告",
+      "published_mmdd": "12/16",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "JPCERT/CCは2026年12月16日公開のWeekly Reportにおいて、ファイル共有ソフトSambaに複数の脆弱性が存在することを報告した。",
+      "impact": "社内ネットワークやLinuxベースのファイル共有サーバを運用している組織は、影響バージョンの確認とセキュリティパッチ適用を優先的に進める必要がある。",
+      "pharmacy_perspective": "薬局内の業務文書や患者関連データを共有するサーバでSambaを利用している場合、要配慮個人情報の保護に向けてパッチ適用とアクセス制御の点検が不可欠。",
+      "source_title": "Weekly Report: Sambaに複数の脆弱性",
+      "source_url": "https://www.jpcert.or.jp/wr/2026/wr261216.html"
+    },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
@@ -67,6 +149,116 @@
       "pharmacy_perspective": null,
       "source_title": "NVD CVE-2026-148796",
       "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148796"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本で無料提供開始",
+      "published_mmdd": "12/16",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "GoogleはMac版デスクトップ「Gemini」アプリのPC操作自動化機能「computer use」を日本の無料ユーザーにも英語で開放し、米国向けにはApple純正アプリ連携を追加した。Windows版でも「Alt＋G」で呼び出せるミニチャットやウィンドウ共有機能が導入される。",
+      "impact": "無料ユーザーでもデスクトップ操作の自動化を試せるようになり、定型GUI作業の効率化に向けた検証ハードルが下がる。",
+      "pharmacy_perspective": null,
+      "source_title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Google、音楽生成AI「Lyria 4」を発表――鼻歌入力や歌い直し・楽器の部分編集に対応",
+      "published_mmdd": "12/16",
+      "tags": [
+        "新機能",
+        "性能"
+      ],
+      "summary": "Googleは音楽生成AIの最新版「Lyria 4」を発表し、共同制作スタジオ環境「Google Flow Music」やGemini API、Google AI Studio等で順次提供を開始した。最長5分の楽曲を設計図付きで生成でき、鼻歌入力や歌詞・楽器の部分編集、日本語を含む歌詞翻訳に対応する。",
+      "impact": "音声・音楽の全体再生成ではなく部分的なリテイクが可能になったことで、プロモーションや動画制作ワークフローへの組み込みが容易になる。",
+      "pharmacy_perspective": null,
+      "source_title": "Lyria 4: Evolving music generation into co-production",
+      "source_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "NVIDIAとKumo-Labs、LLM向けの表形式インコンテキスト学習モデルを公開",
+      "published_mmdd": "12/16",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "NVIDIAとKumo-Labsは「Tabular Language Prediction Model」をHugging Faceブログで公開し、LLMに表形式データのインコンテキスト学習能力を組み込むアプローチを示した。構造化テーブルデータの予測タスクをLLMの文脈処理と統合して扱えるようにする。",
+      "impact": "業務データベースやCSVなどの表形式データと自然言語処理をシームレスに組み合わせる予測基盤の設計に参考となる。",
+      "pharmacy_perspective": null,
+      "source_title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "source_url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Datasette Agent向けにFly Sprites 2.0のコード実行サンドボックスプラグインが公開",
+      "published_mmdd": "12/16",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "Simon WillisonはFly.ioの「Sprites 2.0」を利用し、Datasette Agentのセッション内で任意のコードやデータクレンジングを隔離実行できるプラグイン「datasette-agent-sandbox-sprites 0.1a0」と抽象化基盤「datasette-agent-sandbox 0.1a0」を公開した。",
+      "impact": "AIエージェントが生成した任意コードの実行をホスト環境から隔離するサンドボックス設計の具体的な実装例として活用できる。",
+      "pharmacy_perspective": null,
+      "source_title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "source_url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": true,
+      "title": "厚生労働省、電子処方箋による薬の情報管理・共有に関する解説記事を公開",
+      "published_mmdd": "12/16",
+      "tags": [
+        "基盤",
+        "新機能"
+      ],
+      "summary": "厚生労働省は12月16日、「薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～」を新着情報として公開した。",
+      "impact": "医療DXの基盤となる電子処方箋の普及に向けた公式案内として、現場での情報共有フローの確認に役立つ。",
+      "pharmacy_perspective": "電子処方箋を活用した薬の情報管理・共有の利便性について、患者への窓口説明や薬局内掲示物の案内内容を最新化する際の根拠資料となる。",
+      "source_title": "薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～",
+      "source_url": "https://www.mhlw.go.jp/stf/newpage_78010.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AWS、自動推論でコーディングベンチマークを構築するOSS「BenchProofer」を公開",
+      "published_mmdd": "12/16",
+      "tags": [
+        "基盤",
+        "性能"
+      ],
+      "summary": "Amazonは自動推論を用いてリファレンス解答から形式仕様・証明を生成するOSSツール「BenchProofer」を公開した。SWE-Bench Verified全500件へこれらを追加した「SWE-Proof」では、テストに合格したClaude Opus 4.8のパッチの約3件に1件で動作差異が検出された。",
+      "impact": "従来の単体テストだけでは見逃されるAI生成コードのエッジケースバグを、形式的検証で定量評価できるベンチマーク手法として注目される。",
+      "pharmacy_perspective": null,
+      "source_title": "BenchProofer: 自動推論による形式的検証済みのコーディングベンチマークをオンデマンドで構築",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/benchproofer-formally-verified-coding-benchmarks-on-demand"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI、日本の国家サイバー統括室とサイバーセキュリティ協力の覚書を締結",
+      "published_mmdd": "12/16",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "OpenAIは日本の国家サイバー統括室とサイバーセキュリティに関する協力の覚書を締結したことを発表した。両者はAIの悪用動向やゼロデイ脆弱性に関する情報を共有する。",
+      "impact": "国内の公的サイバー防衛機関とフロンティアAI開発元の情報共有枠組みが強化され、AIを悪用した攻撃への早期警戒体制が進展する。",
+      "pharmacy_perspective": null,
+      "source_title": "OpenAI、国家サイバー統括室とセキュリティで協力　AIの悪用動向やゼロデイ脆弱性を共有",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059"
     },
     {
       "category": "企業・クローズドAI",
@@ -195,6 +387,6 @@
       "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china"
     }
   ],
-  "excluded_count": 84,
-  "merged_count": 5
+  "excluded_count": 188,
+  "merged_count": 11
 }
