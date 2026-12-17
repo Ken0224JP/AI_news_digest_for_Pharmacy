@@ -1,11 +1,93 @@
 {
   "date_jst": "2026-12-17",
   "highlights": [
+    "Googleがサイバー防御特化型AI「Gemini Titanium」と全二重リアルタイム音声・映像対話モデル「Gemini Live Duplex 1」を発表し、防御自動化と対話UIの両面で新モデルが投入された。",
+    "Ollama v0.40.23正式版でのNVIDIA「Nemotron 3.5 Decision 8B」対応やHugging Face「tokenizers v1.0.0」公開など、ローカル実行と基盤ライブラリの節目の更新が相次いだ。",
+    "AllstateによるAI駆動型サイバー攻撃被害の公表やGartner調査（AI利用92%に対しガバナンス整備41%）など、運用統制とセキュリティの課題が浮き彫りになった。",
     "MCP関連ツール（gsd-mcp-server、MCPHub、mcp-memory-service）で悪用コード公開済みを含む3件の重大脆弱性が報告され、早急なパッチ適用が求められる",
     "AWSがLean 4やVerusを用いた自動推論でAIエージェントやクラウドの安全性証明を強化する一方、AnthropicらはAI悪用の偽求人工作に対処した",
     "llama.cpp v1.2.0公開やDeepSeekの1-bit量子化モデル報道などローカル推論の効率化が進み、OpenAI調査では企業のAI活用格差が8.1倍へ拡大した"
   ],
   "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Google、サイバー防御特化型モデル「Gemini Titanium」を発表",
+      "published_mmdd": "12/17",
+      "tags": [
+        "性能",
+        "規約・安全"
+      ],
+      "summary": "Googleはサイバー防御特化型のフロンティアモデル「Gemini Titanium」を発表し、先行テストの48時間で100件超のゼロデイ脆弱性を発見したと公表した。脆弱性の発見・検証やパッチ生成、マルウェア解析に対応し、API料金は入力100万トークンあたり6ドル・出力30ドルで、提供先は審査済み組織に限定される。",
+      "impact": "脆弱性検証やパッチ作成の自動化が大きく進む一方、攻撃転用を防ぐ審査制提供が今後のセキュリティ特化モデルの運用標準になり得る。",
+      "pharmacy_perspective": null,
+      "source_title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source_url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Google、全二重リアルタイム対話モデル「Gemini Live Duplex 1」を発表",
+      "published_mmdd": "12/17",
+      "tags": [
+        "新機能",
+        "性能"
+      ],
+      "summary": "Googleは音声・映像のリアルタイム対話モデル「Gemini Live 1」と、話しながら聞き映像にも反応できる同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Live 1は同日からGeminiアプリで提供され、第三者評価で1位を獲得したDuplex 1はAPIのβ版として公開されている。",
+      "impact": "発話と聴取を同時処理する全二重対話がAPI経由で検証可能となり、リアルタイム性が求められる音声・映像アシスタントの設計が変わる。",
+      "pharmacy_perspective": null,
+      "source_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "source_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "Ollama v0.40.23正式公開、NVIDIA初のオープン判断モデル「Nemotron 3.5 Decision 8B」に対応",
+      "published_mmdd": "12/15",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "ローカルLLM実行基盤のOllama v0.40.23が正式公開され、NVIDIA初のオープン判断モデル「Nemotron 3.5 Decision 8B」（7.2GB）とCloudflareの「clef-2」をローカルでサポートした。Nemotron 3.5 Decisionはテキストに対して選択肢やYes/Noの確率・スコアを返す判定用途に特化している。",
+      "impact": "7.2GBの軽量サイズでローカル環境から高速な分類・判定処理を実行できるため、外部APIを使わない自動振り分けパイプラインとして検証価値が高い。",
+      "pharmacy_perspective": "患者情報や要配慮個人情報を外部クラウドへ送信せずにローカルPC上で問い合わせ分類やYes/No判定を完結できるため、安全な業務支援ツールの検証候補となる。",
+      "source_title": "ollama/ollama v0.40.23",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.23"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Hugging Face、トークナイザライブラリ「tokenizers v1.0.0」をリリース",
+      "published_mmdd": "12/16",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "Hugging Faceはオープンソースのトークナイザライブラリ「tokenizers」のメジャーアップデートとなるv1.0.0を公開した。高速性・正確性およびマルチ環境での動作（Faster. Correct. Everywhere.）を掲げた正式版リリースとなっている。",
+      "impact": "多くのローカルLLM推論・学習基盤が依存する中核ライブラリがv1.0系へ移行するため、既存パイプラインでの互換性確認と更新検証が求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "source_url": "https://huggingface.co/blog/tokenizers-v1-release"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "米保険大手Allstate、大規模システム障害が「AI駆動型サイバー攻撃」によるものと公表",
+      "published_mmdd": "12/16",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "米保険大手のAllstateは、発生していた大規模な技術障害の原因がAI駆動型のサイバー攻撃であったことを認めた。同社は被害範囲と影響の調査を継続しつつ、財務上の重大な影響は見込まないとしている。",
+      "impact": "大手企業の基幹システムが大規模停止に至った背景にAI活用攻撃が確認されたことで、AI攻撃を前提とした監視体制とBCPの再点検が急務となっている。",
+      "pharmacy_perspective": null,
+      "source_title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks"
+    },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
@@ -102,6 +184,101 @@
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
+      "title": "Anthropic、「Claude for Outlook」を正式提供しOffice 4製品が出そろう",
+      "published_mmdd": "12/17",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "Anthropicはメールクライアント向けの「Claude for Outlook」を正式提供開始した。5月に正式公開されたExcel、PowerPoint、Word向けとあわせ、主要Office 4サービスでの正式版提供が出そろった。",
+      "impact": "既存のOffice業務環境にClaudeを直接組み込めるようになり、法人利用における文書・メール作成フローの統合が進めやすくなる。",
+      "pharmacy_perspective": null,
+      "source_title": "「Claude for Outlook」正式提供　Excel、PowerPoint、Wordと出そろう",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Meta、最大30秒の音声付き動画・画像生成モデル「Muse Video 2」「Muse Image 2」を公開",
+      "published_mmdd": "12/17",
+      "tags": [
+        "新機能",
+        "コスト"
+      ],
+      "summary": "Metaは最大30秒の音声付き動画や人物・画風の一貫性を保った長編制作に対応する「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIで提供を開始した。API料金は動画が1秒あたり0.08ドル、画像が1枚あたり0.01ドルに設定されている。",
+      "impact": "音声付き動画生成のAPI単価が秒単位で明示され、商用クリエイティブ生成における他社動画APIとのコスト比較対象となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Meta、「Muse Video 2」「Muse Image 2」公開　音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13406〜b13409公開、Adreno 850向けOpenCL最適化やSYCL拡張を実施",
+      "published_mmdd": "12/17",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "llama.cppの最新ビルドb13406〜b13409が公開され、Adreno 850およびA8X向けのOpenCL dp4a GEMM最適化やSYCLバックエンドでのtop_k_rows・スカラー転置サポートが追加された。またサーバー起動時のURL表示で127.0.0.1等に対しlocalhostを優先出力する修正も行われた。",
+      "impact": "モバイルGPU（Adreno）やIntel GPU（SYCL）といった非CUDA環境でのローカル推論互換性と性能改善が継続している。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13407",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13407"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Gartner調査：AI利用企業は92%に達する一方、正式なAIガバナンス整備は41%にとどまる",
+      "published_mmdd": "12/16",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Gartnerの調査により、業務でAIを利用する組織が92%に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41%にとどまることが分かった。実効性のあるガバナンスを阻む最大の障壁として、44%の組織が技術以外の要素を挙げている。",
+      "impact": "現場でのAI利用拡大に対して統制・運用ルールが追いついておらず、技術導入と並行した組織的ガバナンス整備の必要性が浮き彫りになった。",
+      "pharmacy_perspective": null,
+      "source_title": "AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括オフにする設定を追加",
+      "published_mmdd": "12/17",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "Adobeは報道写真家などの要望を受け、PhotoshopとLightroomの環境設定から「生成塗りつぶし」などの生成AI機能を一括で無効化できる設定を追加した。従来の非生成AI機能は引き続き利用可能で、2027年1月にはIllustratorなどにも拡大する計画だ。",
+      "impact": "画像の真正性維持や顧客契約上の制約で生成AIの使用を制限したい制作現場において、ツール単位での運用統制が容易になる。",
+      "pharmacy_perspective": null,
+      "source_title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定を追加",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/17/2000004110"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI・Anthropic元研究者ら、競争激化による安全基準の形骸化を宣誓証言で指摘",
+      "published_mmdd": "12/17",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "OpenAIとAnthropicの元研究者らによる宣誓証言が報じられ、商業的圧力や従業員の金銭的インセンティブ、激しい競争が両社のAI安全基準の自己規律を損なっているのではないかという懸念が提起された。フロンティアAI開発企業における安全性評価の独立性が問われている。",
+      "impact": "提供企業の自己評価のみに依存するリスクが指摘されており、導入企業側でも独自の検証基準や多層的なガードレール設計が重要となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
       "title": "GitHub、Copilotでコーディング向けモデル「Kimi K3.1 Pro」を一般提供開始",
       "published_mmdd": "12/16",
       "tags": [
@@ -193,6 +370,6 @@
       "source_url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai"
     }
   ],
-  "excluded_count": 109,
-  "merged_count": 10
+  "excluded_count": 213,
+  "merged_count": 22
 }
