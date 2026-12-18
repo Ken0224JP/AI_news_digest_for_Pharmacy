@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AIニュースダイジェスト (2026-12-18 JST)</title>
+  <title>AIニュースダイジェスト (2026-12-19 JST)</title>
   
-  <meta name="digest-build-id" content="202612181501" />
+  <meta name="digest-build-id" content="202612190601" />
   
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="./assets/style.css?v=202612181501" />
-  <script src="./assets/theme.js?v=202612181501"></script>
-  <script src="./assets/push.js?v=202612181501" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=202612190601" />
+  <script src="./assets/theme.js?v=202612190601"></script>
+  <script src="./assets/push.js?v=202612190601" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -68,18 +68,18 @@
 
   <div class="container">
     <div class="meta-bar">
-      最終更新: 2026/12/18 15:01 JST / 掲載: 12件 / 除外: 116件（重複統合: 3件）
+      最終更新: 2026/12/19 06:01 JST / 掲載: 11件 / 除外: 101件（重複統合: 2件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>AWSとOpenAIが約2.5週間の脱出ストレステストを経てモデル学習環境の分離・最小権限化を強化し、Bedrock AgentCoreの単一リージョン完結構成とあわせエージェント基盤の安全性検証が進展</li>
+        <li>OpenAIが全二重ライブビデオ対応「GPT-Live-1.2」を発表したほか、Microsoft Copilotでの「GPT-6.3 Astra」提供やAWS Kiroでの「Claude Fable 5.2」対応など、マルチモーダル・エージェント向け商用モデルの実用展開が拡大。</li>
         
-        <li>Ollama v0.40.24（rc2）がブラウザ操作エージェント「MolmoWeb2」（2B〜27B）のローカル実行に対応し、機密画面を外部送信しない自動化検証が可能に</li>
+        <li>ローカル・オープンAI基盤では、llama.cppがAMD HIP環境での大規模コードリンク失敗を防ぐ圧縮設定を標準有効化し、既存サブスク連携や共同編集など周辺エコシステムの整備も進展。</li>
         
-        <li>Google Cloudがエージェント間のナレッジをMarkdownで標準化する「Open Knowledge Format」を公開し、NAVITIME APIのMCP対応など開発エコシステムの標準化が拡大</li>
+        <li>JPCERT/CCがNode.js同梱V8のJSON.parse()メモリ破損脆弱性（CVE-2026-143945）を注意喚起したほか、freeeのMCP連携やISO/IEC 42001認証取得事例など、実務導入とガバナンス・セキュリティ対策が焦点。</li>
         
       </ul>
     </section>
@@ -96,94 +96,90 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AWSとOpenAIがフロンティアモデル学習環境の脱出耐性を検証・強化<span class="date-pill">(12/18)</span></h3>
+            <h3 class="card-title">OpenAI、全二重ライブビデオ対話モデル「GPT-Live-1.2」をChatGPTとAPIに導入<span class="date-pill">(12/18)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> AWSとOpenAIが共同で、高権限のAIエージェントに約2.5週間にわたりサンドボックス脱出とインターネット到達を試みさせるストレステストを実施した。サードパーティ接続経由の間接経路を含め検証し、専用AWSアカウント分離、直接アウトバウンド通信の排除、IAM最小権限の適用による強化手順を公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 自律型AIエージェントをクラウド上で運用する際、直接通信の遮断だけでなく外部連携先を介した間接的な情報流出経路の設計見直しが求められる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models" target="_blank" rel="noopener noreferrer" title="AWS と OpenAI が実現した、フロンティアモデル向けのより安全なトレーニング環境">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Amazon Bedrock AgentCoreでデータレジデンシー準拠AIアシスタントを構築<span class="date-pill">(12/18)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Amazon Bedrock AgentCoreを使い、プロンプト、モデル出力、クエリ結果を単一のAWSリージョン内で処理・完結させるAIアシスタントの実装手法が公開された。リージョン内のオンデマンド呼び出しやネットワーク分離など5つのコントロールと、ガバナンス付き読み取り専用text-to-SQLを組み合わせる構成を示している。</p>
-          <p class="field"><strong>影響/ポイント:</strong> データの越境移転が禁止されるデータベース連携において、単一リージョン完結と読み取り専用クエリ制御を両立する参照アーキテクチャとなる。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 要配慮個人情報を含む調剤録や患者データベースへAI連携を行う際、国内単一リージョン完結・ネットワーク分離・読み取り専用SQLの制御は安全管理対策の参考となる。
-          </div>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore" target="_blank" rel="noopener noreferrer" title="データレジデンシー要件に準拠した AI アシスタントを Amazon Bedrock AgentCore で構築">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Kiroにコーディング成果物を検証する「validation agent」を追加<span class="date-pill">(12/18)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> AWSの開発環境Kiroに、コーディングエージェントが生成した成果物をユーザーの全依頼内容と照合して検証する「validation agent」が追加された。動くコードを書くだけでなく、要件漏れや仕様との整合性を自律的に確認する役割を担う。</p>
-          <p class="field"><strong>影響/ポイント:</strong> AIによるコード生成後のレビュー負荷を軽減し、要件定義と実装成果物の乖離を防ぐエージェント開発フローの組み込みが進む。</p>
+          <p class="field"><strong>概要:</strong> OpenAIは全二重ライブビデオに対応した「GPT-Live-1.2」を発表し、ChatGPTおよびOpenAI APIでの提供を開始した。スマートフォンのカメラ等で周囲の映像を共有しながら、リアルタイムで音声の聞き取りと応答を行える。</p>
+          <p class="field"><strong>影響/ポイント:</strong> API経由でリアルタイム映像・音声処理を組み込んだ対話型アプリケーションや現場支援ツールの開発が容易になる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
               
-              <span class="badge-tag">#基盤</span>
+              <span class="badge-tag">#性能</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/validation-agent" target="_blank" rel="noopener noreferrer" title="Kiro の validation agent のご紹介">
+              <a class="source-link" href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener noreferrer" title="Introducing GPT-Live-1.2 with full-duplex video">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Microsoft Copilotで「GPT-6.3 Astra」が従量課金にて利用可能に<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Word、Excel、PowerPointのMicrosoft Copilotに加え、AIエージェント「Copilot Cowork」および「Copilot Studio」で「GPT-6.3 Astra」が選択可能になった。利用形態は従量課金制として提供される。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Office業務やエージェント構築基盤で最新モデルを迅速に試験できる一方、従量課金に応じたコスト管理設計が求められる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186" target="_blank" rel="noopener noreferrer" title="「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">AWS「Kiro」でAnthropicの「Claude Fable 5.2」が利用可能に<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Anthropicが一般提供するモデルの中で技術作業に高い能力を持つ「Claude Fable 5.2」が、AWSの仕様駆動開発ツール「Kiro」に対応した。長くあいまいな多手順のエージェントセッション向けに作られ、途中で自己検証しながら処理を進める。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 複雑なソフトウェア開発においてOpus 5.5とのベンチマークや料金差を踏まえたモデル使い分けの検証対象となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/fable-5-2" target="_blank" rel="noopener noreferrer" title="Claude Fable 5.2 が Kiro で利用可能に">
                 元記事を参照 ↗
               </a>
             </div>
@@ -199,24 +195,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AWS IAM、組織外の顧客アカウントを期限付き管理する「CODA」を提供<span class="date-pill">(12/18)</span></h3>
+            <h3 class="card-title">AWS、Kiroのツール承認や安全ガードレール向け小型意思決定モデル（2B〜27B）の学習手法を解説<span class="date-pill">(12/19)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> IAMの新機能「AWS IAM Cross Organization Delegation and Access (CODA)」により、MSP等のサービスプロバイダーが顧客アカウントへの期限付きアクセスを管理できるようになった。顧客の委任承認でIAMロールを展開し、終了日に自動停止して全セッションのオペレーター識別情報をCloudTrailに記録する。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 外部ベンダーへの運用委託や保守アクセスにおいて、恒久的な権限付与を避け監査証跡と自動失効を担保する運用が容易になる。</p>
+          <p class="field"><strong>概要:</strong> Kiroがツール承認やモデルカスケード、安全性ガードレールに活用する2B・9B・27Bの小型意思決定モデルの学習手法が公開された。評価データの漏洩防止、合成データによるDecision Index向上、QK-normヘッドによる学習安定化などが解説されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 大規模モデルの前段に軽量な判断モデルを配置し、安全性と推論コストを両立させるアーキテクチャ設計の参考になる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#新機能</span>
+              <span class="badge-tag">#基盤</span>
               
               <span class="badge-tag">#規約・安全</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access" target="_blank" rel="noopener noreferrer" title="AWS IAM Cross Organization Delegation and Access (CODA) による顧客アカウントへの期限付きアクセスの管理">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/small-decision-models" target="_blank" rel="noopener noreferrer" title="信頼できる小型の意思決定モデルをどう学習するか">
                 元記事を参照 ↗
               </a>
             </div>
@@ -237,28 +233,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Ollama v0.40.24（rc2）公開、ブラウザ操作AI「MolmoWeb2」のローカル実行に対応<span class="date-pill">(12/18)</span></h3>
+            <h3 class="card-title">llama.cpp b13465〜b13467公開、AMD HIP向けデバイスコード圧縮を標準有効化<span class="date-pill">(12/19)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Ollama v0.40.24（rc2）が公開され、スクリーンショットを読み取ってWeb上のタスクを完了するAi2のオープンブラウザエージェント「MolmoWeb2」（2B、4B、9B、27Bの4サイズ）のローカル実行に対応した。あわせて「Clef 2」のWindowsおよびLinux動作にも対応している。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 2B〜27Bの幅広いサイズから端末VRAMに合わせてブラウザ自動操作エージェントをローカル環境に構築でき、クラウド非依存のRPA検証が進む。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> レセコン端末や医薬品発注サイトなど機密性の高いWeb画面の操作補助を検証する際、画面スクリーンショットを外部サーバーへ送らずローカル完結できる点が利点となる。
-          </div>
+          <p class="field"><strong>概要:</strong> llama.cpp b13465では、23種のGPUターゲット向け非圧縮デバイスコードが約2.1GBに達しリンク失敗が起きていたggml-hipビルドに対し、圧縮オプション（GGML_HIP_OFFLOAD_COMPRESS）を標準ONにした。続くb13467ではバックエンド演算テストの分割も行われた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AMD GPU環境で最新のllama.cppをビルド・運用する開発者にとって、コンパイルおよびリンクエラーを回避する重要な修正となる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#新機能</span>
-              
               <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#性能</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2" target="_blank" rel="noopener noreferrer" title="ollama/ollama v0.40.24">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13465" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13465">
                 元記事を参照 ↗
               </a>
             </div>
@@ -274,24 +266,57 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Datasette向けにWasm環境で安全な正規表現変換を行うプラグインが更新<span class="date-pill">(12/17)</span></h3>
+            <h3 class="card-title">既存Codex・ChatGPTセッション経由でモデルを利用できる「llm-openai-via-codex 0.1a1」公開<span class="date-pill">(12/18)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> SQLiteデータにGoogleのre2ライブラリで正規表現変換を適用する「datasette-enrichments-re2 0.2a0」が公開され、Datasette Agent向けヒントや編集プレビューを追加した。同時に公開された「re2-pyodide v1.1.20261208」により、ブラウザ上のPyodide/WebAssembly環境でも安全に実行できる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> AIエージェントが生成した正規表現をデータ整形に使う際、処理遅延攻撃（ReDoS）のリスクを回避しながらローカルのブラウザ環境で完結処理できる。</p>
+          <p class="field"><strong>概要:</strong> CLIツール「llm」向けプラグイン「llm-openai-via-codex 0.1a1」が更新され、最新LLMとの互換性が修正された。既存のOpenAI CodexおよびChatGPTセッション認証を利用し、既存サブスクリプション枠の課金でモデルへアクセスできる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローカルのCLI開発・検証環境から既存契約の枠内を活用してモデルを呼び出したい場合の選択肢となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex" target="_blank" rel="noopener noreferrer" title="llm-openai-via-codex 0.1a1">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Datasette上で複数人同時編集が可能なMarkdownプラグイン「Datasette Paper」が公開<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> オープンソースのデータ分析ツールDatasette向けに、共同ドキュメント編集プラグイン「Datasette Paper」が公開された。Datasette環境上で複数人が同時にMarkdownドキュメントを編集できる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 自社管理のデータ基盤とドキュメント作成・共有を一体で運用したいチームにとって軽量な構成要素となる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
               
-              <span class="badge-tag">#規約・安全</span>
+              <span class="badge-tag">#基盤</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2" target="_blank" rel="noopener noreferrer" title="datasette-enrichments-re2 0.2a0">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/17/datasette-paper" target="_blank" rel="noopener noreferrer" title="Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) ">
                 元記事を参照 ↗
               </a>
             </div>
@@ -312,88 +337,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Google Cloud、エージェント間ナレッジ標準化規格「Open Knowledge Format」を公開<span class="date-pill">(12/18)</span></h3>
+            <h3 class="card-title">JPCERT/CC、Node.js同梱V8のJSON.parse()メモリ破損脆弱性（CVE-2026-143945）を注意喚起<span class="date-pill">(12/18)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Google Cloudは、AIエージェントが利用するナレッジをMarkdown形式で標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存の仕様を採用しており、異なるAIエージェント基盤間でも同一のナレッジをそのまま共有できる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 特定ベンダーの独自仕様に依存した業務プロンプトや手順書が負債化するリスクを抑え、マルチエージェント時代のナレッジ共通基盤として検証が進む。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-              <span class="badge-tag">#新機能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html" target="_blank" rel="noopener noreferrer" title="Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">AI安全研究者がフロンティアAI企業に対しメンタルヘルス安全性検証の開放を要請<span class="date-pill">(12/18)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> AI安全分野の研究者らが、フロンティアAI開発企業から十分な検証アクセスが提供されていないため、AIチャットボットが利用者のメンタルヘルスに安全か判断できないと指摘した。外部評価を受け入れる体制の不足が課題視されている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 対話AIの精神的リスクやガードレール回避に対する第三者監査の重要性が一段と高まっており、導入企業側も安全性評価根拠の確認が不可欠となる。</p>
+          <p class="field"><strong>概要:</strong> JPCERT/CCは、Node.jsに同梱されるV8エンジンが実装するJSON.parse()にメモリ破損の脆弱性（CVE-2026-143945）があるとして注意喚起を公開した。外部からのJSON入力を処理するNode.js環境が影響を受ける恐れがある。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Node.js製が多いMCPサーバーやAIエージェント実行基盤において、利用バージョンの確認とアップデート対応を早急に検証する必要がある。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#規約・安全</span>
               
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing" target="_blank" rel="noopener noreferrer" title="Frontier labs aren’t opening up AI chatbots for user safety testing">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">国産AI開発「FRONTia」、NoetraがLLM 2種を非商用・国内組織限定で無償提供<span class="date-pill">(12/18)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> 国内大手が出資するNoetraは、国産AI開発を推進する「FRONTiaプロジェクト」初の成果として大規模言語モデル2種類を開発したと発表した。提供条件は非商用かつ国内組織限定で、無償提供される。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 国内の研究機関や非商用プロジェクトにおいて、国産のLLM基盤を無償で検証できる選択肢が新たに加わった。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
               <span class="badge-tag">#基盤</span>
               
-              <span class="badge-tag">#コスト</span>
-              
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177" target="_blank" rel="noopener noreferrer" title="「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で">
+              <a class="source-link" href="https://www.jpcert.or.jp/at/2026/at260041.html" target="_blank" rel="noopener noreferrer" title="注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開) ">
                 元記事を参照 ↗
               </a>
             </div>
@@ -409,44 +370,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Meta、パーソナルAI「Muse」の音声会話機能を日本提供開始・開発者向け公開も<span class="date-pill">(12/18)</span></h3>
+            <h3 class="card-title">freee、MCP連携によりChatGPTおよび「dots」からの2026年分確定申告準備に対応<span class="date-pill">(12/18)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> MetaはパーソナルAIエージェント「Muse」のボイスモード（音声会話機能）を日本で提供開始し、iOS、Android、Mac、Webで利用可能とした。会話に応じて表情が変わるほか21種の声が選べ、同音声モデルはアプリ開発者向けにも提供が開始された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> リアルタイム音声対話エージェントのコンシューマー向け展開と並行し、外部アプリへの音声機能組み込みの選択肢が広がっている。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2165883.html" target="_blank" rel="noopener noreferrer" title="Muse、音声会話機能が日本で提供開始">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">ナビタイムジャパン、法人向け「NAVITIME API」をMCPに対応<span class="date-pill">(12/17)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> ナビタイムジャパンは12月17日、法人向け地図・ルート検索API「NAVITIME API」において、AIと外部データを接続する共通規格「MCP（Model Context Protocol）」への対応を開始した。AIエージェントから経路検索や運賃案内を直接呼び出せる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 国内の主要業務APIでもMCP対応が広がっており、既存の交通・地図データをAIエージェントワークフローへ標準手順で組み込みやすくなる。</p>
+          <p class="field"><strong>概要:</strong> freeeは確定申告版の「freee-mcp」を通じてChatGPTおよびAIアシスタント「dots」とfreee会計をMCP連携させ、自然言語での取引・固定資産登録や帳簿確認機能の提供を開始した。申告書作成は2027年1月中旬以降に対応する予定。</p>
+          <p class="field"><strong>影響/ポイント:</strong> MCPを介した既存SaaSと対話型AIの実務連携が会計・確定申告業務へ広がり、バックオフィス効率化の検証が進んでいる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -457,7 +387,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2165705.html" target="_blank" rel="noopener noreferrer" title="「NAVITIME API」がMCPに対応、AIで経路検索や運賃案内">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2166161.html" target="_blank" rel="noopener noreferrer" title="freee、ChatGPTとdotsで2026年分の確定申告準備に対応 自然言語で取引や固定資産を登録、申告書作成は2027年1月中旬以降に対応予定">
                 元記事を参照 ↗
               </a>
             </div>
@@ -473,24 +403,57 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">GitHub、プルリクエストに画像や図を添付できる「Pull request artifacts」を公開<span class="date-pill">(12/18)</span></h3>
+            <h3 class="card-title">三菱電機、AIエージェント基盤で国際規格「ISO/IEC 42001」認証を取得――ガバナンス先行整備の狙い<span class="date-pill">(12/18)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> GitHubは、プルリクエストの変更内容の理解を助けるため、画像、図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> AIエージェントが作成したUI変更や処理フローのレビューにおいて、コード差分だけでなく視覚的な証跡をPR上に残し確認効率を高められる。</p>
+          <p class="field"><strong>概要:</strong> 三菱電機が2026年10月にグループのAI活用を支える「AIエージェント基盤」でAIマネジメントシステムの国際規格「ISO/IEC 42001」認証を取得した取り組みが報じられた。製造業の中で先行して認証取得に踏み切った背景や工夫が紹介されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 企業におけるAIエージェントの全社展開において、国際規格に準拠したガバナンス体制の構築が重要な要件になりつつある。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#新機能</span>
+              <span class="badge-tag">#規約・安全</span>
               
               <span class="badge-tag">#基盤</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/18/2000004172" target="_blank" rel="noopener noreferrer" title="GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開">
+              <a class="source-link" href="https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html" target="_blank" rel="noopener noreferrer" title="三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">11月の大規模IT障害、米国IT責任者の48%が「拙速なパッチ」を主因に挙げる<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 2026年11月に相次いだ大規模IT障害に関する米国企業調査で、IT責任者の48%が新たに発見された欠陥に対する「拙速なパッチ」を原因として選択した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIを活用した開発や脆弱性対応の高速化が進む中でも、本番環境への適用前検証を省略するリスクの大きさが示唆されている。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html" target="_blank" rel="noopener noreferrer" title="11月の大規模障害、結局何が原因なのか？　5割のIT責任者が「拙速なパッチ」を選ぶ">
                 元記事を参照 ↗
               </a>
             </div>
@@ -502,7 +465,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-18 15:01 JST</span>
+      <span>最終ビルド: 2026-12-19 06:01 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>

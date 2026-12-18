@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIニュースダイジェスト (2026-12-19 JST)</title>
+  
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../assets/style.css?v=202612190601" />
+  <script src="../assets/theme.js?v=202612190601"></script>
+  <script src="../assets/push.js?v=202612190601" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">AI Technology &amp; Pharmacy DX Daily Digest</h1>
+      <nav class="view-switcher" aria-label="表示切替">
+        <a class="switch-tab " href="../index.html" >最新号</a>
+        <a class="switch-tab" href="../search.html">過去記事検索</a>
+      </nav>
+    </div>
+
+    <div class="settings-wrap" id="settings-wrap">
+      <button
+        type="button"
+        class="settings-btn"
+        id="settings-btn"
+        aria-label="設定を開く"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-controls="settings-menu"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      </button>
+
+      <div class="settings-menu" id="settings-menu" role="menu">
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="theme-toggle">テーマ</label>
+            <span class="settings-sub" id="theme-status-text">ライトモード</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="theme-toggle" aria-label="ダークテーマの切り替え" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="notify-toggle">通知オン/オフ</label>
+            <span class="settings-sub" id="notify-status-text">確認中...</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="notify-toggle" aria-label="通知オン/オフ" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="meta-bar">
+      アーカイブ: 2026-12-19 JST / 掲載: 11件 / 除外: 101件（重複統合: 2件）
+    </div>
+
+    <section class="highlights">
+      <h2>今日のハイライト</h2>
+      <ul>
+        
+        <li>OpenAIが全二重ライブビデオ対応「GPT-Live-1.2」を発表したほか、Microsoft Copilotでの「GPT-6.3 Astra」提供やAWS Kiroでの「Claude Fable 5.2」対応など、マルチモーダル・エージェント向け商用モデルの実用展開が拡大。</li>
+        
+        <li>ローカル・オープンAI基盤では、llama.cppがAMD HIP環境での大規模コードリンク失敗を防ぐ圧縮設定を標準有効化し、既存サブスク連携や共同編集など周辺エコシステムの整備も進展。</li>
+        
+        <li>JPCERT/CCがNode.js同梱V8のJSON.parse()メモリ破損脆弱性（CVE-2026-143945）を注意喚起したほか、freeeのMCP連携やISO/IEC 42001認証取得事例など、実務導入とガバナンス・セキュリティ対策が焦点。</li>
+        
+      </ul>
+    </section>
+
+    
+    <section class="category-block">
+      <h2 class="section-title">1. 企業・クローズドAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI、全二重ライブビデオ対話モデル「GPT-Live-1.2」をChatGPTとAPIに導入<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OpenAIは全二重ライブビデオに対応した「GPT-Live-1.2」を発表し、ChatGPTおよびOpenAI APIでの提供を開始した。スマートフォンのカメラ等で周囲の映像を共有しながら、リアルタイムで音声の聞き取りと応答を行える。</p>
+          <p class="field"><strong>影響/ポイント:</strong> API経由でリアルタイム映像・音声処理を組み込んだ対話型アプリケーションや現場支援ツールの開発が容易になる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://openai.com/index/introducing-gpt-live-1-2" target="_blank" rel="noopener noreferrer" title="Introducing GPT-Live-1.2 with full-duplex video">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Microsoft Copilotで「GPT-6.3 Astra」が従量課金にて利用可能に<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Word、Excel、PowerPointのMicrosoft Copilotに加え、AIエージェント「Copilot Cowork」および「Copilot Studio」で「GPT-6.3 Astra」が選択可能になった。利用形態は従量課金制として提供される。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Office業務やエージェント構築基盤で最新モデルを迅速に試験できる一方、従量課金に応じたコスト管理設計が求められる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186" target="_blank" rel="noopener noreferrer" title="「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に　従量課金で">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">AWS「Kiro」でAnthropicの「Claude Fable 5.2」が利用可能に<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Anthropicが一般提供するモデルの中で技術作業に高い能力を持つ「Claude Fable 5.2」が、AWSの仕様駆動開発ツール「Kiro」に対応した。長くあいまいな多手順のエージェントセッション向けに作られ、途中で自己検証しながら処理を進める。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 複雑なソフトウェア開発においてOpus 5.5とのベンチマークや料金差を踏まえたモデル使い分けの検証対象となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/fable-5-2" target="_blank" rel="noopener noreferrer" title="Claude Fable 5.2 が Kiro で利用可能に">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">AWS、Kiroのツール承認や安全ガードレール向け小型意思決定モデル（2B〜27B）の学習手法を解説<span class="date-pill">(12/19)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Kiroがツール承認やモデルカスケード、安全性ガードレールに活用する2B・9B・27Bの小型意思決定モデルの学習手法が公開された。評価データの漏洩防止、合成データによるDecision Index向上、QK-normヘッドによる学習安定化などが解説されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 大規模モデルの前段に軽量な判断モデルを配置し、安全性と推論コストを両立させるアーキテクチャ設計の参考になる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/small-decision-models" target="_blank" rel="noopener noreferrer" title="信頼できる小型の意思決定モデルをどう学習するか">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">2. ローカル・オープンAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13465〜b13467公開、AMD HIP向けデバイスコード圧縮を標準有効化<span class="date-pill">(12/19)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> llama.cpp b13465では、23種のGPUターゲット向け非圧縮デバイスコードが約2.1GBに達しリンク失敗が起きていたggml-hipビルドに対し、圧縮オプション（GGML_HIP_OFFLOAD_COMPRESS）を標準ONにした。続くb13467ではバックエンド演算テストの分割も行われた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AMD GPU環境で最新のllama.cppをビルド・運用する開発者にとって、コンパイルおよびリンクエラーを回避する重要な修正となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13465" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13465">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">既存Codex・ChatGPTセッション経由でモデルを利用できる「llm-openai-via-codex 0.1a1」公開<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> CLIツール「llm」向けプラグイン「llm-openai-via-codex 0.1a1」が更新され、最新LLMとの互換性が修正された。既存のOpenAI CodexおよびChatGPTセッション認証を利用し、既存サブスクリプション枠の課金でモデルへアクセスできる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローカルのCLI開発・検証環境から既存契約の枠内を活用してモデルを呼び出したい場合の選択肢となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/18/llm-openai-via-codex" target="_blank" rel="noopener noreferrer" title="llm-openai-via-codex 0.1a1">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Datasette上で複数人同時編集が可能なMarkdownプラグイン「Datasette Paper」が公開<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> オープンソースのデータ分析ツールDatasette向けに、共同ドキュメント編集プラグイン「Datasette Paper」が公開された。Datasette環境上で複数人が同時にMarkdownドキュメントを編集できる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 自社管理のデータ基盤とドキュメント作成・共有を一体で運用したいチームにとって軽量な構成要素となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/17/datasette-paper" target="_blank" rel="noopener noreferrer" title="Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) ">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">3. 横断・エコシステム</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">JPCERT/CC、Node.js同梱V8のJSON.parse()メモリ破損脆弱性（CVE-2026-143945）を注意喚起<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> JPCERT/CCは、Node.jsに同梱されるV8エンジンが実装するJSON.parse()にメモリ破損の脆弱性（CVE-2026-143945）があるとして注意喚起を公開した。外部からのJSON入力を処理するNode.js環境が影響を受ける恐れがある。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Node.js製が多いMCPサーバーやAIエージェント実行基盤において、利用バージョンの確認とアップデート対応を早急に検証する必要がある。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.jpcert.or.jp/at/2026/at260041.html" target="_blank" rel="noopener noreferrer" title="注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開) ">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">freee、MCP連携によりChatGPTおよび「dots」からの2026年分確定申告準備に対応<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> freeeは確定申告版の「freee-mcp」を通じてChatGPTおよびAIアシスタント「dots」とfreee会計をMCP連携させ、自然言語での取引・固定資産登録や帳簿確認機能の提供を開始した。申告書作成は2027年1月中旬以降に対応する予定。</p>
+          <p class="field"><strong>影響/ポイント:</strong> MCPを介した既存SaaSと対話型AIの実務連携が会計・確定申告業務へ広がり、バックオフィス効率化の検証が進んでいる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2166161.html" target="_blank" rel="noopener noreferrer" title="freee、ChatGPTとdotsで2026年分の確定申告準備に対応 自然言語で取引や固定資産を登録、申告書作成は2027年1月中旬以降に対応予定">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">三菱電機、AIエージェント基盤で国際規格「ISO/IEC 42001」認証を取得――ガバナンス先行整備の狙い<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 三菱電機が2026年10月にグループのAI活用を支える「AIエージェント基盤」でAIマネジメントシステムの国際規格「ISO/IEC 42001」認証を取得した取り組みが報じられた。製造業の中で先行して認証取得に踏み切った背景や工夫が紹介されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 企業におけるAIエージェントの全社展開において、国際規格に準拠したガバナンス体制の構築が重要な要件になりつつある。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html" target="_blank" rel="noopener noreferrer" title="三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">11月の大規模IT障害、米国IT責任者の48%が「拙速なパッチ」を主因に挙げる<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 2026年11月に相次いだ大規模IT障害に関する米国企業調査で、IT責任者の48%が新たに発見された欠陥に対する「拙速なパッチ」を原因として選択した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIを活用した開発や脆弱性対応の高速化が進む中でも、本番環境への適用前検証を省略するリスクの大きさが示唆されている。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html" target="_blank" rel="noopener noreferrer" title="11月の大規模障害、結局何が原因なのか？　5割のIT責任者が「拙速なパッチ」を選ぶ">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+
+    <footer>
+      <span>最終ビルド: 2026-12-19 06:01 JST</span>
+      <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
+    </footer>
+  </div>
+
+  
+</body>
+</html>
