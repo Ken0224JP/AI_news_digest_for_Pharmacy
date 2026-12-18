@@ -1,11 +1,109 @@
 {
   "date_jst": "2026-12-18",
   "highlights": [
+    "AWSとOpenAIが約2.5週間の脱出ストレステストを経てモデル学習環境の分離・最小権限化を強化し、Bedrock AgentCoreの単一リージョン完結構成とあわせエージェント基盤の安全性検証が進展",
+    "Ollama v0.40.24（rc2）がブラウザ操作エージェント「MolmoWeb2」（2B〜27B）のローカル実行に対応し、機密画面を外部送信しない自動化検証が可能に",
+    "Google Cloudがエージェント間のナレッジをMarkdownで標準化する「Open Knowledge Format」を公開し、NAVITIME APIのMCP対応など開発エコシステムの標準化が拡大",
     "AnthropicがClaudeに音声でのタスク実行・メール作成およびリアルタイム会話翻訳を追加し、Mistralは小型オープンモデル「Nano」「Flash 5」を公開",
     "AWSが2027年3月までの全パブリックTLSにおけるポスト量子暗号（PQC）移行加速やKiroメモリの定量評価（クレジット約20%削減）を発表",
     "JPCERT/CCがCisco製ファイアウォール脆弱性（CVE-2026-131524）を注意喚起し、米商務省は対中密輸GPUの無効化技術義務化方針を表明"
   ],
   "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "AWSとOpenAIがフロンティアモデル学習環境の脱出耐性を検証・強化",
+      "published_mmdd": "12/18",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "AWSとOpenAIが共同で、高権限のAIエージェントに約2.5週間にわたりサンドボックス脱出とインターネット到達を試みさせるストレステストを実施した。サードパーティ接続経由の間接経路を含め検証し、専用AWSアカウント分離、直接アウトバウンド通信の排除、IAM最小権限の適用による強化手順を公開した。",
+      "impact": "自律型AIエージェントをクラウド上で運用する際、直接通信の遮断だけでなく外部連携先を介した間接的な情報流出経路の設計見直しが求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "AWS と OpenAI が実現した、フロンティアモデル向けのより安全なトレーニング環境",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "Amazon Bedrock AgentCoreでデータレジデンシー準拠AIアシスタントを構築",
+      "published_mmdd": "12/18",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "Amazon Bedrock AgentCoreを使い、プロンプト、モデル出力、クエリ結果を単一のAWSリージョン内で処理・完結させるAIアシスタントの実装手法が公開された。リージョン内のオンデマンド呼び出しやネットワーク分離など5つのコントロールと、ガバナンス付き読み取り専用text-to-SQLを組み合わせる構成を示している。",
+      "impact": "データの越境移転が禁止されるデータベース連携において、単一リージョン完結と読み取り専用クエリ制御を両立する参照アーキテクチャとなる。",
+      "pharmacy_perspective": "要配慮個人情報を含む調剤録や患者データベースへAI連携を行う際、国内単一リージョン完結・ネットワーク分離・読み取り専用SQLの制御は安全管理対策の参考となる。",
+      "source_title": "データレジデンシー要件に準拠した AI アシスタントを Amazon Bedrock AgentCore で構築",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Kiroにコーディング成果物を検証する「validation agent」を追加",
+      "published_mmdd": "12/18",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "AWSの開発環境Kiroに、コーディングエージェントが生成した成果物をユーザーの全依頼内容と照合して検証する「validation agent」が追加された。動くコードを書くだけでなく、要件漏れや仕様との整合性を自律的に確認する役割を担う。",
+      "impact": "AIによるコード生成後のレビュー負荷を軽減し、要件定義と実装成果物の乖離を防ぐエージェント開発フローの組み込みが進む。",
+      "pharmacy_perspective": null,
+      "source_title": "Kiro の validation agent のご紹介",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/validation-agent"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "Ollama v0.40.24（rc2）公開、ブラウザ操作AI「MolmoWeb2」のローカル実行に対応",
+      "published_mmdd": "12/18",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "Ollama v0.40.24（rc2）が公開され、スクリーンショットを読み取ってWeb上のタスクを完了するAi2のオープンブラウザエージェント「MolmoWeb2」（2B、4B、9B、27Bの4サイズ）のローカル実行に対応した。あわせて「Clef 2」のWindowsおよびLinux動作にも対応している。",
+      "impact": "2B〜27Bの幅広いサイズから端末VRAMに合わせてブラウザ自動操作エージェントをローカル環境に構築でき、クラウド非依存のRPA検証が進む。",
+      "pharmacy_perspective": "レセコン端末や医薬品発注サイトなど機密性の高いWeb画面の操作補助を検証する際、画面スクリーンショットを外部サーバーへ送らずローカル完結できる点が利点となる。",
+      "source_title": "ollama/ollama v0.40.24",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Google Cloud、エージェント間ナレッジ標準化規格「Open Knowledge Format」を公開",
+      "published_mmdd": "12/18",
+      "tags": [
+        "基盤",
+        "新機能"
+      ],
+      "summary": "Google Cloudは、AIエージェントが利用するナレッジをMarkdown形式で標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存の仕様を採用しており、異なるAIエージェント基盤間でも同一のナレッジをそのまま共有できる。",
+      "impact": "特定ベンダーの独自仕様に依存した業務プロンプトや手順書が負債化するリスクを抑え、マルチエージェント時代のナレッジ共通基盤として検証が進む。",
+      "pharmacy_perspective": null,
+      "source_title": "Markdownファイルが、AI時代の負債に？　Googleが提案する「ナレッジ標準化」の一手",
+      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "AI安全研究者がフロンティアAI企業に対しメンタルヘルス安全性検証の開放を要請",
+      "published_mmdd": "12/18",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "AI安全分野の研究者らが、フロンティアAI開発企業から十分な検証アクセスが提供されていないため、AIチャットボットが利用者のメンタルヘルスに安全か判断できないと指摘した。外部評価を受け入れる体制の不足が課題視されている。",
+      "impact": "対話AIの精神的リスクやガードレール回避に対する第三者監査の重要性が一段と高まっており、導入企業側も安全性評価根拠の確認が不可欠となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "source_url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing"
+    },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
@@ -105,6 +203,101 @@
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
+      "title": "AWS IAM、組織外の顧客アカウントを期限付き管理する「CODA」を提供",
+      "published_mmdd": "12/18",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "IAMの新機能「AWS IAM Cross Organization Delegation and Access (CODA)」により、MSP等のサービスプロバイダーが顧客アカウントへの期限付きアクセスを管理できるようになった。顧客の委任承認でIAMロールを展開し、終了日に自動停止して全セッションのオペレーター識別情報をCloudTrailに記録する。",
+      "impact": "外部ベンダーへの運用委託や保守アクセスにおいて、恒久的な権限付与を避け監査証跡と自動失効を担保する運用が容易になる。",
+      "pharmacy_perspective": null,
+      "source_title": "AWS IAM Cross Organization Delegation and Access (CODA) による顧客アカウントへの期限付きアクセスの管理",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Datasette向けにWasm環境で安全な正規表現変換を行うプラグインが更新",
+      "published_mmdd": "12/17",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "SQLiteデータにGoogleのre2ライブラリで正規表現変換を適用する「datasette-enrichments-re2 0.2a0」が公開され、Datasette Agent向けヒントや編集プレビューを追加した。同時に公開された「re2-pyodide v1.1.20261208」により、ブラウザ上のPyodide/WebAssembly環境でも安全に実行できる。",
+      "impact": "AIエージェントが生成した正規表現をデータ整形に使う際、処理遅延攻撃（ReDoS）のリスクを回避しながらローカルのブラウザ環境で完結処理できる。",
+      "pharmacy_perspective": null,
+      "source_title": "datasette-enrichments-re2 0.2a0",
+      "source_url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "国産AI開発「FRONTia」、NoetraがLLM 2種を非商用・国内組織限定で無償提供",
+      "published_mmdd": "12/18",
+      "tags": [
+        "基盤",
+        "コスト"
+      ],
+      "summary": "国内大手が出資するNoetraは、国産AI開発を推進する「FRONTiaプロジェクト」初の成果として大規模言語モデル2種類を開発したと発表した。提供条件は非商用かつ国内組織限定で、無償提供される。",
+      "impact": "国内の研究機関や非商用プロジェクトにおいて、国産のLLM基盤を無償で検証できる選択肢が新たに加わった。",
+      "pharmacy_perspective": null,
+      "source_title": "「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Meta、パーソナルAI「Muse」の音声会話機能を日本提供開始・開発者向け公開も",
+      "published_mmdd": "12/18",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "MetaはパーソナルAIエージェント「Muse」のボイスモード（音声会話機能）を日本で提供開始し、iOS、Android、Mac、Webで利用可能とした。会話に応じて表情が変わるほか21種の声が選べ、同音声モデルはアプリ開発者向けにも提供が開始された。",
+      "impact": "リアルタイム音声対話エージェントのコンシューマー向け展開と並行し、外部アプリへの音声機能組み込みの選択肢が広がっている。",
+      "pharmacy_perspective": null,
+      "source_title": "Muse、音声会話機能が日本で提供開始",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2165883.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "ナビタイムジャパン、法人向け「NAVITIME API」をMCPに対応",
+      "published_mmdd": "12/17",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "ナビタイムジャパンは12月17日、法人向け地図・ルート検索API「NAVITIME API」において、AIと外部データを接続する共通規格「MCP（Model Context Protocol）」への対応を開始した。AIエージェントから経路検索や運賃案内を直接呼び出せる。",
+      "impact": "国内の主要業務APIでもMCP対応が広がっており、既存の交通・地図データをAIエージェントワークフローへ標準手順で組み込みやすくなる。",
+      "pharmacy_perspective": null,
+      "source_title": "「NAVITIME API」がMCPに対応、AIで経路検索や運賃案内",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2165705.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "GitHub、プルリクエストに画像や図を添付できる「Pull request artifacts」を公開",
+      "published_mmdd": "12/18",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "GitHubは、プルリクエストの変更内容の理解を助けるため、画像、図、グラフなどを添付できる新機能「Pull request artifacts」をパブリックプレビューとして公開した。",
+      "impact": "AIエージェントが作成したUI変更や処理フローのレビューにおいて、コード差分だけでなく視覚的な証跡をPR上に残し確認効率を高められる。",
+      "pharmacy_perspective": null,
+      "source_title": "GitHub、プルリクエストに画像・図・グラフなど添付できる「Pull request artifacts」パブリックプレビュー公開",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
       "title": "AWS、Kiroのメモリ評価フレームワークを公開――検証でクレジット消費約20%削減",
       "published_mmdd": "12/18",
       "tags": [
@@ -197,6 +390,6 @@
       "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps"
     }
   ],
-  "excluded_count": 112,
-  "merged_count": 8
+  "excluded_count": 228,
+  "merged_count": 11
 }
