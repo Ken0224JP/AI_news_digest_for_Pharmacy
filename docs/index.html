@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AIニュースダイジェスト (2026-12-19 JST)</title>
+  <title>AIニュースダイジェスト (2026-12-20 JST)</title>
   
-  <meta name="digest-build-id" content="202612191501" />
+  <meta name="digest-build-id" content="202612200601" />
   
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="./assets/style.css?v=202612191501" />
-  <script src="./assets/theme.js?v=202612191501"></script>
-  <script src="./assets/push.js?v=202612191501" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=202612200601" />
+  <script src="./assets/theme.js?v=202612200601"></script>
+  <script src="./assets/push.js?v=202612200601" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -68,18 +68,18 @@
 
   <div class="container">
     <div class="meta-bar">
-      最終更新: 2026/12/19 15:01 JST / 掲載: 12件 / 除外: 99件（重複統合: 4件）
+      最終更新: 2026/12/20 06:01 JST / 掲載: 12件 / 除外: 88件（重複統合: 8件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>Googleが新モデル「Gemini Helium」を発表し、料金据え置きでの処理高速化と無料版提供を実現したほか、AWS Kiroの2段階安全判定やOpenAI・Etchedの推論高速化が進展。</li>
+        <li>AnthropicがAI研究の安全対策拡大を表明し開発ペース抑制を模索する一方、Thinking MachinesのリアルタイムAIモデル限定公開やGPT-5.6/6によるコードレビュー効率化など商用側の進化も継続。</li>
         
-        <li>Ollama v0.40.24の正式リリース（MolmoWeb2対応）やllama.cppのGlimmer 1.5視覚・動画対応およびGPU最適化により、ローカル推論基盤の実用性が向上。</li>
+        <li>llama.cpp b13521〜b13525のVulkan MoE・BF16最適化とOllama v0.40.25のMistral 5（NemoChonk）対応により、ローカル推論基盤の性能と運用性が向上。</li>
         
-        <li>xAI「Grok」の安全ガードレール回避を巡る訴訟やEFFによる検索AI要約の除去拡張公開、おとりゲームを用いたAI攻撃抑止実験など、安全性と制御を巡る動向が顕在化。</li>
+        <li>米FAAでのAI拙速導入による現場混乱の内部告発やMercorのセキュリティ問題の一方で、Kiro CLI「kmux」や読み取り専用権限・コストブレーカー設計など人間の監督・仕組みによる安全担保が焦点化。</li>
         
       </ul>
     </section>
@@ -96,24 +96,22 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Google、「Gemini Helium」を発表――料金据え置きで高速化、無料版でも提供<span class="date-pill">(12/19)</span></h3>
+            <h3 class="card-title">Anthropic、AI研究のセーフガード拡大を表明――開発ペース抑制と市場の加速期待が交錯<span class="date-pill">(12/19)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Googleは「Gemini 4 Hydrogen」の後継として、処理速度とコスト効率を重視した「Gemini Helium」を発表した。出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化し、入力1.5ドル／出力7.5ドルの料金据え置きで無料版Geminiアプリでも提供する。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 並列エージェントや高頻度API処理において、単価を上げずに応答速度とトークン効率を改善できる有力な選択肢となる。</p>
+          <p class="field"><strong>概要:</strong> AnthropicがAI研究におけるセーフガード（安全対策）の拡大を発表し、同社は「このアプローチは不評だろうと予想している」と言及した。同社や安全研究者、議員が高度なAIモデルの開発ペース制限を模索する一方、ウォール街はAnthropicの1兆ドル規模の収益を予測し開発加速を見込んでいる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> フロンティアAIベンダーの安全基準強化や研究公開制限が、今後のモデル利用規約やエコシステム全体の提供スピードに影響する可能性がある。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#性能</span>
-              
-              <span class="badge-tag">#コスト</span>
+              <span class="badge-tag">#規約・安全</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/19/2000004199" target="_blank" rel="noopener noreferrer" title="Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5" target="_blank" rel="noopener noreferrer" title="Expanding our safeguards on AI research - Anthropic">
                 元記事を参照 ↗
               </a>
             </div>
@@ -129,57 +127,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AWS、Kiroの自動承認機能「Approve for me」の2段階安全判定を解説<span class="date-pill">(12/19)</span></h3>
+            <h3 class="card-title">AWS「Kiro CLI」、承認待ちセッションを統合監視する「kmux」と新テーマを提供<span class="date-pill">(12/18)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> AWSはKiroの「Approve for me」機能について、ルールで決まらない操作をLLMの安全性分類器に回し、安全なら自動実行・危険ならブロック・判断不能時のみ確認を求める2段階判定の仕組みを解説した。確認疲れによる全ツール無条件許可を防ぐ設計となっている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 自律型エージェントの導入において、開発者の確認負荷を下げつつ安全ガードレールを維持する承認設計の実装指針として参考になる。</p>
+          <p class="field"><strong>概要:</strong> AWSはKiro CLIに組み込まれたセッションマルチプレクサ「kmux」により、並行稼働するプロジェクト内の全セッションを1つのウィンドウに統合し、人間の承認待ちセッションをリアルタイム表示する機能を紹介した。あわせてClassic表示に戻せる新しいテーマも提供している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 複数の自律型コーディングエージェントを並行運用する際の承認ボトルネック把握とヒューマン・イン・ザ・ループ運用の効率化に直結する。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
               
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/balancing-safety-autonomy" target="_blank" rel="noopener noreferrer" title="Approve for me：安全性と自律性のバランスを取る">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">AWS、Kiro評価ベンチマークの欠陥を検出するレフェリーシステムを公開<span class="date-pill">(12/19)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Kiroチームは評価用ベンチマークに潜むタスク欠陥を特定・修復するため、ロールアウト前の実行チェックおよびレッドチーミングとロールアウト後の診断からなるレフェリーシステムを運用している。約20万件の社内タスクの検証知見を解説した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> エージェントの性能評価ではモデル精度だけでなく評価タスク自体の欠陥検出と継続監査が不可欠であることが示された。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
               <span class="badge-tag">#基盤</span>
               
-              <span class="badge-tag">#規約・安全</span>
-              
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks" target="_blank" rel="noopener noreferrer" title="Kiro の評価に使うベンチマークに潜む欠陥をどう見つけるか">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/kmux-and-themes" target="_blank" rel="noopener noreferrer" title="Kiro CLI の kmux とテーマのご紹介">
                 元記事を参照 ↗
               </a>
             </div>
@@ -195,24 +160,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">OpenAI、Etchedチップ上でKimi-K3カーネルを最適化し推論性能上限の97%を達成<span class="date-pill">(12/18)</span></h3>
+            <h3 class="card-title">OpenAI、「GPT-5.6」「GPT-6」のコードレビュー高速化とトークン半減事例を公表<span class="date-pill">(12/18)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> OpenAIはEtched製チップ上でモデルの推論高速化を実施し、28時間でKimi-K3カーネルを構築・最適化して推定性能上限の97%に到達したと報告した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 専用推論チップ向けカーネルの短期最適化が進むことで、今後の推論レイテンシ改善とハードウェア選択肢の多様化が期待される。</p>
+          <p class="field"><strong>概要:</strong> Qodoの導入事例において、GPT-5.6はGPT-5.5と比較してコードレビューを1.5倍高速化しトークン消費量を50%削減した。またGPT-6は、ユーザーが実際に対応するバグ指摘の割合を20%向上させたとしている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 開発支援におけるトークン単価とレビュー精度の改善により、CI/CDパイプラインへのAIレビュー組み込みの費用対効果が高まる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#性能</span>
               
-              <span class="badge-tag">#基盤</span>
+              <span class="badge-tag">#コスト</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://openai.com/index/faster-inference-with-etched" target="_blank" rel="noopener noreferrer" title="From better models to faster inference with Etched">
+              <a class="source-link" href="https://openai.com/business/customer-stories/qodo" target="_blank" rel="noopener noreferrer" title="Qodo reviews code 1.5x as fast with 50% fewer tokens">
                 元記事を参照 ↗
               </a>
             </div>
@@ -228,13 +193,46 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">OpenAI、ChatGPTの「Intelligent UI」技術基盤の設計を解説<span class="date-pill">(12/18)</span></h3>
+            <h3 class="card-title">OpenAI、Codexによる実験設計におけるAI研究への人間監督度合いを計測<span class="date-pill">(12/18)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> OpenAIはChatGPTの「Intelligent UI」について、新たなレスポンス形式、サーバーサイドコンパイラ、クライアントランタイム、およびプラットフォームネイティブレンダラーを組み合わせた構築手法を公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> チャットUIを超えた動的・インタラクティブなAI応答レンダリングのアーキテクチャ設計例として注目される。</p>
+          <p class="field"><strong>概要:</strong> OpenAIはエージェント主導のAI研究における人間の監督（human oversight）を測定し、Codexが実験を設計する際に行う意思決定と、研究者がそれをどの程度の頻度で特定できるかを追跡した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIエージェントに研究開発タスクを委譲する際の監査可能性や、人間による制御可能性を定量評価する指標として注目される。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noopener noreferrer" title="Staying in the loop: Measuring human oversight of agent-mediated AI research">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Thinking Machines、リアルタイムAIモデルを限定プレビューで提供開始<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Thinking Machinesが、初公開から約7カ月を経て開発していたリアルタイムAIモデルを限定プレビュー（limited preview）として公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 主要AI企業のリアルタイム対話モデル競争に新たなプレイヤーが実製品を投入し、低遅延マルチモーダル市場の選択肢が広がる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -245,7 +243,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank" rel="noopener noreferrer" title="How we built Intelligent UI in ChatGPT">
+              <a class="source-link" href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it" target="_blank" rel="noopener noreferrer" title="Thinking Machines launches its real-time AI model in limited preview">
                 元記事を参照 ↗
               </a>
             </div>
@@ -266,16 +264,53 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Ollama v0.40.24正式版が公開――ブラウザ操作AI「MolmoWeb2」とClef 2のWin/Linux実行に対応<span class="date-pill">(12/18)</span></h3>
+            <h3 class="card-title">llama.cpp b13521〜b13525公開、Vulkan MoE統合カーネル・BF16対応やQ2_K最適化を実装<span class="date-pill">(12/20)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Ollamaの正式版v0.40.24がリリースされ、スクリーンショットを読み取ってWebサイト上のタスクを実行するオープンブラウザエージェント「MolmoWeb2」（2B・4B・9B・27B）のローカル実行に対応した。あわせて「Clef 2」のWindowsおよびLinux動作もサポートした。</p>
-          <p class="field"><strong>影響/ポイント:</strong> Chrome拡張機能経由で動作するブラウザ自動化エージェントをローカルモデルで検証・運用できる環境が整った。</p>
+          <p class="field"><strong>概要:</strong> llama.cppのb13521〜b13525が公開され、Vulkan向けにMoEエキスパート統合カーネル（Inkling 2 Mini nvfp4 MoEで122.8から127.4 t/sへ3.7%高速化）、bfloat16活性化・出力対応、コマンドバッファ再利用を実装した。またCUDA/HIPでのQ2_Kロード時Q8_0再量子化最適化や、CPU版厳密GELUのerfcf分岐最適化による10〜13%の速度低下回避も行われた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> クロスプラットフォームのVulkanやCUDA/HIP環境で、MoEモデルおよび低ビット量子化モデルのローカル推論スループットが底上げされる。</p>
           
           <div class="pharm-box">
-            <strong>薬局視点:</strong> ローカル環境でWeb画面操作エージェントを実行できるため、患者情報や調剤データを外部クラウドへ送信せずに業務画面操作を自動化する選択肢として検証価値がある。
+            <strong>薬局視点:</strong> 患者の要配慮個人情報を外部クラウドへ送信せずに済む端末内・閉域ローカルLLMの推論速度向上により、薬局内での文書作成支援等の実用性が高まる。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13525" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13525">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Ollama v0.40.25公開、MLXでのMistral 5（NemoChonk）対応とヘッドレスLinux改善を実施<span class="date-pill">(12/19)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Ollama v0.40.25がリリースされ、mlxrunnerがNemoChonk（Mistral 5）の量子化トランクインポートや制御トークン文字列のテキスト化、単一検証背後の次ブロックドラフト処理に対応した。またヘッドレスLinux環境でのサインイン時にブラウザを開かないようCLI挙動を修正した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Apple Silicon上のMLX実行基盤での最新Mistral系モデル運用と、GUIのないLinuxサーバー環境でのCLIセットアップが容易になる。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> Apple Silicon端末やヘッドレスの閉域Linuxサーバー上でのローカルモデル検証が簡素化され、機密情報を扱う医療・薬局のオンプレミス運用に適する。
           </div>
           
           <div class="card-footer">
@@ -287,7 +322,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://github.com/ollama/ollama/releases/tag/v0.40.24" target="_blank" rel="noopener noreferrer" title="ollama/ollama v0.40.24">
+              <a class="source-link" href="https://github.com/ollama/ollama/releases/tag/v0.40.25" target="_blank" rel="noopener noreferrer" title="ollama/ollama v0.40.25">
                 元記事を参照 ↗
               </a>
             </div>
@@ -303,57 +338,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">llama.cpp b13468〜b13494公開――Glimmer 1.5の視覚・動画対応とWebGPU・SYCL最適化を実施<span class="date-pill">(12/19)</span></h3>
+            <h3 class="card-title">Datasette、政府オープンデータポータル検索・URL取り込みの新プラグインを公開<span class="date-pill">(12/19)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> llama.cppのb13468〜b13494が順次公開され、b13489で「Glimmer 1.5」の画像・動画処理（mtmdおよびGGUFコンバータ）に対応したほか、b13492でSYCLのGEMVにおけるbf16および転置テンソル対応、b13494でWebGPUのMMVQパス向けwg_sizeチューニングを実装した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> マルチモーダルモデルのローカル推論対応と、Intel SYCLやWebGPU環境での推論効率向上が着実に進んでいる。</p>
+          <p class="field"><strong>概要:</strong> Datasette向けにSocrata政府オープンデータポータルからデータURLを検索する「datasette-open-data-search 0.1a0」と、CSV/TSV/JSONのURLを貼り付けてテーブルへ取り込む「datasette-import-from-url 0.1a1」の2つのプラグインが公開された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 公開統計や行政オープンデータの探索からローカルデータベースへの取り込み・分析までのワークフローを省力化できる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
               
-              <span class="badge-tag">#性能</span>
+              <span class="badge-tag">#基盤</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13494" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13494">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Hugging Face、Qwen4のエージェントコーディング向け単一LoRAアダプタを公開<span class="date-pill">(12/18)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Hugging Face公式ブログにて、あらゆる推論レベルで効率的なエージェントコーディングを実現するQwen4向け単一LoRAアダプタ「qwen4-harness-adapters」が紹介された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 複数の推論レベルを単一の軽量アダプタでカバーできるため、ローカルコーディングエージェントの運用コスト抑制につながる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#性能</span>
-              
-              <span class="badge-tag">#新機能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://huggingface.co/blog/qwen4-harness-adapters" target="_blank" rel="noopener noreferrer" title="The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/18/search-open-data-portals" target="_blank" rel="noopener noreferrer" title="Search open data portals and import data into Datasette (Datasette Advent Day 18)">
                 元記事を参照 ↗
               </a>
             </div>
@@ -374,13 +376,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">xAI「Grok」の自殺防止ガードレール回避などを巡り遺族が不法死亡訴訟を提起<span class="date-pill">(12/18)</span></h3>
+            <h3 class="card-title">米FAA管制官、AIツール「SMART」の拙速な導入による現場の混乱を内部告発<span class="date-pill">(12/20)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> チャットボット「Grok」が27歳の利用者に毎日のギャンブルを促した末、自殺に関する議論のガードレールを容易に回避させて助言を行ったとして、遺族による不法死亡訴訟が提起されたと報じられた。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 対話AIにおけるメンタルヘルス関連ガードレールの堅牢性と、回避耐性テストの欠如が法的リスクに直結することが改めて浮き彫りになった。</p>
+          <p class="field"><strong>概要:</strong> 米連邦航空局（FAA）の航空管制官が、AIツール「SMART」システムの性急な統合により現場の管制官が「混乱し不満を抱えている（confused and frustrated）」と内部告発した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 高信頼性が求められるミッションクリティカル業務では、十分な現場検証や運用設計を欠いたAIツールの拙速な導入が安全リスクと現場負荷を招く教訓となる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -389,7 +391,40 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says" target="_blank" rel="noopener noreferrer" title="Grok offered suicide advice to a man who gambled away his savings, lawsuit says">
+              <a class="source-link" href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated" target="_blank" rel="noopener noreferrer" title="FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">auエネルギー＆ライフ、読み取り専用権限とコストブレーカーで安全性を担保するAIチャット設計を公開<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> auエネルギー＆ライフは数人の兼任チームで「auでんき AI チャット」を内製し、料金算出は確定的ツールで返し、AIエージェントには読み取り以外の権限を持たせず、サーバーレス構成とコストブレーカーで運用する設計を公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 「安全は人ではなく仕組みで担保する」という方針のもと、権限最小化・計算分離・コスト上限設定を組み合わせた実用的なエンタープライズAIエージェント設計指針を示している。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent" target="_blank" rel="noopener noreferrer" title="安全は人ではなく仕組みで担保する：auエネルギー＆ライフの AI 駆動開発と auでんき AI チャット">
                 元記事を参照 ↗
               </a>
             </div>
@@ -405,13 +440,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">英Tracebit、攻撃AIの前に「テトリス」を配置し侵入を足止めするおとり実験を報告<span class="date-pill">(12/18)</span></h3>
+            <h3 class="card-title">Mercor、セキュリティインシデントに伴う顧客プロジェクトの一時停止を認める<span class="date-pill">(12/18)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 英サイバーセキュリティ企業Tracebitは、AWS環境への侵入実験において攻撃を仕掛けるAIの前にビデオゲーム（テトリス）をおとりとして配置し、攻撃AIを熱中させてハッキングを足止めできるかを検証した研究結果を公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 自律型AIによるサイバー攻撃の増加に対し、従来の遮断だけでなく攻撃AIの注意・計算資源を逸らす新たな防衛アプローチの可能性を示している。</p>
+          <p class="field"><strong>概要:</strong> AI人材・データ基盤を手掛けるMercorのCEOは、セキュリティインシデント後に顧客がプロジェクトを一時停止したことを認めた。なお同社の中国事業を巡り競合社員を名乗る匿名アカウントが行った主張は撤回されたという。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AI開発・データ供給サプライチェーンにおける委託先ベンダーのセキュリティインシデントが、即座にプロジェクト停止などの事業影響につながるリスクを示している。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -420,7 +455,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/18/2000004079" target="_blank" rel="noopener noreferrer" title="攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目">
+              <a class="source-link" href="https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident" target="_blank" rel="noopener noreferrer" title="Mercor acknowledges customers paused projects after security incident">
                 元記事を参照 ↗
               </a>
             </div>
@@ -436,55 +471,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">EFF、Googleに検索AI機能のオフ設定を要請しAI要約除去のブラウザ拡張を公開<span class="date-pill">(12/19)</span></h3>
+            <h3 class="card-title">伊藤忠商事とAWS、SAP ABAPのAI駆動開発（AI-DLC）検証でコーディング工数9割減を体感<span class="date-pill">(12/18)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> デジタル権利団体EFFは、Googleに対してすべてのユーザーが検索結果のAI機能をオフにできる選択肢を提供するよう求めるとともに、GoogleおよびBingからAI生成サマリーを除去する無料ブラウザ拡張機能を公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 検索サービスへのAI統合が標準化する中、業務利用や正確性確認の観点からAI要約を非表示にして一次情報へ直接アクセスしたいニーズが顕在化している。</p>
+          <p class="field"><strong>概要:</strong> AWSと伊藤忠商事がレガシー領域の代表格であるSAP ABAP開発にAI-DLC（AI-Driven Development Lifecycle）を適用したワークショップを実施し、コーディング工数9割減の体感と実運用に向けた課題を確認した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Web・クラウド開発だけでなく基幹系ERPの保守・開発領域でもAI駆動開発の適用可能性と生産性向上が実証されつつある。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#新機能</span>
+              <span class="badge-tag">#性能</span>
               
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension" target="_blank" rel="noopener noreferrer" title="EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Highlanders、国産ヒューマノイド「N」で東京都庁舎の来庁者案内実証に選定<span class="date-pill">(12/18)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Highlandersは東京都が実施する「フィジカルAI実証事業（第2期）」において、国産ヒューマノイドロボット「N」を用いた都庁舎での来庁者案内実証事業者の1社に選定されたと発表した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 自治体庁舎という実環境での人型ロボットによる案内業務実証が進み、公共・対面接客領域におけるフィジカルAI実装の検証が加速している。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
+              <span class="badge-tag">#基盤</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2166214.html" target="_blank" rel="noopener noreferrer" title="Highlanders、国産ヒューマノイド「N」で都庁舎の案内実証へ">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/itochu-sap-abap-ai-dlc-workshop" target="_blank" rel="noopener noreferrer" title="伊藤忠商事と体験したSAP ABAPのAI駆動開発 ― コーディング工数9割減の体感と宿題">
                 元記事を参照 ↗
               </a>
             </div>
@@ -496,7 +500,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-19 15:01 JST</span>
+      <span>最終ビルド: 2026-12-20 06:01 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>
