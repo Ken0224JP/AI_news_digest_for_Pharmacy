@@ -1,8 +1,112 @@
 {
-  "fetched_at_jst": "2026-12-19T06:00:24.978040+09:00",
+  "fetched_at_jst": "2026-12-19T15:00:41.085354+09:00",
   "lookback_hours": 72,
-  "count": 114,
+  "count": 115,
   "items": [
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164",
+      "published_jst": "2026-12-19T13:00:00+09:00",
+      "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "Kiro の評価に使うベンチマークに潜む欠陥をどう見つけるか",
+      "url": "https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks",
+      "published_jst": "2026-12-19T12:57:01+09:00",
+      "summary": "Kiro チームがエージェントの評価に使うベンチマークのタスクに潜む欠陥を、どう見つけて修復しているかを紹介します。ロールアウト前の実行チェックとレッドチーミング、ロールアウト後の診断からなるレフェリーシステムの仕組みと精度、約 20 万件の社内タスクをチェックして得られた知見、Kiro ユーザーにとっての意味を解説します。"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13494",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13494",
+      "published_jst": "2026-12-19T11:29:50+09:00",
+      "summary": "webgpu : enable tuning wg_size for MMVQ path (#33423) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13494/llama-b13494-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13494/llama-b13494-xcframework.zip) **Linux:** - [Ubuntu x64 (CPU)](https://gi"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13492",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13492",
+      "published_jst": "2026-12-19T10:50:11+09:00",
+      "summary": "sycl : add to support bf16 in GEMV and support permuted tensors of fp16 and bf16 (#34671) Co-authored-by: Neo **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13492/llama-b13492-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13492/llama-b13492-xcf"
+    },
+    {
+      "source": "Anthropic News (Google News補完)",
+      "category_hint": "企業・クローズドAI",
+      "title": "Expanding our safeguards on AI research - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
+      "published_jst": "2026-12-19T10:45:19+09:00",
+      "summary": "Expanding our safeguards on AI research &nbsp;&nbsp; Anthropic"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13491",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13491",
+      "published_jst": "2026-12-19T10:35:21+09:00",
+      "summary": "add debug var GGML_SYCL_ENABLE_COMMU_FAST to disable commu_fast method in -sm tensor case (#33609) Co-authored-by: Neo **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13491/llama-b13491-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13491/llama-b"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13489",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13489",
+      "published_jst": "2026-12-19T10:04:03+09:00",
+      "summary": "model : support Glimmer 1.5 vision and video (mtmd + converter) (#35153) Adds the muse-glimmer-1.5 projector type: row-major ij position encoding for images, and video support with exact pt=2 temporal patch embedding (v.patch_embd.weight and v.patch_embd.weight.1) plus pre-shuffle average pooling for video_compression_ratio, along with the matching GGUF converter updates. Requires an mmproj GGUF with clip.vision.projector_type = muse-glimmer-1.5. Co-authored-by: Ali Sol **Website:** - **Attestat"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+      "published_jst": "2026-12-19T08:43:27+09:00",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "Approve for me：安全性と自律性のバランスを取る",
+      "url": "https://aws.amazon.com/jp/blogs/news/balancing-safety-autonomy",
+      "published_jst": "2026-12-19T08:29:24+09:00",
+      "summary": "承認の確認が何度も続くと、多くのユーザーは習慣で「はい」を押すか、すべてのツールを信頼する設定にして安全策ごと外してしまいます。Kiro の Approve for me は、ルールで決まらない操作を LLM による安全性の分類器に回し、安全だと判断したものは自動で実行し、安全でないと判断したものはブロックし、判断できないものだけをあなたに確認します。この記事では、どの操作が分類器に届くのか、分類器が何を見てどう判断するのかを、ルールの優先順位や 2 段階の判定とあわせて説明します。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199",
+      "published_jst": "2026-12-19T07:33:36+09:00",
+      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "published_jst": "2026-12-19T07:19:44+09:00",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13468",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13468",
+      "published_jst": "2026-12-19T07:00:33+09:00",
+      "summary": "jinja : fix dictsort to return list of tuples (#35099) * dictsort sanity test * dictsort returns a list of tuples **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13468/llama-b13468-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13468/llama-b13468"
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals",
+      "published_jst": "2026-12-19T06:31:00+09:00",
+      "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. Y"
+    },
     {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
@@ -12,12 +116,28 @@
       "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
     },
     {
-      "source": "llama.cpp Releases",
+      "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13467",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13467",
-      "published_jst": "2026-12-19T03:56:35+09:00",
-      "summary": "tests : split test-backend-ops into one file per op group (#35075) * tests : split test-backend-ops into one file per op group tests/test-backend-ops.cpp is split into tests/test-backend-ops/: common.h (helpers and test_case), gemm.cpp, conv.cpp, attention.cpp, recurrent.cpp, other.cpp and main.cpp. Each group file holds its test structs and registers its eval and perf cases with add_eval_cases_ () / add_perf_cases_ (). The test cases are unchanged; only the order between the groups changes. The"
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url",
+      "published_jst": "2026-12-19T04:58:31+09:00",
+      "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette"
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search",
+      "published_jst": "2026-12-19T04:54:46+09:00",
+      "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette"
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide",
+      "published_jst": "2026-12-19T02:30:39+09:00",
+      "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that D"
     },
     {
       "source": "AWS Japan News Blog",
@@ -26,14 +146,6 @@
       "url": "https://aws.amazon.com/jp/blogs/news/small-decision-models",
       "published_jst": "2026-12-19T02:15:28+09:00",
       "summary": "Kiro がツール承認やモデルカスケード、安全性ガードレールに使う、2B、9B、27B の小型意思決定モデルの学習方法を紹介します。評価データの漏洩防止、合成データによる Decision Index の向上、ベンチマーク内の手がかりに頼らず本物のスキルを確認する方法、QK-norm ヘッドによる学習の安定化を解説します。"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13465",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13465",
-      "published_jst": "2026-12-19T01:37:13+09:00",
-      "summary": "ggml-hip : compress the embedded device code by default (#35094) The release build for 23 GPU targets embeds ~2.1 GB of uncompressed device code in .hip_fatbin, which lld places between .rodata and .text. Since #33180 added the bias_indexed FA MMA f16 variants this grew past the +-2 GiB reach of R_X86_64_PC32 relocations and linking libggml-hip.so started failing with \"relocation out of range\" errors. Add GGML_HIP_OFFLOAD_COMPRESS (default ON), passing clang's --offload-compress to ggml-hip. Thi"
     },
     {
       "source": "Google AI Blog",
@@ -50,6 +162,14 @@
       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
       "published_jst": "2026-12-19T01:00:00+09:00",
       "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all",
+      "published_jst": "2026-12-19T00:33:37+09:00",
+      "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all dat"
     },
     {
       "source": "Open Models (Google News補完)",
@@ -342,10 +462,34 @@
     {
       "source": "OpenAI News",
       "category_hint": "企業・クローズドAI",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "published_jst": "2026-12-18T09:00:00+09:00",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems."
+    },
+    {
+      "source": "OpenAI News",
+      "category_hint": "企業・クローズドAI",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published_jst": "2026-12-18T09:00:00+09:00",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%."
+    },
+    {
+      "source": "OpenAI News",
+      "category_hint": "企業・クローズドAI",
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
       "published_jst": "2026-12-18T09:00:00+09:00",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+    },
+    {
+      "source": "OpenAI News",
+      "category_hint": "企業・クローズドAI",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "published_jst": "2026-12-18T09:00:00+09:00",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
     },
     {
       "source": "Hugging Face Blog",
@@ -368,24 +512,8 @@
       "category_hint": "企業・クローズドAI",
       "title": "AWS と OpenAI が実現した、フロンティアモデル向けのより安全なトレーニング環境",
       "url": "https://aws.amazon.com/jp/blogs/news/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models",
-      "published_jst": "2026-12-18T08:48:33+09:00",
+      "published_jst": "2026-12-18T08:48:00+09:00",
       "summary": "本記事では、AWS と OpenAI が共同で実施した、フロンティアモデルのトレーニング環境のストレステストを紹介します。OpenAI は AI エージェントに通常より高いアクセス権限を与え、約 2.5 週間にわたってサンドボックスからの脱出と実際のインターネットへの到達を試みさせました。その間、AWS は外部からモニタリングと防御を行いました。演習では、接続先のサードパーティのサービスがインターネットへの間接的な経路になり得ることも分かりました。両チームが協力して環境を強化したことは、OpenAI がトレーニングを再開する後押しとなりました。また、専用の AWS アカウントの使用、インターネットへの直接のアウトバウンド通信の排除、IAM ロールへの最小権限の適用など、エージェント型ワークロードの環境を強化する手順も解説します。"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "AWS IAM Cross Organization Delegation and Access (CODA) による顧客アカウントへの期限付きアクセスの管理",
-      "url": "https://aws.amazon.com/jp/blogs/news/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access",
-      "published_jst": "2026-12-18T08:47:55+09:00",
-      "summary": "本記事では、IAM の新機能である AWS IAM Cross Organization Delegation and Access (CODA) を使用して、マネージドサービスプロバイダー (MSP) などのサービスプロバイダーが、自組織外の顧客アカウントへの期限付きアクセスを管理する方法を紹介します。顧客が 1 つの委任リクエストを承認すると、CODA は IAM ロールをデプロイし、終了日にアクセスの提供を停止し、各セッションのオペレーターの識別情報を顧客の AWS CloudTrail ログに記録します。ケイパビリティ、パッケージ、アクセスグループの設定手順と、グラントコンテキストによる顧客アカウントの保護の仕組みも解説します。"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "データレジデンシー要件に準拠した AI アシスタントを Amazon Bedrock AgentCore で構築",
-      "url": "https://aws.amazon.com/jp/blogs/news/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore",
-      "published_jst": "2026-12-18T08:45:16+09:00",
-      "summary": "本記事では、Amazon Bedrock AgentCore を使用して、データベースのデータに基づいて質問に回答する AI アシスタントを構築する方法を紹介します。このアシスタントでは、プロンプト、モデル出力、クエリ結果を処理するサービスを 1 つの AWS リージョンで実行します。インドの補助金プログラムを例に、リージョン内のオンデマンド呼び出しやネットワーク分離など、5 つのコントロールを紹介します。これらと、ガバナンスを適用した text-to-SQL による読み取り専用のクエリ実行を組み合わせる方法と、デプロイ手順を解説します。"
     },
     {
       "source": "ITmedia AI+",
@@ -516,28 +644,12 @@
       "summary": ""
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13435",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
-      "published_jst": "2026-12-18T04:03:14+09:00",
-      "summary": "common : add --moe-cache-fit to pick the MoE cache arguments (#34318) * common : add --moe-cache-fit to pick the MoE cache arguments - common_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept in the CPU, --moe-cache-mib, --moe-cache-cpu-share, --load-mode, --threads, --threads-batch and --ubatch-size - it reads the memory use from the no-alloc load that --fit uses, the free device memory with the margin of --"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13433",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433",
-      "published_jst": "2026-12-18T03:46:39+09:00",
-      "summary": "models: add Aion Instruct support (#34205) * Aion Instruct model conversion. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f * Aion Instruct model runtime. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f * Aion Instruct architecture coverage tests. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f * tests : add aion to the Metal fusion baseline --------- Co-authored-by: Pascal Copilot-Session: 38acba01-b4c6-4"
-    },
-    {
       "source": "Open Models (Google News補完)",
       "category_hint": "ローカル・オープンAI",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models - TechCrunch",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models - TechCrunch",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdFdQQUk3OXcxVTg4UGVDZUlaRGVPS1BvejN4QUlSUGlLb0pEdTZYMW9zSWNkbDdEc1FEYmVxLXNiMENJWkQ3ZGluY2h2SXowemVTQUNETDVEQXVidi03dEJKdlFNejVCN1dNRnp0a25SV2p2RjU3MjdOQjNIc3d3WmFrREZzNm5na2w2ZVdKTEhuaS10S05GTlhVb0dacUhWVmc?oc=5",
       "published_jst": "2026-12-18T03:29:37+09:00",
-      "summary": "Mistral takes aim at China’s open AI dominance with two new models &nbsp;&nbsp; TechCrunch"
+      "summary": "Mistral takes aim at China’s open AI dominance with 2 new models &nbsp;&nbsp; TechCrunch"
     },
     {
       "source": "TechCrunch AI",
@@ -554,14 +666,6 @@
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YWDhqNkZNZzBMMUJmMWNER25Ma2lZXzVnUzB1TnpIV0FZNENwNjNHdEJPYUQzcDRWS3RxRXdfWHZHVktLcjI1THZ3?oc=5",
       "published_jst": "2026-12-18T03:27:54+09:00",
       "summary": "Mistral 5. Nano and Flash &nbsp;&nbsp; Mistral AI"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13432",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13432",
-      "published_jst": "2026-12-18T03:27:43+09:00",
-      "summary": "cuda, ggml : fix compiler warnings (#34896) * cuda : fix unused variable warnings - fattn-mma-f16.cuh: KV_indirection is only used by the multi-stage loading path, so declare it there instead of at function scope - mmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the BF16 path - norm.cu: mark mul4 as maybe_unused, matching mulc/addc Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB) * ggml : skip __declspec API attributes in GPU device compilation pa"
     },
     {
       "source": "TechCrunch AI",
@@ -585,7 +689,7 @@
       "title": "Claude will now let you trigger tasks and write emails by voice",
       "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice",
       "published_jst": "2026-12-18T03:00:08+09:00",
-      "summary": "Claude can also now live translate a conversation with another person"
+      "summary": "Claude can also now live translate a conversation with another person."
     },
     {
       "source": "Hugging Face Blog",
@@ -602,14 +706,6 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hMFg2WTBVTm9tUTZEYnVWMWV4TFdnNExwa3Z1Z3dVd3I3dkxnQ1ZhbjVYZUJ6eHp1WGlZS091WC1DOU1vSGRwUm9MUV9ZNnRSbGdFcEZjc1ExRmVCZGlRb2xpbVlKNkpqdmZ6WHBVcHRlc2pX?oc=5",
       "published_jst": "2026-12-18T02:44:23+09:00",
       "summary": "Inside Anthropic \\ Episode 3 &nbsp;&nbsp; Anthropic"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
-      "published_jst": "2026-12-18T02:42:57+09:00",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
     },
     {
       "source": "Anthropic News (Google News補完)",
@@ -644,14 +740,6 @@
       "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today."
     },
     {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
-      "published_jst": "2026-12-18T02:00:00+09:00",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
-    },
-    {
       "source": "Google AI Blog",
       "category_hint": "企業・クローズドAI",
       "title": "What artists taught us about creative tools in 2026",
@@ -668,12 +756,12 @@
       "summary": "KDDIとKDDI総合研究所は2026年12月16日、通信エリアの最適化に用いる「分散型AI（分散強化学習）」のモデル設計を自動化する独自のAgentic AIを開発し、全国の商用ネットワークに導入したと発表した。"
     },
     {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "「AIエージェント」の自律行動、その責任は誰が持つ？　権限設計と管理のポイント【無料資料】",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
-      "published_jst": "2026-12-17T17:30:00+09:00",
-      "summary": "AIエージェントに社内システムやデータへのアクセスを許可する場合、どこまで権限を渡せばよいのか。想定外の動作が起きた際の責任は誰が負うのか。こうした検討のポイントをまとめた資料を紹介する。"
+      "source": "Anthropic News (Google News補完)",
+      "category_hint": "企業・クローズドAI",
+      "title": "Progress on FlashProve: New features and improved efficiency - Anthropic",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DS203NlA1SUNZRVA2X0pSWV9pVkdSZVQxc2NtQldHbEt5RFc5OTFacXdNc01UaXRic3VLVmJZdkVnOEpJd25YRjdYUlVrRkxWdzZIaklpSlJURE9vbjBZOXp4cVVVT3hK?oc=5",
+      "published_jst": "2026-12-17T17:00:00+09:00",
+      "summary": "Progress on FlashProve: New features and improved efficiency &nbsp;&nbsp; Anthropic"
     },
     {
       "source": "インプレス AI Watch",
@@ -714,14 +802,6 @@
       "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-iyakukyoku02-gizyutsusutahhu.html",
       "published_jst": "2026-12-17T14:30:00+09:00",
       "summary": ""
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "AIエージェント開発の遅れ、原因は「構築の難しさ」じゃなかった　Anthropicが指摘する“真の元凶”",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
-      "published_jst": "2026-12-17T14:00:00+09:00",
-      "summary": "企業のAIエージェント開発が遅れるとき、エージェント自体の構築の難しさが原因になることは少ないとAnthropicはみている。同社で顧客の導入を支援するエンジニア15人のうち14人が、同じ問題を挙げた。"
     },
     {
       "source": "Simon Willison's Weblog",
@@ -788,14 +868,6 @@
       "summary": ""
     },
     {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "California Brown Pelican",
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649",
-      "published_jst": "2026-12-17T01:35:00+09:00",
-      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for "
-    },
-    {
       "source": "Google DeepMind Blog",
       "category_hint": "企業・クローズドAI",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -844,76 +916,12 @@
       "summary": "DeepSeek speeds up agents on its V4.1 Flash model at an unchanged price &nbsp;&nbsp; ActuIA"
     },
     {
-      "source": "Simon Willison's Weblog",
+      "source": "Open Models (Google News補完)",
       "category_hint": "ローカル・オープンAI",
-      "title": "datasette 1.0a49",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette",
-      "published_jst": "2026-12-16T14:30:37+09:00",
-      "summary": "Release: datasette 1.0a49 I covered the biggest feature in this release in this advent video a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, referenced by a foreign key. The release also features a new API explorer - try that out here - as well as an improved system for tracking and then debugging permission chec"
-    },
-    {
-      "source": "Anthropic News (Google News補完)",
-      "category_hint": "企業・クローズドAI",
-      "title": "Active concealment of information - Anthropic Alignment Blog",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QU3U2a1Y4Y0p6eFIwTS00bVloeTVrOHU2Ykc4NWJ0LVB6WnE3b3QwTEVaOXJ5ck5uNHB0U2hqcXNRQVZmd2F4V01sUG13elpNVlpjMVdfaHRVdnBIT1E2cGVPbEVQeC1yMFp1dnFUTV8wS0RVQVAyU2lUZWdjSkU?oc=5",
-      "published_jst": "2026-12-16T09:40:09+09:00",
-      "summary": "Active concealment of information &nbsp;&nbsp; Anthropic Alignment Blog"
-    },
-    {
-      "source": "JPCERT/CC 注意喚起",
-      "category_hint": "横断・エコシステム",
-      "title": "Weekly Report: Sambaに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html",
-      "published_jst": "2026-12-16T09:09:00+09:00",
-      "summary": "Sambaに複数の脆弱性"
-    },
-    {
-      "source": "OpenAI News",
-      "category_hint": "企業・クローズドAI",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "published_jst": "2026-12-16T09:00:00+09:00",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation."
-    },
-    {
-      "source": "OpenAI News",
-      "category_hint": "企業・クローズドAI",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "published_jst": "2026-12-16T09:00:00+09:00",
-      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews."
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "published_jst": "2026-12-16T09:00:00+09:00",
-      "summary": ""
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
-      "published_jst": "2026-12-16T08:54:07+09:00",
-      "summary": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to support things like importing arbitrary data and running data cleanup operations th"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
-      "published_jst": "2026-12-16T07:58:14+09:00",
-      "summary": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "datasette-agent-sandbox 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
-      "published_jst": "2026-12-16T07:50:58+09:00",
-      "summary": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites . Tags: datasette-agent , sandboxing , datasette"
+      "title": "DeepSeek's New Model Runs on 64GB of Memory: 1-bit Quantized Version Retains 91.2% Accuracy, Sharply Lowering the Inference Barrier - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50QTVhV1NiLUxFWloweUdKU3YzU0FRWnFoLXctNWIwOUZGYzZWbF9sS2JNWTVabnVGaGd5bmFWb3l6bU1lSWdVUkxNMUo4Vy05YXctbUlhYlBIc3JSRnhpSTRBMXVWZlRhM1F4ZTFzWXQwTkdqdlE?oc=5",
+      "published_jst": "2026-12-16T19:25:00+09:00",
+      "summary": "DeepSeek's New Model Runs on 64GB of Memory: 1-bit Quantized Version Retains 91.2% Accuracy, Sharply Lowering the Inference Barrier &nbsp;&nbsp; BigGo Finance"
     }
   ]
 }
