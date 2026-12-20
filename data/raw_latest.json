@@ -1,8 +1,72 @@
 {
-  "fetched_at_jst": "2026-12-20T06:00:22.834074+09:00",
+  "fetched_at_jst": "2026-12-20T15:00:20.858656+09:00",
   "lookback_hours": 72,
-  "count": 108,
+  "count": 105,
   "items": [
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する",
+      "url": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills",
+      "published_jst": "2026-12-20T14:07:23+09:00",
+      "summary": "AWS Ops Agent のカスタムスキルを使い、Amazon EMR と Amazon MWAA の障害パターンを決定木として SKILL.md に記述する方法を紹介します。スキルの作成、Agent Space へのデプロイ、意図的に障害を起こした検証までの手順を説明し、根本原因分析の時間を約 25% 短縮した ZS Associates の事例も取り上げます。"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "【開催報告】Girls Meet STEM in AWS で実践女子学園中学校の皆さんをお迎えしました",
+      "url": "https://aws.amazon.com/jp/blogs/news/girls-meet-stem-jissen-jhs-2026",
+      "published_jst": "2026-12-20T13:00:41+09:00",
+      "summary": "こんにちは。アマゾン ウェブ サービス ジャパン合同会社 (以下、AWS) でソリューションアーキテクトとして […]"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5",
+      "published_jst": "2026-12-20T09:45:03+09:00",
+      "summary": "DeepSeek R2 Release Date: Not Out Yet, Latest Status &nbsp;&nbsp; Fello AI"
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+      "published_jst": "2026-12-20T08:56:01+09:00",
+      "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube "
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210",
+      "published_jst": "2026-12-20T08:17:45+09:00",
+      "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13526",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
+      "published_jst": "2026-12-20T07:41:55+09:00",
+      "summary": "CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer (#33995) * CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer * CUDA: wrap padded Q heads with fastmodulo instead of copying the bias and sinks * CUDA: pass ne12 and gqa_ratio to all FA kernels * Revert \"CUDA: pass ne12 and gqa_ratio to all FA kernels\" * CUDA: group the Q heads for the indexed bias on Volta and AMD too * CUDA: compile only the 64-column bias tiles on Volta * C"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209",
+      "published_jst": "2026-12-20T07:32:15+09:00",
+      "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。"
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski",
+      "published_jst": "2026-12-20T06:53:24+09:00",
+      "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyrigh"
+    },
     {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
@@ -18,6 +82,14 @@
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
       "published_jst": "2026-12-20T05:05:57+09:00",
       "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
+    },
+    {
+      "source": "調剤薬局・医療生成AI (Google News)",
+      "category_hint": "医療・薬局DX",
+      "title": "第4回　「AIカンファレンス」で資料の作成 - PHARMACY NEWSBREAK",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1vbVBYMm5Wb1NzZTIxWTVvbDkyM2ZRdGV3a1BtaWJPamdmdVlUWlRTMVV4M1M1dngxN1laWlViaU5DVDMxVE1lUW130gFPQVVfeXFMUExyZWoxd29JSnRGRVVtamNSMVJ1c25Jcy0tT3Y1SVAzbUFzZEhKVmxxRHozOXdkZnNBc1J3RWlLM1dxV2k4X09GWDJpc3p3VQ?oc=5",
+      "published_jst": "2026-12-20T04:50:00+09:00",
+      "summary": "第4回 「AIカンファレンス」で資料の作成 &nbsp;&nbsp; PHARMACY NEWSBREAK"
     },
     {
       "source": "llama.cpp Releases",
@@ -52,12 +124,12 @@
       "summary": "vulkan: fused MoE expert kernels (gate+up, down + expert sum) (#33745) * vulkan: fused MoE expert kernels (gate+up, down + expert sum) New shader mul_mat_vec_moe.comp for MoE decode, for any weight type with dequantize4, with its own block layouts for q4_K, q5_K and q6_K: - MOE_GATE_UP: the gate and up MUL_MAT_IDs and their GLU (optional ADD_ID biases) for up to 2 tokens, and the same for a dense FFN with n_ff 352.1 t/s (+4.5%), Inkling 2 Mini (nvfp4 MoE) 122.8 -> 127.4 t/s (+3.7%). The fp4 test"
     },
     {
-      "source": "llama.cpp Releases",
+      "source": "Open Models (Google News補完)",
       "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13521",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13521",
-      "published_jst": "2026-12-20T01:58:09+09:00",
-      "summary": "vulkan: capture and reuse command buffers (#34011) * vulkan: reuse recorded command buffers for repeated graphs Port of PR 24720 (command buffer reuse) onto current master. The second graph_compute of a graph is captured into reusable command buffers, and later calls with the same graph replay them. The graph is identified by its first node, with its uid as a fast path and a comparison of all node properties otherwise. Work recorded into the compute context before the graph (async input copies) "
+      "title": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU - Wccftech",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1YzeUJXd01jOFVNd1F6SXRsSVJ2NHFVNVM0UHFTcUxfa2FSZzRyQWMzZDVjYjdCN0RORVdfcHg3ckF4aG1vMlNsd3ZzcjVkZGpxcWs5ZDMtSVhmLTBSQk9JTURCVHlpWGRMMG8xQmFFV0NuMXRuQ3Z1X2NwUzNLWktXUUlkQWpKdjJPakdJTERyOXNET0Vlc3lqZk9ZRWlqV19hX2xVbGw0bjUzT1hVbllxTHF3cTNKa0VqUVNWMWxDWlE5YllCY2VUSHFFT01WOVRjTEo2cmRmRldsWnJxVUFiN3ZTS0lCRDhjQ3paRzZtUdIB9wFBVV95cUxOamdDdDZkVFF0d0xWZlFCNXVrdmh0RzJWZlR4ZFFWaVpRV05fSE5xcHJwZXNqMF9PZVpOTFItcnNIaS1USWJLMDllVGJaMXowOFhxeGlxMHJkak55RENVRnRYT1pubHVITkJoZnlQTnJUYkVOYk8zeTBYSkpmaWMySlp2b09rZGgzenpnT3lVZmtLNFV3X3lhU3dFNFE0YkdkZGZJVVlXWGZwemtkVG9PRm9EQzB4M0F6Y1ZPSG1kNXFLdjVzaW1aNXdGUXZ1TW5xa0hXc2V3ZW9uRjNvakZzb1l5aFNPeWhkTG9hb0htekFJZUJqU2NR?oc=5",
+      "published_jst": "2026-12-19T22:59:16+09:00",
+      "summary": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU &nbsp;&nbsp; Wccftech"
     },
     {
       "source": "ITmedia AI+",
@@ -476,14 +548,6 @@
       "summary": "Anthropic が一般提供している中で、技術的な作業に最も高い能力を持つ Claude Fable 5.2 が Kiro で使えるようになりました。長くあいまいで、多くの手順にわたるエージェントのセッション向けに作られ、途中で自分の作業を確かめながら進むので、Kiro の仕様駆動開発とよく合います。この記事では、Opus 5.5 とのベンチマークの比較、2 つのモデルの使い分け、安全対策とデータの扱い、提供状況と料金を紹介します。"
     },
     {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Kiro CLI の kmux とテーマのご紹介",
-      "url": "https://aws.amazon.com/jp/blogs/news/kmux-and-themes",
-      "published_jst": "2026-12-18T10:18:14+09:00",
-      "summary": "Kiro CLI のセッションを何本も並行して動かしていると、どれがあなたの承認を待っているのかは、タブをクリックするまで分かりません。Kiro CLI に組み込まれたセッションマルチプレクサの kmux は、プロジェクトのすべてのセッションを 1 つのウィンドウにまとめ、あなたを待っているセッションをリアルタイムで示します。この記事では、kmux の使い方と、Classic の見た目も戻せる新しいテーマを紹介します。"
-    },
-    {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
@@ -548,14 +612,6 @@
       "summary": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。"
     },
     {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "AWS と OpenAI が実現した、フロンティアモデル向けのより安全なトレーニング環境",
-      "url": "https://aws.amazon.com/jp/blogs/news/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models",
-      "published_jst": "2026-12-18T08:48:00+09:00",
-      "summary": "本記事では、AWS と OpenAI が共同で実施した、フロンティアモデルのトレーニング環境のストレステストを紹介します。OpenAI は AI エージェントに通常より高いアクセス権限を与え、約 2.5 週間にわたってサンドボックスからの脱出と実際のインターネットへの到達を試みさせました。その間、AWS は外部からモニタリングと防御を行いました。演習では、接続先のサードパーティのサービスがインターネットへの間接的な経路になり得ることも分かりました。両チームが協力して環境を強化したことは、OpenAI がトレーニングを再開する後押しとなりました。また、専用の AWS アカウントの使用、インターネットへの直接のアウトバウンド通信の排除、IAM ロールへの最小権限の適用など、エージェント型ワークロードの環境を強化する手順も解説します。"
-    },
-    {
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
       "title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
@@ -572,14 +628,6 @@
       "summary": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。その狙いや取得に際しての工夫について話を聞いた。"
     },
     {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "誰もがエージェントを使う時代へ　今年1年の「AIトレンド」を振り返る",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160",
-      "published_jst": "2026-12-18T08:00:00+09:00",
-      "summary": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。"
-    },
-    {
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "UK mountains in the Grand Canyon",
@@ -594,14 +642,6 @@
       "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
       "published_jst": "2026-12-18T07:16:36+09:00",
       "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」　対面会話の音声翻訳も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168",
-      "published_jst": "2026-12-18T07:10:50+09:00",
-      "summary": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。"
     },
     {
       "source": "Ollama Releases",
@@ -764,12 +804,12 @@
       "summary": "KDDIとKDDI総合研究所は2026年12月16日、通信エリアの最適化に用いる「分散型AI（分散強化学習）」のモデル設計を自動化する独自のAgentic AIを開発し、全国の商用ネットワークに導入したと発表した。"
     },
     {
-      "source": "Anthropic News (Google News補完)",
-      "category_hint": "企業・クローズドAI",
-      "title": "Progress on FlashProve: New features and improved efficiency - Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DS203NlA1SUNZRVA2X0pSWV9pVkdSZVQxc2NtQldHbEt5RFc5OTFacXdNc01UaXRic3VLVmJZdkVnOEpJd25YRjdYUlVrRkxWdzZIaklpSlJURE9vbjBZOXp4cVVVT3hK?oc=5",
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "DeepSeek Updates V4.1 Flash, Says Agents Finish Faster - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTk55SllDYXBUMDVyX0p2UVB3QzVnZlFRVGgyN0h6UlVzZnR2SjQyQjRjd29yTFlFU2g2Rjh4ekRsMW1fc2lIcFgxTkticXM1aUtkalB2U2Z5MnBJaTdaeGYxNXRmcm96cmRhYzFmQ3UwbTdlQkdaamZYR202ZjNNWmFZWlhqNWxmaWNoYnVCMEE?oc=5",
       "published_jst": "2026-12-17T17:00:00+09:00",
-      "summary": "Progress on FlashProve: New features and improved efficiency &nbsp;&nbsp; Anthropic"
+      "summary": "DeepSeek Updates V4.1 Flash, Says Agents Finish Faster &nbsp;&nbsp; The Defiant"
     },
     {
       "source": "インプレス AI Watch",
@@ -802,70 +842,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CcmJ6ZlhFUFdKakVweXFkZjBfQmY5OUIyOTNjTGx5U0QtUzJ6Y3lERDhUeFpTSUdOZmxFTXdwV0RlWXZSREN1S2R5VHFXcTV0VlJIRExzVTBHRW5iUkgwbm93bnpYcms?oc=5",
       "published_jst": "2026-12-17T15:22:15+09:00",
       "summary": "Your thoughts on AI &nbsp;&nbsp; Anthropic"
-    },
-    {
-      "source": "厚生労働省 新着情報",
-      "category_hint": "医療・薬局DX",
-      "title": "採用情報（期間業務職員（医薬局）募集情報）",
-      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/hijoukin/hj-iyakukyoku02-gizyutsusutahhu.html",
-      "published_jst": "2026-12-17T14:30:00+09:00",
-      "summary": ""
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "datasette-enrichments-re2 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2",
-      "published_jst": "2026-12-17T10:02:01+09:00",
-      "summary": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library. This version adds hints for Datasette Agent (see recent video ), a preview of the expected edits, and uses my new re2-pyodide library when running in Pyodide/WebAssembly, which means I can link to this demo of the plugin running in Dat"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "re2-pyodide v1.1.20261208",
-      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide",
-      "published_jst": "2026-12-17T09:42:42+09:00",
-      "summary": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases. It's published as wheels on PyPI for almost every platform, but was missing the Emscripten/Pyodide/WebAssembly build. I shipped "
-    },
-    {
-      "source": "OpenAI News",
-      "category_hint": "企業・クローズドAI",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "published_jst": "2026-12-17T09:00:00+09:00",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "published_jst": "2026-12-17T09:00:00+09:00",
-      "summary": ""
-    },
-    {
-      "source": "Hugging Face Blog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "published_jst": "2026-12-17T09:00:00+09:00",
-      "summary": ""
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments",
-      "published_jst": "2026-12-17T08:54:15+09:00",
-      "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions. The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data. Tags: youtube , datasette , enrichments , datasette-"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "xkcd 3338: Internet Friends",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends",
-      "published_jst": "2026-12-17T07:17:40+09:00",
-      "summary": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms"
     }
   ]
 }

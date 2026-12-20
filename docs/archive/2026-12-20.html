@@ -8,9 +8,9 @@
   <link rel="manifest" href="../manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="../assets/style.css?v=202612200601" />
-  <script src="../assets/theme.js?v=202612200601"></script>
-  <script src="../assets/push.js?v=202612200601" defer></script>
+  <link rel="stylesheet" href="../assets/style.css?v=202612201501" />
+  <script src="../assets/theme.js?v=202612201501"></script>
+  <script src="../assets/push.js?v=202612201501" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -66,12 +66,18 @@
 
   <div class="container">
     <div class="meta-bar">
-      アーカイブ: 2026-12-20 JST / 掲載: 12件 / 除外: 88件（重複統合: 8件）
+      アーカイブ: 2026-12-20 JST / 掲載: 23件 / 除外: 181件（重複統合: 9件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
+        
+        <li>Google DeepMindの安全性研究責任者ニール・ナンダ氏の退社・開発減速訴えや、Anthropicによる次期Claude Opusでの事前学習研究制限と反競争批判など、AI安全性を巡る議論が活発化している。</li>
+        
+        <li>AWS Ops Agentのカスタムスキルによる障害解析時間約25%短縮や、OpenAIのマーケティング向け機能、AdobeのパーソナルAIエージェント対応など、実務特化型エージェントの実装が進んでいる。</li>
+        
+        <li>llama.cpp b13526のCUDA最適化に加え、単一ゲーミングGPUで動作すると報じられたMeta「Muse Glimmer 1.5」やIBM「Granite Switch 4.1.2」などローカル・オープン領域の更新が続いている。</li>
         
         <li>AnthropicがAI研究の安全対策拡大を表明し開発ペース抑制を模索する一方、Thinking MachinesのリアルタイムAIモデル限定公開やGPT-5.6/6によるコードレビュー効率化など商用側の進化も継続。</li>
         
@@ -85,6 +91,39 @@
     
     <section class="category-block">
       <h2 class="section-title">1. 企業・クローズドAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">AWS Ops AgentのカスタムスキルでAmazon EMRとMWAAのデバッグ時間を短縮<span class="date-pill">(12/20)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AWS Ops Agentのカスタムスキル機能を用い、Amazon EMRとAmazon MWAAの障害パターンを決定木としてSKILL.mdに記述しAgent Spaceへデプロイする手法が公開された。ZS Associatesの事例では、この仕組みにより根本原因分析の時間を約25%短縮している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 運用チームの暗黙知をSKILL.mdの決定木としてコード化でき、複雑なデータ基盤の障害一次切り分けを再現性高く自動化できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills" target="_blank" rel="noopener noreferrer" title="カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
       
       <article class="card">
         <div class="card-header">
@@ -143,6 +182,68 @@
             </div>
             <div class="card-links">
               <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/kmux-and-themes" target="_blank" rel="noopener noreferrer" title="Kiro CLI の kmux とテーマのご紹介">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI、マーケティング業務向けのChatGPT for Marketingと専用プラグインを提供開始<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OpenAIは、新たなMarketingプラグインを備えたChatGPT for Marketingを公開した。顧客リサーチの結果からキャンペーン企画書、ブランドに沿ったメール、広告、動画の制作までを一貫して支援する。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 調査データから各チャネル向けクリエイティブ生成までのワークフローを単一環境で完結させ、マーケティング業務の立ち上げを効率化できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://openai.com/index/market-beyond-your-means" target="_blank" rel="noopener noreferrer" title="Market beyond your means">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropic、ClaudeによるMMORPG試遊実験でエージェントの限界を検証<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Anthropicは公式ブログで、ClaudeモデルにMMORPGをプレイさせた検証結果を報告した。模擬市場での取引やサバイバルSFゲームでのチームプレイを通じ、長期的な相場判断や協調行動におけるエージェントの限界を考察している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 自律型AIエージェントを複雑な経済・協調タスクへ適用する際のボトルネックを把握し、人間の監視やガードレール設計の参考となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html" target="_blank" rel="noopener noreferrer" title="AIは相場を読み、賭け、稼げるのか？　ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界">
                 元記事を参照 ↗
               </a>
             </div>
@@ -262,6 +363,39 @@
           </span>
           
           <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13526公開、Turing以降のCUDA向けFlashAttentionでQヘッドのグループ化を実装<span class="date-pill">(12/20)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> llama.cppの最新リリースb13526が公開され、Turing世代以降のCUDA向けmma FlashAttentionカーネルでインデックス付きバイアスのQヘッドグループ化が実装された。パディングされたQヘッドへのfastmodulo適用や、VoltaおよびAMDへの対応も含まれている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> NVIDIAやAMD環境でローカル推論を行う際のFlashAttention処理効率やメモリコピー負荷の改善が期待できるため、既存環境の更新検証対象となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13526" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13526">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
             <h3 class="card-title">llama.cpp b13521〜b13525公開、Vulkan MoE統合カーネル・BF16対応やQ2_K最適化を実装<span class="date-pill">(12/20)</span></h3>
           </div>
         </div>
@@ -336,6 +470,101 @@
           </span>
           
           <div class="card-title-wrap">
+            <h3 class="card-title">Metaのオープンウェイトモデル「Muse Glimmer 1.5」、単一ゲーミングGPU動作を報告<span class="date-pill">(12/19)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Wccftechの報道によると、Metaの新規オープンウェイトAIモデル「Muse Glimmer 1.5」は同クラスにおいてAlibabaのQwen 4を上回る性能を示し、単一のゲーミングGPU上で動作すると伝えられている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ハイエンドなマルチGPUサーバーを用意せずとも民生用GPU 1基で高水準なオープンモデルを運用できる選択肢として注目される。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1YzeUJXd01jOFVNd1F6SXRsSVJ2NHFVNVM0UHFTcUxfa2FSZzRyQWMzZDVjYjdCN0RORVdfcHg3ckF4aG1vMlNsd3ZzcjVkZGpxcWs5ZDMtSVhmLTBSQk9JTURCVHlpWGRMMG8xQmFFV0NuMXRuQ3Z1X2NwUzNLWktXUUlkQWpKdjJPakdJTERyOXNET0Vlc3lqZk9ZRWlqV19hX2xVbGw0bjUzT1hVbllxTHF3cTNKa0VqUVNWMWxDWlE5YllCY2VUSHFFT01WOVRjTEo2cmRmRldsWnJxVUFiN3ZTS0lCRDhjQ3paRzZtUdIB9wFBVV95cUxOamdDdDZkVFF0d0xWZlFCNXVrdmh0RzJWZlR4ZFFWaVpRV05fSE5xcHJwZXNqMF9PZVpOTFItcnNIaS1USWJLMDllVGJaMXowOFhxeGlxMHJkak55RENVRnRYT1pubHVITkJoZnlQTnJUYkVOYk8zeTBYSkpmaWMySlp2b09rZGgzenpnT3lVZmtLNFV3X3lhU3dFNFE0YkdkZGZJVVlXWGZwemtkVG9PRm9EQzB4M0F6Y1ZPSG1kNXFLdjVzaW1aNXdGUXZ1TW5xa0hXc2V3ZW9uRjNvakZzb1l5aFNPeWhkTG9hb0htekFJZUJqU2NR?oc=5" target="_blank" rel="noopener noreferrer" title="Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU - Wccftech">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">IBM、フロンティアモデルを補完・拡張する「Granite Switch 4.1.2」を公開<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> IBM GraniteチームがHugging Face Blogにて「Granite Switch 4.1.2」を公開した。フロンティアモデルをGranite Switchによって補完・拡張するアプローチが示されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 大型フロンティアモデル単体に頼らず用途別に軽量・特化モデルを組み合わせるハイブリッド構成の設計材料になる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2" target="_blank" rel="noopener noreferrer" title="Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">NVIDIA、音声認識モデル「Nemotron 3.5 Transcribe」でのプロンプト言語の影響を解説<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> NVIDIAがHugging Face Blogにて、自動音声認識モデル「Nemotron 3.5 Transcribe」を用いたアラビア語ASRにおいてプロンプト言語の選択がなぜ重要となるかを解説した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> オープン系の音声認識モデルを多言語・特定言語タスクへ適用する際、プロンプト言語の設計が認識精度を左右する要因となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts" target="_blank" rel="noopener noreferrer" title="Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
             <h3 class="card-title">Datasette、政府オープンデータポータル検索・URL取り込みの新プラグインを公開<span class="date-pill">(12/19)</span></h3>
           </div>
         </div>
@@ -365,6 +594,68 @@
     
     <section class="category-block">
       <h2 class="section-title">3. 横断・エコシステム</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Google DeepMindのAI安全性研究責任者が退社し開発ペース減速を警告<span class="date-pill">(12/20)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表し、AIリスク評価の非営利組織METRへ参加することを明らかにした。AIの高度化に安全性研究や推論過程の監視が追い付いていないと指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 最先端モデルの解釈可能性や推論監視が開発速度に追いついていないという内部からの警鐘であり、外部評価機関METRの動向を含めガバナンス基準への注視が必要になる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/20/2000004210" target="_blank" rel="noopener noreferrer" title="Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropic、次期Claude OpusでLLM事前学習研究を制限へ――競争阻害の批判も<span class="date-pill">(12/20)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Anthropicは安全確保や開発ペース抑制を理由に、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制する方針を示した。一方で社内研究用モデルは対象外としており、業界関係者や米政府側からは反競争的であり集中化を招くとの批判が出ている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 商用公開モデルの利用規約や能力制限が他社LLMの研究・蒸留開発に制約を与える一方、規制当局や市場からの反発により提供ポリシーが変動するリスクがある。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/20/2000004209" target="_blank" rel="noopener noreferrer" title="Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
       
       <article class="card">
         <div class="card-header">
@@ -423,6 +714,72 @@
             </div>
             <div class="card-links">
               <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent" target="_blank" rel="noopener noreferrer" title="安全は人ではなく仕組みで担保する：auエネルギー＆ライフの AI 駆動開発と auでんき AI チャット">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">アドビ、パーソナルAIエージェント対応の新機能群をAdobe CX Enterpriseに導入<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> アドビは消費者に代わって行動するパーソナルAIエージェントの台頭に対応し、企業の顧客獲得とEC取引を円滑化する新機能群を「Adobe CX Enterprise」の一部として導入すると発表した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 人間向けUIだけでなく外部のパーソナルAIエージェントが直接取引や情報取得を行う前提でのEC・デジタル顧客接点の設計が求められる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2166028.html" target="_blank" rel="noopener noreferrer" title="アドビ、パーソナルAIエージェント対応の新機能でEC取引を円滑化">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">JEITA、デジタル市場12.1兆ドル予測を初公表――フィジカルAIやAI投資の持続性を注視<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> JEITAは世界生産見通しを刷新した「デジタル経済調査レポート」を初公表し、デジタル市場が12.1兆ドル規模に達する予測を示した。会見ではフィジカルAIや業界横断のデータ連携に加え、AI投資の持続性とルールづくりを長期スパンで注視する方針を説明している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 国内産業界におけるAI投資回収の長期的視点や、フィジカルAI・業界横断データ連携の制度設計に関する中長期トレンドを把握できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html" target="_blank" rel="noopener noreferrer" title="JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」">
                 元記事を参照 ↗
               </a>
             </div>
@@ -498,7 +855,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-20 06:01 JST</span>
+      <span>最終ビルド: 2026-12-20 15:01 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>

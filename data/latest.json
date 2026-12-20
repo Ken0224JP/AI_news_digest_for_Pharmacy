@@ -1,201 +1,182 @@
 {
   "date_jst": "2026-12-20",
   "highlights": [
-    "AnthropicがAI研究の安全対策拡大を表明し開発ペース抑制を模索する一方、Thinking MachinesのリアルタイムAIモデル限定公開やGPT-5.6/6によるコードレビュー効率化など商用側の進化も継続。",
-    "llama.cpp b13521〜b13525のVulkan MoE・BF16最適化とOllama v0.40.25のMistral 5（NemoChonk）対応により、ローカル推論基盤の性能と運用性が向上。",
-    "米FAAでのAI拙速導入による現場混乱の内部告発やMercorのセキュリティ問題の一方で、Kiro CLI「kmux」や読み取り専用権限・コストブレーカー設計など人間の監督・仕組みによる安全担保が焦点化。"
+    "Google DeepMindの安全性研究責任者ニール・ナンダ氏の退社・開発減速訴えや、Anthropicによる次期Claude Opusでの事前学習研究制限と反競争批判など、AI安全性を巡る議論が活発化している。",
+    "AWS Ops Agentのカスタムスキルによる障害解析時間約25%短縮や、OpenAIのマーケティング向け機能、AdobeのパーソナルAIエージェント対応など、実務特化型エージェントの実装が進んでいる。",
+    "llama.cpp b13526のCUDA最適化に加え、単一ゲーミングGPUで動作すると報じられたMeta「Muse Glimmer 1.5」やIBM「Granite Switch 4.1.2」などローカル・オープン領域の更新が続いている。"
   ],
   "items": [
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "Anthropic、AI研究のセーフガード拡大を表明――開発ペース抑制と市場の加速期待が交錯",
-      "published_mmdd": "12/19",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "AnthropicがAI研究におけるセーフガード（安全対策）の拡大を発表し、同社は「このアプローチは不評だろうと予想している」と言及した。同社や安全研究者、議員が高度なAIモデルの開発ペース制限を模索する一方、ウォール街はAnthropicの1兆ドル規模の収益を予測し開発加速を見込んでいる。",
-      "impact": "フロンティアAIベンダーの安全基準強化や研究公開制限が、今後のモデル利用規約やエコシステム全体の提供スピードに影響する可能性がある。",
-      "pharmacy_perspective": null,
-      "source_title": "Expanding our safeguards on AI research - Anthropic",
-      "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "AWS「Kiro CLI」、承認待ちセッションを統合監視する「kmux」と新テーマを提供",
-      "published_mmdd": "12/18",
+      "title": "AWS Ops AgentのカスタムスキルでAmazon EMRとMWAAのデバッグ時間を短縮",
+      "published_mmdd": "12/20",
       "tags": [
         "新機能",
         "基盤"
       ],
-      "summary": "AWSはKiro CLIに組み込まれたセッションマルチプレクサ「kmux」により、並行稼働するプロジェクト内の全セッションを1つのウィンドウに統合し、人間の承認待ちセッションをリアルタイム表示する機能を紹介した。あわせてClassic表示に戻せる新しいテーマも提供している。",
-      "impact": "複数の自律型コーディングエージェントを並行運用する際の承認ボトルネック把握とヒューマン・イン・ザ・ループ運用の効率化に直結する。",
+      "summary": "AWS Ops Agentのカスタムスキル機能を用い、Amazon EMRとAmazon MWAAの障害パターンを決定木としてSKILL.mdに記述しAgent Spaceへデプロイする手法が公開された。ZS Associatesの事例では、この仕組みにより根本原因分析の時間を約25%短縮している。",
+      "impact": "運用チームの暗黙知をSKILL.mdの決定木としてコード化でき、複雑なデータ基盤の障害一次切り分けを再現性高く自動化できる。",
       "pharmacy_perspective": null,
-      "source_title": "Kiro CLI の kmux とテーマのご紹介",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/kmux-and-themes"
+      "source_title": "カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "要検証",
-      "pharmacy_flag": true,
-      "title": "llama.cpp b13521〜b13525公開、Vulkan MoE統合カーネル・BF16対応やQ2_K最適化を実装",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13526公開、Turing以降のCUDA向けFlashAttentionでQヘッドのグループ化を実装",
       "published_mmdd": "12/20",
       "tags": [
         "性能",
         "基盤"
       ],
-      "summary": "llama.cppのb13521〜b13525が公開され、Vulkan向けにMoEエキスパート統合カーネル（Inkling 2 Mini nvfp4 MoEで122.8から127.4 t/sへ3.7%高速化）、bfloat16活性化・出力対応、コマンドバッファ再利用を実装した。またCUDA/HIPでのQ2_Kロード時Q8_0再量子化最適化や、CPU版厳密GELUのerfcf分岐最適化による10〜13%の速度低下回避も行われた。",
-      "impact": "クロスプラットフォームのVulkanやCUDA/HIP環境で、MoEモデルおよび低ビット量子化モデルのローカル推論スループットが底上げされる。",
-      "pharmacy_perspective": "患者の要配慮個人情報を外部クラウドへ送信せずに済む端末内・閉域ローカルLLMの推論速度向上により、薬局内での文書作成支援等の実用性が高まる。",
-      "source_title": "ggml-org/llama.cpp b13525",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13525"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "要検証",
-      "pharmacy_flag": true,
-      "title": "Ollama v0.40.25公開、MLXでのMistral 5（NemoChonk）対応とヘッドレスLinux改善を実施",
-      "published_mmdd": "12/19",
-      "tags": [
-        "新機能",
-        "基盤"
-      ],
-      "summary": "Ollama v0.40.25がリリースされ、mlxrunnerがNemoChonk（Mistral 5）の量子化トランクインポートや制御トークン文字列のテキスト化、単一検証背後の次ブロックドラフト処理に対応した。またヘッドレスLinux環境でのサインイン時にブラウザを開かないようCLI挙動を修正した。",
-      "impact": "Apple Silicon上のMLX実行基盤での最新Mistral系モデル運用と、GUIのないLinuxサーバー環境でのCLIセットアップが容易になる。",
-      "pharmacy_perspective": "Apple Silicon端末やヘッドレスの閉域Linuxサーバー上でのローカルモデル検証が簡素化され、機密情報を扱う医療・薬局のオンプレミス運用に適する。",
-      "source_title": "ollama/ollama v0.40.25",
-      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.25"
+      "summary": "llama.cppの最新リリースb13526が公開され、Turing世代以降のCUDA向けmma FlashAttentionカーネルでインデックス付きバイアスのQヘッドグループ化が実装された。パディングされたQヘッドへのfastmodulo適用や、VoltaおよびAMDへの対応も含まれている。",
+      "impact": "NVIDIAやAMD環境でローカル推論を行う際のFlashAttention処理効率やメモリコピー負荷の改善が期待できるため、既存環境の更新検証対象となる。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13526",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526"
     },
     {
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "米FAA管制官、AIツール「SMART」の拙速な導入による現場の混乱を内部告発",
+      "title": "Google DeepMindのAI安全性研究責任者が退社し開発ペース減速を警告",
       "published_mmdd": "12/20",
       "tags": [
         "規約・安全"
       ],
-      "summary": "米連邦航空局（FAA）の航空管制官が、AIツール「SMART」システムの性急な統合により現場の管制官が「混乱し不満を抱えている（confused and frustrated）」と内部告発した。",
-      "impact": "高信頼性が求められるミッションクリティカル業務では、十分な現場検証や運用設計を欠いたAIツールの拙速な導入が安全リスクと現場負荷を招く教訓となる。",
+      "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表し、AIリスク評価の非営利組織METRへ参加することを明らかにした。AIの高度化に安全性研究や推論過程の監視が追い付いていないと指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えている。",
+      "impact": "最先端モデルの解釈可能性や推論監視が開発速度に追いついていないという内部からの警鐘であり、外部評価機関METRの動向を含めガバナンス基準への注視が必要になる。",
       "pharmacy_perspective": null,
-      "source_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated"
+      "source_title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210"
     },
     {
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "auエネルギー＆ライフ、読み取り専用権限とコストブレーカーで安全性を担保するAIチャット設計を公開",
-      "published_mmdd": "12/18",
+      "title": "Anthropic、次期Claude OpusでLLM事前学習研究を制限へ――競争阻害の批判も",
+      "published_mmdd": "12/20",
       "tags": [
-        "規約・安全",
-        "基盤"
+        "規約・安全"
       ],
-      "summary": "auエネルギー＆ライフは数人の兼任チームで「auでんき AI チャット」を内製し、料金算出は確定的ツールで返し、AIエージェントには読み取り以外の権限を持たせず、サーバーレス構成とコストブレーカーで運用する設計を公開した。",
-      "impact": "「安全は人ではなく仕組みで担保する」という方針のもと、権限最小化・計算分離・コスト上限設定を組み合わせた実用的なエンタープライズAIエージェント設計指針を示している。",
+      "summary": "Anthropicは安全確保や開発ペース抑制を理由に、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制する方針を示した。一方で社内研究用モデルは対象外としており、業界関係者や米政府側からは反競争的であり集中化を招くとの批判が出ている。",
+      "impact": "商用公開モデルの利用規約や能力制限が他社LLMの研究・蒸留開発に制約を与える一方、規制当局や市場からの反発により提供ポリシーが変動するリスクがある。",
       "pharmacy_perspective": null,
-      "source_title": "安全は人ではなく仕組みで担保する：auエネルギー＆ライフの AI 駆動開発と auでんき AI チャット",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/202611-au-denki-ai-chat-agent"
+      "source_title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "OpenAI、「GPT-5.6」「GPT-6」のコードレビュー高速化とトークン半減事例を公表",
+      "title": "OpenAI、マーケティング業務向けのChatGPT for Marketingと専用プラグインを提供開始",
       "published_mmdd": "12/18",
       "tags": [
-        "性能",
-        "コスト"
+        "新機能"
       ],
-      "summary": "Qodoの導入事例において、GPT-5.6はGPT-5.5と比較してコードレビューを1.5倍高速化しトークン消費量を50%削減した。またGPT-6は、ユーザーが実際に対応するバグ指摘の割合を20%向上させたとしている。",
-      "impact": "開発支援におけるトークン単価とレビュー精度の改善により、CI/CDパイプラインへのAIレビュー組み込みの費用対効果が高まる。",
+      "summary": "OpenAIは、新たなMarketingプラグインを備えたChatGPT for Marketingを公開した。顧客リサーチの結果からキャンペーン企画書、ブランドに沿ったメール、広告、動画の制作までを一貫して支援する。",
+      "impact": "調査データから各チャネル向けクリエイティブ生成までのワークフローを単一環境で完結させ、マーケティング業務の立ち上げを効率化できる。",
       "pharmacy_perspective": null,
-      "source_title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "source_url": "https://openai.com/business/customer-stories/qodo"
+      "source_title": "Market beyond your means",
+      "source_url": "https://openai.com/index/market-beyond-your-means"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "OpenAI、Codexによる実験設計におけるAI研究への人間監督度合いを計測",
+      "title": "Anthropic、ClaudeによるMMORPG試遊実験でエージェントの限界を検証",
       "published_mmdd": "12/18",
       "tags": [
-        "規約・安全",
-        "基盤"
+        "性能"
       ],
-      "summary": "OpenAIはエージェント主導のAI研究における人間の監督（human oversight）を測定し、Codexが実験を設計する際に行う意思決定と、研究者がそれをどの程度の頻度で特定できるかを追跡した。",
-      "impact": "AIエージェントに研究開発タスクを委譲する際の監査可能性や、人間による制御可能性を定量評価する指標として注目される。",
+      "summary": "Anthropicは公式ブログで、ClaudeモデルにMMORPGをプレイさせた検証結果を報告した。模擬市場での取引やサバイバルSFゲームでのチームプレイを通じ、長期的な相場判断や協調行動におけるエージェントの限界を考察している。",
+      "impact": "自律型AIエージェントを複雑な経済・協調タスクへ適用する際のボトルネックを把握し、人間の監視やガードレール設計の参考となる。",
       "pharmacy_perspective": null,
-      "source_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "source_url": "https://openai.com/index/human-oversight-of-ai-research"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "Thinking Machines、リアルタイムAIモデルを限定プレビューで提供開始",
-      "published_mmdd": "12/18",
-      "tags": [
-        "新機能",
-        "基盤"
-      ],
-      "summary": "Thinking Machinesが、初公開から約7カ月を経て開発していたリアルタイムAIモデルを限定プレビュー（limited preview）として公開した。",
-      "impact": "主要AI企業のリアルタイム対話モデル競争に新たなプレイヤーが実製品を投入し、低遅延マルチモーダル市場の選択肢が広がる。",
-      "pharmacy_perspective": null,
-      "source_title": "Thinking Machines launches its real-time AI model in limited preview",
-      "source_url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it"
+      "source_title": "AIは相場を読み、賭け、稼げるのか？　ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
+      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Datasette、政府オープンデータポータル検索・URL取り込みの新プラグインを公開",
+      "title": "Metaのオープンウェイトモデル「Muse Glimmer 1.5」、単一ゲーミングGPU動作を報告",
       "published_mmdd": "12/19",
+      "tags": [
+        "性能"
+      ],
+      "summary": "Wccftechの報道によると、Metaの新規オープンウェイトAIモデル「Muse Glimmer 1.5」は同クラスにおいてAlibabaのQwen 4を上回る性能を示し、単一のゲーミングGPU上で動作すると伝えられている。",
+      "impact": "ハイエンドなマルチGPUサーバーを用意せずとも民生用GPU 1基で高水準なオープンモデルを運用できる選択肢として注目される。",
+      "pharmacy_perspective": null,
+      "source_title": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU - Wccftech",
+      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1YzeUJXd01jOFVNd1F6SXRsSVJ2NHFVNVM0UHFTcUxfa2FSZzRyQWMzZDVjYjdCN0RORVdfcHg3ckF4aG1vMlNsd3ZzcjVkZGpxcWs5ZDMtSVhmLTBSQk9JTURCVHlpWGRMMG8xQmFFV0NuMXRuQ3Z1X2NwUzNLWktXUUlkQWpKdjJPakdJTERyOXNET0Vlc3lqZk9ZRWlqV19hX2xVbGw0bjUzT1hVbllxTHF3cTNKa0VqUVNWMWxDWlE5YllCY2VUSHFFT01WOVRjTEo2cmRmRldsWnJxVUFiN3ZTS0lCRDhjQ3paRzZtUdIB9wFBVV95cUxOamdDdDZkVFF0d0xWZlFCNXVrdmh0RzJWZlR4ZFFWaVpRV05fSE5xcHJwZXNqMF9PZVpOTFItcnNIaS1USWJLMDllVGJaMXowOFhxeGlxMHJkak55RENVRnRYT1pubHVITkJoZnlQTnJUYkVOYk8zeTBYSkpmaWMySlp2b09rZGgzenpnT3lVZmtLNFV3X3lhU3dFNFE0YkdkZGZJVVlXWGZwemtkVG9PRm9EQzB4M0F6Y1ZPSG1kNXFLdjVzaW1aNXdGUXZ1TW5xa0hXc2V3ZW9uRjNvakZzb1l5aFNPeWhkTG9hb0htekFJZUJqU2NR?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "IBM、フロンティアモデルを補完・拡張する「Granite Switch 4.1.2」を公開",
+      "published_mmdd": "12/18",
       "tags": [
         "新機能",
         "基盤"
       ],
-      "summary": "Datasette向けにSocrata政府オープンデータポータルからデータURLを検索する「datasette-open-data-search 0.1a0」と、CSV/TSV/JSONのURLを貼り付けてテーブルへ取り込む「datasette-import-from-url 0.1a1」の2つのプラグインが公開された。",
-      "impact": "公開統計や行政オープンデータの探索からローカルデータベースへの取り込み・分析までのワークフローを省力化できる。",
+      "summary": "IBM GraniteチームがHugging Face Blogにて「Granite Switch 4.1.2」を公開した。フロンティアモデルをGranite Switchによって補完・拡張するアプローチが示されている。",
+      "impact": "大型フロンティアモデル単体に頼らず用途別に軽量・特化モデルを組み合わせるハイブリッド構成の設計材料になる。",
       "pharmacy_perspective": null,
-      "source_title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "source_url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals"
+      "source_title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
     },
     {
-      "category": "横断・エコシステム",
+      "category": "ローカル・オープンAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Mercor、セキュリティインシデントに伴う顧客プロジェクトの一時停止を認める",
+      "title": "NVIDIA、音声認識モデル「Nemotron 3.5 Transcribe」でのプロンプト言語の影響を解説",
       "published_mmdd": "12/18",
       "tags": [
-        "規約・安全"
+        "性能"
       ],
-      "summary": "AI人材・データ基盤を手掛けるMercorのCEOは、セキュリティインシデント後に顧客がプロジェクトを一時停止したことを認めた。なお同社の中国事業を巡り競合社員を名乗る匿名アカウントが行った主張は撤回されたという。",
-      "impact": "AI開発・データ供給サプライチェーンにおける委託先ベンダーのセキュリティインシデントが、即座にプロジェクト停止などの事業影響につながるリスクを示している。",
+      "summary": "NVIDIAがHugging Face Blogにて、自動音声認識モデル「Nemotron 3.5 Transcribe」を用いたアラビア語ASRにおいてプロンプト言語の選択がなぜ重要となるかを解説した。",
+      "impact": "オープン系の音声認識モデルを多言語・特定言語タスクへ適用する際、プロンプト言語の設計が認識精度を左右する要因となる。",
       "pharmacy_perspective": null,
-      "source_title": "Mercor acknowledges customers paused projects after security incident",
-      "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident"
+      "source_title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "伊藤忠商事とAWS、SAP ABAPのAI駆動開発（AI-DLC）検証でコーディング工数9割減を体感",
+      "title": "アドビ、パーソナルAIエージェント対応の新機能群をAdobe CX Enterpriseに導入",
       "published_mmdd": "12/18",
       "tags": [
-        "性能",
+        "新機能",
         "基盤"
       ],
-      "summary": "AWSと伊藤忠商事がレガシー領域の代表格であるSAP ABAP開発にAI-DLC（AI-Driven Development Lifecycle）を適用したワークショップを実施し、コーディング工数9割減の体感と実運用に向けた課題を確認した。",
-      "impact": "Web・クラウド開発だけでなく基幹系ERPの保守・開発領域でもAI駆動開発の適用可能性と生産性向上が実証されつつある。",
+      "summary": "アドビは消費者に代わって行動するパーソナルAIエージェントの台頭に対応し、企業の顧客獲得とEC取引を円滑化する新機能群を「Adobe CX Enterprise」の一部として導入すると発表した。",
+      "impact": "人間向けUIだけでなく外部のパーソナルAIエージェントが直接取引や情報取得を行う前提でのEC・デジタル顧客接点の設計が求められる。",
       "pharmacy_perspective": null,
-      "source_title": "伊藤忠商事と体験したSAP ABAPのAI駆動開発 ― コーディング工数9割減の体感と宿題",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/itochu-sap-abap-ai-dlc-workshop"
+      "source_title": "アドビ、パーソナルAIエージェント対応の新機能でEC取引を円滑化",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166028.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "JEITA、デジタル市場12.1兆ドル予測を初公表――フィジカルAIやAI投資の持続性を注視",
+      "published_mmdd": "12/18",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "JEITAは世界生産見通しを刷新した「デジタル経済調査レポート」を初公表し、デジタル市場が12.1兆ドル規模に達する予測を示した。会見ではフィジカルAIや業界横断のデータ連携に加え、AI投資の持続性とルールづくりを長期スパンで注視する方針を説明している。",
+      "impact": "国内産業界におけるAI投資回収の長期的視点や、フィジカルAI・業界横断データ連携の制度設計に関する中長期トレンドを把握できる。",
+      "pharmacy_perspective": null,
+      "source_title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
+      "source_url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html"
     }
   ],
-  "excluded_count": 88,
-  "merged_count": 8
+  "excluded_count": 93,
+  "merged_count": 1
 }
