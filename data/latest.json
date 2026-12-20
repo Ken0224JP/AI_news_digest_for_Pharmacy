@@ -1,182 +1,185 @@
 {
-  "date_jst": "2026-12-20",
+  "date_jst": "2026-12-21",
   "highlights": [
-    "Google DeepMindの安全性研究責任者ニール・ナンダ氏の退社・開発減速訴えや、Anthropicによる次期Claude Opusでの事前学習研究制限と反競争批判など、AI安全性を巡る議論が活発化している。",
-    "AWS Ops Agentのカスタムスキルによる障害解析時間約25%短縮や、OpenAIのマーケティング向け機能、AdobeのパーソナルAIエージェント対応など、実務特化型エージェントの実装が進んでいる。",
-    "llama.cpp b13526のCUDA最適化に加え、単一ゲーミングGPUで動作すると報じられたMeta「Muse Glimmer 1.5」やIBM「Granite Switch 4.1.2」などローカル・オープン領域の更新が続いている。"
+    "クラウドセキュリティツールProwler（5.8.0〜5.55.0）のLighthouse AI機能に認可欠如の脆弱性（CVE-2026-155368）が公開され、LLM APIキーやBedrock AWSキー流出の恐れがあるため早急な確認が求められる。",
+    "llama.cppがb13550〜b13555を連続公開し、OpenCLのAdreno 850クラッシュ修正やカーネル融合、CUDAでのIQ2_S再量子化など推論基盤の最適化が進展。",
+    "OpenAIのChatGPT・Codex・dots業務自動化事例やAWSのKiro導入事例など、エージェント・生成AIの現場定着事例に加え、店頭での人型ロボット接客実証も開始された。"
   ],
   "items": [
     {
-      "category": "企業・クローズドAI",
+      "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "AWS Ops AgentのカスタムスキルでAmazon EMRとMWAAのデバッグ時間を短縮",
+      "title": "ProwlerのLighthouse AI機能に認可欠如の脆弱性（CVE-2026-155368）、LLM・Bedrockキー流出の恐れ",
+      "published_mmdd": "12/18",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Prowler 5.8.0〜5.55.0のLighthouse AIビューセットにおいてrequired_permissionsが未宣言となる認可欠如の脆弱性（CVE-2026-155368）が報告された。最小権限の認証済みテナントメンバーでも復号済みLLM APIキーやBedrock AWSキーを取得でき、プロバイダのbase_urlを攻撃者サーバーへ変更可能となる。",
+      "impact": "Prowlerを利用している環境では、バージョン確認とパッチ適用状況の検証およびLLM・AWS認証情報のローテーション可否の確認が急務となる。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-155368",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155368"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Amazon OpenSearch Service最適化エンジンの内部構造をAWSが解説",
       "published_mmdd": "12/20",
+      "tags": [
+        "基盤",
+        "性能"
+      ],
+      "summary": "Amazon OpenSearch Service最適化エンジンにおいて、ドキュメントをParquetファイルとLuceneインデックスの双方に保存し、カラムナ分析と全文検索を単一クエリで処理する内部構造を解説した。インデックス作成や分散集計からAmazon S3 TablesのApache Icebergテーブル連携までのデータフローを詳述している。",
+      "impact": "ログ分析と全文検索を統合するアーキテクチャ設計やS3 Tables連携のコスト・性能最適化の参考になる。",
+      "pharmacy_perspective": null,
+      "source_title": "Amazon OpenSearch Service 最適化エンジンの内部構造",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/inside-the-amazon-opensearch-service-optimized-engine"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Google、エージェント時代に向けた2026年のAI研究総括を公開",
+      "published_mmdd": "12/19",
       "tags": [
         "新機能",
         "基盤"
       ],
-      "summary": "AWS Ops Agentのカスタムスキル機能を用い、Amazon EMRとAmazon MWAAの障害パターンを決定木としてSKILL.mdに記述しAgent Spaceへデプロイする手法が公開された。ZS Associatesの事例では、この仕組みにより根本原因分析の時間を約25%短縮している。",
-      "impact": "運用チームの暗黙知をSKILL.mdの決定木としてコード化でき、複雑なデータ基盤の障害一次切り分けを再現性高く自動化できる。",
+      "summary": "Googleはエージェント時代に向けた2026年の主要研究ブレークスルーを振り返る総括記事を公開した。Gemini NeonやGemma 4をはじめとするモデル群やロボティクス研究の成果を紹介している。",
+      "impact": "Googleの2026年におけるエージェント基盤およびオープン・クローズド双方のモデル展開の全体像を把握できる。",
       "pharmacy_perspective": null,
-      "source_title": "カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills"
+      "source_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "CUUSOO SYSTEM、学生インターン採用でWorking BackwardsとAWS Kiroを活用",
+      "published_mmdd": "12/18",
+      "tags": [
+        "基盤",
+        "新機能"
+      ],
+      "summary": "CUUSOO SYSTEMとAWSジャパンは、学生インターン採用においてWorking Backwards手法とAWSのAI開発環境Kiroを組み合わせた共同事例を公開した。顧客起点のサービスデザインからプロトタイピングまでを短期間で実践できる体制を構築したとしている。",
+      "impact": "仕様駆動やプロトタイピングを伴う短期開発・育成プログラムへのKiro導入の参考事例となる。",
+      "pharmacy_perspective": null,
+      "source_title": "顧客起点のサービスデザインからプロトタイピングまでを、短期間で実践できる形に ― CUUSOO SYSTEMの学生インターン採用でのWorking Backwards × Kiro活用",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/ai-case-study-cuusoo-system"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI、中小資産運用会社におけるChatGPT・Codex・dotsの導入事例を公開",
+      "published_mmdd": "12/18",
+      "tags": [
+        "新機能",
+        "コスト"
+      ],
+      "summary": "OpenAIは、小規模な資産運用会社Abundance Wealth CounselorsがChatGPT、Codex、dotsを活用して書類作成業務を自動化した事例を公表した。カスタムツールの内製や問題の事前検知にもAIを組み込み、実務負荷を軽減している。",
+      "impact": "少数精鋭組織における定型事務の自動化と社内向けカスタムツール開発の組み合わせ方の参考になる。",
+      "pharmacy_perspective": null,
+      "source_title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
     },
     {
       "category": "ローカル・オープンAI",
-      "importance": "要検証",
+      "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "llama.cpp b13526公開、Turing以降のCUDA向けFlashAttentionでQヘッドのグループ化を実装",
-      "published_mmdd": "12/20",
+      "title": "llama.cpp b13550〜b13555公開、OpenCLのAdreno 850修正・演算融合とCUDA最適化を実施",
+      "published_mmdd": "12/21",
       "tags": [
         "性能",
         "基盤"
       ],
-      "summary": "llama.cppの最新リリースb13526が公開され、Turing世代以降のCUDA向けmma FlashAttentionカーネルでインデックス付きバイアスのQヘッドグループ化が実装された。パディングされたQヘッドへのfastmodulo適用や、VoltaおよびAMDへの対応も含まれている。",
-      "impact": "NVIDIAやAMD環境でローカル推論を行う際のFlashAttention処理効率やメモリコピー負荷の改善が期待できるため、既存環境の更新検証対象となる。",
+      "summary": "b13550〜b13555ではOpenCL向けにAdreno 850の新ドライバ表記でq4_0 MUL_MATが異常終了する不具合の修正と、残差加算とrms_norm*wの融合（レイヤーあたり2ディスパッチ削減）を実装した。あわせてCUDAでのIQ2_Sロード時Q8_0再量子化、MMVQカーネル起動の簡素化、Hexagonツールチェーンマニフェスト対応も行われた。",
+      "impact": "Qualcomm Adreno 850端末でのOpenCL推論の安定化と速度向上、およびCUDA環境での低ビット量子化モデルの推論効率改善に寄与する。",
       "pharmacy_perspective": null,
-      "source_title": "ggml-org/llama.cpp b13526",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526"
+      "source_title": "ggml-org/llama.cpp b13555",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13555"
     },
     {
-      "category": "横断・エコシステム",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "Google DeepMindのAI安全性研究責任者が退社し開発ペース減速を警告",
-      "published_mmdd": "12/20",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表し、AIリスク評価の非営利組織METRへ参加することを明らかにした。AIの高度化に安全性研究や推論過程の監視が追い付いていないと指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えている。",
-      "impact": "最先端モデルの解釈可能性や推論監視が開発速度に追いついていないという内部からの警鐘であり、外部評価機関METRの動向を含めガバナンス基準への注視が必要になる。",
-      "pharmacy_perspective": null,
-      "source_title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "Anthropic、次期Claude OpusでLLM事前学習研究を制限へ――競争阻害の批判も",
-      "published_mmdd": "12/20",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "Anthropicは安全確保や開発ペース抑制を理由に、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制する方針を示した。一方で社内研究用モデルは対象外としており、業界関係者や米政府側からは反競争的であり集中化を招くとの批判が出ている。",
-      "impact": "商用公開モデルの利用規約や能力制限が他社LLMの研究・蒸留開発に制約を与える一方、規制当局や市場からの反発により提供ポリシーが変動するリスクがある。",
-      "pharmacy_perspective": null,
-      "source_title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209"
-    },
-    {
-      "category": "企業・クローズドAI",
+      "category": "ローカル・オープンAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "OpenAI、マーケティング業務向けのChatGPT for Marketingと専用プラグインを提供開始",
+      "title": "datasette.ioのシステム構成とMacWhisper・Claude Codeによる文字起こし自動化を公開",
+      "published_mmdd": "12/20",
+      "tags": [
+        "基盤",
+        "新機能"
+      ],
+      "summary": "datasette.ioおよびアドベントカレンダーがBaked Dataアーキテクチャに基づくDatasette上で稼働している構成が解説された。動画の文字起こしページ生成にはローカル音声認識ツールのMacWhisperとClaude Codeを組み合わせて活用している。",
+      "impact": "ローカル音声文字起こしとAIコーディング支援を組み合わせた軽量コンテンツ公開パイプラインの実装例として有用である。",
+      "pharmacy_perspective": null,
+      "source_title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) ",
+      "source_url": "https://simonwillison.net/2026/Dec/19/datasette-io"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "WebAssembly/Pyodide向けストリーミングJSONパーサー「ijson-pyodide 3.6.0.post1」公開",
+      "published_mmdd": "12/19",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "PyPIにWebAssembly/Pyodide向けホイールが存在しなかったPythonライブラリijsonの暫定パッケージとしてijson-pyodide 3.6.0.post1が公開された。pyproject.tomlでemscripten環境を指定することでブラウザ上でも利用可能となる。",
+      "impact": "Pyodideを用いたクライアントサイドのローカルデータ処理・AI周辺ツールにおける大容量JSON解析が容易になる。",
+      "pharmacy_perspective": null,
+      "source_title": "ijson-pyodide 3.6.0.post1",
+      "source_url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "エディオンなんば本店、人型ロボット2体による接客・商品説明の実証実験を開始",
       "published_mmdd": "12/18",
       "tags": [
         "新機能"
       ],
-      "summary": "OpenAIは、新たなMarketingプラグインを備えたChatGPT for Marketingを公開した。顧客リサーチの結果からキャンペーン企画書、ブランドに沿ったメール、広告、動画の制作までを一貫して支援する。",
-      "impact": "調査データから各チャネル向けクリエイティブ生成までのワークフローを単一環境で完結させ、マーケティング業務の立ち上げを効率化できる。",
+      "summary": "エディオンは12月19日よりエディオンなんば本店にて、ヒューマノイドロボット2体が館内案内や商品説明を担当する店頭実証実験を開始した。あわせて最新のAI家電やコミュニケーションロボットを集めた体験コーナーも新設している。",
+      "impact": "商業店舗の接客現場におけるフィジカルAI・人型ロボットの実運用課題を見極める先行事例となる。",
       "pharmacy_perspective": null,
-      "source_title": "Market beyond your means",
-      "source_url": "https://openai.com/index/market-beyond-your-means"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "Anthropic、ClaudeによるMMORPG試遊実験でエージェントの限界を検証",
-      "published_mmdd": "12/18",
-      "tags": [
-        "性能"
-      ],
-      "summary": "Anthropicは公式ブログで、ClaudeモデルにMMORPGをプレイさせた検証結果を報告した。模擬市場での取引やサバイバルSFゲームでのチームプレイを通じ、長期的な相場判断や協調行動におけるエージェントの限界を考察している。",
-      "impact": "自律型AIエージェントを複雑な経済・協調タスクへ適用する際のボトルネックを把握し、人間の監視やガードレール設計の参考となる。",
-      "pharmacy_perspective": null,
-      "source_title": "AIは相場を読み、賭け、稼げるのか？　ClaudeのMMORPG「EVE」試遊で分かったエージェントの限界",
-      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "Metaのオープンウェイトモデル「Muse Glimmer 1.5」、単一ゲーミングGPU動作を報告",
-      "published_mmdd": "12/19",
-      "tags": [
-        "性能"
-      ],
-      "summary": "Wccftechの報道によると、Metaの新規オープンウェイトAIモデル「Muse Glimmer 1.5」は同クラスにおいてAlibabaのQwen 4を上回る性能を示し、単一のゲーミングGPU上で動作すると伝えられている。",
-      "impact": "ハイエンドなマルチGPUサーバーを用意せずとも民生用GPU 1基で高水準なオープンモデルを運用できる選択肢として注目される。",
-      "pharmacy_perspective": null,
-      "source_title": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU - Wccftech",
-      "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1YzeUJXd01jOFVNd1F6SXRsSVJ2NHFVNVM0UHFTcUxfa2FSZzRyQWMzZDVjYjdCN0RORVdfcHg3ckF4aG1vMlNsd3ZzcjVkZGpxcWs5ZDMtSVhmLTBSQk9JTURCVHlpWGRMMG8xQmFFV0NuMXRuQ3Z1X2NwUzNLWktXUUlkQWpKdjJPakdJTERyOXNET0Vlc3lqZk9ZRWlqV19hX2xVbGw0bjUzT1hVbllxTHF3cTNKa0VqUVNWMWxDWlE5YllCY2VUSHFFT01WOVRjTEo2cmRmRldsWnJxVUFiN3ZTS0lCRDhjQ3paRzZtUdIB9wFBVV95cUxOamdDdDZkVFF0d0xWZlFCNXVrdmh0RzJWZlR4ZFFWaVpRV05fSE5xcHJwZXNqMF9PZVpOTFItcnNIaS1USWJLMDllVGJaMXowOFhxeGlxMHJkak55RENVRnRYT1pubHVITkJoZnlQTnJUYkVOYk8zeTBYSkpmaWMySlp2b09rZGgzenpnT3lVZmtLNFV3X3lhU3dFNFE0YkdkZGZJVVlXWGZwemtkVG9PRm9EQzB4M0F6Y1ZPSG1kNXFLdjVzaW1aNXdGUXZ1TW5xa0hXc2V3ZW9uRjNvakZzb1l5aFNPeWhkTG9hb0htekFJZUJqU2NR?oc=5"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "IBM、フロンティアモデルを補完・拡張する「Granite Switch 4.1.2」を公開",
-      "published_mmdd": "12/18",
-      "tags": [
-        "新機能",
-        "基盤"
-      ],
-      "summary": "IBM GraniteチームがHugging Face Blogにて「Granite Switch 4.1.2」を公開した。フロンティアモデルをGranite Switchによって補完・拡張するアプローチが示されている。",
-      "impact": "大型フロンティアモデル単体に頼らず用途別に軽量・特化モデルを組み合わせるハイブリッド構成の設計材料になる。",
-      "pharmacy_perspective": null,
-      "source_title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "NVIDIA、音声認識モデル「Nemotron 3.5 Transcribe」でのプロンプト言語の影響を解説",
-      "published_mmdd": "12/18",
-      "tags": [
-        "性能"
-      ],
-      "summary": "NVIDIAがHugging Face Blogにて、自動音声認識モデル「Nemotron 3.5 Transcribe」を用いたアラビア語ASRにおいてプロンプト言語の選択がなぜ重要となるかを解説した。",
-      "impact": "オープン系の音声認識モデルを多言語・特定言語タスクへ適用する際、プロンプト言語の設計が認識精度を左右する要因となる。",
-      "pharmacy_perspective": null,
-      "source_title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "source_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+      "source_title": "エディオンなんば本店、人型ロボットで接客実証 2体が商品説明や館内案内を担当、AI製品の体験コーナーも新設",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166008.html"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "アドビ、パーソナルAIエージェント対応の新機能群をAdobe CX Enterpriseに導入",
+      "title": "Metanomaly、男女特化モードを搭載したアニメ調AI創作ツール「Tsubaki 3.5」を公開",
       "published_mmdd": "12/18",
       "tags": [
         "新機能",
-        "基盤"
+        "性能"
       ],
-      "summary": "アドビは消費者に代わって行動するパーソナルAIエージェントの台頭に対応し、企業の顧客獲得とEC取引を円滑化する新機能群を「Adobe CX Enterprise」の一部として導入すると発表した。",
-      "impact": "人間向けUIだけでなく外部のパーソナルAIエージェントが直接取引や情報取得を行う前提でのEC・デジタル顧客接点の設計が求められる。",
+      "summary": "AI二次元創作プラットフォームPixAIを運営するMetanomalyは、アニメ調オールインワンAI創作ツールの新モデル「Tsubaki 3.5」を公開した。新たに男女特化モードを備え、キャラクター表現の品質向上を図っている。",
+      "impact": "二次元イラスト制作ワークフローにおける属性特化型モデルの表現力向上の動向を把握できる。",
       "pharmacy_perspective": null,
-      "source_title": "アドビ、パーソナルAIエージェント対応の新機能でEC取引を円滑化",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166028.html"
+      "source_title": "アニメ調AI創作ツール「Tsubaki 3.5」公開。男女特化モードでキャラクター表現が向上",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166063.html"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "JEITA、デジタル市場12.1兆ドル予測を初公表――フィジカルAIやAI投資の持続性を注視",
+      "title": "Google、日本の子ども向けAI安全教育支援で資金提供や無料教材公開など3施策を発表",
       "published_mmdd": "12/18",
       "tags": [
-        "基盤",
         "規約・安全"
       ],
-      "summary": "JEITAは世界生産見通しを刷新した「デジタル経済調査レポート」を初公表し、デジタル市場が12.1兆ドル規模に達する予測を示した。会見ではフィジカルAIや業界横断のデータ連携に加え、AI投資の持続性とルールづくりを長期スパンで注視する方針を説明している。",
-      "impact": "国内産業界におけるAI投資回収の長期的視点や、フィジカルAI・業界横断データ連携の制度設計に関する中長期トレンドを把握できる。",
+      "summary": "Googleは日本の子ども・青少年およびその家族による安全なデジタル・AI活用を支援する3つの新たな取り組みを発表した。資金支援や無料教材の公開などを通じてリテラシー教育を強化する。",
+      "impact": "国内における若年層向けのAI安全ガイドライン・教育教材整備の動向として把握しておきたい。",
       "pharmacy_perspective": null,
-      "source_title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
-      "source_url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html"
+      "source_title": "Google、日本の子ども向けAI安全教育を強化。資金支援や無料教材公開など3施策を発表",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166168.html"
     }
   ],
-  "excluded_count": 93,
-  "merged_count": 1
+  "excluded_count": 72,
+  "merged_count": 4
 }

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIニュースダイジェスト (2026-12-21 JST)</title>
+  
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../assets/style.css?v=202612210601" />
+  <script src="../assets/theme.js?v=202612210601"></script>
+  <script src="../assets/push.js?v=202612210601" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">AI Technology &amp; Pharmacy DX Daily Digest</h1>
+      <nav class="view-switcher" aria-label="表示切替">
+        <a class="switch-tab " href="../index.html" >最新号</a>
+        <a class="switch-tab" href="../search.html">過去記事検索</a>
+      </nav>
+    </div>
+
+    <div class="settings-wrap" id="settings-wrap">
+      <button
+        type="button"
+        class="settings-btn"
+        id="settings-btn"
+        aria-label="設定を開く"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-controls="settings-menu"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      </button>
+
+      <div class="settings-menu" id="settings-menu" role="menu">
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="theme-toggle">テーマ</label>
+            <span class="settings-sub" id="theme-status-text">ライトモード</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="theme-toggle" aria-label="ダークテーマの切り替え" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="notify-toggle">通知オン/オフ</label>
+            <span class="settings-sub" id="notify-status-text">確認中...</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="notify-toggle" aria-label="通知オン/オフ" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="meta-bar">
+      アーカイブ: 2026-12-21 JST / 掲載: 11件 / 除外: 72件（重複統合: 4件）
+    </div>
+
+    <section class="highlights">
+      <h2>今日のハイライト</h2>
+      <ul>
+        
+        <li>クラウドセキュリティツールProwler（5.8.0〜5.55.0）のLighthouse AI機能に認可欠如の脆弱性（CVE-2026-155368）が公開され、LLM APIキーやBedrock AWSキー流出の恐れがあるため早急な確認が求められる。</li>
+        
+        <li>llama.cppがb13550〜b13555を連続公開し、OpenCLのAdreno 850クラッシュ修正やカーネル融合、CUDAでのIQ2_S再量子化など推論基盤の最適化が進展。</li>
+        
+        <li>OpenAIのChatGPT・Codex・dots業務自動化事例やAWSのKiro導入事例など、エージェント・生成AIの現場定着事例に加え、店頭での人型ロボット接客実証も開始された。</li>
+        
+      </ul>
+    </section>
+
+    
+    <section class="category-block">
+      <h2 class="section-title">1. 企業・クローズドAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Amazon OpenSearch Service最適化エンジンの内部構造をAWSが解説<span class="date-pill">(12/20)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Amazon OpenSearch Service最適化エンジンにおいて、ドキュメントをParquetファイルとLuceneインデックスの双方に保存し、カラムナ分析と全文検索を単一クエリで処理する内部構造を解説した。インデックス作成や分散集計からAmazon S3 TablesのApache Icebergテーブル連携までのデータフローを詳述している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ログ分析と全文検索を統合するアーキテクチャ設計やS3 Tables連携のコスト・性能最適化の参考になる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/inside-the-amazon-opensearch-service-optimized-engine" target="_blank" rel="noopener noreferrer" title="Amazon OpenSearch Service 最適化エンジンの内部構造">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Google、エージェント時代に向けた2026年のAI研究総括を公開<span class="date-pill">(12/19)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Googleはエージェント時代に向けた2026年の主要研究ブレークスルーを振り返る総括記事を公開した。Gemini NeonやGemma 4をはじめとするモデル群やロボティクス研究の成果を紹介している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Googleの2026年におけるエージェント基盤およびオープン・クローズド双方のモデル展開の全体像を把握できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review" target="_blank" rel="noopener noreferrer" title="Google’s 2026 year in review: Research breakthroughs for the agentic era">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">CUUSOO SYSTEM、学生インターン採用でWorking BackwardsとAWS Kiroを活用<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> CUUSOO SYSTEMとAWSジャパンは、学生インターン採用においてWorking Backwards手法とAWSのAI開発環境Kiroを組み合わせた共同事例を公開した。顧客起点のサービスデザインからプロトタイピングまでを短期間で実践できる体制を構築したとしている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 仕様駆動やプロトタイピングを伴う短期開発・育成プログラムへのKiro導入の参考事例となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/ai-case-study-cuusoo-system" target="_blank" rel="noopener noreferrer" title="顧客起点のサービスデザインからプロトタイピングまでを、短期間で実践できる形に ― CUUSOO SYSTEMの学生インターン採用でのWorking Backwards × Kiro活用">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI、中小資産運用会社におけるChatGPT・Codex・dotsの導入事例を公開<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OpenAIは、小規模な資産運用会社Abundance Wealth CounselorsがChatGPT、Codex、dotsを活用して書類作成業務を自動化した事例を公表した。カスタムツールの内製や問題の事前検知にもAIを組み込み、実務負荷を軽減している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 少数精鋭組織における定型事務の自動化と社内向けカスタムツール開発の組み合わせ方の参考になる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://openai.com/business/customer-stories/abundance-wealth-counselors" target="_blank" rel="noopener noreferrer" title="How a small wealth firm puts ChatGPT, Codex, and dots to work">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">2. ローカル・オープンAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13550〜b13555公開、OpenCLのAdreno 850修正・演算融合とCUDA最適化を実施<span class="date-pill">(12/21)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> b13550〜b13555ではOpenCL向けにAdreno 850の新ドライバ表記でq4_0 MUL_MATが異常終了する不具合の修正と、残差加算とrms_norm*wの融合（レイヤーあたり2ディスパッチ削減）を実装した。あわせてCUDAでのIQ2_Sロード時Q8_0再量子化、MMVQカーネル起動の簡素化、Hexagonツールチェーンマニフェスト対応も行われた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Qualcomm Adreno 850端末でのOpenCL推論の安定化と速度向上、およびCUDA環境での低ビット量子化モデルの推論効率改善に寄与する。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13555" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13555">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">datasette.ioのシステム構成とMacWhisper・Claude Codeによる文字起こし自動化を公開<span class="date-pill">(12/20)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> datasette.ioおよびアドベントカレンダーがBaked Dataアーキテクチャに基づくDatasette上で稼働している構成が解説された。動画の文字起こしページ生成にはローカル音声認識ツールのMacWhisperとClaude Codeを組み合わせて活用している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローカル音声文字起こしとAIコーディング支援を組み合わせた軽量コンテンツ公開パイプラインの実装例として有用である。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/19/datasette-io" target="_blank" rel="noopener noreferrer" title="How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) ">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">WebAssembly/Pyodide向けストリーミングJSONパーサー「ijson-pyodide 3.6.0.post1」公開<span class="date-pill">(12/19)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> PyPIにWebAssembly/Pyodide向けホイールが存在しなかったPythonライブラリijsonの暫定パッケージとしてijson-pyodide 3.6.0.post1が公開された。pyproject.tomlでemscripten環境を指定することでブラウザ上でも利用可能となる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Pyodideを用いたクライアントサイドのローカルデータ処理・AI周辺ツールにおける大容量JSON解析が容易になる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/18/ijson-pyodide" target="_blank" rel="noopener noreferrer" title="ijson-pyodide 3.6.0.post1">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">3. 横断・エコシステム</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">ProwlerのLighthouse AI機能に認可欠如の脆弱性（CVE-2026-155368）、LLM・Bedrockキー流出の恐れ<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Prowler 5.8.0〜5.55.0のLighthouse AIビューセットにおいてrequired_permissionsが未宣言となる認可欠如の脆弱性（CVE-2026-155368）が報告された。最小権限の認証済みテナントメンバーでも復号済みLLM APIキーやBedrock AWSキーを取得でき、プロバイダのbase_urlを攻撃者サーバーへ変更可能となる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Prowlerを利用している環境では、バージョン確認とパッチ適用状況の検証およびLLM・AWS認証情報のローテーション可否の確認が急務となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-155368" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-155368">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">エディオンなんば本店、人型ロボット2体による接客・商品説明の実証実験を開始<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> エディオンは12月19日よりエディオンなんば本店にて、ヒューマノイドロボット2体が館内案内や商品説明を担当する店頭実証実験を開始した。あわせて最新のAI家電やコミュニケーションロボットを集めた体験コーナーも新設している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 商業店舗の接客現場におけるフィジカルAI・人型ロボットの実運用課題を見極める先行事例となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2166008.html" target="_blank" rel="noopener noreferrer" title="エディオンなんば本店、人型ロボットで接客実証 2体が商品説明や館内案内を担当、AI製品の体験コーナーも新設">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Metanomaly、男女特化モードを搭載したアニメ調AI創作ツール「Tsubaki 3.5」を公開<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AI二次元創作プラットフォームPixAIを運営するMetanomalyは、アニメ調オールインワンAI創作ツールの新モデル「Tsubaki 3.5」を公開した。新たに男女特化モードを備え、キャラクター表現の品質向上を図っている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 二次元イラスト制作ワークフローにおける属性特化型モデルの表現力向上の動向を把握できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2166063.html" target="_blank" rel="noopener noreferrer" title="アニメ調AI創作ツール「Tsubaki 3.5」公開。男女特化モードでキャラクター表現が向上">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Google、日本の子ども向けAI安全教育支援で資金提供や無料教材公開など3施策を発表<span class="date-pill">(12/18)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Googleは日本の子ども・青少年およびその家族による安全なデジタル・AI活用を支援する3つの新たな取り組みを発表した。資金支援や無料教材の公開などを通じてリテラシー教育を強化する。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 国内における若年層向けのAI安全ガイドライン・教育教材整備の動向として把握しておきたい。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2166168.html" target="_blank" rel="noopener noreferrer" title="Google、日本の子ども向けAI安全教育を強化。資金支援や無料教材公開など3施策を発表">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+
+    <footer>
+      <span>最終ビルド: 2026-12-21 06:01 JST</span>
+      <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
+    </footer>
+  </div>
+
+  
+</body>
+</html>

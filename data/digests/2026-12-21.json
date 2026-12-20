@@ -1,0 +1,185 @@
+{
+  "date_jst": "2026-12-21",
+  "highlights": [
+    "クラウドセキュリティツールProwler（5.8.0〜5.55.0）のLighthouse AI機能に認可欠如の脆弱性（CVE-2026-155368）が公開され、LLM APIキーやBedrock AWSキー流出の恐れがあるため早急な確認が求められる。",
+    "llama.cppがb13550〜b13555を連続公開し、OpenCLのAdreno 850クラッシュ修正やカーネル融合、CUDAでのIQ2_S再量子化など推論基盤の最適化が進展。",
+    "OpenAIのChatGPT・Codex・dots業務自動化事例やAWSのKiro導入事例など、エージェント・生成AIの現場定着事例に加え、店頭での人型ロボット接客実証も開始された。"
+  ],
+  "items": [
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "ProwlerのLighthouse AI機能に認可欠如の脆弱性（CVE-2026-155368）、LLM・Bedrockキー流出の恐れ",
+      "published_mmdd": "12/18",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Prowler 5.8.0〜5.55.0のLighthouse AIビューセットにおいてrequired_permissionsが未宣言となる認可欠如の脆弱性（CVE-2026-155368）が報告された。最小権限の認証済みテナントメンバーでも復号済みLLM APIキーやBedrock AWSキーを取得でき、プロバイダのbase_urlを攻撃者サーバーへ変更可能となる。",
+      "impact": "Prowlerを利用している環境では、バージョン確認とパッチ適用状況の検証およびLLM・AWS認証情報のローテーション可否の確認が急務となる。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-155368",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155368"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Amazon OpenSearch Service最適化エンジンの内部構造をAWSが解説",
+      "published_mmdd": "12/20",
+      "tags": [
+        "基盤",
+        "性能"
+      ],
+      "summary": "Amazon OpenSearch Service最適化エンジンにおいて、ドキュメントをParquetファイルとLuceneインデックスの双方に保存し、カラムナ分析と全文検索を単一クエリで処理する内部構造を解説した。インデックス作成や分散集計からAmazon S3 TablesのApache Icebergテーブル連携までのデータフローを詳述している。",
+      "impact": "ログ分析と全文検索を統合するアーキテクチャ設計やS3 Tables連携のコスト・性能最適化の参考になる。",
+      "pharmacy_perspective": null,
+      "source_title": "Amazon OpenSearch Service 最適化エンジンの内部構造",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/inside-the-amazon-opensearch-service-optimized-engine"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Google、エージェント時代に向けた2026年のAI研究総括を公開",
+      "published_mmdd": "12/19",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "Googleはエージェント時代に向けた2026年の主要研究ブレークスルーを振り返る総括記事を公開した。Gemini NeonやGemma 4をはじめとするモデル群やロボティクス研究の成果を紹介している。",
+      "impact": "Googleの2026年におけるエージェント基盤およびオープン・クローズド双方のモデル展開の全体像を把握できる。",
+      "pharmacy_perspective": null,
+      "source_title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "CUUSOO SYSTEM、学生インターン採用でWorking BackwardsとAWS Kiroを活用",
+      "published_mmdd": "12/18",
+      "tags": [
+        "基盤",
+        "新機能"
+      ],
+      "summary": "CUUSOO SYSTEMとAWSジャパンは、学生インターン採用においてWorking Backwards手法とAWSのAI開発環境Kiroを組み合わせた共同事例を公開した。顧客起点のサービスデザインからプロトタイピングまでを短期間で実践できる体制を構築したとしている。",
+      "impact": "仕様駆動やプロトタイピングを伴う短期開発・育成プログラムへのKiro導入の参考事例となる。",
+      "pharmacy_perspective": null,
+      "source_title": "顧客起点のサービスデザインからプロトタイピングまでを、短期間で実践できる形に ― CUUSOO SYSTEMの学生インターン採用でのWorking Backwards × Kiro活用",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/ai-case-study-cuusoo-system"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI、中小資産運用会社におけるChatGPT・Codex・dotsの導入事例を公開",
+      "published_mmdd": "12/18",
+      "tags": [
+        "新機能",
+        "コスト"
+      ],
+      "summary": "OpenAIは、小規模な資産運用会社Abundance Wealth CounselorsがChatGPT、Codex、dotsを活用して書類作成業務を自動化した事例を公表した。カスタムツールの内製や問題の事前検知にもAIを組み込み、実務負荷を軽減している。",
+      "impact": "少数精鋭組織における定型事務の自動化と社内向けカスタムツール開発の組み合わせ方の参考になる。",
+      "pharmacy_perspective": null,
+      "source_title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "source_url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13550〜b13555公開、OpenCLのAdreno 850修正・演算融合とCUDA最適化を実施",
+      "published_mmdd": "12/21",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "b13550〜b13555ではOpenCL向けにAdreno 850の新ドライバ表記でq4_0 MUL_MATが異常終了する不具合の修正と、残差加算とrms_norm*wの融合（レイヤーあたり2ディスパッチ削減）を実装した。あわせてCUDAでのIQ2_Sロード時Q8_0再量子化、MMVQカーネル起動の簡素化、Hexagonツールチェーンマニフェスト対応も行われた。",
+      "impact": "Qualcomm Adreno 850端末でのOpenCL推論の安定化と速度向上、およびCUDA環境での低ビット量子化モデルの推論効率改善に寄与する。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13555",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13555"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "datasette.ioのシステム構成とMacWhisper・Claude Codeによる文字起こし自動化を公開",
+      "published_mmdd": "12/20",
+      "tags": [
+        "基盤",
+        "新機能"
+      ],
+      "summary": "datasette.ioおよびアドベントカレンダーがBaked Dataアーキテクチャに基づくDatasette上で稼働している構成が解説された。動画の文字起こしページ生成にはローカル音声認識ツールのMacWhisperとClaude Codeを組み合わせて活用している。",
+      "impact": "ローカル音声文字起こしとAIコーディング支援を組み合わせた軽量コンテンツ公開パイプラインの実装例として有用である。",
+      "pharmacy_perspective": null,
+      "source_title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) ",
+      "source_url": "https://simonwillison.net/2026/Dec/19/datasette-io"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "WebAssembly/Pyodide向けストリーミングJSONパーサー「ijson-pyodide 3.6.0.post1」公開",
+      "published_mmdd": "12/19",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "PyPIにWebAssembly/Pyodide向けホイールが存在しなかったPythonライブラリijsonの暫定パッケージとしてijson-pyodide 3.6.0.post1が公開された。pyproject.tomlでemscripten環境を指定することでブラウザ上でも利用可能となる。",
+      "impact": "Pyodideを用いたクライアントサイドのローカルデータ処理・AI周辺ツールにおける大容量JSON解析が容易になる。",
+      "pharmacy_perspective": null,
+      "source_title": "ijson-pyodide 3.6.0.post1",
+      "source_url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "エディオンなんば本店、人型ロボット2体による接客・商品説明の実証実験を開始",
+      "published_mmdd": "12/18",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "エディオンは12月19日よりエディオンなんば本店にて、ヒューマノイドロボット2体が館内案内や商品説明を担当する店頭実証実験を開始した。あわせて最新のAI家電やコミュニケーションロボットを集めた体験コーナーも新設している。",
+      "impact": "商業店舗の接客現場におけるフィジカルAI・人型ロボットの実運用課題を見極める先行事例となる。",
+      "pharmacy_perspective": null,
+      "source_title": "エディオンなんば本店、人型ロボットで接客実証 2体が商品説明や館内案内を担当、AI製品の体験コーナーも新設",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166008.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Metanomaly、男女特化モードを搭載したアニメ調AI創作ツール「Tsubaki 3.5」を公開",
+      "published_mmdd": "12/18",
+      "tags": [
+        "新機能",
+        "性能"
+      ],
+      "summary": "AI二次元創作プラットフォームPixAIを運営するMetanomalyは、アニメ調オールインワンAI創作ツールの新モデル「Tsubaki 3.5」を公開した。新たに男女特化モードを備え、キャラクター表現の品質向上を図っている。",
+      "impact": "二次元イラスト制作ワークフローにおける属性特化型モデルの表現力向上の動向を把握できる。",
+      "pharmacy_perspective": null,
+      "source_title": "アニメ調AI創作ツール「Tsubaki 3.5」公開。男女特化モードでキャラクター表現が向上",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166063.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Google、日本の子ども向けAI安全教育支援で資金提供や無料教材公開など3施策を発表",
+      "published_mmdd": "12/18",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Googleは日本の子ども・青少年およびその家族による安全なデジタル・AI活用を支援する3つの新たな取り組みを発表した。資金支援や無料教材の公開などを通じてリテラシー教育を強化する。",
+      "impact": "国内における若年層向けのAI安全ガイドライン・教育教材整備の動向として把握しておきたい。",
+      "pharmacy_perspective": null,
+      "source_title": "Google、日本の子ども向けAI安全教育を強化。資金支援や無料教材公開など3施策を発表",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166168.html"
+    }
+  ],
+  "excluded_count": 72,
+  "merged_count": 4
+}
