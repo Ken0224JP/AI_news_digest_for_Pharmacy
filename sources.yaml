@@ -52,6 +52,10 @@ rss_feeds:
     category_hint: "医療・薬局DX"
     url: "https://www.mhlw.go.jp/stf/news.rdf"
     keywords: ["医療DX", "電子処方箋", "薬局", "薬剤師", "AI", "人工知能", "安全管理", "ガイドライン"]
+  - name: "デジタル庁 新着情報"
+    category_hint: "医療・薬局DX"
+    url: "https://www.digital.go.jp/rss/news.xml"
+    keywords: ["医療", "薬局", "薬剤師", "電子処方箋", "マイナ保険証", "健康保険証", "PMH", "Public Medical Hub", "AI", "人工知能", "ガバメントAI"]
   - name: "調剤薬局・医療生成AI (Google News)"
     category_hint: "医療・薬局DX"
     url: "https://news.google.com/rss/search?q=(%E8%AA%BF%E5%89%A4%E8%96%AC%E5%B1%80+OR+%E8%96%AC%E5%89%A4%E5%B8%AB+OR+%E5%8C%BB%E7%99%82DX)+(%E7%94%9F%E6%88%90AI+OR+AI)&hl=ja&gl=JP&ceid=JP:ja"
