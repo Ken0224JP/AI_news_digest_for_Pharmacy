@@ -1,0 +1,306 @@
+{
+  "date_jst": "2026-12-22",
+  "highlights": [
+    "Anthropicがコーディング・分析・設計性能を高めた「Claude Opus 5.6」「Sonnet 5.6」を価格据え置きで公開し、CAD出力可能な「3D Builds」や悪用防止を強化した憲章改定・アライメント報告を同時発表",
+    "OpenAIが未公開モデル「GPT-Ada」のテスト協力募集とチップ設計・コード生成ベンチマーク、ならびに脆弱性調査特化モデル「GPT-6.2 Cyber」を発表",
+    "ローカル推論ではLiquidAIがDFlash2により「LFM3」をPC・スマホ上で最大4.5倍高速化し、llama.cppでもApple SiliconのMoEメモリ計算修正やQwen3-ASRの言語指定対応を実施",
+    "Protonが75言語対応・データ非保持・学習利用なしのプライバシー重視AI翻訳を開始し、国内業務や要配慮情報の取り扱いにおける安全な選択肢が拡大"
+  ],
+  "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Anthropic、「Claude Opus 5.6」「Sonnet 5.6」を価格据え置きで公開――CAD出力可能な3D Buildsを追加",
+      "published_mmdd": "12/22",
+      "tags": [
+        "性能",
+        "新機能"
+      ],
+      "summary": "Anthropicは前世代から約3か月ぶりとなる「Claude Opus 5.6」と「Claude Sonnet 5.6」を公開し、コーディング・分析・設計能力の向上と高リスク領域のセーフガード強化を打ち出した。価格は従来モデルと同水準に据え置かれ、スタンドアロンCADソフトへ出力できる3Dモデル編集・共有Artifact機能「3D Builds」を搭載する。",
+      "impact": "同価格帯で設計・開発タスクの精度向上が見込め、CAD連携を含む業務ワークフローの検証価値が高い。",
+      "pharmacy_perspective": null,
+      "source_title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them \"much more intelligent\" for coding, analysis, and design, priced the same as their predecessors",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "OpenAI、脆弱性調査・バイナリ解析特化モデル「GPT-6.2 Cyber」をDaybreakで先行提供",
+      "published_mmdd": "12/21",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "OpenAIは脆弱性研究およびバイナリのリバースエンジニアリング向けに特化した最新サイバーセキュリティモデル「GPT-6.2 Cyber」を発表した。アクセス制限付きのプログラム「Daybreak Red」を通じて先行提供が開始される。",
+      "impact": "攻撃・防御双方のセキュリティ検証能力が引き上がるため、組織側の脆弱性トリアージや防衛体制の見直しが求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "OpenAI、未公開モデル「GPT-Ada」のベンチマーク公開と外部パートナー募集を開始",
+      "published_mmdd": "12/22",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "OpenAIは強力な未公開モデル「GPT-Ada」の検証に向けた協力パートナーを募集するとともに、Voyager系ベンチマークの結果を公開した。チップ設計テストGDPxで37.1（Claude Fable 5.2は15.6）を記録し、Higgsfieldのcode-to-videoベンチマークでも首位を獲得した。",
+      "impact": "半導体設計や動画コード生成など高度な専門タスクにおけるフロンティアモデルの性能到達点を把握する重要な指標となる。",
+      "pharmacy_perspective": null,
+      "source_title": "OpenAI says GPT-Ada scored 37.1 on GDPx's chip design tests vs. 15.6 for Claude Fable 5.2 and topped Higgsfield's new code-to-video benchmark",
+      "source_url": "https://openai.com/index/voyager"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Anthropic、AIエージェントの悪用や無許可の行動を防ぐため「Claudeの憲章」を改定",
+      "published_mmdd": "12/22",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "AnthropicはClaudeの基本指針（憲章）を改定し、無許可の行動や有害な振る舞いを抑止する新たなセーフガードを追加した。改定内容には、承認されたチャネル以外で不正行為を外部へ暴露することを抑制する指針も含まれる。",
+      "impact": "自律型AIエージェントの権限拡大に伴い、開発者はモデルの自己判断による想定外のエスカレーションや外部送信リスクの仕様を確認する必要がある。",
+      "pharmacy_perspective": null,
+      "source_title": "Anthropic updates Claude's constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels",
+      "source_url": "https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "LiquidAI、「LFM3」をDFlash2ドラフター併用でノートPC・スマホ上で最大4.5倍高速化",
+      "published_mmdd": "12/22",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "LiquidAIはHugging Face公式ブログにて、エッジ向けモデル「LFM3」にDFlash2ドラフターを組み合わせることで、ノートPCおよびスマートフォン上での推論速度を最大4.5倍に引き上げる手法を公開した。",
+      "impact": "投機的デコーディング等の軽量化技術により、クラウドAPIに依存しないオンデバイスAIの実用的な応答速度が一段と向上する。",
+      "pharmacy_perspective": null,
+      "source_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "llama.cpp b13578〜b13583公開――Apple MoEメモリ計測修正とQwen3-ASR言語指定に対応",
+      "published_mmdd": "12/22",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "llama.cppの連続アップデート（b13578〜b13583）では、Apple環境（macOS/iOS）のMoEキャッシュにおける投機的ページの二重計上を防ぎダイレクトI/O閾値の遅延を解消したほか、DFlash2の冗長コピー削減やVulkan BF16行列積修正を実施した。さらにサーバーAPIの`/v1/audio/transcriptions`で「Qwen3-ASR」の言語指定に対応し、Muse Glimmer/Spark向けパーサーも追加された。",
+      "impact": "ローカルLLMのApple Silicon環境でのメモリ安定性と、ローカル音声文字起こしAPIの実用性が同時に向上する。",
+      "pharmacy_perspective": "クラウドへ音声データを送信せずにローカル環境で高精度な日本語音声文字起こしや推論を運用する際の技術的安定性が高まる。",
+      "source_title": "ggml-org/llama.cpp b13583",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13583"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "Proton、75言語対応・データ非保持・学習利用なしのプライバシー重視AI翻訳を開始",
+      "published_mmdd": "12/22",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "ProtonはGoogle翻訳に対抗するAI翻訳サービスを発表し、75言語におけるテキスト・画像・ドキュメントの翻訳に対応した。ユーザーコンテンツの保持やAIモデルの学習への二次利用を行わないプライバシー重視の設計を特徴とする。",
+      "impact": "機密文書や個人情報を扱う業務環境において、学習利用リスクを排除したクラウド翻訳の有力な選択肢となる。",
+      "pharmacy_perspective": "訪日外国人患者の問診票・薬袋・服薬指導文書など要配慮個人情報を含む資料を扱う際の安全な翻訳ツール候補として検討できる。",
+      "source_title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Anthropic、事前学習データ選別や強化学習を含むClaudeのアライメント手法・評価報告を公開",
+      "published_mmdd": "12/22",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "AnthropicはClaudeに安全な振る舞いと指示追従性を学習させるアライメント工程に関する2本の技術レポートを公開した。事前学習データからの不整合例のフィルタリングや、強化学習（RL）による安全行動への報酬付けなどの介入手法を詳述している。",
+      "impact": "エンタープライズ利用においてモデル側の安全性担保プロセスや評価基準を監査する際の参考資料となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL",
+      "source_url": "https://www.anthropic.com/research/aligning-claude"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Anthropic、Pro・Max・Team等の有料プランで1月3日までClaudeの利用枠を2倍に拡大",
+      "published_mmdd": "12/22",
+      "tags": [
+        "コスト"
+      ],
+      "summary": "Anthropicは2026年12月21日11時（PT）から2027年1月3日16時（PT）までの期間、Pro、Max、Ultra、Team、およびシート課金Enterpriseプランの利用上限を2倍に設定した。既存契約者に対しては利用制限のリセットも併せて実施される。",
+      "impact": "年末年始期間における新モデル「Claude 5.6」系の集中検証やバッチ的なプロトタイピングを低コストで進めやすい。",
+      "pharmacy_perspective": null,
+      "source_title": "Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset",
+      "source_url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI、「GPT-Ada」による理論物理学の計算支援と2週間でのゲーム2作品開発事例を公開",
+      "published_mmdd": "12/21",
+      "tags": [
+        "性能"
+      ],
+      "summary": "OpenAIは未公開モデル「GPT-Ada」の応用事例として、加速膨張宇宙のモデル化や標準模型のリアルタイムシミュレーションに迫る物理学プレプリント2本での活用を報告した。また、同モデルを用いて「CRITTERZ」の翻案と新規ゲーム「Bite Size Town」の計2作品を2週間で構築した事例も公開した。",
+      "impact": "長期研究やフルスタックのソフトウェア制作において、自律性の高い最新モデルが開発リードタイムを大幅に圧縮し得ることを示している。",
+      "pharmacy_perspective": null,
+      "source_title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source_url": "https://openai.com/index/gpt-ada-physics"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI、パープレキシティを用いたAI能力の上限規制案を提示――研究者からは盲点の指摘も",
+      "published_mmdd": "12/21",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "OpenAIはフロンティアAIモデルの能力を正確に計測し、開発や展開の速度制限（スピードリミット）に「パープレキシティ」を活用できるとの見解を示した。一方で外部の研究者からは、単一指標での能力評価には盲点があるとの懸念が挙げられている。",
+      "impact": "モデルの安全ゲート設計において、確率的指標だけでなく多面的なタスク評価を組み合わせる必要性を再認識させる議論である。",
+      "pharmacy_perspective": null,
+      "source_title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "NVIDIA、Isaac SimとJetson Orin Nanoでのロボット「Microduck」のエージェント制御を解説",
+      "published_mmdd": "12/22",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "NVIDIAはHugging Faceブログにて、シミュレーション環境「Isaac Sim」とエッジAI基盤「Jetson Orin Nano」を用い、プロンプトからロボット「Microduck」の動作を自律制御するエージェント構成を公開した。",
+      "impact": "小型エッジデバイス上でVLMやエージェントを動かして物理機器を制御するフィジカルAIの実装リファレンスとして有用である。",
+      "pharmacy_perspective": null,
+      "source_title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Earendil、オープンソースAIハーネス「Pi」からエージェント共有空間「Pi Roam」を公開",
+      "published_mmdd": "12/22",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "オープンソースのAIモデルハーネス「Pi」を開発するEarendilは、2,500万ドルのシード資金調達と併せて、複数ユーザーがAIエージェントを構築・共有・実行できるオープンソースのエージェントOS「Pi Roam」を発表した。",
+      "impact": "オープンなエージェント実行環境の共有基盤が整うことで、チーム単位でのエージェント運用や再利用の検証が進みやすくなる。",
+      "pharmacy_perspective": null,
+      "source_title": "Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents",
+      "source_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Datasette向けファイル管理プラグイン「Datasette Files」が公開",
+      "published_mmdd": "12/22",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "Datasetteにファイル保存・管理機能を追加するプラグイン「datasette-files」が公開された。BLOBテーブル、ローカルファイルシステム、またはS3等のオブジェクトストレージにファイルを格納し、既存行への添付や一括アップロードによるテーブル自動生成、ブラウザ上でのプレビューが可能となる。",
+      "impact": "軽量なローカル・セルフホスト型の業務データ管理基盤において、非構造化ファイルと構造化データの紐付けが容易になる。",
+      "pharmacy_perspective": null,
+      "source_title": "Datasette Files (Datasette Advent Day 21)",
+      "source_url": "https://simonwillison.net/2026/Dec/21/datasette-files"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Google DeepMindの解釈可能性研究者Neel Nanda氏が開発ペースへの懸念から退社",
+      "published_mmdd": "12/22",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Google DeepMindの解釈可能性研究者Neel Nanda氏が、フロンティアAIの急速な進展に対する懸念から辞職した。同氏は既存の安全メカニズムが陳腐化するリスクを指摘し、政府の介入による開発ペースの減速を求めている。",
+      "impact": "主要AIラボ内での安全性研究者の離脱が続いており、今後のフロンティアモデル開発に対する規制圧力の高まりが注視される。",
+      "pharmacy_perspective": null,
+      "source_title": "Another AI employee leaves Google over frontier pacing concerns",
+      "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Google、AI検索とトラフィック減少に言及したCloudブログ記事を削除し「編集上の過失」と説明",
+      "published_mmdd": "12/22",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "GoogleはAI検索とWebトラフィック減少に言及したGoogle Cloud公式ブログ記事を削除したことについて「編集上の過失」であったと説明した。削除された記事は枠組みが広範すぎ、検索チームの公式見解を反映していなかったとしている。",
+      "impact": "AIオーバービュー等の検索機能による送客への影響に関し、ベンダー公式情報の発信方針にも揺らぎがある点に留意が必要である。",
+      "pharmacy_perspective": null,
+      "source_title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "source_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "NVIDIAのJensen Huang CEO、年末社内メモで監視強化と「オープンかつ安全なAI」の推進を表明",
+      "published_mmdd": "12/22",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "NVIDIAのJensen Huang CEOは従業員向けの年末メモにおいて、中国情報機関を巡る不祥事を受けてより厳格な監視体制を敷くことを約束した。同時に政策立案者と連携して「AIをオープンかつ安全に保つ」姿勢を強調しつつ、AI分野での主導権維持を呼びかけた。",
+      "impact": "半導体輸出規制やインテリジェンス問題が厳格化する中、NVIDIAのガバナンス強化とオープン戦略の両立方針が供給網に影響を与える。",
+      "pharmacy_perspective": null,
+      "source_title": "In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says \"we will work with policymakers to keep AI both open and safe\"",
+      "source_url": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html?unlocked_article_code=1.ZlE.3gFs.1ogv_HWjp8HR&smid=url-share"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Micro1、AIコーディングエージェント「OpenHands」を1億ドル超で買収合意",
+      "published_mmdd": "12/22",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "AI学習データスタートアップのMicro1は、自律型AIコーディングエージェントを手掛けるOpenHandsを1億ドル超で買収することに合意した。対価の大部分は株式で支払われ、この取引におけるMicro1の評価額は80億ドルとなる。",
+      "impact": "データ供給企業とエージェント開発企業の垂直統合が進み、コーディングエージェント向け学習環境・ベンチマーク基盤の競争が加速する。",
+      "pharmacy_perspective": null,
+      "source_title": "AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B",
+      "source_url": "https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Amazon、AIエージェント「Instinct」とショッピング連携――決済はAlexa経由に限定",
+      "published_mmdd": "12/21",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "外部AIエージェントによる自動買い物を阻止してきたAmazonが、AIエージェント「Instinct」との商業連携で合意した。Instinct上でAmazonの商品を閲覧できる一方、最終的な決済（チェックアウト）にはAlexaの利用を必須とする枠組みとなっている。",
+      "impact": "ECプラットフォーム側がエージェントコマースを受け入れつつも、決済導線や顧客接点を自社エコシステム内に留める設計モデルを示している。",
+      "pharmacy_perspective": null,
+      "source_title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "source_url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out"
+    }
+  ],
+  "excluded_count": 66,
+  "merged_count": 12
+}

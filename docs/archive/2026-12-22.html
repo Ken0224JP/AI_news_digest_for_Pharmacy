@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIニュースダイジェスト (2026-12-22 JST)</title>
+  
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../assets/style.css?v=202612220601" />
+  <script src="../assets/theme.js?v=202612220601"></script>
+  <script src="../assets/push.js?v=202612220601" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">AI Technology &amp; Pharmacy DX Daily Digest</h1>
+      <nav class="view-switcher" aria-label="表示切替">
+        <a class="switch-tab " href="../index.html" >最新号</a>
+        <a class="switch-tab" href="../search.html">過去記事検索</a>
+      </nav>
+    </div>
+
+    <div class="settings-wrap" id="settings-wrap">
+      <button
+        type="button"
+        class="settings-btn"
+        id="settings-btn"
+        aria-label="設定を開く"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-controls="settings-menu"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      </button>
+
+      <div class="settings-menu" id="settings-menu" role="menu">
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="theme-toggle">テーマ</label>
+            <span class="settings-sub" id="theme-status-text">ライトモード</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="theme-toggle" aria-label="ダークテーマの切り替え" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="notify-toggle">通知オン/オフ</label>
+            <span class="settings-sub" id="notify-status-text">確認中...</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="notify-toggle" aria-label="通知オン/オフ" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="meta-bar">
+      アーカイブ: 2026-12-22 JST / 掲載: 19件 / 除外: 66件（重複統合: 12件）
+    </div>
+
+    <section class="highlights">
+      <h2>今日のハイライト</h2>
+      <ul>
+        
+        <li>Anthropicがコーディング・分析・設計性能を高めた「Claude Opus 5.6」「Sonnet 5.6」を価格据え置きで公開し、CAD出力可能な「3D Builds」や悪用防止を強化した憲章改定・アライメント報告を同時発表</li>
+        
+        <li>OpenAIが未公開モデル「GPT-Ada」のテスト協力募集とチップ設計・コード生成ベンチマーク、ならびに脆弱性調査特化モデル「GPT-6.2 Cyber」を発表</li>
+        
+        <li>ローカル推論ではLiquidAIがDFlash2により「LFM3」をPC・スマホ上で最大4.5倍高速化し、llama.cppでもApple SiliconのMoEメモリ計算修正やQwen3-ASRの言語指定対応を実施</li>
+        
+        <li>Protonが75言語対応・データ非保持・学習利用なしのプライバシー重視AI翻訳を開始し、国内業務や要配慮情報の取り扱いにおける安全な選択肢が拡大</li>
+        
+      </ul>
+    </section>
+
+    
+    <section class="category-block">
+      <h2 class="section-title">1. 企業・クローズドAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropic、「Claude Opus 5.6」「Sonnet 5.6」を価格据え置きで公開――CAD出力可能な3D Buildsを追加<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Anthropicは前世代から約3か月ぶりとなる「Claude Opus 5.6」と「Claude Sonnet 5.6」を公開し、コーディング・分析・設計能力の向上と高リスク領域のセーフガード強化を打ち出した。価格は従来モデルと同水準に据え置かれ、スタンドアロンCADソフトへ出力できる3Dモデル編集・共有Artifact機能「3D Builds」を搭載する。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 同価格帯で設計・開発タスクの精度向上が見込め、CAD連携を含む業務ワークフローの検証価値が高い。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6" target="_blank" rel="noopener noreferrer" title="Anthropic releases Claude Opus 5.6 and Sonnet 5.6, calling them "much more intelligent" for coding, analysis, and design, priced the same as their predecessors">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI、脆弱性調査・バイナリ解析特化モデル「GPT-6.2 Cyber」をDaybreakで先行提供<span class="date-pill">(12/21)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OpenAIは脆弱性研究およびバイナリのリバースエンジニアリング向けに特化した最新サイバーセキュリティモデル「GPT-6.2 Cyber」を発表した。アクセス制限付きのプログラム「Daybreak Red」を通じて先行提供が開始される。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 攻撃・防御双方のセキュリティ検証能力が引き上がるため、組織側の脆弱性トリアージや防衛体制の見直しが求められる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://openai.com/index/introducing-gpt-6-2-cyber" target="_blank" rel="noopener noreferrer" title="Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI、未公開モデル「GPT-Ada」のベンチマーク公開と外部パートナー募集を開始<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OpenAIは強力な未公開モデル「GPT-Ada」の検証に向けた協力パートナーを募集するとともに、Voyager系ベンチマークの結果を公開した。チップ設計テストGDPxで37.1（Claude Fable 5.2は15.6）を記録し、Higgsfieldのcode-to-videoベンチマークでも首位を獲得した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 半導体設計や動画コード生成など高度な専門タスクにおけるフロンティアモデルの性能到達点を把握する重要な指標となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://openai.com/index/voyager" target="_blank" rel="noopener noreferrer" title="OpenAI says GPT-Ada scored 37.1 on GDPx's chip design tests vs. 15.6 for Claude Fable 5.2 and topped Higgsfield's new code-to-video benchmark">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropic、AIエージェントの悪用や無許可の行動を防ぐため「Claudeの憲章」を改定<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AnthropicはClaudeの基本指針（憲章）を改定し、無許可の行動や有害な振る舞いを抑止する新たなセーフガードを追加した。改定内容には、承認されたチャネル以外で不正行為を外部へ暴露することを抑制する指針も含まれる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 自律型AIエージェントの権限拡大に伴い、開発者はモデルの自己判断による想定外のエスカレーションや外部送信リスクの仕様を確認する必要がある。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21" target="_blank" rel="noopener noreferrer" title="Anthropic updates Claude's constitution to add safeguards against misuse, including discouraging it from exposing wrongdoing outside approved channels">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropic、事前学習データ選別や強化学習を含むClaudeのアライメント手法・評価報告を公開<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AnthropicはClaudeに安全な振る舞いと指示追従性を学習させるアライメント工程に関する2本の技術レポートを公開した。事前学習データからの不整合例のフィルタリングや、強化学習（RL）による安全行動への報酬付けなどの介入手法を詳述している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> エンタープライズ利用においてモデル側の安全性担保プロセスや評価基準を監査する際の参考資料となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.anthropic.com/research/aligning-claude" target="_blank" rel="noopener noreferrer" title="Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropic、Pro・Max・Team等の有料プランで1月3日までClaudeの利用枠を2倍に拡大<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Anthropicは2026年12月21日11時（PT）から2027年1月3日16時（PT）までの期間、Pro、Max、Ultra、Team、およびシート課金Enterpriseプランの利用上限を2倍に設定した。既存契約者に対しては利用制限のリセットも併せて実施される。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 年末年始期間における新モデル「Claude 5.6」系の集中検証やバッチ的なプロトタイピングを低コストで進めやすい。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener noreferrer" title="Anthropic doubles Claude usage for Pro, Max, Ultra, Team, and seat-based Enterprise plans until January 3, and gives existing subscribers a usage limit reset">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI、「GPT-Ada」による理論物理学の計算支援と2週間でのゲーム2作品開発事例を公開<span class="date-pill">(12/21)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OpenAIは未公開モデル「GPT-Ada」の応用事例として、加速膨張宇宙のモデル化や標準模型のリアルタイムシミュレーションに迫る物理学プレプリント2本での活用を報告した。また、同モデルを用いて「CRITTERZ」の翻案と新規ゲーム「Bite Size Town」の計2作品を2週間で構築した事例も公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 長期研究やフルスタックのソフトウェア制作において、自律性の高い最新モデルが開発リードタイムを大幅に圧縮し得ることを示している。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://openai.com/index/gpt-ada-physics" target="_blank" rel="noopener noreferrer" title="GPT-Ada helps physicists make progress on decades-old problems">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI、パープレキシティを用いたAI能力の上限規制案を提示――研究者からは盲点の指摘も<span class="date-pill">(12/21)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OpenAIはフロンティアAIモデルの能力を正確に計測し、開発や展開の速度制限（スピードリミット）に「パープレキシティ」を活用できるとの見解を示した。一方で外部の研究者からは、単一指標での能力評価には盲点があるとの懸念が挙げられている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> モデルの安全ゲート設計において、確率的指標だけでなく多面的なタスク評価を組み合わせる必要性を再認識させる議論である。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots" target="_blank" rel="noopener noreferrer" title="OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">2. ローカル・オープンAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">LiquidAI、「LFM3」をDFlash2ドラフター併用でノートPC・スマホ上で最大4.5倍高速化<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> LiquidAIはHugging Face公式ブログにて、エッジ向けモデル「LFM3」にDFlash2ドラフターを組み合わせることで、ノートPCおよびスマートフォン上での推論速度を最大4.5倍に引き上げる手法を公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 投機的デコーディング等の軽量化技術により、クラウドAPIに依存しないオンデバイスAIの実用的な応答速度が一段と向上する。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2" target="_blank" rel="noopener noreferrer" title="Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13578〜b13583公開――Apple MoEメモリ計測修正とQwen3-ASR言語指定に対応<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> llama.cppの連続アップデート（b13578〜b13583）では、Apple環境（macOS/iOS）のMoEキャッシュにおける投機的ページの二重計上を防ぎダイレクトI/O閾値の遅延を解消したほか、DFlash2の冗長コピー削減やVulkan BF16行列積修正を実施した。さらにサーバーAPIの`/v1/audio/transcriptions`で「Qwen3-ASR」の言語指定に対応し、Muse Glimmer/Spark向けパーサーも追加された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローカルLLMのApple Silicon環境でのメモリ安定性と、ローカル音声文字起こしAPIの実用性が同時に向上する。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> クラウドへ音声データを送信せずにローカル環境で高精度な日本語音声文字起こしや推論を運用する際の技術的安定性が高まる。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13583" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13583">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">NVIDIA、Isaac SimとJetson Orin Nanoでのロボット「Microduck」のエージェント制御を解説<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> NVIDIAはHugging Faceブログにて、シミュレーション環境「Isaac Sim」とエッジAI基盤「Jetson Orin Nano」を用い、プロンプトからロボット「Microduck」の動作を自律制御するエージェント構成を公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 小型エッジデバイス上でVLMやエージェントを動かして物理機器を制御するフィジカルAIの実装リファレンスとして有用である。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck" target="_blank" rel="noopener noreferrer" title="From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Earendil、オープンソースAIハーネス「Pi」からエージェント共有空間「Pi Roam」を公開<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> オープンソースのAIモデルハーネス「Pi」を開発するEarendilは、2,500万ドルのシード資金調達と併せて、複数ユーザーがAIエージェントを構築・共有・実行できるオープンソースのエージェントOS「Pi Roam」を発表した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> オープンなエージェント実行環境の共有基盤が整うことで、チーム単位でのエージェント運用や再利用の検証が進みやすくなる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system" target="_blank" rel="noopener noreferrer" title="Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Datasette向けファイル管理プラグイン「Datasette Files」が公開<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Datasetteにファイル保存・管理機能を追加するプラグイン「datasette-files」が公開された。BLOBテーブル、ローカルファイルシステム、またはS3等のオブジェクトストレージにファイルを格納し、既存行への添付や一括アップロードによるテーブル自動生成、ブラウザ上でのプレビューが可能となる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 軽量なローカル・セルフホスト型の業務データ管理基盤において、非構造化ファイルと構造化データの紐付けが容易になる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/21/datasette-files" target="_blank" rel="noopener noreferrer" title="Datasette Files (Datasette Advent Day 21)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">3. 横断・エコシステム</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Proton、75言語対応・データ非保持・学習利用なしのプライバシー重視AI翻訳を開始<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> ProtonはGoogle翻訳に対抗するAI翻訳サービスを発表し、75言語におけるテキスト・画像・ドキュメントの翻訳に対応した。ユーザーコンテンツの保持やAIモデルの学習への二次利用を行わないプライバシー重視の設計を特徴とする。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 機密文書や個人情報を扱う業務環境において、学習利用リスクを排除したクラウド翻訳の有力な選択肢となる。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 訪日外国人患者の問診票・薬袋・服薬指導文書など要配慮個人情報を含む資料を扱う際の安全な翻訳ツール候補として検討できる。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service" target="_blank" rel="noopener noreferrer" title="Proton takes on Google Translate with a privacy-focused translation service">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Google DeepMindの解釈可能性研究者Neel Nanda氏が開発ペースへの懸念から退社<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Google DeepMindの解釈可能性研究者Neel Nanda氏が、フロンティアAIの急速な進展に対する懸念から辞職した。同氏は既存の安全メカニズムが陳腐化するリスクを指摘し、政府の介入による開発ペースの減速を求めている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 主要AIラボ内での安全性研究者の離脱が続いており、今後のフロンティアモデル開発に対する規制圧力の高まりが注視される。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns" target="_blank" rel="noopener noreferrer" title="Another AI employee leaves Google over frontier pacing concerns">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Google、AI検索とトラフィック減少に言及したCloudブログ記事を削除し「編集上の過失」と説明<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> GoogleはAI検索とWebトラフィック減少に言及したGoogle Cloud公式ブログ記事を削除したことについて「編集上の過失」であったと説明した。削除された記事は枠組みが広範すぎ、検索チームの公式見解を反映していなかったとしている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIオーバービュー等の検索機能による送客への影響に関し、ベンダー公式情報の発信方針にも揺らぎがある点に留意が必要である。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines" target="_blank" rel="noopener noreferrer" title="Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">NVIDIAのJensen Huang CEO、年末社内メモで監視強化と「オープンかつ安全なAI」の推進を表明<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> NVIDIAのJensen Huang CEOは従業員向けの年末メモにおいて、中国情報機関を巡る不祥事を受けてより厳格な監視体制を敷くことを約束した。同時に政策立案者と連携して「AIをオープンかつ安全に保つ」姿勢を強調しつつ、AI分野での主導権維持を呼びかけた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 半導体輸出規制やインテリジェンス問題が厳格化する中、NVIDIAのガバナンス強化とオープン戦略の両立方針が供給網に影響を与える。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html?unlocked_article_code=1.ZlE.3gFs.1ogv_HWjp8HR&smid=url-share" target="_blank" rel="noopener noreferrer" title="In an end-of-the-year note to employees, Jensen Huang promises stricter oversight and says "we will work with policymakers to keep AI both open and safe"">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Micro1、AIコーディングエージェント「OpenHands」を1億ドル超で買収合意<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AI学習データスタートアップのMicro1は、自律型AIコーディングエージェントを手掛けるOpenHandsを1億ドル超で買収することに合意した。対価の大部分は株式で支払われ、この取引におけるMicro1の評価額は80億ドルとなる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> データ供給企業とエージェント開発企業の垂直統合が進み、コーディングエージェント向け学習環境・ベンチマーク基盤の競争が加速する。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.businessinsider.com/micro1-buys-coding-company-openhands-for-100-million-2026-12" target="_blank" rel="noopener noreferrer" title="AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Amazon、AIエージェント「Instinct」とショッピング連携――決済はAlexa経由に限定<span class="date-pill">(12/21)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 外部AIエージェントによる自動買い物を阻止してきたAmazonが、AIエージェント「Instinct」との商業連携で合意した。Instinct上でAmazonの商品を閲覧できる一方、最終的な決済（チェックアウト）にはAlexaの利用を必須とする枠組みとなっている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ECプラットフォーム側がエージェントコマースを受け入れつつも、決済導線や顧客接点を自社エコシステム内に留める設計モデルを示している。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out" target="_blank" rel="noopener noreferrer" title="AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+
+    <footer>
+      <span>最終ビルド: 2026-12-22 06:01 JST</span>
+      <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
+    </footer>
+  </div>
+
+  
+</body>
+</html>
