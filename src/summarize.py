@@ -54,7 +54,7 @@ class NewsItem(BaseModel):
     title: str = Field(description="日本語の簡潔なニュース見出し（日付は含めない）")
     published_mmdd: str = Field(description="JST換算の公開日 MM/DD 形式")
     tags: list[Literal["性能", "新機能", "コスト", "基盤", "規約・安全"]] = Field(
-        min_length=1, max_length=2
+        description="該当するタグを1〜2個選択"
     )
     summary: str = Field(
         description="何が変わったかを1〜2文で具体的に記述（数値・モデル名優先）"
@@ -71,13 +71,9 @@ class NewsItem(BaseModel):
 class DailyDigest(BaseModel):
     date_jst: str = Field(description="YYYY-MM-DD 形式の本日日付（JST）")
     highlights: list[str] = Field(
-        min_length=1,
-        max_length=5,
         description="全体を俯瞰した今日のハイライト（3〜5点）",
     )
     items: list[NewsItem] = Field(
-        min_length=1,
-        max_length=25,
         description="重要度・実務価値の高い15〜22件程度（最大25件）に厳選したニュース一覧",
     )
     excluded_count: int = Field(description="除外基準により省いた件数")
@@ -328,6 +324,8 @@ def generate_digest_with_fallback(
                     ),
                 )
                 digest_obj = DailyDigest.model_validate_json(response.text)
+                if not digest_obj.items:
+                    raise ValueError("生成されたニュース一覧が空です。")
                 print(f"[INFO] 要約成功: {target_model}")
                 return digest_obj
             except (errors.ServerError, errors.ClientError) as exc:
@@ -436,9 +434,14 @@ def main() -> None:
             int(digest_dict.get("excluded_count", 0)) + pre_excluded_count
         )
 
-    # 各カテゴリ内で「要検証」を先頭に並べる
+    # 各カテゴリ内で「要検証」を先頭に並べ、上限件数に収める
     importance_rank = {"要検証": 0, "把握のみ": 1}
     digest_dict["items"].sort(key=lambda x: importance_rank.get(x["importance"], 9))
+    digest_dict["items"] = digest_dict["items"][:25]
+    digest_dict["highlights"] = digest_dict.get("highlights", [])[:5]
+    for item in digest_dict["items"]:
+        if item.get("tags"):
+            item["tags"] = item["tags"][:2]
 
     out_dated = DIGESTS_DIR / f"{today_jst}.json"
     if not args.mock and out_dated.exists():
