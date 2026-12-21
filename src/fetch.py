@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import html
 import json
 import os
 import re
@@ -35,6 +36,7 @@ TRACKING_QUERY_KEYS = {
     "ref_url",
 }
 
+
 def normalize_url(url: str) -> str:
     """トラッキングパラメータとフラグメントを除いた正規化URLを返す."""
     parsed = urlparse(url.strip())
@@ -53,11 +55,40 @@ def normalize_url(url: str) -> str:
     )
     return urlunparse(clean)
 
+
 def strip_html(text: str, max_len: int = 400) -> str:
-    """簡易的にHTMLタグを除去して長さを丸める."""
+    """簡易的にHTMLタグを除去し、HTMLエンティティを復号して長さを丸める."""
     cleaned = re.sub(r"<[^>]+>", " ", text or "")
+    cleaned = html.unescape(cleaned)
     cleaned = re.sub(r"\s+", " ", cleaned).strip()
     return cleaned[:max_len]
+
+
+def keyword_matches(haystack_lower: str, keyword: str) -> bool:
+    """ASCIIキーワードは英数字境界で判定し、日本語等を含む語は部分一致で判定する."""
+    kw = keyword.strip().lower()
+    if not kw:
+        return False
+    if kw.isascii():
+        pattern = rf"(?<![a-z0-9]){re.escape(kw)}(?![a-z0-9])"
+        return re.search(pattern, haystack_lower) is not None
+    return kw in haystack_lower
+
+
+def extract_primary_url(raw_html: str, fallback_url: str) -> str:
+    """HTML本文からフィード元ドメイン以外の最初のURLを抽出する."""
+    if not raw_html:
+        return fallback_url
+    fallback_host = urlparse(fallback_url).netloc.lower().removeprefix("www.")
+    for match in re.finditer(
+        r'href=["\'](https?://[^"\']+)["\']', raw_html, flags=re.IGNORECASE
+    ):
+        candidate = html.unescape(match.group(1)).strip()
+        host = urlparse(candidate).netloc.lower().removeprefix("www.")
+        if not host or host == fallback_host or host.endswith(f".{fallback_host}"):
+            continue
+        return candidate
+    return fallback_url
 
 
 def parse_dt_jst(raw_value: Any) -> datetime | None:
@@ -95,7 +126,9 @@ def fetch_rss_feed(
     url = feed_cfg["url"]
     name = feed_cfg["name"]
     category_hint = feed_cfg.get("category_hint", "")
-    keywords = [k.lower() for k in feed_cfg.get("keywords", [])]
+    keywords = [k for k in feed_cfg.get("keywords", []) if k]
+    source_max_items = int(feed_cfg.get("max_items", max_items))
+    extract_primary = bool(feed_cfg.get("extract_primary_link", False))
 
     try:
         resp = requests.get(url, headers=HEADERS, timeout=20)
@@ -105,8 +138,15 @@ def fetch_rss_feed(
         print(f"[WARN] RSS取得失敗 ({name}): {exc}")
         return []
 
+    # keywords絞り込みがある場合は取りこぼし防止のため全エントリを走査
+    entries = (
+        parsed.entries
+        if keywords
+        else parsed.entries[: source_max_items * 2]
+    )
+
     items: list[dict[str, Any]] = []
-    for entry in parsed.entries[: max_items * 2]:
+    for entry in entries:
         pub_dt = (
             parse_dt_jst(getattr(entry, "published", None))
             or parse_dt_jst(getattr(entry, "updated", None))
@@ -116,17 +156,23 @@ def fetch_rss_feed(
         if pub_dt is None or pub_dt < cutoff:
             continue
 
-        title = (getattr(entry, "title", "") or "").strip()
-        link = (getattr(entry, "link", "") or "").strip()
-        summary = strip_html(
+        title = html.unescape((getattr(entry, "title", "") or "").strip())
+        raw_link = (getattr(entry, "link", "") or "").strip()
+        raw_summary = (
             getattr(entry, "summary", "") or getattr(entry, "description", "")
+        )
+        summary = strip_html(raw_summary)
+        link = (
+            extract_primary_url(raw_summary, raw_link)
+            if extract_primary
+            else raw_link
         )
         if not title or not link:
             continue
 
         if keywords:
             haystack = f"{title} {summary}".lower()
-            if not any(kw in haystack for kw in keywords):
+            if not any(keyword_matches(haystack, kw) for kw in keywords):
                 continue
 
         items.append(
@@ -139,7 +185,7 @@ def fetch_rss_feed(
                 "summary": summary,
             }
         )
-        if len(items) >= max_items:
+        if len(items) >= source_max_items:
             break
     return items
 
@@ -215,14 +261,15 @@ def fetch_nvd_cves(nvd_cfg: dict[str, Any], cutoff: datetime) -> list[dict[str, 
         print(f"[WARN] NVD API取得失敗: {exc}")
         return []
 
-    keywords = [k.lower() for k in nvd_cfg.get("keywords", [])]
+    keywords = [k for k in nvd_cfg.get("keywords", []) if k]
     items: list[dict[str, Any]] = []
     for wrapper in data.get("vulnerabilities", []):
         cve = wrapper.get("cve", {})
         cve_id = cve.get("id", "")
         descs = cve.get("descriptions", [])
         en_desc = next((d.get("value", "") for d in descs if d.get("lang") == "en"), "")
-        if keywords and not any(kw in en_desc.lower() for kw in keywords):
+        en_desc_lower = en_desc.lower()
+        if keywords and not any(keyword_matches(en_desc_lower, kw) for kw in keywords):
             continue
         pub_dt = parse_dt_jst(cve.get("published"))
         if not pub_dt:
