@@ -320,10 +320,24 @@ def generate_digest_with_fallback(
                         response_mime_type="application/json",
                         response_schema=DailyDigest,
                         temperature=0.2,
-                        max_output_tokens=16384,
                     ),
                 )
-                digest_obj = DailyDigest.model_validate_json(response.text)
+                raw_text = (response.text or "").strip()
+                if not raw_text:
+                    candidates = getattr(response, "candidates", None) or []
+                    finish_reason = (
+                        getattr(candidates[0], "finish_reason", None)
+                        if candidates
+                        else None
+                    )
+                    usage = getattr(response, "usage_metadata", None)
+                    thoughts = getattr(usage, "thoughts_token_count", None)
+                    out_tokens = getattr(usage, "candidates_token_count", None)
+                    raise ValueError(
+                        f"空レスポンス (finish_reason={finish_reason}, "
+                        f"thoughts_tokens={thoughts}, output_tokens={out_tokens})"
+                    )
+                digest_obj = DailyDigest.model_validate_json(raw_text)
                 if not digest_obj.items:
                     raise ValueError("生成されたニュース一覧が空です。")
                 print(f"[INFO] 要約成功: {target_model}")
