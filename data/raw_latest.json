@@ -1,8 +1,240 @@
 {
-  "fetched_at_jst": "2026-12-21T15:00:23.615184+09:00",
+  "fetched_at_jst": "2026-12-21T20:33:36.143979+09:00",
   "lookback_hours": 72,
-  "count": 80,
+  "count": 87,
   "items": [
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a \"silicon curtain\" over AI, among the most senior officials to do so (Grady McGregor/Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls",
+      "published_jst": "2026-12-21T20:10:00+09:00",
+      "summary": "Grady McGregor / Bloomberg : After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a “silicon curtain” over AI, among the most senior officials to do so — China warned the US against raising a “silicon curtain” over artificial intelligence as Washington moves closer to enacting …"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "「国内フルスクラッチで最高水準の性能」うたうAIモデル公開、Third Intelligence　商用利用も可",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261",
+      "published_jst": "2026-12-21T19:59:24+09:00",
+      "summary": "AI開発企業のThird Intelligenceは、AIモデル「edama-petit-0.1」を公開した。「国内で開発されたフルスクラッチの言語モデルとして最高水準の総合性能」としている。"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Timothée Chalamet uses his SNL close to urge lawmakers to add AI \"guardrails\"; Chuck Schumer, Elizabeth Warren, and other Democrats endorse the idea on X (Raquel Coronell Uribe/NBC News)",
+      "url": "https://www.nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716",
+      "published_jst": "2026-12-21T19:55:01+09:00",
+      "summary": "Raquel Coronell Uribe / NBC News : Timothée Chalamet uses his SNL close to urge lawmakers to add AI “guardrails”; Chuck Schumer, Elizabeth Warren, and other Democrats endorse the idea on X — Incoming Senate Majority Leader Chuck Schumer, D-N.Y., has said AI regulation will be a top priority in the new Congress."
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Epic is updating its ToS across all titles, including Fortnite, to ban using its code and content in AI training effective January 21; Epic is \"all in on AI\" (Jibin Joseph/PCMag)",
+      "url": "https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data",
+      "published_jst": "2026-12-21T19:40:01+09:00",
+      "summary": "Jibin Joseph / PCMag : Epic is updating its ToS across all titles, including Fortnite, to ban using its code and content in AI training effective January 21; Epic is “all in on AI” — Epic Games is revising its terms of service to prohibit the use of its content for AI training and to hold guardians responsible …"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "約18万人の政府職員向け国会答弁作成をAIで支援、2027年1月本格提供へ",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2166666.html",
+      "published_jst": "2026-12-21T19:31:00+09:00",
+      "summary": "NTTドコモビジネスは12月21日、政府職員による国会答弁案の作成を支援する「国会答弁作成支援AIアプリ」を、2027年1月からの通常国会において本格提供すると発表した。同アプリは、デジタル庁が全府省庁の約18万人の政府職員を対象に展開している生成AI利用環境「ガバメントAI 源内」を通じて提供される。"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Sources and drone footage: Nscale suffered a structural collapse at its West Virginia data center, days before it paused the site's construction over financing (Rafe Rosner-Uddin/Financial Times)",
+      "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509",
+      "published_jst": "2026-12-21T19:05:01+09:00",
+      "summary": "Rafe Rosner-Uddin / Financial Times : Sources and drone footage: Nscale suffered a structural collapse at its West Virginia data center, days before it paused the site's construction over financing — Development for Anthropic in West Virginia has been held up amid financing and environmental troubles"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13565",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13565",
+      "published_jst": "2026-12-21T18:43:39+09:00",
+      "summary": "CUDA: add a mul_mat path for very small K (#35314) * CUDA: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 * CUDA: small-K mul_mat review nits test-backend-ops ran n = 100003 for every weight type, K and M. These 45 cases took most of the time of the new cases. One such case per weight type is kept. ggml_cuda_op_mul_mat applies the weight scale after every path that does not fold it, so the small-K path does not have to reject scaled weights. Cases with a per-tensor and a per-ch"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Sensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth (Jagmeet Singh/TechCrunch)",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "published_jst": "2026-12-21T18:40:06+09:00",
+      "summary": "Jagmeet Singh / TechCrunch : Sensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth — Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune …"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks (Eleanor Olcott/Financial Times)",
+      "url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd",
+      "published_jst": "2026-12-21T18:30:55+09:00",
+      "summary": "Eleanor Olcott / Financial Times : Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks — Setbacks severely dented the ability to keep pace with increasingly powerful American models — The mood in China's AI sector is dark."
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "A recap of DC's past week of AI regulation advancements, including Hakeem Jeffries' roadmap, Sam Altman's visit, and Trump signaling the need for regulation (Tim Higgins/Wall Street Journal)",
+      "url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?st=aSffuT",
+      "published_jst": "2026-12-21T18:15:55+09:00",
+      "summary": "Tim Higgins / Wall Street Journal : A recap of DC's past week of AI regulation advancements, including Hakeem Jeffries' roadmap, Sam Altman's visit, and Trump signaling the need for regulation — The week gave us a preview of what's to come under a Democratic-controlled Congress — WASHINGTON—For years …"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "RLWRLD、日本政府とフィジカルAIの社会実装に向けた意見交換",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2166643.html",
+      "published_jst": "2026-12-21T18:15:31+09:00",
+      "summary": "RLWRLD（リアルワールド）は12月21日、日本政府のAI政策担当者とフィジカルAI関連事業について意見交換を実施したと発表した。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "「ロリポップ！AIゲートウェイ」Sakana AIらと連携しAIモデルに順次対応",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2166644.html",
+      "published_jst": "2026-12-21T18:13:55+09:00",
+      "summary": "GMOペパボは、マネージドAIゲートウェイ「ロリポップ！AIゲートウェイ by GMOペパボ」において、Sakana AI、SB Intuitions、フィックスターズ、Preferred Networksの国内企業4社と連携し、各社が提供するAIモデルに12月21日より順次対応する。"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "AI is advancing rapidly, yet the world remains largely unchanged, as most problems are held back by laws, bureaucracy, and politics, not a lack of intelligence (Ezra Klein/New York Times)",
+      "url": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html?unlocked_article_code=1.ZlE.pTBN.akYAXg_c_ie5&smid=url-share",
+      "published_jst": "2026-12-21T17:50:01+09:00",
+      "summary": "Ezra Klein / New York Times : AI is advancing rapidly, yet the world remains largely unchanged, as most problems are held back by laws, bureaucracy, and politics, not a lack of intelligence — There's a pair of chapters in “The Infinity Machine,” Sebastian Mallaby's excellent book on Demis Hassabis …"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse (Thomas Wasson/FreightWaves)",
+      "url": "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
+      "published_jst": "2026-12-21T17:35:00+09:00",
+      "summary": "Thomas Wasson / FreightWaves : Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse — Freight Company, a San Francisco startup that lets shippers contract directly with trucking companies, emerged from stealth Tuesday with $20 million in seed funding led by Eclipse."
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "レオパレス21など不動産32社のAI活用事例集　「使ったツール」「効果の測定条件」も分かる",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news029.html",
+      "published_jst": "2026-12-21T17:30:00+09:00",
+      "summary": "くるみバディは、不動産仲介・賃貸管理会社の国内外32社によるAI導入事例をまとめた資料の無料提供を始めた。利用ツールや効果の測定条件、AIと担当者の役割分担まで分かるという。その中身とは。"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "週刊AWS – 2026/12/14週",
+      "url": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261214",
+      "published_jst": "2026-12-21T17:24:54+09:00",
+      "summary": "AWS Quick が Generate Analysis を拡張し自然言語による既存分析の編集に対応、AWS Cost Categories が Amazon Bedrock 製品属性をサポート、AWS Security Hub がコア機能を追加料金なしで提供開始、Amazon SageMaker Flexible Training Plans が同一キャパシティでのトレーニングと推論に対応、Amazon Aurora DSQL が 3 アクティブのマルチリージョンクラスターピアリングをサポート など"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13563",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13563",
+      "published_jst": "2026-12-21T17:15:59+09:00",
+      "summary": "Add MoE Cache Warmup (#35301) Adds a warmup to populate the MoE cache during model load. Enabled by default, disabled with `env LLAMA_MOE_CACHE_WARMUP=0` Prevents first requests from prompt processing with empty cache, improving E2E TTFT significantly with longer prompts. Assisted-by: Glimmer 1.5 30b **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13563/llama-b13563-bin-macos-arm64.tar.gz) - macOS Apple Si"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "Noetra、AIの音理解を日本語で評価する「MMAX-ja」公開",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2166600.html",
+      "published_jst": "2026-12-21T16:54:24+09:00",
+      "summary": "Noetraは12月21日、AIが音を理解する能力を日本語で評価するための新たなベンチマーク「MMAX-ja」を公開した。同ベンチマークは、人の話し声や街の環境音、音楽など、さまざまな音に関する日本語の設問を通してAIの理解力を評価するもの。"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "OpenRouter: DeepSeek's New Model Tops Call Vol. in First Wk after Launch; CN Large Models Excel US Counterparts for 34 Wks - AAstocks",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGJsSHVncXRDcmlpUnNyMzl4cG1SRHhTN0lzemRPRnR4Ymtmb3MtOGYydHNYcnBOWDVqbDdPU2FEaW0wRWw1NHNodlgzNlNieklMZzRocmVhMVBrY1VvdkluNkczSHE3aUxsaVVqWkJWYUtkQkstY2ppNV9QSF9ZSHRId3lwWXQ1VGk0?oc=5",
+      "published_jst": "2026-12-21T16:37:00+09:00",
+      "summary": "OpenRouter: DeepSeek's New Model Tops Call Vol. in First Wk after Launch; CN Large Models Excel US Counterparts for 34 Wks AAstocks"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "週刊生成AI with AWS – 2026年12月14日週",
+      "url": "https://aws.amazon.com/jp/blogs/news/weekly-genai-20261214",
+      "published_jst": "2026-12-21T16:33:35+09:00",
+      "summary": "週刊生成AI with AWS, AI 駆動開発の国内事例が 4 本そろった2026年12月14日号 - 株式会社マーブル様、株式会社CUUSOO SYSTEM様、auエネルギー＆ライフ株式会社様、伊藤忠商事株式会社様の国内事例ブログを紹介。また、Kiro の validation agent や Approve for me、AWS と OpenAI によるフロンティアモデル向けトレーニング環境のストレステストなどのブログ記事も。サービスアップデートでは AWS Cost Categories の Amazon Bedrock 対応や AWS Quick の Tableau・Power BI 移行スキルをはじめとする 7 件のアップデートを紹介。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "LINEヤフー、AIが情報を自動収集・要約する「情報収集」エージェントを提供開始",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2166576.html",
+      "published_jst": "2026-12-21T16:28:10+09:00",
+      "summary": "LINEヤフーは12月21日、AIエージェント「Agent i」において、ユーザーが興味のある300以上のテーマを対象にAIが情報を収集・整理し、ひとつのコンテンツとしてまとめて届ける「情報収集」エージェントの提供を開始した。"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13562",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13562",
+      "published_jst": "2026-12-21T15:56:56+09:00",
+      "summary": "opencl: spread the decode GEMV workgroups over the resident slots (#35326) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13562/llama-b13562-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13562/llama-b13562-xcframework.zip) **Linux:** - [Ubuntu "
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M (Nick Lichtenberg/Fortune)",
+      "url": "https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti",
+      "published_jst": "2026-12-21T15:55:01+09:00",
+      "summary": "Nick Lichtenberg / Fortune : Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M — Andrea Pasinetti's business runs on a riddle. Make schoolwork too easy, and students hand the thinking to AI and learn nothing."
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13561",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13561",
+      "published_jst": "2026-12-21T15:40:53+09:00",
+      "summary": "opencl: add MUL_MAT_ID support for IQ experts, with an int8 dot prefill GEMM for iq4_xs (#34622) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13561/llama-b13561-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13561/llama-b13561-xcframework.zip)"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "London-based ORCA Computing, which develops full-stack photonic quantum computers, raised a £32M Series B, bringing its total funding to £56.3M (Rahul Raj/EU-Startups)",
+      "url": "https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres",
+      "published_jst": "2026-12-21T15:40:01+09:00",
+      "summary": "Rahul Raj / EU-Startups : London-based ORCA Computing, which develops full-stack photonic quantum computers, raised a £32M Series B, bringing its total funding to £56.3M — ORCA Computing, a London-based photonic quantum computing company specialising in quantum-accelerated AI for science and industrial optimisation …"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "つくば市の自動運転バス、路側カメラで自転車の接近検知を実証へ KDDIスマートモビリティら、路車協調を2027年1月25日から開始",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2166551.html",
+      "published_jst": "2026-12-21T15:38:51+09:00",
+      "summary": "KDDIスマートモビリティは、茨城県つくば市、筑波大学、関東鉄道と共同で、2027年1月25日から2月26日まで、つくば市内で運行中の関東鉄道バス「筑波大学循環」において、「路車協調」の実証を実施する。国土交通省道路局の「路車協調実証実験」として行なわれる。実施主体は、つくば自動運転社会実装推進事業コンソーシアム。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "Anthropic、次期OpusからLLMプレトレーニングの研究をブロック",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2166557.html",
+      "published_jst": "2026-12-21T15:30:08+09:00",
+      "summary": "Anthropicは、大規模言語モデル（LLM）構築の最初の段階である「事前学習（プレトレーニング）」に関する研究を、次期Opusモデルからブロックすると発表した。また、Claude Fable 5.2のリリース以降、一般公開モデルの学習方法にも的を絞った変更を加えており、LLMの研究開発能力が向上するペースを緩やかにしていくとしている。"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13560",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13560",
+      "published_jst": "2026-12-21T15:18:50+09:00",
+      "summary": "opencl : use output offset for Q5 noshuffle GEMM for Adreno (#35278) Pass the destination buffer and byte offset to the Q5_0 and Q5_1 GEMMs. This lets each broadcast batch write to its own view, even when the view starts between valid OpenCL sub-buffer origins. Assisted-by: Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13560/llama-b13560-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiA"
+    },
+    {
+      "source": "デジタル庁 新着情報",
+      "category_hint": "医療・薬局DX",
+      "title": "ガバメントAI 源内に関する「【開発記録】国会答弁作成支援AI ①前例なき挑戦の始まり」の動画を掲載しました",
+      "url": "https://www.digital.go.jp/policies/genai/c989adea-bfbb-4765-b3ea-7e7273d2f278",
+      "published_jst": "2026-12-21T15:00:00+09:00",
+      "summary": ""
+    },
     {
       "source": "AWS Japan News Blog",
       "category_hint": "企業・クローズドAI",
@@ -140,14 +372,6 @@
       "summary": "Lightblueは12月21日、法人向けの生成AIプラットフォーム「Lightblue」のiPhone/iPad向けアプリを提供開始したことを発表した。通常の利用には追加料金なし（契約中のLightblueライセンスをそのまま利用可能）。"
     },
     {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-      "published_jst": "2026-12-21T10:00:00+09:00",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
-    },
-    {
       "source": "デジタル庁 新着情報",
       "category_hint": "医療・薬局DX",
       "title": "AI・デジタル改革推進専門調査会（第1回・第2回）の議事録を掲載しました",
@@ -225,7 +449,7 @@
       "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
       "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component",
       "published_jst": "2026-12-21T07:50:17+09:00",
-      "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into "
+      "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reus"
     },
     {
       "source": "ITmedia AI+",
@@ -234,14 +458,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214",
       "published_jst": "2026-12-21T07:25:27+09:00",
       "summary": "Metaは、AIエージェント「Muse」の会話から抽出した興味・関心の情報をInstagramやFacebookと共有する新機能「Interests Connector」を発表した。早ければ2027年3月31日から広告にも活用する。新規ユーザーは初期設定で有効になっており、無効化しても取得済み情報の利用は続く可能性がある。"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13559",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559",
-      "published_jst": "2026-12-21T07:18:50+09:00",
-      "summary": "model : add Quark (QuarkForCausalLM) (#34041) * model : add Quark (QuarkForCausalLM) Quark is a 16-layer hybrid: 12 local layers that blend sliding-window attention (window 256, per-head sinks) with a gated short convolution, and 4 global GQA layers. Values of every layer get a gated residual from the values of layer 0. The global layers of the 1M-context checkpoints use YaRN, stored as rope_freqs by the converter. Uses the hybrid iSWA memory (SWA KV + conv state for the local layers, full KV fo"
     },
     {
       "source": "ITmedia AI+",
@@ -260,44 +476,12 @@
       "summary": "\"If it replaces human creativity, then there's a problem.\""
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13558",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13558",
-      "published_jst": "2026-12-21T06:47:30+09:00",
-      "summary": "opencl: perf optimization, int8 attention scores for head 512, shared score work at head 256 on Adreno 850 (#35324) * opencl: int8 attention scores for head 512 in the coopmat flash-attention prefill Head 512 with f16 K/V (the global layers of gemma-4 E4B) stayed on the generic flash-attention kernels on the Adreno 850, because the f16 coopmat build is slower there. Add an int8 score build for DK 512. The four waves of a work group take the same 64 query rows and 128 KV rows per step. Each wave "
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13557",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13557",
-      "published_jst": "2026-12-21T06:32:07+09:00",
-      "summary": "opencl: gated delta net chunked prefill and recurrent-cache fusions, mamba2 ssm_scan row fold (#30183) * opencl: chunkwise gated delta net prefill and mamba2 ssm_scan row fold * opencl: write the gated_delta_net state snapshots straight into the recurrent cache * opencl: read the gated_delta_net input state straight from the recurrent cache **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13557/llama-b13557"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13556",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556",
-      "published_jst": "2026-12-21T06:11:42+09:00",
-      "summary": "opencl : use 32-bit transpose when restoring Q4_0 bin-kernel weights (#35298) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13556/llama-b13556-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13556/llama-b13556-xcframewor"
-    },
-    {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "US Senate passes new chip export controls",
       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
       "published_jst": "2026-12-21T06:05:06+09:00",
       "summary": "The House could take up the bill on Monday."
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13555",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13555",
-      "published_jst": "2026-12-21T05:51:28+09:00",
-      "summary": "opencl: treat Adreno 850 with an unparsed compiler version as E17 (#30555) Newer Adreno 850 drivers report the compiler as a changelist (\"OpenCL 3.0 QUALCOMM build: 900.0 Compiler 7327125/3\") instead of \"E17.51.xx\". get_adreno_cl_compiler_version() cannot parse that, so the device falls back to E031 with an unknown version and every E17 code path is skipped. One consequence is that kernel_mul_mat_q4_0_f32_1d_8x_flat is never built but is still dispatched, aborting q4_0 MUL_MAT with n > 2 (clSetK"
     },
     {
       "source": "TechCrunch AI",
@@ -321,15 +505,7 @@
       "title": "DeepSeek Is Building a Cybersecurity Model for Restricted Access. The Real Story Is Who Gets to Use It. - Vocal",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDFUeWswbGdHMDVEemVzanJrU3BKcEM4S0p3eUR2dldCaFAzWlNfandTN0hxcG9vQnZwLXQ4RzYwVWt0VmpXbnNqUy1KbzZTQXdjMHhXcVBleHBPQUhnTG54Qk1zRlV0LTY0bHdndWg3OEhRQmt2WjE5OWlnMklNZFM3cTVfSldCOGVHdnkySGtwdDl0eEFVZE1zREtXTkpNZ2ZlbzUzV1NzMzd2dXpWRFBiZlNHZlJ5MlNyNi1kamNnUQ?oc=5",
       "published_jst": "2026-12-20T19:12:42+09:00",
-      "summary": "DeepSeek Is Building a Cybersecurity Model for Restricted Access. The Real Story Is Who Gets to Use It. &nbsp;&nbsp; Vocal"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Amazon OpenSearch Service 最適化エンジンの内部構造",
-      "url": "https://aws.amazon.com/jp/blogs/news/inside-the-amazon-opensearch-service-optimized-engine",
-      "published_jst": "2026-12-20T15:18:11+09:00",
-      "summary": "Amazon OpenSearch Service の最適化エンジンは、各ドキュメントを Parquet ファイルと Lucene インデックスの両方に保存し、カラムナ分析と全文検索を 1 つのクエリで組み合わせます。本記事では 1 行のログを例に、インデックス作成、クエリ実行、分散集計、ホットからウォーム、Amazon S3 Tables の Apache Iceberg テーブルまでの流れを解説します。"
+      "summary": "DeepSeek Is Building a Cybersecurity Model for Restricted Access. The Real Story Is Who Gets to Use It. Vocal"
     },
     {
       "source": "Open Models (Google News補完)",
@@ -337,15 +513,7 @@
       "title": "DeepSeek Releases Updated AI Model With Stronger Performance - خبرگزاری آنا",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZXM0V3c3UVhvdTl5bGoxNnExejdVZC1ibVYxSDUzWnl5dHFqQ0QwZk03bU5qMmdmamFKd0FXNGEtSF92RVJGYklxT1BkemF2b0RaVnNfbVZSMVM4cUsyamxKaFhmN2hISmZlXzhEVldhbDhVNFpBcDE2VnpTMHFwMnBNenVIU2JLSmJ6bXlLMkd0OU0?oc=5",
       "published_jst": "2026-12-20T14:30:01+09:00",
-      "summary": "DeepSeek Releases Updated AI Model With Stronger Performance &nbsp;&nbsp; خبرگزاری آنا"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "カスタムエージェントスキルで Amazon EMR と Amazon MWAA のデバッグ時間を短縮する",
-      "url": "https://aws.amazon.com/jp/blogs/news/reduce-amazon-emr-and-amazon-mwaa-debugging-time-with-custom-agent-skills",
-      "published_jst": "2026-12-20T14:07:23+09:00",
-      "summary": "AWS Ops Agent のカスタムスキルを使い、Amazon EMR と Amazon MWAA の障害パターンを決定木として SKILL.md に記述する方法を紹介します。スキルの作成、Agent Space へのデプロイ、意図的に障害を起こした検証までの手順を説明し、根本原因分析の時間を約 25% 短縮した ZS Associates の事例も取り上げます。"
+      "summary": "DeepSeek Releases Updated AI Model With Stronger Performance خبرگزاری آنا"
     },
     {
       "source": "Open Models (Google News補完)",
@@ -353,7 +521,7 @@
       "title": "DeepSeek R2 Release Date: Not Out Yet, Latest Status - Fello AI",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5mcnYyTVFTd0NUZEJOMFF5VjRWUVdQdlg5Y3JkQ2x3b0EyTnB1U3RYQmpvdGJaN2ZxMGp4TXJiaWNaMWVacHZ3?oc=5",
       "published_jst": "2026-12-20T09:45:03+09:00",
-      "summary": "DeepSeek R2 Release Date: Not Out Yet, Latest Status &nbsp;&nbsp; Fello AI"
+      "summary": "DeepSeek R2 Release Date: Not Out Yet, Latest Status Fello AI"
     },
     {
       "source": "Simon Willison's Weblog",
@@ -370,14 +538,6 @@
       "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210",
       "published_jst": "2026-12-20T08:17:45+09:00",
       "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209",
-      "published_jst": "2026-12-20T07:32:15+09:00",
-      "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。"
     },
     {
       "source": "Simon Willison's Weblog",
@@ -409,7 +569,7 @@
       "title": "第4回　「AIカンファレンス」で資料の作成 - PHARMACY NEWSBREAK",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1vbVBYMm5Wb1NzZTIxWTVvbDkyM2ZRdGV3a1BtaWJPamdmdVlUWlRTMVV4M1M1dngxN1laWlViaU5DVDMxVE1lUW130gFPQVVfeXFMUExyZWoxd29JSnRGRVVtamNSMVJ1c25Jcy0tT3Y1SVAzbUFzZEhKVmxxRHozOXdkZnNBc1J3RWlLM1dxV2k4X09GWDJpc3p3VQ?oc=5",
       "published_jst": "2026-12-20T04:50:00+09:00",
-      "summary": "第4回 「AIカンファレンス」で資料の作成 &nbsp;&nbsp; PHARMACY NEWSBREAK"
+      "summary": "第4回 「AIカンファレンス」で資料の作成 PHARMACY NEWSBREAK"
     },
     {
       "source": "Open Models (Google News補完)",
@@ -417,15 +577,7 @@
       "title": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU - Wccftech",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1YzeUJXd01jOFVNd1F6SXRsSVJ2NHFVNVM0UHFTcUxfa2FSZzRyQWMzZDVjYjdCN0RORVdfcHg3ckF4aG1vMlNsd3ZzcjVkZGpxcWs5ZDMtSVhmLTBSQk9JTURCVHlpWGRMMG8xQmFFV0NuMXRuQ3Z1X2NwUzNLWktXUUlkQWpKdjJPakdJTERyOXNET0Vlc3lqZk9ZRWlqV19hX2xVbGw0bjUzT1hVbllxTHF3cTNKa0VqUVNWMWxDWlE5YllCY2VUSHFFT01WOVRjTEo2cmRmRldsWnJxVUFiN3ZTS0lCRDhjQ3paRzZtUdIB9wFBVV95cUxOamdDdDZkVFF0d0xWZlFCNXVrdmh0RzJWZlR4ZFFWaVpRV05fSE5xcHJwZXNqMF9PZVpOTFItcnNIaS1USWJLMDllVGJaMXowOFhxeGlxMHJkak55RENVRnRYT1pubHVITkJoZnlQTnJUYkVOYk8zeTBYSkpmaWMySlp2b09rZGgzenpnT3lVZmtLNFV3X3lhU3dFNFE0YkdkZGZJVVlXWGZwemtkVG9PRm9EQzB4M0F6Y1ZPSG1kNXFLdjVzaW1aNXdGUXZ1TW5xa0hXc2V3ZW9uRjNvakZzb1l5aFNPeWhkTG9hb0htekFJZUJqU2NR?oc=5",
       "published_jst": "2026-12-19T22:59:16+09:00",
-      "summary": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU &nbsp;&nbsp; Wccftech"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206",
-      "published_jst": "2026-12-19T18:13:57+09:00",
-      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。"
+      "summary": "Meta’s New Muse Glimmer 1.5 Dethrones Alibaba’s Qwen 4 As The Most Intelligent Open-Weight AI Model In Its Class, Runs On A Single Gaming GPU Wccftech"
     },
     {
       "source": "Ollama Releases",
@@ -436,12 +588,20 @@
       "summary": "## What's Changed * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590 * mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649 * cmd: skip opening a browser for signin on headless Linux by @BruceMacD in https://github.com/ollama/ollama/pull/20662 * mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in https://github.com/ol"
     },
     {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
+      "published_jst": "2026-12-19T17:00:00+09:00",
+      "summary": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price Fello AI"
+    },
+    {
       "source": "Anthropic News (Google News補完)",
       "category_hint": "企業・クローズドAI",
       "title": "Expanding our safeguards on AI research - Anthropic",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
       "published_jst": "2026-12-19T10:45:19+09:00",
-      "summary": "Expanding our safeguards on AI research &nbsp;&nbsp; Anthropic"
+      "summary": "Expanding our safeguards on AI research Anthropic"
     },
     {
       "source": "TechCrunch AI",
@@ -529,119 +689,15 @@
       "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model - MarkTechPost",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR2NzUkRiUF80Ml9lQlBlTXRuX1pWMERWcHNnVE5pWnM4MjVwcTRNOG5qMXN1QmhXVkVXcmh1bVpuNUdEU3oyWldmRkVRRW05Zi14X0FOUGpZbUozVENBS1VjcnZpbU5xR1VXdHdDdWx6c2RkcWMycEpWX1k2TmRmWC04ankxMTBJMnJrNDBpSFpTQnBPeDZIdUVzWFBQWWVMaE1jc3lpVG9wdFdsSzk2dzhYWjduUEXSAbcBQVVfeXFMUEdjc1JEYlBfNDJfZUJQZU10bl9aVjBEVnBzZ1ROaVpzODI1cHE0TThuajFzdUJoV1ZFV3JodW1abjVHRFN6MlpXZkZFUUVtOWYteF9BTlBqWW1KM1RDQUtVY3J2aW1OcUdVV3R3Q3VsenNkZHFjMnBKVl9ZNk5kZlgtOGp5MTEwSTJyazQwaUhaU0JwT3g2SHVFc1hQUFllTGhNY3N5aVRvcHRXbEs5Nnc4WFo3blBF?oc=5",
       "published_jst": "2026-12-18T23:43:28+09:00",
-      "summary": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model &nbsp;&nbsp; MarkTechPost"
+      "summary": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model MarkTechPost"
     },
     {
-      "source": "OpenAI News",
-      "category_hint": "企業・クローズドAI",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "published_jst": "2026-12-18T20:30:00+09:00",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
-    },
-    {
-      "source": "インプレス AI Watch",
+      "source": "NIST NVD",
       "category_hint": "横断・エコシステム",
-      "title": "Highlanders、国産ヒューマノイド「N」で都庁舎の案内実証へ",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166214.html",
-      "published_jst": "2026-12-18T19:45:11+09:00",
-      "summary": "Highlandersは12月18日、東京都が実施する「フィジカルAI実証事業（第2期）」において、都庁舎におけるヒューマノイドロボットを活用した来庁者案内の実証事業者の1社に選定されたと発表した。"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "Google、日本の子ども向けAI安全教育を強化。資金支援や無料教材公開など3施策を発表",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166168.html",
-      "published_jst": "2026-12-18T18:46:39+09:00",
-      "summary": "Googleは12月18日、日本の子どもと青少年、その家族の安全なデジタル・AI活用をさらに後押しする3つの新たな取り組みを発表した。"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "freee、ChatGPTとdotsで2026年分の確定申告準備に対応 自然言語で取引や固定資産を登録、申告書作成は2027年1月中旬以降に対応予定",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166161.html",
-      "published_jst": "2026-12-18T18:36:57+09:00",
-      "summary": "freeeは12月18日、OpenAIの「ChatGPT」およびChatGPTで利用できるAIアシスタント「dots」から、自然言語で「freee会計」を操作し、2026年分の確定申告に向けた帳簿の作成や確認を行なえる連携機能の提供を順次開始した。同機能は、確定申告版の「freee-mcp」を通じて、ChatGPTおよびdotsとfreee会計をMCP（Model Context Protocol）で連携させるもので、取引や固定資産の登録、帳簿の内容の確認などに対応する。"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "川邊健太郎氏・落合陽一氏ら参画、AIで“一人ユニコーン”目指すラボ設立 NECグループのIISEが主導、野口聡一氏やNYコミュニティとも連携",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166193.html",
-      "published_jst": "2026-12-18T18:35:51+09:00",
-      "summary": "NECグループの独立シンクタンクとなる国際社会経済研究所（IISE）は12月18日、AIを活用して一人や少人数で事業に挑む実践者がつながり、学び合うコミュニティ＆ラボ「Solo Unicorn Laboratories Tokyo（ソロユニコーン・ラボラトリーズ東京）」を設立したと発表した。"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "「Muse」、ポップアップイベントが六本木ヒルズで開催決定。グッズが当たるカプセルトイも",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166094.html",
-      "published_jst": "2026-12-18T18:35:37+09:00",
-      "summary": "Metaは、東京・六本木ヒルズ アリーナにて、パーソナルAIエージェント「Muse」の日本初ポップアップイベント「Meet your Muse」を12月23日～27日まで開催する。入場は無料。"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "ワイモバイル、AIグラス「Ray-Ban Meta Wayfarer（Gen 2）」を最大19％割引 オンラインストアでセール開催、2027年2月7日まで",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166101.html",
-      "published_jst": "2026-12-18T18:26:21+09:00",
-      "summary": "ソフトバンクは、2027年2月7日まで、ワイモバイルオンラインストアにおいて、AIグラス「Ray-Ban Meta Wayfarer （Gen 2）」の対象商品が最大19％OFF（18,720円）になるAIグラスのセールを実施する。"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Quoting Hang Xu",
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu",
-      "published_jst": "2026-12-18T17:03:51+09:00",
-      "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'. &mdash; "
-    },
-    {
-      "source": "OpenAI News",
-      "category_hint": "企業・クローズドAI",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "published_jst": "2026-12-18T17:00:00+09:00",
-      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
-    },
-    {
-      "source": "OpenAI News",
-      "category_hint": "企業・クローズドAI",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "published_jst": "2026-12-18T17:00:00+09:00",
-      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
-      "published_jst": "2026-12-18T16:10:13+09:00",
-      "summary": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "Noetra、1,100億・2,260億パラメーターのLLMを開発　非商用で提供",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166066.html",
-      "published_jst": "2026-12-18T15:37:09+09:00",
-      "summary": "Noetraは12月18日、大規模言語モデルを2種類開発したと発表した。経済産業省とNEDOが推進し、AIロボットやフィジカルAIの社会実装を見据えた国産マルチモーダル基盤モデルを目指す「FRONTiaプロジェクト」において、初めての開発成果となる。同プロジェクトには、産業技術総合研究所（産総研）とともに採択されている。同日から、日本国内の法人・団体を対象とした利用申請の受付を開始した。"
-    },
-    {
-      "source": "JPCERT/CC 注意喚起",
-      "category_hint": "横断・エコシステム",
-      "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260041.html",
-      "published_jst": "2026-12-18T15:31:00+09:00",
-      "summary": ""
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "アニメ調AI創作ツール「Tsubaki 3.5」公開。男女特化モードでキャラクター表現が向上",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166063.html",
-      "published_jst": "2026-12-18T15:15:08+09:00",
-      "summary": "AI二次元創作プラットフォーム「PixAI」を運営するMetanomalyは12月18日、アニメ調オールインワンAI創作ツール「Tsubaki」シリーズの新モデル「Tsubaki 3.5」を公開した。"
+      "title": "NVD CVE-2026-155676",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155676",
+      "published_jst": "2026-12-18T22:18:08.797000+09:00",
+      "summary": "MemPalace 3.5.0 through 3.12.0 contains a missing authentication vulnerability in its loopback HTTP MCP server that allows local attackers to invoke tools without a bearer token. Attackers can pass arbitrary directory paths to mempalace_mine, retrieve ingested file contents through mempalace_search, and write persistent agent memory via mempalace_diary_write, mempalace_kg_add and mempalace_artifact_put."
     }
   ]
 }
