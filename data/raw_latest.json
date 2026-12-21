@@ -1,7 +1,7 @@
 {
-  "fetched_at_jst": "2026-12-21T20:33:36.143979+09:00",
+  "fetched_at_jst": "2026-12-21T20:54:39.323949+09:00",
   "lookback_hours": 72,
-  "count": 87,
+  "count": 86,
   "items": [
     {
       "source": "Techmeme (AI厳選)",
@@ -506,14 +506,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDFUeWswbGdHMDVEemVzanJrU3BKcEM4S0p3eUR2dldCaFAzWlNfandTN0hxcG9vQnZwLXQ4RzYwVWt0VmpXbnNqUy1KbzZTQXdjMHhXcVBleHBPQUhnTG54Qk1zRlV0LTY0bHdndWg3OEhRQmt2WjE5OWlnMklNZFM3cTVfSldCOGVHdnkySGtwdDl0eEFVZE1zREtXTkpNZ2ZlbzUzV1NzMzd2dXpWRFBiZlNHZlJ5MlNyNi1kamNnUQ?oc=5",
       "published_jst": "2026-12-20T19:12:42+09:00",
       "summary": "DeepSeek Is Building a Cybersecurity Model for Restricted Access. The Real Story Is Who Gets to Use It. Vocal"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek Releases Updated AI Model With Stronger Performance - خبرگزاری آنا",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZXM0V3c3UVhvdTl5bGoxNnExejdVZC1ibVYxSDUzWnl5dHFqQ0QwZk03bU5qMmdmamFKd0FXNGEtSF92RVJGYklxT1BkemF2b0RaVnNfbVZSMVM4cUsyamxKaFhmN2hISmZlXzhEVldhbDhVNFpBcDE2VnpTMHFwMnBNenVIU2JLSmJ6bXlLMkd0OU0?oc=5",
-      "published_jst": "2026-12-20T14:30:01+09:00",
-      "summary": "DeepSeek Releases Updated AI Model With Stronger Performance خبرگزاری آنا"
     },
     {
       "source": "Open Models (Google News補完)",

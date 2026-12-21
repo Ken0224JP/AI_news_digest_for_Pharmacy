@@ -1,325 +1,266 @@
 {
   "date_jst": "2026-12-21",
   "highlights": [
-    "Metaがローカル環境で動作し動画入力・105万トークンに対応するオープンウェイトモデル「Muse Glimmer 1.5」をApache 2.0で公開しました。",
-    "Googleが大量並列ワークフローに特化したコンテキスト100万トークンの新型モデル「Gemini Helium」を発表しました。",
-    "Anthropicが次期Opusモデル以降において、LLM事前学習（プレトレーニング）研究のブロックと開発ペースの抑制方針を表明しました。",
-    "デジタル庁の「ガバメントAI 源内」を通じて、政府職員約18万人向けの「国会答弁作成支援AIアプリ」が2027年1月に本格提供されることが発表されました。"
+    "米上院のAIチップ輸出管理法案可決を受け中国・王毅外相が「シリコンのカーテン」を警告し、米規制による中国AI企業の株価急落（Z.ai・MiniMaxが最高値から約80%減）や性能差拡大が表面化。",
+    "一方、API基盤OpenRouterではDeepSeek新モデルが公開初週で呼び出し量首位となるなど、実利用面では中国系モデルの存在感が依然大きく、DeepSeek V4.1 Flash 1214やサイバー分野向けモデル開発も注目される。",
+    "インフラ面ではNscaleが建設中のAnthropic向けデータセンターで構造崩壊事故と資金難による工事中断が判明し、フロンティアAIの計算資源確保における物理・財務リスクが浮き彫りとなった。",
+    "国内ではAWSのBedrockコスト管理アップデート、デジタル庁の専門調査会議事録公開、ソブリンAI論点の整理に加え、調剤薬局でのAIカンファレンス資料作成事例など実務適用が進む。"
   ],
   "items": [
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "Anthropic、次期Opusモデル以降の事前学習研究をブロックし開発ペースを抑制へ",
+      "title": "Anthropic向けデータセンター建設のNscale、構造崩壊と資金難により工事を一時中断",
+      "published_mmdd": "12/21",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "Nscaleがウェストバージニア州で建設中のAnthropic向けデータセンターにおいて、資金調達を理由に工事を一時中断する数日前に構造崩壊事故が発生していたことがドローン映像と関係者の証言で判明した。",
+      "impact": "フロンティアモデルの計算基盤拡張において、データセンター建設の物理的・資金的ボトルネックが開発スケジュールに直結するリスクを示している。",
+      "pharmacy_perspective": null,
+      "source_title": "Sources and drone footage: Nscale suffered a structural collapse at its West Virginia data center, days before it paused the site's construction over financing (Rafe Rosner-Uddin/Financial Times) ",
+      "source_url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "OpenRouterでDeepSeek新モデルが公開初週の呼び出し量首位を獲得、中国製大型モデルが34週連続で米国勢を上回る",
+      "published_mmdd": "12/21",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "API集約基盤OpenRouterの集計において、DeepSeekの新モデルが公開初週の呼び出し量で首位を獲得し、中国製大型モデル全体でも34週連続で米国製モデルを上回る利用量を記録した。",
+      "impact": "開発者向けAPIルーティング市場において中国製モデルの採用と実利用が継続的に優位を保っている実態が読み取れる。",
+      "pharmacy_perspective": null,
+      "source_title": "OpenRouter: DeepSeek's New Model Tops Call Vol. in First Wk after Launch; CN Large Models Excel US Counterparts for 34 Wks - AAstocks",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOGJsSHVncXRDcmlpUnNyMzl4cG1SRHhTN0lzemRPRnR4Ymtmb3MtOGYydHNYcnBOWDVqbDdPU2FEaW0wRWw1NHNodlgzNlNieklMZzRocmVhMVBrY1VvdkluNkczSHE3aUxsaVVqWkJWYUtkQkstY2ppNV9QSF9ZSHRId3lwWXQ1VGk0?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "DeepSeek、アクセス制限付きのサイバーセキュリティ特化モデルを構築か",
+      "published_mmdd": "12/20",
+      "tags": [
+        "規約・安全",
+        "新機能"
+      ],
+      "summary": "DeepSeekが利用対象を制限する形態のサイバーセキュリティ特化型AIモデルを開発しており、誰に利用を許可するかが焦点となっていることが報じられた。",
+      "impact": "オープンウェイトを主軸としてきたDeepSeekがセキュリティ領域でアクセス制限モデルを扱う動きは、デュアルユース対策や公開方針の転換点として注視される。",
+      "pharmacy_perspective": null,
+      "source_title": "DeepSeek Is Building a Cybersecurity Model for Restricted Access. The Real Story Is Who Gets to Use It. - Vocal",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeDFUeWswbGdHMDVEemVzanJrU3BKcEM4S0p3eUR2dldCaFAzWlNfandTN0hxcG9vQnZwLXQ4RzYwVWt0VmpXbnNqUy1KbzZTQXdjMHhXcVBleHBPQUhnTG54Qk1zRlV0LTY0bHdndWg3OEhRQmt2WjE5OWlnMklNZFM3cTVfSldCOGVHdnkySGtwdDl0eEFVZE1zREtXTkpNZ2ZlbzUzV1NzMzd2dXpWRFBiZlNHZlJ5MlNyNi1kamNnUQ?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "DeepSeek V4.1 Flash 1214のComputer Use機能・ベンチマーク・料金体系が解説",
+      "published_mmdd": "12/19",
+      "tags": [
+        "新機能",
+        "コスト"
+      ],
+      "summary": "DeepSeek V4.1 Flash 1214について、Computer Use（PC操作）機能や各種ベンチマーク結果、およびAPI利用時の価格設定をまとめた解説記事が公開された。",
+      "impact": "低コストな高速モデル帯でのComputer Use対応が進むことで、画面操作を伴うエージェント処理のコスト構造見直しにつながる。",
+      "pharmacy_perspective": null,
+      "source_title": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price - Fello AI",
+      "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "米上院のAIチップ輸出管理法案可決を受け、中国の王毅外相が「シリコンのカーテン」を警告",
       "published_mmdd": "12/21",
       "tags": [
         "規約・安全",
         "基盤"
       ],
-      "summary": "Anthropicは、次期Opusモデル以降において大規模言語モデル（LLM）の事前学習（プレトレーニング）に関する研究をブロックし、LLM開発の加速ペースを意図的に緩めると発表しました。",
-      "impact": "フロンティアモデルの進化速度や各社のロードマップに直結する重要な方針転換となります。",
+      "summary": "米上院による新たなAIチップ輸出規制法案の可決を受け、中国の王毅外相が米国に対してAI分野における「シリコンのカーテン」を引かないよう強く警告した。",
+      "impact": "半導体輸出規制を巡る米中対立の激化により、グローバルなAIハードウェア供給網とモデル開発エコシステムの分断リスクが一段と高まっている。",
       "pharmacy_perspective": null,
-      "source_title": "Anthropic、次期OpusからLLMプレトレーニングの研究をブロック",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166557.html"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "Google、大量並列ワークフロー向けコンテキスト100万トークン対応モデル「Gemini Helium」を発表",
-      "published_mmdd": "12/21",
-      "tags": [
-        "性能",
-        "新機能"
-      ],
-      "summary": "Googleは、処理量の多いワークロードや並列サブエージェントを効率的に処理するAIモデル「Gemini Helium」をリリースしました。100万トークンのコンテキストウィンドウを備え、価格は100万入力トークンあたり1.50ドル、出力7.50ドルです。",
-      "impact": "大規模なデータ処理や長文の自動分析を行うワークフローのコスト効率を大きく改善します。",
-      "pharmacy_perspective": null,
-      "source_title": "Google、大量処理が求められるワークフローに向いた「Gemini Helium」",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166426.html"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "要検証",
-      "pharmacy_flag": true,
-      "title": "Meta、動画入力と105万トークンに対応するオープンウェイトモデル「Muse Glimmer 1.5」公開",
-      "published_mmdd": "12/21",
-      "tags": [
-        "性能",
-        "新機能"
-      ],
-      "summary": "Metaは、約300億パラメータで動画入力や約105万トークンのコンテキストに対応するローカル動作型マルチモーダルモデル「Muse Glimmer 1.5」をApache 2.0ライセンスで公開しました。",
-      "impact": "商用利用可能な大規模オープンウェイトモデルの選択肢が拡がり、ローカル環境でのマルチモーダル処理能力が飛躍的に向上します。",
-      "pharmacy_perspective": "機密性の高い患者情報や服薬指導の動画・音声データを外部送信せず、ローカル環境で高精度に解析・処理するための有力な基盤となります。",
-      "source_title": "Meta、ローカル環境で動作するエージェントモデル「Muse Glimmer 1.5」を発表",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166509.html"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "llama.cpp b13565公開、CUDA環境における非常に小さなK値のmul_mat演算パスを追加",
-      "published_mmdd": "12/21",
-      "tags": [
-        "性能",
-        "基盤"
-      ],
-      "summary": "llama.cppのb13565リリースでは、CUDAバックエンドにおいて非常に小さなK値を持つmul_mat（行列積）の最適化パスが追加されました。",
-      "impact": "特定の層やテンソル構造を持つモデルのGPU推論速度の最適化に寄与します。",
-      "pharmacy_perspective": null,
-      "source_title": "ggml-org/llama.cpp b13565",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13565"
+      "source_title": "After the US Senate passed new chip curbs, Chinese Foreign Minister Wang Yi warns of a \"silicon curtain\" over AI, among the most senior officials to do so (Grady McGregor/Bloomberg) ",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-21/china-warns-of-silicon-curtain-as-us-moves-on-export-controls"
     },
     {
       "category": "横断・エコシステム",
       "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "米国の半導体・蒸留規制強化で中国AI産業が失速、Z.aiやMiniMaxの株価は最高値から約80%下落",
+      "published_mmdd": "12/21",
+      "tags": [
+        "性能",
+        "規約・安全"
+      ],
+      "summary": "米国の半導体および蒸留規制によって米国製最先端モデルとの性能差が拡大するなか、中国AI業界の停滞感が深まり、Z.aiやMiniMaxなどの株価がピークから約80%下落したと報じられた。",
+      "impact": "計算資源と蒸留学習への規制がフロンティアモデルの性能競争およびAI企業の市場評価に直接的な打撃を与え始めている。",
+      "pharmacy_perspective": null,
+      "source_title": "Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks (Eleanor Olcott/Financial Times) ",
+      "source_url": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AWS、「週刊生成AI with AWS」でBedrockのCost Categories対応など7件のアップデートを紹介",
+      "published_mmdd": "12/21",
+      "tags": [
+        "コスト",
+        "新機能"
+      ],
+      "summary": "AWS Japanは2026年12月14日週の生成AI関連アップデートとして、AWS Cost CategoriesのAmazon Bedrock対応やAWS QuickのTableau・Power BI移行スキルなど計7件の機能更新と国内企業4社の導入事例をまとめた。",
+      "impact": "Bedrockのコスト配賦管理やBI移行支援の強化により、企業内での生成AI運用コスト可視化と周辺基盤の移行が進めやすくなる。",
+      "pharmacy_perspective": null,
+      "source_title": "週刊生成AI with AWS – 2026年12月14日週",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/weekly-genai-20261214"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "京都の旅館Nazuna、ClaudeとCopilot活用で全社員の年収を一律約50万円引き上げ",
+      "published_mmdd": "12/21",
+      "tags": [
+        "コスト",
+        "基盤"
+      ],
+      "summary": "京都の旅館運営会社Nazunaが、約1年間のClaudeおよびCopilotによるAI活用で生み出した成果を原資として、全社員の年間給与を一律約50万円引き上げたことが報じられた。",
+      "impact": "商用生成AIツールの業務定着によって生じた生産性向上分を従業員報酬へ直接還元した具体的な導入成果事例として注目される。",
+      "pharmacy_perspective": null,
+      "source_title": "全社員の年収一律50万円アップ、Claude＆Copilotで実現　京都の旅館が実践する驚きのAI活用",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/21/2000003799"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "ローカル開発サーバー向けDatasetteプラグイン「datasette-unsafe-root-for-all 0.1a0」公開",
+      "published_mmdd": "12/19",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "新規プラグインのテスト用途として、ローカル開発環境上の全リクエストにroot権限セッションを付与する軽量プラグイン「datasette-unsafe-root-for-all 0.1a0」が公開された。",
+      "impact": "uvxコマンド等でのプラグイン検証が容易になる一方、安全機構を迂回するため本番環境への誤導入を防ぐ運用徹底が必須となる。",
+      "pharmacy_perspective": null,
+      "source_title": "datasette-unsafe-root-for-all 0.1a0",
+      "source_url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
       "pharmacy_flag": true,
-      "title": "政府職員約18万人向け「国会答弁作成支援AIアプリ」、2027年1月より「ガバメントAI 源内」で本格提供",
+      "title": "調剤薬局での「AIカンファレンス」を活用した資料作成手法を解説",
+      "published_mmdd": "12/20",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "PHARMACY NEWSBREAKの連載第4回として、複数のAI視点を組み合わせる「AIカンファレンス」手法を用いた資料作成の実践解説が掲載された。",
+      "impact": "単一モデルの出力に頼らず複数視点で資料を練り上げるアプローチは、正確性や網羅性が求められる業務文書作成に応用できる。",
+      "pharmacy_perspective": "薬局内の研修資料や地域連携カンファレンス向け文書を作成する際、患者の要配慮個人情報を入力しない運用ルール下で複数AIの視点を取り入れることで、説明の分かりやすさと抜け漏れ防止に役立つ。",
+      "source_title": "第4回　「AIカンファレンス」で資料の作成 - PHARMACY NEWSBREAK",
+      "source_url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1vbVBYMm5Wb1NzZTIxWTVvbDkyM2ZRdGV3a1BtaWJPamdmdVlUWlRTMVV4M1M1dngxN1laWlViaU5DVDMxVE1lUW130gFPQVVfeXFMUExyZWoxd29JSnRGRVVtamNSMVJ1c25Jcy0tT3Y1SVAzbUFzZEhKVmxxRHozOXdkZnNBc1J3RWlLM1dxV2k4X09GWDJpc3p3VQ?oc=5"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "日本のAIは米中に振り回され続けるのか――識者3人が「ソブリンAI」の論点を解説",
+      "published_mmdd": "12/21",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "2026年6月に米国政府がAnthropic最先端モデルへの外国籍者のアクセス制限を命じた事例などを背景に、国産モデル開発や国内データ保持だけで十分かを含めた「ソブリンAI」の論点が識者3名により議論された。",
+      "impact": "海外製フロンティアモデルへの依存に伴う地政学・供給遮断リスクを織り込み、企業システムにおけるモデル切替や国内基盤確保の優先度を再評価する必要がある。",
+      "pharmacy_perspective": null,
+      "source_title": "日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "米議会のAI規制ロードマップ進展――ジェフリーズ院内総務の計画やアルトマン氏訪問、トランプ氏の発言を整理",
+      "published_mmdd": "12/21",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "ワシントンにおける直近1週間のAI規制動向として、ハキーム・ジェフリーズ氏のロードマップ提示、Sam Altman氏の訪問、トランプ氏による規制の必要性を示唆する発言など、新議会に向けた動きが報じられた。",
+      "impact": "連邦レベルでのAI規制議論が超党派的に具体化しており、今後の商用モデルの安全基準やコンプライアンス要件に影響する可能性がある。",
+      "pharmacy_perspective": null,
+      "source_title": "A recap of DC's past week of AI regulation advancements, including Hakeem Jeffries' roadmap, Sam Altman's visit, and Trump signaling the need for regulation (Tim Higgins/Wall Street Journal) ",
+      "source_url": "https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?st=aSffuT"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "デジタル庁、「AI・デジタル改革推進専門調査会」第1回・第2回の議事録を公開",
+      "published_mmdd": "12/21",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "デジタル庁が「AI・デジタル改革推進専門調査会」の第1回および第2回会合の議事録を公式サイト上で公開した。",
+      "impact": "国のAI活用および行政デジタル改革に関する議論の一次情報を確認でき、国内の制度・ガイドライン整備の方向性を把握する手がかりとなる。",
+      "pharmacy_perspective": null,
+      "source_title": "AI・デジタル改革推進専門調査会（第1回・第2回）の議事録を掲載しました",
+      "source_url": "https://www.digital.go.jp/councils/ai-digital-expert"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "中国政府、ヒト型ロボットと人間の恋愛関係・感情的依存を規制する倫理基準案を提示",
+      "published_mmdd": "12/21",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "中国政府が、等身大コンパニオンロボットの普及に伴う人間側の感情的依存を危惧し、ロボットと人間の恋愛関係を規制する国家倫理基準の制定を提案してパブリックコメントの募集を開始した。",
+      "impact": "対話型AIやヒューマノイドの対人インタラクション設計において、心理的依存を抑制するガードレールや規制対応が新たな要件となりつつある。",
+      "pharmacy_perspective": null,
+      "source_title": "ロボットと人の恋愛を規制？　中国政府がガイドライン提案　「感情的な依存」を危惧",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/21/2000004085"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "つくば市の自動運転バスで路側カメラを用いた「路車協調」実証を開始へ",
+      "published_mmdd": "12/21",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "KDDIスマートモビリティ、つくば市、筑波大学、関東鉄道が共同で、2027年1月25日から2月26日にかけて「筑波大学循環」バスで路側カメラによる自転車接近検知などの路車協調実証を実施する。",
+      "impact": "車載センサーだけでなくインフラ側の視覚認識と連携するフィジカルAI実装が公共交通の実路線で検証段階に入っている。",
+      "pharmacy_perspective": null,
+      "source_title": "つくば市の自動運転バス、路側カメラで自転車の接近検知を実証へ KDDIスマートモビリティら、路車協調を2027年1月25日から開始",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166551.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "富士ソフトとイクシス、4脚ロボットの点検から設備操作までの自律化に向け協業を開始",
       "published_mmdd": "12/21",
       "tags": [
         "新機能",
         "基盤"
       ],
-      "summary": "NTTドコモビジネスは、デジタル庁が全府省庁の約18万人の政府職員を対象に展開する「ガバメントAI 源内」を通じて、国会答弁案の作成を支援するAIアプリを2027年1月より本格提供すると発表しました。",
-      "impact": "行政文書や大量の政策資料を扱う業務において、生成AIを活用した文章作成プロセスの標準化が進みます。",
-      "pharmacy_perspective": "行政のガイドラインや公的文書作成の自動化アプローチは、医療・調剤報酬改定等の複雑な官公庁文書や規程類の読み込み・要約業務への応用に応用できます。",
-      "source_title": "約18万人の政府職員向け国会答弁作成をAIで支援、2027年1月本格提供へ",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166666.html"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "Epic Games、全タイトルの利用規約を改定しAI学習へのコード・コンテンツ利用を禁止へ",
-      "published_mmdd": "12/21",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "Epic Gamesは、Fortniteを含む全タイトルの利用規約（ToS）を1月21日付で改定し、ゲーム内のコードやコンテンツをAIモデルのトレーニングに使用することを禁止すると発表しました。",
-      "impact": "エンターテインメント業界におけるクリエイターの著作物保護とAI学習に対するオプトアウトの動きがさらに厳格化します。",
+      "summary": "富士ソフトとイクシスが12月21日、組込・制御技術とAIを融合したフィジカルAIの社会実装に向けて、4脚ロボットを活用した自律型ロボットソリューションの共同開発を開始すると発表した。",
+      "impact": "従来の巡回点検にとどまらず現場の設備操作までをAIで自律化する取り組みにより、インフラ・工場保全の省人化適用範囲が広がる。",
       "pharmacy_perspective": null,
-      "source_title": "Epic is updating its ToS across all titles, including Fortnite, to ban using its code and content in AI training effective January 21; Epic is \"all in on AI\"",
-      "source_url": "https://www.pcmag.com/news/epic-games-updates-terms-to-curb-ai-training-on-its-game-data"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "要検証",
-      "pharmacy_flag": false,
-      "title": "MemPalace 3.5.0〜3.12.0にループバックHTTP MCPサーバーの認証欠如の脆弱性（CVE-2026-155676）",
-      "published_mmdd": "12/21",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "MemPalaceのバージョン3.5.0から3.12.0までのループバックHTTP MCPサーバーには認証欠如の脆弱性が存在し、ローカル攻撃者がトークンなしでエージェントのメモリ読み書きやファイル内容の取得を実行可能です。",
-      "impact": "MCP（Model Context Protocol）を利用するローカル環境でのツール連携において、深刻なセキュリティリスクとなります。",
-      "pharmacy_perspective": null,
-      "source_title": "NVD CVE-2026-155676",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155676"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "AWS週刊アップデート（2026/12/14週）：Amazon Bedrock製品属性サポートやAWS Quickの機能拡張など",
-      "published_mmdd": "12/21",
-      "tags": [
-        "基盤",
-        "コスト"
-      ],
-      "summary": "AWSは、AWS Cost CategoriesによるAmazon Bedrock製品属性のサポート、AWS Quickによる自然言語での既存分析編集機能などのアップデートを報じました。",
-      "impact": "クラウドコスト管理と生成AIサービスの統合管理機能が強化されます。",
-      "pharmacy_perspective": null,
-      "source_title": "週刊AWS – 2026/12/14週",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261214"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "AWS、ソフトウェアライフサイクル全体の脆弱性管理手法を解説",
-      "published_mmdd": "12/21",
-      "tags": [
-        "規約・安全",
-        "基盤"
-      ],
-      "summary": "AWSは、NSPM-19に対応しAmazon InspectorやSecurity Hub等を用いてSDLCの各段階で脆弱性を発見・緩和するベストプラクティスを公開しました。",
-      "impact": "クラウドネイティブなシステムにおけるセキュリティ統制と脆弱性対応の自動化を促進します。",
-      "pharmacy_perspective": null,
-      "source_title": "AWS におけるソフトウェアライフサイクル全体の脆弱性管理",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/managing-vulnerabilities-across-the-software-lifecycle-on-aws"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "AWS、IMDSv1無効化によるIMDSv2の強制とセキュリティ強化手順を公開",
-      "published_mmdd": "12/21",
-      "tags": [
-        "規約・安全",
-        "基盤"
-      ],
-      "summary": "Amazon EC2インスタンスにおいてIMDSv1を無効化し、IMDSv2への移行を進めるための特定手順やCloudWatchメトリクス活用法が解説されました。",
-      "impact": "クラウド基盤への不正アクセスやSSRF脆弱性に対する防御力を高めることができます。",
-      "pharmacy_perspective": null,
-      "source_title": "AWS インフラストラクチャ全体で IMDSv1 を無効化し、IMDSv2 のメリットを最大限に活用",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/get-the-full-benefits-of-imdsv2-and-disable-imdsv1-across-your-aws-infrastructure"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "AWS IAM、グローバル条件キーによるEC2インスタンス認証情報の利用範囲制限機能を紹介",
-      "published_mmdd": "12/21",
-      "tags": [
-        "規約・安全"
-      ],
-      "summary": "aws:ec2InstanceSourceVPC等のグローバル条件キーを用いて、EC2インスタンスの認証情報の発行元を制限しセキュリティを担保するポリシー設定例が公開されました。",
-      "impact": "複数アカウントやリソース間での意図しない認証情報の流用リスクを防ぎます。",
-      "pharmacy_perspective": null,
-      "source_title": "ポリシーで EC2 インスタンスの認証情報を使用できる場所を制限する方法",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/how-to-use-policies-to-restrict-where-ec2-instance-credentials-can-be-used-from"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "llama.cpp b13563公開、モデルロード時のMoEキャッシュ自動ウォームアップ機能を追加",
-      "published_mmdd": "12/21",
-      "tags": [
-        "性能",
-        "基盤"
-      ],
-      "summary": "llama.cppのb13563リリースでは、モデルロード時にMoEキャッシュをあらかじめ埋めるウォームアップ機能がデフォルトで有効化され、長プロンプトでの初回推論のTTFT（Time to First Token）が大幅に改善されました。",
-      "impact": "MoEモデルをローカル実行する際の初動の応答遅延を軽減します。",
-      "pharmacy_perspective": null,
-      "source_title": "ggml-org/llama.cpp b13563",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13563"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "llama.cpp b13562公開、OpenCLでのデコードGEMVワークグループの分散最適化を実施",
-      "published_mmdd": "12/21",
-      "tags": [
-        "性能"
-      ],
-      "summary": "llama.cppのb13562では、OpenCLバックエンドにおけるデコード時のGEMVワークグループを常駐スロット全体に分散させる改善が行われました。",
-      "impact": "OpenCL環境を利用するデバイスでの推論効率が向上します。",
-      "pharmacy_perspective": null,
-      "source_title": "ggml-org/llama.cpp b13562",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13562"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "llama.cpp b13561公開、OpenCLでのIQ専門家向けMUL_MAT_IDサポート等を追加",
-      "published_mmdd": "12/21",
-      "tags": [
-        "性能",
-        "基盤"
-      ],
-      "summary": "llama.cppのb13561では、OpenCL環境におけるIQエキスパート向けのMUL_MAT_IDサポートおよびiq4_xs向けのint8ドットプレフィルGEMMが追加されました。",
-      "impact": "多様な量子化モデルのOpenCL実行パフォーマンスが強化されます。",
-      "pharmacy_perspective": null,
-      "source_title": "ggml-org/llama.cpp b13561",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13561"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "llama.cpp b13560公開、Adreno向けQ5 noshuffle GEMMの出力オフセット処理を改善",
-      "published_mmdd": "12/21",
-      "tags": [
-        "性能"
-      ],
-      "summary": "llama.cppのb13560では、Adreno GPU向けOpenCLにおけるQ5_0およびQ5_1のGEMM処理で、出力バッファとバイトオフセットを明示的に渡す修正が行われました。",
-      "impact": "モバイル向けAdreno GPU環境でのローカルモデル実行安定性が高まります。",
-      "pharmacy_perspective": null,
-      "source_title": "ggml-org/llama.cpp b13560",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13560"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "Third Intelligence、国内フルスクラッチの言語モデル「edama-petit-0.1」を公開",
-      "published_mmdd": "12/21",
-      "tags": [
-        "性能",
-        "新機能"
-      ],
-      "summary": "AI開発企業のThird Intelligenceは、国内で開発されたフルスクラッチの言語モデル「edama-petit-0.1」を商用利用可で公開しました。",
-      "impact": "国内発の小規模言語モデルの選択肢が増加します。",
-      "pharmacy_perspective": null,
-      "source_title": "「国内フルスクラッチで最高水準の性能」うたうAIモデル公開、Third Intelligence　商用利用も可",
-      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "GMOペパボ、「ロリポップ！AIゲートウェイ」で国内AIモデル4社と連携へ",
-      "published_mmdd": "12/21",
-      "tags": [
-        "新機能"
-      ],
-      "summary": "GMOペパボは、マネージドAIゲートウェイサービスにおいてSakana AI、SB Intuitions、フィックスターズ、Preferred Networksの国内4社モデルへ順次対応すると発表しました。",
-      "impact": "クラウド経由で国内事業者の多様なAIモデルを柔軟に利用できる環境が整います。",
-      "pharmacy_perspective": null,
-      "source_title": "「ロリポップ！AIゲートウェイ」Sakana AIらと連携しAIモデルに順次対応",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166644.html"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": true,
-      "title": "Noetra、AIの日本語音理解能力を評価する新ベンチマーク「MMAX-ja」を公開",
-      "published_mmdd": "12/21",
-      "tags": [
-        "基盤",
-        "性能"
-      ],
-      "summary": "Noetraは、話し声や環境音、音楽など多様な音声に関する日本語の設問を通じてAIの音理解力を評価する新しいベンチマーク「MMAX-ja」を公開しました。",
-      "impact": "日本語音声認識・マルチモーダルモデルの評価精度向上に寄与します。",
-      "pharmacy_perspective": "調剤現場における音声入力による薬歴記載や服薬指導の自動文字起こし・音声認識モデルの性能評価に活用できます。",
-      "source_title": "Noetra、AIの音理解を日本語で評価する「MMAX-ja」公開",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166600.html"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "LINEヤフー、関心のあるテーマを自動収集・要約する「情報収集」エージェントを「Agent i」に提供開始",
-      "published_mmdd": "12/21",
-      "tags": [
-        "新機能"
-      ],
-      "summary": "LINEヤフーは、AIエージェント「Agent i」において300以上のテーマから情報を収集・整理してコンテンツ化する「情報収集」エージェントの提供を開始しました。",
-      "impact": "日常的なリサーチ業務や情報収集プロセスの効率化が進みます。",
-      "pharmacy_perspective": null,
-      "source_title": "LINEヤフー、AIが情報を自動収集・要約する「情報収集」エージェントを提供開始",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166576.html"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "Lightblue、法人向け生成AIプラットフォームのiPhone/iPad向けアプリを提供開始",
-      "published_mmdd": "12/21",
-      "tags": [
-        "新機能"
-      ],
-      "summary": "Lightblueは、法人向け生成AIプラットフォーム「Lightblue」のモバイルアプリ（iOS/iPadOS）の提供を開始し、追加料金なしで外出先からの利用に対応しました。",
-      "impact": "モバイル端末からの業務システムへのアクセスとAI活用が容易になります。",
-      "pharmacy_perspective": null,
-      "source_title": "法人向けAI「Lightblue」がiPhone/iPadアプリを提供開始、外出先での業務を効率化",
-      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166382.html"
+      "source_title": "富士ソフトとイクシスが協業、4脚ロボを点検から設備操作へ自律化",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166478.html"
     }
   ],
-  "excluded_count": 62,
-  "merged_count": 4
+  "excluded_count": 70,
+  "merged_count": 0
 }
