@@ -72,13 +72,13 @@ class DailyDigest(BaseModel):
     date_jst: str = Field(description="YYYY-MM-DD 形式の本日日付（JST）")
     highlights: list[str] = Field(
         min_length=1,
-        max_length=3,
-        description="全体を俯瞰した今日のハイライト（最大3点）",
+        max_length=5,
+        description="全体を俯瞰した今日のハイライト（3〜5点）",
     )
     items: list[NewsItem] = Field(
         min_length=1,
-        max_length=12,
-        description="重要度の高い8〜12件程度に厳選したニュース一覧",
+        max_length=25,
+        description="重要度・実務価値の高い15〜22件程度（最大25件）に厳選したニュース一覧",
     )
     excluded_count: int = Field(description="除外基準により省いた件数")
     merged_count: int = Field(description="同一トピックとして重複統合した件数")
@@ -96,8 +96,9 @@ SYSTEM_INSTRUCTION = """あなたはAI技術動向および医療・調剤薬局
 - 入力データに含まれる事実・数値・URLのみを使用し、推測や架空のURL生成は絶対に行わない。
 - 同じ出来事を報じる複数記事は1件に統合し、最も一次情報に近いURLと正確な公開日（JSTのMM/DD）を採用する。
 - 噂・リーク・ティザーのみ、技術詳細を伴わない資金調達・人事・株価のみ、一般論や宣伝のみの記事は除外する。
-- 入力記事に該当トピックがある限り、3つの大カテゴリ（「企業・クローズドAI」「ローカル・オープンAI」「横断・エコシステム」）それぞれから最低1〜2件以上を選出し、特定のカテゴリが空にならないようバランスよく構成する。
-- 各カテゴリ内では「要検証」を「把握のみ」より前に配置し、全体で重要度の高い8〜12件に絞り込む。
+- 入力記事に該当トピックがある限り、3つの大カテゴリ（「企業・クローズドAI」「ローカル・オープンAI」「横断・エコシステム」）それぞれからバランスよく選出し、特定カテゴリが空にならないようにする。
+- 全体で15〜22件程度（最大25件）を目安に選出する。ただし、件数を稼ぐために除外基準に該当する記事や内容の薄い記事を無理に採用してはならない。
+- 各カテゴリ内では「要検証」を「把握のみ」より前に配置する。「要検証」は全体で5〜8件程度の特に重要なトピックに絞り、トレンド把握や周辺動向は「把握のみ」として幅広く収録する。
 - pharmacy_flag=true（薬局視点の追加）は、要配慮個人情報・機密保持・ローカル実行・掲示物や文書作成・音声認識・医療/薬局ガイドライン等に明確に関連する記事のみ付与し、無関係な記事へ無理に結びつけない。
 - 専門用語（API、VRAM、量子化、MCP、PQC等）は正確にそのまま使用する。
 - プロンプトに「直近の掲載済み記事タイトル一覧」が渡された場合、別メディアによる同一ニュースの再掲・焼き直しは原則除外し、`excluded_count` に含める。ただし、パッチ公開・正式リリース・新たな被害拡大・大幅な仕様変更など明確な続報・新情報がある場合のみ採用する。
@@ -323,6 +324,7 @@ def generate_digest_with_fallback(
                         response_mime_type="application/json",
                         response_schema=DailyDigest,
                         temperature=0.2,
+                        max_output_tokens=16384,
                     ),
                 )
                 digest_obj = DailyDigest.model_validate_json(response.text)
@@ -396,8 +398,8 @@ def main() -> None:
         if not deduped_items:
             raise RuntimeError("過去掲載記事の除外後に残った記事が0件のため要約を中断しました。")
 
-        # 入力負荷を抑えつつカテゴリ・ソース間の偏りを防いで最大60件を抽出
-        max_input_items = int(os.getenv("MAX_INPUT_ITEMS", "60"))
+        # 入力負荷を抑えつつカテゴリ・ソース間の偏りを防いで最大100件を抽出
+        max_input_items = int(os.getenv("MAX_INPUT_ITEMS", "100"))
         trimmed_items = select_balanced_items(deduped_items, max_input_items)
         counts = Counter(item.get("category_hint", "未分類") for item in trimmed_items)
         breakdown = ", ".join(f"{k}: {v}件" for k, v in counts.items())
