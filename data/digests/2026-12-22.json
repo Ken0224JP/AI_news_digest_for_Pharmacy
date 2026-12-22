@@ -1,12 +1,127 @@
 {
   "date_jst": "2026-12-22",
   "highlights": [
+    "Anthropic「Claude Opus 5.6」がArtificial Analysisの知能指数で65点を記録し首位を獲得、Fable 5.2比で約10分の1のタスクコストを実現した。",
+    "Reflection AIが839BパラメータのMoEモデル「Beam 2.0 Base」をTrusted Access Program経由で限定公開し、企業独自の事後学習モデル所有を認めた。",
+    "米下院がAIチップ輸出管理法案パッケージ（AI Overwatch、MATCH、Chip Security各法）を331対0で可決し、大統領署名へ送付した。",
+    "IDC調査でエージェンティックAI導入組織の72%が予算超過に陥っている実態が判明する一方、AI文字起こし「Notta」は攻撃検知による停止から2日ぶりに復旧した。",
     "Anthropicがコーディング・分析・設計性能を高めた「Claude Opus 5.6」「Sonnet 5.6」を価格据え置きで公開し、CAD出力可能な「3D Builds」や悪用防止を強化した憲章改定・アライメント報告を同時発表",
     "OpenAIが未公開モデル「GPT-Ada」のテスト協力募集とチップ設計・コード生成ベンチマーク、ならびに脆弱性調査特化モデル「GPT-6.2 Cyber」を発表",
     "ローカル推論ではLiquidAIがDFlash2により「LFM3」をPC・スマホ上で最大4.5倍高速化し、llama.cppでもApple SiliconのMoEメモリ計算修正やQwen3-ASRの言語指定対応を実施",
     "Protonが75言語対応・データ非保持・学習利用なしのプライバシー重視AI翻訳を開始し、国内業務や要配慮情報の取り扱いにおける安全な選択肢が拡大"
   ],
   "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Claude Opus 5.6がArtificial Analysis指数で首位、Fable 5.2比約10分の1のコストを達成",
+      "published_mmdd": "12/22",
+      "tags": [
+        "性能",
+        "コスト"
+      ],
+      "summary": "Artificial Analysisの評価で、AnthropicのClaude Opus 5.6（max）が知能指数65点を記録し、前首位のFable 5.2を3点、Opus 5.5を10点上回って1位となった。Opus 5.6（xhigh）はFable 5.2（max）と同等の性能をタスクあたり約10分の1のコストで達成する一方、ナレッジワークの評価結果は混在している。",
+      "impact": "推論コストを大幅に抑えつつ最高水準の知能を利用できるため、高度なエージェント処理やコード生成の運用コスト見直しに直結する。",
+      "pharmacy_perspective": null,
+      "source_title": "Opus 5.6 tops Artificial Analysis' Intelligence Index, with Opus 5.6 (xhigh) matching Fable 5.2 (max) at ~10% of the cost/task; knowledge work results are mixed (Artificial Analysis) / Quoting Artificial Analysis",
+      "source_url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Google、「Antigravity」のAndroid／iOS版アプリを公開――遠隔操作とクラウド実行に対応",
+      "published_mmdd": "12/22",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "GoogleはAIコーディングエージェントツール「Google Antigravity」のAndroid／iOSアプリを公開し、クラウド上でのエージェント実行とスマートフォンからのローカルマシン遠隔操作に対応した。無料ユーザーもクラウド実行を利用できるが、欧州経済領域（EEA）、英国、スイスでは現時点で提供されない。",
+      "impact": "移動中や外出先からローカル開発環境やクラウドエージェントへタスクを指示でき、開発ワークフローの非同期化が進む。",
+      "pharmacy_perspective": null,
+      "source_title": "Googleの「Antigravity」にスマホ版登場　クラウドでエージェント実行、ローカルマシンの遠隔操作も",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "AWS、Amazon Bedrock Managed Knowledge Baseと従来構成の日本語検索精度を比較検証",
+      "published_mmdd": "12/22",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "AWS Japanはベクトルストアやインデックス管理が不要な「Amazon Bedrock Managed Knowledge Base」と、OpenSearch Serverless等を用いる従来のCustomer-managed KBについて日本語検索精度の比較結果を公開した。Analyzerを独自指定できないManaged KBが日本語検索で実用上どの程度の精度を示すかを検証している。",
+      "impact": "日本語RAG基盤をAWS上で構築する際、運用負荷の低いマネージド構成とkuromoji等を用いるカスタム構成の選定基準になる。",
+      "pharmacy_perspective": null,
+      "source_title": "Amazon Bedrock Managed Knowledge Base と従来の Amazon Bedrock Knowledge Bases の日本語検索精度比較",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/managed-kb-vs-customer-managed-kb-ja-corpus"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Reflection AI、839BパラメータのMoEモデル「Beam 2.0 Base」を限定公開",
+      "published_mmdd": "12/22",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "Reflection AIは839BパラメータのMoEモデル「Beam 2.0 Base」を発表し、安全性リスクへの配慮から重みの公開を「Trusted Access Program」の承認企業に限定した。承認企業は同モデルをベースに独自の事後学習モデルを構築でき、Reflection AIは派生モデルの所有権を主張しない。",
+      "impact": "完全公開とクローズドAPIの中間形態として、大規模オープンウェイトモデルの機密保持・所有権確保と安全管理を両立するモデル配布手法として注目される。",
+      "pharmacy_perspective": null,
+      "source_title": "Reflection releases Beam 2.0 Base, an 839B-parameter MoE model, making its weights available only through its Trusted Access Program, citing safety risks (Carl Franzen/VentureBeat) / Reflection Beam 2.0 Base",
+      "source_url": "https://venturebeat.com/technology/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "米下院、AIチップ輸出管理法案パッケージを331対0で可決――大統領署名へ",
+      "published_mmdd": "12/22",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "米下院は、先端AIチップの対中アクセス制限を目的とした「AI Overwatch」「MATCH」「Chip Security」各法を含む輸出管理法案パッケージを331対0の賛成多数で可決した。上院の全会一致可決に続くもので、トランプ大統領への送付・署名段階に進む。",
+      "impact": "チップ単位のセキュリティ機能義務化や輸出監視の法制化が現実味を帯び、世界のAI計算資源サプライチェーンに長期的な影響を与える。",
+      "pharmacy_perspective": null,
+      "source_title": "House votes 331-0 to pass a chip export control package with AI Overwatch, MATCH, and Chip Security acts, sending it to Trump after unanimous Senate approval (Justin Papp/CNBC) / US chip export control package",
+      "source_url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "AI文字起こし「Notta」が2日ぶりに復旧、外部攻撃による顧客データ影響は調査中",
+      "published_mmdd": "12/22",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "外部からの攻撃検知により12月20日から停止していたAI文字起こしサービス「Notta」が、22日午前5時24分に復旧し通常利用が可能となった。一方で、顧客データへの影響の有無については引き続き調査中としている。",
+      "impact": "クラウド型AI音声文字起こしサービスを業務に組み込む際、停止時の代替手段とインシデント時の情報開示体制の確認が不可欠となる。",
+      "pharmacy_perspective": "薬局内のカンファレンスや服薬指導記録にクラウド文字起こしを利用する場合、要配慮個人情報の漏洩リスク管理とサービス停止時の代替運用（ローカル音声認識の併用等）を検討する必要があります。",
+      "source_title": "AI文字起こし「Notta」2日ぶり復旧　攻撃検知で一時停止　顧客データへの影響は「調査中」",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004268"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "IDC調査：エージェンティックAI導入組織の72%が予算超過、推論以外のコストが盲点に",
+      "published_mmdd": "12/22",
+      "tags": [
+        "コスト",
+        "規約・安全"
+      ],
+      "summary": "IDCの調査により、過去12カ月間でエージェンティックAIへの支出が予算を超過した組織が72%に達したことが明らかになった。多くの組織が推論API費用のみを見積もり、品質評価、レッドチーミング、専門人材確保にかかるコストを予算計画に計上していないことが主因とされる。",
+      "impact": "自律型AIエージェントの導入計画では、モデル利用料に加えて評価基盤や安全性検証の運用費を初期から組み込む必要がある。",
+      "pharmacy_perspective": null,
+      "source_title": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html"
+    },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
@@ -117,6 +232,223 @@
       "pharmacy_perspective": "訪日外国人患者の問診票・薬袋・服薬指導文書など要配慮個人情報を含む資料を扱う際の安全な翻訳ツール候補として検討できる。",
       "source_title": "Proton takes on Google Translate with a privacy-focused translation service",
       "source_url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AWS、Claude Opus 5.5と自動推論でポスト量子暗号ライブラリの機械語検証を自動化",
+      "published_mmdd": "12/22",
+      "tags": [
+        "規約・安全",
+        "性能"
+      ],
+      "summary": "AWSは、ポスト量子暗号ライブラリmlkem-nativeおよびmldsa-nativeのGCC/Clang製バイナリ計11個について、Claude Opus 5.5と定理証明器HOL Light・s2n-bignumを組み合わせ機械語レベルの正しさを証明した。さらにClaudeにアセンブリで直接記述・最適化させたML-KEM実装は既存ベースラインの約1.2〜1.6倍の速度で動作した。",
+      "impact": "LLMと自動推論の組み合わせにより、人手では高コストな暗号実装の形式的検証と高速化を両立できる可能性を示している。",
+      "pharmacy_perspective": null,
+      "source_title": "実行されるバイトを信頼する: LLM と自動推論でマシンコードレベルの形式的検証を自動化",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Moonshot AI、高速・低コストを重視した新モデル「Kimi K3.2 Flash」を発表",
+      "published_mmdd": "12/22",
+      "tags": [
+        "コスト",
+        "性能"
+      ],
+      "summary": "中国のMoonshot AIは、同社初のFlashモデルとなる「Kimi K3.2 Flash」を発表した。処理速度の向上と低コスト化を特徴とし、文書処理、リサーチ、動画編集能力の強化を打ち出している。",
+      "impact": "軽量・高速・低価格帯モデルの競争が激化しており、大量の文書処理やマルチモーダルタスクのAPI選定の選択肢が広がる。",
+      "pharmacy_perspective": null,
+      "source_title": "Moonshot AI unveils Kimi K3.2 Flash, its first Flash model, touting greater speed, lower costs, and improved document processing, research, and video editing (Debby Wu/Bloomberg) / Kimi K3.2 Flash",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI「GPT-6.3 Astra」、Hebbiaの財務分析で推論ステップ数を40%削減",
+      "published_mmdd": "12/21",
+      "tags": [
+        "性能"
+      ],
+      "summary": "OpenAIは企業向け導入事例として、金融・ディール業務支援のHebbiaが「GPT-6.3 Astra」を採用し、40%少ないステップ数で正確な回答に到達できるようになったと公表した。数値の突き合わせ作業を短縮し、意思決定の検討に時間を割けるようになったとしている。",
+      "impact": "複雑な複数段階の推論を要する業務システムにおいて、ステップ数削減によるレイテンシとトークン消費の圧縮効果が期待できる。",
+      "pharmacy_perspective": null,
+      "source_title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "source_url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "日立製作所、AWS「AI-DLC」を顧客案件デリバリーへ展開し認定制度を開始",
+      "published_mmdd": "12/22",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "日立製作所はAWSが提唱するAI駆動開発の方法論「AI-DLC」を顧客案件のデリバリーへ適用開始し、実践者を認定する「AI-DLCチャンピオン制度」を立ち上げた。2026年6月の社内ワークショップから約半年で組織体制と制度の両輪を整えた経緯が紹介されている。",
+      "impact": "大手SIerが開発プロセスと社内認定制度を一体で整備する動きは、エンタープライズ領域でのAI駆動開発定着の指標となる。",
+      "pharmacy_perspective": null,
+      "source_title": "日立、AI-DLC を本番のデリバリーへ：組織と制度の両輪で、「AI 駆動開発」現場展開を後押し",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/ai-dlc-hitachi-delivery-champion-202612"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13593〜b13598公開――CUDAバッチ融合とOpenCL MoE/量子化処理を最適化",
+      "published_mmdd": "12/22",
+      "tags": [
+        "基盤",
+        "性能"
+      ],
+      "summary": "llama.cppの連続リリースにより、CUDAでのプロンプトバッチ向けssm_conv_state融合タイリング（b13597）、OpenCLでのMoE dp4aカーネル準備やQ4_0/Q8_0のdequant-to-f16経路対応（b13593〜b13595）、Metalバックエンドからの不要なMetalKit削除（b13598）が実施された。",
+      "impact": "CUDA・OpenCL・Apple Silicon各環境でのローカル推論において、MoEや状態空間モデルのバッチ処理効率と保守性が向上する。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13598",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13598"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "トグルHD、全エンジニアへの「NVIDIA DGX Spark」配布から1年の費用対効果を検証",
+      "published_mmdd": "12/22",
+      "tags": [
+        "コスト",
+        "基盤"
+      ],
+      "summary": "不動産テック企業のトグルホールディングスが、数千万円規模を投じて全エンジニアにローカルAI開発マシン「NVIDIA DGX Spark」を配布してから1年後の費用対効果に関するインタビュー記事が公開された。",
+      "impact": "クラウドAPI利用だけでなく手元に専用AIワークステーションを配備する投資判断の先行事例として参考になる。",
+      "pharmacy_perspective": null,
+      "source_title": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？　数千万投資の不動産テック企業に聞いた",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "MicrosoftナデラCEO、AI研究所がサイバー危機を生み自ら収益化していると批判",
+      "published_mmdd": "12/22",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Microsoftのサティア・ナデラCEOは日曜日の個人ブログで、AI研究所がサイバーセキュリティ上の危機を引き起こしておきながら、その危機への対策ビジネスで収益を上げていると批判した。",
+      "impact": "フロンティアモデルの攻撃能力向上と防御向け有料モデル提供を巡り、主要テック企業間での責任と倫理観を問う議論が表面化している。",
+      "pharmacy_perspective": null,
+      "source_title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "米保険大手Marsh、コーディングエージェント中心の開発刷新で稼働1年前倒し・コスト約6割減",
+      "published_mmdd": "12/22",
+      "tags": [
+        "コスト",
+        "性能"
+      ],
+      "summary": "米保険ブローカー大手Marshの社員らが発表した実践報告論文で、コーディングエージェントを前提にロンドン市場向け保険手配基盤の開発プロセスを再構築した結果、システム稼働を1年前倒ししコストを約6割削減、チーム規模も半減させた経緯が示された。",
+      "impact": "既存の開発プロセスにAIを部分追加するのではなく、エージェント前提でSDLC全体を作り直すことで劇的な生産性向上が得られる実例となる。",
+      "pharmacy_perspective": null,
+      "source_title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "SB OAI JapanのAI脆弱性診断「PaaS」、経産省の情報セキュリティサービス基準に適合",
+      "published_mmdd": "12/22",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "SB OAI Japanは、OpenAIの技術を活用したサイバーセキュリティ対策サービス「Patching as a Service（PaaS）」の脆弱性診断について、日本セキュリティ監査協会（JASA）の審査を経て経済産業省「情報セキュリティサービス基準」に適合したと発表した。",
+      "impact": "国内企業がAI活用型の脆弱性診断を導入する際、公的基準への適合という客観的なガバナンス要件を満たしやすくなる。",
+      "pharmacy_perspective": null,
+      "source_title": "SB OAI Japan、脆弱性診断が情報セキュリティサービス基準に適合",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166774.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Meta、「Muse Network」提供開始――家族や同僚のAIエージェント同士が連携し日程調整等を代行",
+      "published_mmdd": "12/22",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "Metaは、家族や同僚などのAIエージェント「Muse」と自分のMuseを接続し、カレンダー比較や日程調整、共同作業を代行させる新機能「Muse Network」の提供を開始した。日本を含む全提供地域で利用でき、相手ごとに情報共有ルールを細かく設定できる。",
+      "impact": "個人向けAIエージェントが単体動作からエージェント間協調（A2A）による実務調整フェーズへ移行し始めた。",
+      "pharmacy_perspective": null,
+      "source_title": "Meta launches Muse Network, letting users' Muse agents work with those of family, friends, and colleagues to compare calendars, coordinate plans, and more (Meta Newsroom) / Meta Muse Network",
+      "source_url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AIエージェント「Muse」、メルカリ専用コネクタ追加で対話による商品検索と出品に対応",
+      "published_mmdd": "12/22",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "メルカリは12月22日、パーソナルAIエージェント「Muse」にメルカリ専用コネクタが追加されたと発表した。コネクタ設定画面からログインしてアクセス権限を付与することで、Museとの対話や音声指示を通じて商品の検索、出品、出品商品の管理が行える。",
+      "impact": "国内大手ECプラットフォームが外部AIエージェントとのコネクタ連携を進め、会話型コマースの実装が広がっている。",
+      "pharmacy_perspective": null,
+      "source_title": "AI「Muse」からメルカリに出品できる　専用コネクタ追加",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "大塚商会、「AI社員」にAIエージェントを組み込み――1日100件超のメール処理と通話分析を自動化",
+      "published_mmdd": "12/22",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "大塚商会の営業支援センターは、社員IDを割り振ったRPA等の「AI社員」の第4段階としてAIエージェントを組み込み、1日100件超のメール処理や通話分析の自動化を進めている。既存システムとの連携方法やAI社員の管理体制も整備している。",
+      "impact": "RPAとAIエージェントに社員IDを付与して統合管理するアプローチは、既存基幹業務へのエージェント組み込みの現実解となる。",
+      "pharmacy_perspective": null,
+      "source_title": "大塚商会が「AI社員」にAIエージェントを組み込み　メール処理1日100件超、通話分析も自動化",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Amazon Scholar、SATソルバーによる自動推論で未解決の幾何学「ハッピーエンド問題」を解決",
+      "published_mmdd": "12/22",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "Amazon ScholarのMarijn Heule教授らはSATソルバーによる自動推論を用い、約100年間未解決だった幾何学「ハッピーエンド問題」の30点ケースを証明した。あわせて開発したストリーミング方式の検証基盤により、証明チェックのオーバーヘッドを100%〜200%から約10%へ削減した。",
+      "impact": "大規模証明の検証オーバーヘッドを10%程度に抑える基盤技術は、ソフトウェアやAIの形式的安全性検証のスケール化にも寄与する。",
+      "pharmacy_perspective": null,
+      "source_title": "Amazon Scholar が自動推論で 100 年近く前の幾何学の問題を解決",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/amazon-scholar-solves-century-old-problem-with-automated-reasoning"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "ソフトバンクと大和ハウス工業、建設業界特化のフィジカルAI社会実装に向け共同検証を開始",
+      "published_mmdd": "12/22",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "ソフトバンクと大和ハウス工業は12月22日、建設業界に特化したフィジカルAIの社会実装に向けて協業を開始したと発表した。第一弾として、施工業務の自動化に関する共同検証を同日より開始している。",
+      "impact": "人手不足が深刻な建設現場において、通信・AI基盤と施工ノウハウを組み合わせたフィジカルAIの実証が本格化する。",
+      "pharmacy_perspective": null,
+      "source_title": "建設業特化のフィジカルAI実装へ、ソフトバンクと大和ハウスが協業",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166826.html"
     },
     {
       "category": "企業・クローズドAI",
@@ -301,6 +633,6 @@
       "source_url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out"
     }
   ],
-  "excluded_count": 66,
-  "merged_count": 12
+  "excluded_count": 136,
+  "merged_count": 21
 }
