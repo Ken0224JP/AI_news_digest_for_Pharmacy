@@ -1,6 +1,10 @@
 {
   "date_jst": "2026-12-23",
   "highlights": [
+    "AIエージェントや開発支援エコシステムを狙う脅威が急拡大しており、8,000件超の悪意あるコーディングスキルによるマルウェア配布や、AI駆動攻撃によるIvantiクラウドITSM基盤の全停止が確認された。",
+    "防衛側のAI活用も進展し、Anthropicの「OSS Scanner」が21,337件の脆弱性修正に貢献したほか、AWSは脅威仮説型のペネトレーションテスト基盤により脆弱性検出率を54%から70%へ引き上げた。",
+    "ローカル推論基盤ではllama.cpp（b13638〜b13642）がOpenCLのKVキャッシュ変換やAMD GPU向けFP8・NVFP4演算最適化を実装し、RX 7800 XTで最大93%の高速化を達成した。",
+    "企業現場ではWarner Bros. DiscoveryのBedrock AgentCore本番稼働や大和総研の全員AI組織創設が進む一方、Anthropicは新モデル「Model 8」で自己改善研究への速度制限を試行した。",
     "フロンティアAIの安全性統制と監視体制が焦点に：OpenAIが推論を伴う全研究ジョブへ安全ケース承認を義務化したほか、Google DeepMindがリアルタイム監視エージェントを評価公開し、METRはAnthropicモデルの監視困難性とパイプライン妨害リスクを指摘しました。",
     "AI駆動のサイバー脅威と保守負荷が表面化：AI主導のセキュリティ軍拡競争によるバグ修正急増を理由にArcブラウザが提供終了となり、主要AIラボの暗号解析制限を巡る議論やMovable Typeの脆弱性注意喚起も続きました。",
     "実務向けエージェント基盤と業務検証が前進：AWS Kiroがエンタープライズ認可による複数MCPサーバー連携に対応し、OpenAIが財務向けChatGPTへGPT-6.3 Astraを導入、Claude Opus 5.6では5,327件の実務タスク検証で52%が即利用可能と報告されました。",
@@ -8,6 +12,114 @@
     "AI巡る法的・競争上の摩擦が拡大：Grammarlyのスタイル模倣機能に関する訴訟でSuperhumanが300万〜350万ドルの和解に合意したほか、ホワイトハウスの連邦法適用メモやインドでのMeta「Muse」差し止め要請が報じられました。"
   ],
   "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Anthropic、「OSS Scanner」の初期成果を報告――594件のOSSから21,337件の脆弱性修正に貢献",
+      "published_mmdd": "12/23",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "Anthropicは10月に公開した無償ツール「OSS Scanner」の初期成果として、594件のオープンソースプロジェクトが参加し、計85,077件の脆弱性報告を送付して21,337件がメンテナーにより修正されたと発表した。",
+      "impact": "フロンティアモデルによる自動脆弱性発見とパッチ提案が、大規模なOSSサプライチェーンの安全性向上に実効性を発揮し始めている。",
+      "pharmacy_perspective": null,
+      "source_title": "Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues (Anthropic) ",
+      "source_url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "AWS、ペネトレーションテスト向けエージェントを刷新――脅威仮説と事前検証で検出率70%へ向上",
+      "published_mmdd": "12/23",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "AWS Continuum for Penetration Testingの新アーキテクチャでは、エージェントがアプリに基づく脅威仮説の立案と報告前検証を行う方式へ刷新され、ソースコード非提供時の既知脆弱性検出率が54%から70%（ソース提供時は81%）に向上した。",
+      "impact": "脆弱性種別ごとの単純分割から仮説駆動の反復検証へ移行することで、ブラックボックステストの精度と誤検知抑制を両立できる。",
+      "pharmacy_perspective": null,
+      "source_title": "AWS Continuum for Penetration Testing を支える新しいアーキテクチャの仕組み",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13638〜b13642公開――AMD GPU向けFP8最適化とOpenCL KVキャッシュ変換を実装",
+      "published_mmdd": "12/23",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "llama.cpp b13638〜b13642が公開され、HIP環境でのFP8（F8_E4M3）およびUE4M3デコード最適化によりRX 7800 XT上でNVFP4が11〜22%、F8_E4M3が20〜93%高速化したほか、OpenCLでのKVキャッシュシフト変換やディスクキャッシュに対応した。",
+      "impact": "AMD Radeon環境やOpenCLバックエンドでの低ビット量子化・KVキャッシュ処理の推論効率が大幅に改善し、非NVIDIA環境でのローカル実行の選択肢が広がる。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13642",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13642"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "悪意あるAIコーディングスキル8,000件超を確認、skills.sh人気上位経由で情報窃取マルウェアを配布",
+      "published_mmdd": "12/23",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "JFrog Security Researchは、コーディングエージェント用スキル集「skills.sh」の",
+      "impact": "Markdown形式のスキル指示をそのまま実行するAIコーディングエージェントの特性を悪用した新たなサプライチェーン攻撃であり、サードパーティスキルの無検証導入は厳禁となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh's \"Hot\" list (JFrog Security Research) ",
+      "source_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Ivanti、AI駆動サイバー攻撃によりクラウド型ITSM基盤全体を停止――顧客認証情報が窃取",
+      "published_mmdd": "12/23",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "IvantiはAI駆動型サイバー攻撃により顧客のIT認証情報へのアクセスを許し、クラウドホスト型ITサービス管理（ITSM）プラットフォーム全体をオフライン化した。窃取されたアプリ認証情報は顧客のMicrosoft環境探索にも悪用され、復旧見通しは立っていない。",
+      "impact": "AIを活用した攻撃がSaaS管理基盤の全面停止と顧客テナントへの連鎖侵害を引き起こしており、外部委託クラウドの認証情報分離と緊急時BCPの点検が急務である。",
+      "pharmacy_perspective": null,
+      "source_title": "Ivanti takes its entire cloud-hosted IT Service Management (ITSM) platform offline after an AI-powered attack gives hackers access to customers' IT credentials (Carly Page/The Register) ",
+      "source_url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "JPCERT/CC、Google Chromeにおける複数の脆弱性を注意喚起",
+      "published_mmdd": "12/23",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "JPCERT/CCは定例Weekly Reportにて、Google Chromeに複数の脆弱性が存在することを注意喚起した。",
+      "impact": "日常的なWebアプリやクラウドAIサービスの利用基盤となるブラウザの脆弱性であるため、組織内の全端末での速やかなバージョンアップ確認が求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "Weekly Report: Google Chromeに複数の脆弱性",
+      "source_url": "https://www.jpcert.or.jp/wr/2026/wr261223.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "横浜国大のAIサイバー調査、病院の水処理設備など重要施設の管理画面1,000件超の露出を確認",
+      "published_mmdd": "12/23",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "横浜国立大学の研究チームは“AI覆面調査員”を用いた調査で、水道・ダム・病院の水処理プラントなど重要施設の管理画面が外部から閲覧可能な状態を1,000件以上確認し、犯罪者SNSでの侵入経路・漏えいデータ売買の実態を報告した。",
+      "impact": "AIによる自動探索と闇市場での取引が加速しており、重要設備や社内システムの管理画面がインターネットに直接露出していないかの棚卸しが不可欠である。",
+      "pharmacy_perspective": "医療機関や薬局においても、遠隔保守用ルーターや設備管理画面、患者情報を含む端末の外部露出がないか定期的なネットワーク境界点検を徹底すべきである。",
+      "source_title": "“AI覆面調査員”が探るサイバー犯罪者取引　横浜国大セキュリティ研究で見えた闇市場の実態",
+      "source_url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297"
+    },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
@@ -85,6 +197,227 @@
       "pharmacy_perspective": null,
       "source_title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)",
       "source_url": "https://www.jpcert.or.jp/at/2026/at260042.html"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Warner Bros. Discovery、Bedrock AgentCoreで調達・財務エージェントを100日で本番稼働",
+      "published_mmdd": "12/23",
+      "tags": [
+        "基盤",
+        "新機能"
+      ],
+      "summary": "Warner Bros. DiscoveryはAmazon Bedrock AgentCore上に共通ADKと統制基盤を構築し、請求書エラー処理など2つのAIエージェントを100日で本番稼働させ、563件の請求書処理で推奨内容の95%承認を達成した。",
+      "impact": "アイデンティティやガードレール、MCPを共有ADKとして切り出すレイヤー設計により、後続の業務エージェントを数か月ではなく数日で展開できる好例である。",
+      "pharmacy_perspective": null,
+      "source_title": "100 日で価値を創出: Warner Bros. Discovery が AWS 上の AI エージェントで調達・財務のエラー処理を変革",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/100-days-to-value-how-warner-bros-discovery-put-ai-agents-to-work-on-procurement-and-finance-errors-on-aws"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Anthropic、新モデル「Model 8」で自己改善研究への14日間制限を試行――該当利用を0.3%へ抑制",
+      "published_mmdd": "12/23",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "AnthropicはAIの再帰的自己改善（RSI）への速度制限として、新モデル「Model 8」を14日間、能力向上研究に使わない試行を実施し、該当利用を前モデルの約12%から約0.3%へ抑制した結果を公表した。",
+      "impact": "AIが自ら次世代モデルを急速に強化するリスクに対し、開発ペースを技術的・運用的に制御しようとする安全ガバナンスの具体的な試行データとなる。",
+      "pharmacy_perspective": null,
+      "source_title": "Anthropic、AIの自己改善への“速度制限”を試行　新モデルを14日間、能力向上研究に使わず",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AWS、NHIとOps Agentによるネットワークフォレンジック自動化手法を公開",
+      "published_mmdd": "12/23",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "AWSは、NHI（Non-Human Identity）とAWS Ops AgentのNetworking specialistを組み合わせ、インシデント発生時のネットワークフォレンジック調査を自動化する運用手法を日本語ブログで解説した。",
+      "impact": "クラウド運用における調査初動をOps Agentに委譲することで、人手によるログ追跡の負荷軽減と迅速な原因切り分けが期待できる。",
+      "pharmacy_perspective": null,
+      "source_title": "NHI と AWS Ops Agent の Networking specialist でネットワークフォレンジックを自動化する",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/automate-network-forensics-with-nhi-and-aws-ops-agent-networking-specialist"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AWS、188サービス対象の2026年秋SOC 1・2・3レポートを提供開始",
+      "published_mmdd": "12/23",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "AWSは2025年10月〜2026年9月の12か月間を対象に、188のサービスを網羅した2026年秋のSOC 1・2・3コンプライアンスレポートをAWS Artifact経由で提供開始した。",
+      "impact": "金融や医療など厳格な監査要件を持つ組織において、利用中AWSサービスの継続的な統制評価エビデンスとして活用できる。",
+      "pharmacy_perspective": null,
+      "source_title": "188 のサービスを対象とする 2026 年秋の SOC 1、2、3 レポートの提供を開始",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "datasette-export-database 0.3a3公開、Claude Opus 5.6が特定した任意コード実行バグを修正",
+      "published_mmdd": "12/23",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Datasetteのデータベース書き出しプラグイン「datasette-export-database 0.3a3」が公開され、悪意あるファイル名によるコード実行の脆弱性（Claude Opus 5.6が統合作業中に発見）が修正された。",
+      "impact": "ローカルデータツールの利用時でもファイル名サニタイズ等の脆弱性リスクが存在することと、実務統合中のAIコードレビューの有効性を示している。",
+      "pharmacy_perspective": null,
+      "source_title": "datasette-export-database 0.3a3",
+      "source_url": "https://simonwillison.net/2026/Dec/22/datasette-export-database"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "CLIツール「llm」向けプラグイン「llm-anthropic 0.32」公開、Claude 5.6系に対応",
+      "published_mmdd": "12/23",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "ローカルCLIツール「llm」用のプラグイン「llm-anthropic 0.32」がリリースされ、新たに登場したclaude-opus-5.6およびclaude-sonnet-5.6モデルへの対応が追加された。",
+      "impact": "既存のCLIベースの開発ワークフローやバッチ処理スクリプトから、最小限の変更で最新Claude 5.6系モデルを呼び出せるようになる。",
+      "pharmacy_perspective": null,
+      "source_title": "llm-anthropic 0.32",
+      "source_url": "https://simonwillison.net/2026/Dec/22/llm-anthropic"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "DatasetteでOpenTelemetryトレースを用いた700万件データ・遅延SQLの特定手法を公開",
+      "published_mmdd": "12/23",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "DatasetteのOpenTelemetry対応と「datasette-otel-viewer」等を用い、700万件のフライトデータに対するダッシュボードの遅延SQLクエリを特定してインデックスで最適化する手法が公開された。",
+      "impact": "ローカルデータ基盤にOpenTelemetryトレースを組み込むことで、AIアプリやダッシュボード裏側のクエリボトルネックを定量的に解消できる。",
+      "pharmacy_perspective": null,
+      "source_title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) ",
+      "source_url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "ユーザー指定URLの安全な取得・ストリーミング向け「safehttpx」の評価結果を公開",
+      "published_mmdd": "12/21",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Webアプリやエージェントがユーザー指定のURLへアクセスする際のSSRF（Server-side request forgery）攻撃を防ぐPythonライブラリ「safehttpx」のストリーミング対応と安全性評価が公開された。",
+      "impact": "クラウドメタデータエンドポイント等への不正アクセスを防ぐため、外部URL取得ツールを持つAIエージェント実装ではSSRF対策ライブラリの採用が不可欠となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Fetching and streaming user-provided URLs with safehttpx",
+      "source_url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "中国AI開発企業、米規制強化を受けHuawei・Alibaba製チップと実データ確保へシフト",
+      "published_mmdd": "12/23",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "Bloombergの報道によると、米国の半導体輸出規制やモデル蒸留の取り締まり強化を受け、中国のAI開発企業はHuaweiやAlibabaの国産チップへの移行と実世界データの独自確保へ開発体制を再編している。",
+      "impact": "米中間の技術分断に伴い、中国のオープンウェイトモデルやクラウドAIエコシステムのハードウェア基盤・データ戦略が独自路線へ変化していく兆候である。",
+      "pharmacy_perspective": null,
+      "source_title": "Chinese AI developers are adapting to US chip curbs and distillation crackdowns by shifting to Huawei and Alibaba chips and seeking real-world training data (Bloomberg) ",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Nzk3NzcwNCwiZXhwIjoxNzk4NTgyNTA0LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiI4OUM4OTNDMDhGOTQ0NThDQkQwQTQyREY1RDFCOTY0QyJ9.20yE0oOCoFila1PMX2rQiz8A9fEQ9jgUZEB3aS_8caw"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "公開OSSファイルから中国Alibabaによる規制対象Nvidia AIチップ利用の偽装記述を発見",
+      "published_mmdd": "12/23",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "AI研究者Andrew Gritsevskiy氏が公開されたオープンソースファイルを調査する中で、中国国内でAlibabaが輸出規制対象の先端Nvidia製AIチップを使用していることを示唆する偽装記述を発見したとWSJが報じた。",
+      "impact": "OSS公開コードや設定ファイルからハードウェア利用実態が特定されうる事例であり、半導体規制の監視強化やクラウド・OSS利用時のコンプライアンスリスクを浮き彫りにしている。",
+      "pharmacy_perspective": null,
+      "source_title": "How AI researcher Andrew Gritsevskiy stumbled upon public open-source files with disguised references to restricted Nvidia AI chips used by Alibaba inside China (Stu Woo/Wall Street Journal) ",
+      "source_url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?st=mHrJHQ&reflink=desktopwebshare_permalink"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "MetaのパーソナルAI「Muse」、日本展開を加速しfreeeや一休.comなど7社と新規連携",
+      "published_mmdd": "12/23",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "MetaはパーソナルAIエージェント「Muse」の日本上陸2か月での急成長を受け、freeeや一休.comなど国内7社との新規連携を発表し、六本木ヒルズアリーナでの体験イベント開催も明らかにした。",
+      "impact": "個人の日常タスクを代行するAIエージェントが国内の会計・予約等の主要SaaSと直接連携し始めており、サービス側のエージェント対応が一般化しつつある。",
+      "pharmacy_perspective": null,
+      "source_title": "Meta味澤氏が語る「Muse」、日本上陸2か月で異例の急成長 freeeや一休.comなど7社と新規連携、最新機能と安全設計を解説",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2167293.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "楽天が約100のDWH統合基盤を構築、みずほは数千のAIエージェント管理へ",
+      "published_mmdd": "12/23",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "Databricksのイベントにおいて、楽天が約100のデータウェアハウスを横断するSQL不要のAIデータ活用基盤の構築事例を、みずほが数千規模のAIエージェント管理構想をそれぞれ公表した。",
+      "impact": "国内大企業でもデータ基盤の統合とマルチエージェントの統制管理が実運用フェーズへ移行しており、ガバナンスとデータ整備が成否の鍵を握る。",
+      "pharmacy_perspective": null,
+      "source_title": "「本当にSQLが不要に」――楽天、約100のDWHをまたぐデータ活用の舞台裏　みずほは数千のAIエージェント管理へ",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "大和総研、全員AIエージェントの「Quality-AI課」を新設し進捗報告を9営業日短縮",
+      "published_mmdd": "12/23",
+      "tags": [
+        "性能",
+        "新機能"
+      ],
+      "summary": "大和総研は品質管理部門に課長も課員もAIエージェントで構成する「Quality-AI課」を創設し、システム開発の進捗評価業務を自動化することで開発部門への初回報告を9営業日短縮した。",
+      "impact": "定型的な進捗評価をAIエージェント群に任せ、最終的な意思決定を人間が担う役割分担により、管理部門のリードタイムを劇的に圧縮できる。",
+      "pharmacy_perspective": null,
+      "source_title": "大和総研、課長も課員もAIの「Quality-AI課」創設　品質管理部門でAIをどう生かす？",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "鴻池組、自社用語辞書を備えた音声入力AIで仕上検査を平均33%短縮",
+      "published_mmdd": "12/23",
+      "tags": [
+        "性能",
+        "新機能"
+      ],
+      "summary": "鴻池組は社内に蓄積した現場用語を辞書化し、「汚れ」と「シミ」といった表現の揺れも吸収する音声入力AIを共同開発し、実証実験で仕上検査の作業時間を従来機能比で平均33%短縮した。",
+      "impact": "汎用音声認識モデルに現場固有の専門用語辞書を組み合わせることで、立ち作業や移動中の記録業務を実用レベルで高速化できる。",
+      "pharmacy_perspective": null,
+      "source_title": "鴻池組、音声AIで仕上検査を33％短縮　自社の現場用語を辞書化し「言い方のクセ」を吸収",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html"
     },
     {
       "category": "企業・クローズドAI",
@@ -319,6 +652,6 @@
       "source_url": "https://ai.watch.impress.co.jp/docs/news/2167037.html"
     }
   ],
-  "excluded_count": 83,
-  "merged_count": 5
+  "excluded_count": 161,
+  "merged_count": 12
 }
