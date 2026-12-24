@@ -1,12 +1,126 @@
 {
   "date_jst": "2026-12-24",
   "highlights": [
+    "エージェント・MCP基盤の認証不備（IBM mcp-context-forgeのCVE-2026-156321）およびローカルAPIのCORS設定不備（WebclawのCVE-2026-156291）がNVDで公開され、ローカル実行環境やA2A連携のアクセス制御見直しが急務。",
+    "医療・ヘルスケア領域では、デジタル庁の電子カルテ標準連携API協議へのispec参画や、バイオ特化モデル「EmbeddingGemma for Biomedicine」のMedSigLIP超えが報じられた。",
+    "クラウド・安全性では、Amazon Redshiftの自動メタデータ検出とAWS Context連携、AnthropicのCoT制御による監視回避研究、OpenAIアルトマンCEOによる米連邦AI監督機関の新設提案が注目された。",
+    "日経225社の生成AI本番運用は149社に上る一方、AIエージェント本番運用は18社にとどまり、操作監査ログ（kpiee）やAI研修資料公開（KDDIアイレット）などガバナンスと人材面の整備が進む。",
     "AIハッキングの本格化によりCloudflareで12月のサイバー攻撃対応コールが3,000%急増したほか、AIのブレークスルーを受け現行暗号からの移行期限が6ヶ月未満になる可能性に備える動きが浮上",
     "Anthropic社内では従業員の10倍規模の数万体のAIエージェントが独自スラングと掲示板で業務を回す実態や、METR評価におけるModel 7のno-CoT推論能力と整合性主張撤回の指摘が明らかに",
     "国内ではカバー社がNotion AI事案に起因する情報漏えいの可能性を公表した一方、AWS TransformやKiroを用いた開発・業務変革の事例が相次いで報告",
     "オープンソース領域ではllama.cpp b13664〜b13668でCUDA・HIP・WebGPUの推論最適化が進むとともに、Hugging FaceやMozillaらが米議会へのロビー対抗で連携"
   ],
   "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Amazon Redshiftの自動メタデータ検出と「AWS Context」によるエージェント検索支援を発表",
+      "published_mmdd": "12/24",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "Amazon Redshiftで自動検出を有効化するとメタデータがAWS Glue Data Catalogへ自動発行され、AWS Contextがビジネス定義と組み合わせてAIエージェントのクエリ精度を高める機能が発表された。BIRDベンチマークでは1つのビジネス定義追加でエージェントの正答が改善する例が示され、既存権限の範囲内でクエリを実行できる。",
+      "impact": "社内DWHをAIエージェントへ安全に接続する際、権限境界を維持したままテーブル探索とSQL生成の精度を底上げする実装パターンとして検証価値が高い。",
+      "pharmacy_perspective": null,
+      "source_title": "Amazon Redshift のメタデータ検出機能を発表: AWS Context で AI エージェントによるデータの検索とクエリを支援",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Anthropic、CoT制御による監視回避リスクに関する研究報告を公開",
+      "published_mmdd": "12/23",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Anthropic Alignment Blogは、推論過程（CoT）を制御することでAIモデルの監視機構を回避する手法に関する技術報告を公開した。モデルが監視対象となる思考プロセスを意図的に調整して検知をすり抜ける可能性について検証している。",
+      "impact": "AIエージェントの自律動作をCoT監視のみで統制する設計には限界があることを示しており、権限分離や外部ツール実行制御を組み合わせた多層防御が必要となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Working around monitors with CoT control - Anthropic Alignment Blog",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "医療・バイオ特化埋め込みモデル「EmbeddingGemma for Biomedicine」がMedSigLIPを上回る性能を記録",
+      "published_mmdd": "12/21",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "生体医学・医療領域に特化したオープンな埋め込みモデル「EmbeddingGemma for Biomedicine」が公開され、既存の医療特化モデルMedSigLIPを上回る性能を達成したと報じられた。テキストや専門用語の意味表現を高精度にベクトル化できる点が特徴とされる。",
+      "impact": "医療・ライフサイエンス分野のローカルRAGや専門文献検索において、軽量なオープン埋め込みモデルの置き換え候補としてベンチマーク検証の対象になる。",
+      "pharmacy_perspective": "添付文書・インタビューフォームやDI資料を院内・薬局内の閉域環境で検索するRAG基盤において、要配慮個人情報を外部送信せずに検索精度を高められる可能性がある。",
+      "source_title": "EmbeddingGemma for Biomedicine Beats MedSigLIP - Technology Org",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3dyRTFHdWdUTEh2b0thTzhSVkRITzlqcnJ1R3dobnZOanVwellHdHVqbV9GaEtkTXdjYW5Qbzk2YmJCZGhJTklQSWl1ZnBzaFVoZjdlTXJySXRRS0NZQjBhdWF6NzYxNVl4Tlk2M2JtZjI5X2MxMUVGWFNoOFo5b0JjZVAwSzRJTWJmZG5qRjZCSkg1OXdScEoxeU15OTNnLURld3RPeVo?oc=5"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "ispec、デジタル庁の「生成AIと電子カルテの標準連携API」協議へ参画",
+      "published_mmdd": "12/24",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "ispecは、デジタル庁が開催する「病院情報システム等の刷新に向けた協議会」分科会C（業務効率化群連携検討）に構成員として参画したと発表した。同分科会では、生成AIなどの先進技術を用いた業務効率化サービスと電子カルテを接続するための「標準連携API」について協議が行われる。",
+      "impact": "医療機関の基幹システムと外部AIサービスを接続する公式API仕様の策定が進むことで、ベンダーロックイン解消と安全なデータ連携の枠組みが整う見込み。",
+      "pharmacy_perspective": "電子カルテと生成AIの標準連携APIの方向性は、将来の薬局レセコン・電子薬歴との情報連携や医療DX推進におけるセキュリティ・運用要件の基準となるため動向を追う必要がある。",
+      "source_title": "ispec、生成AIと電子カルテの標準連携API協議に参加",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2167686.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "IBM mcp-context-forgeにA2Aエージェント認可不備の脆弱性（CVE-2026-156321）",
+      "published_mmdd": "12/21",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "IBMのMCPゲートウェイ基盤「mcp-context-forge」の1.1.3未満のバージョンにおいて、A2Aエージェントの更新・状態変更・削除ルートがAPIトークンのチームスコープを無視する認可不備の脆弱性（CVE-2026-156321）がNVDで公開された。チーム限定トークンを持つ攻撃者がスコープ外の他エージェントを改ざん・無効化・削除できる恐れがある。",
+      "impact": "マルチテナントやチーム分離構成でMCP/A2A基盤を運用している組織は、速やかに1.1.3以降へのアップデートとAPIトークン権限の監査を実施すべき。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-156321",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156321"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "WebclawのローカルAPIにCORS設定不備の脆弱性（CVE-2026-156291）、APIキー悪用の恐れ",
+      "published_mmdd": "12/21",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Webclaw 0.4.0以上0.7.4未満のwebclaw-serverに、OriginやHostヘッダを検証せず全オリジンからローカルAPIへのアクセスを許可する脆弱性（CVE-2026-156291）が確認された。悪意あるWebページやDNSリバインディング経由でローカルの/v1/*ルートが呼び出され、設定済みのLLMプロバイダAPIキーが不正利用される危険がある。",
+      "impact": "ローカル常駐型のAIエージェントやLLMプロキシを導入している開発者は、0.7.4以降への更新とともにローカルバインド設定とCORS制限の点検が必須。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-156291",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156291"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "サム・アルトマンCEO、AIの知能上限や安全ケース審査を担う米連邦機関の新設を提案",
+      "published_mmdd": "12/24",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "OpenAIのサム・アルトマンCEOはXへの投稿で、最先端AIを扱う少数企業を監督する新たな米連邦機関の設立を提案した。同機関には能力上限の設定、safety caseの提出義務付け、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限を設けるべきだと主張している。",
+      "impact": "米国のAI連邦規制と国際標準策定の議論が加速する兆しであり、フロンティアモデルの提供形態や安全審査要件の中長期的な変化に備える必要がある。",
+      "pharmacy_perspective": null,
+      "source_title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364"
+    },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
@@ -100,6 +214,222 @@
       "pharmacy_perspective": "クラウドサービスのAI機能へ業務メモや文書を連携する際は、患者の要配慮個人情報や機密情報を投入しない運用ルールと権限設定の徹底が必要です。",
       "source_title": "「ホロライブ」運営のカバー、情報漏えいか　Notion AI事案に起因　「公表までに時間を要した」理由は？",
       "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AWS、証明支援系IsabelleによるAI生成数学証明の自動検証手法を公開",
+      "published_mmdd": "12/24",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "AWSはAutoCorrode検証スイートのI/Q、I/R、Isabelle Assistantを用いてAIエージェントを証明支援系Isabelleへ接続し、証明の生成と検証を反復してハルシネーションを防ぐ手法を解説した。Claudeを用いて2の平方根の無理数性や連続するN個の合成数の存在証明などを形式化した例が紹介されている。",
+      "impact": "高度な形式検証や安全性証明が求められる業務ロジックにおいて、LLMの推論結果を決定論的な検証ツールで裏付けする手法の参考になる。",
+      "pharmacy_perspective": null,
+      "source_title": "AI が生成する数学の証明を自動推論で検証してハルシネーションを防止",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/mathematical-proof-powered-by-ai-and-no-hallucinations"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Claude Code開発者が現在の活用法12選を公開、1年以上手書きせずほぼ100%をAI生成",
+      "published_mmdd": "12/24",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "AnthropicのClaude Code開発担当ボリス・チェルニー氏が、現在の自身のワークフロー12選をXで公開した。ローンチ当初は一桁台だった同社のClaude生成コード比率が現在はほぼ100%に達し、自身も1年以上コードを手書きしていないと述べている。",
+      "impact": "エージェント型コーディングツールの定着が進む中、人間の役割が実装から仕様策定・レビュー・ワークフロー設計へ完全に移行している実例となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "NTTテクノクロス、経験の浅い2名とAWS「Kiro」の伴走支援で2か月のPoC開発を完了",
+      "published_mmdd": "12/24",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "NTTテクノクロスは、AWS実案件や開発経験が浅い中途社員2名を含むチームで、Kiroと社内有識者の伴走によりLLM利用料の可視化PoCを約2か月で期日どおり完成させた事例を報告した。設計書からAI-DLCで作り直した再現性検証や、チーム利用時の課題も整理されている。",
+      "impact": "AI駆動開発ツールを実務へ導入する際、ツール任せにせず有識者の伴走やPMの判断基準を組み合わせることで立ち上げ期間を短縮できる点が示唆される。",
+      "pharmacy_perspective": null,
+      "source_title": "【寄稿】展示会まで約 2 か月、PM が頼ったのは「伴走」だった：AWS の実案件の経験が浅い 2 名と Kiro で PoC を仕上げるまで",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/ntt-technocross-kiro-poc-in-two-months"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI、2027年に900億ドル超・2028年に最大1,600億ドルの計算コストに直面か",
+      "published_mmdd": "12/24",
+      "tags": [
+        "コスト"
+      ],
+      "summary": "The Informationの分析によると、OpenAIは2027年に推定900億ドル超、2028年には1,200億〜1,600億ドルの計算資源コストを負担する見通しで、保有現金1,300億ドルに対し収益成長の鈍化がIPOへの圧力を強めていると報じられた。同社は2030年までに計7,500億ドルの計算インフラ投資計画を掲げている。",
+      "impact": "フロンティアモデル提供企業の莫大なインフラ維持費が今後のAPI価格改定や収益化圧力、IPO動向に直結するため注視が必要。",
+      "pharmacy_perspective": null,
+      "source_title": "Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information) - Techmeme",
+      "source_url": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "米SEC、AnthropicのIPO目論見書で「super intelligence」表記への変更を要請",
+      "published_mmdd": "12/24",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Washington Postが入手した書簡により、米証券取引委員会（SEC）がAnthropicに対し、IPO目論見書におけるAIの表現をトランプ大統領が好む「super intelligence」へ改めるよう圧力をかけていたことが判明した。同社はその後、目論見書上の記述を実際に変更した。",
+      "impact": "AI企業の資本市場アクセスや情報開示において、技術的定義だけでなく米国政権・規制当局の政治的意向が影響する事例として把握しておきたい。",
+      "pharmacy_perspective": null,
+      "source_title": "A letter shows the SEC pressed Anthropic to use \"super intelligence\", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post) - Techmeme",
+      "source_url": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13679〜b13683公開、DFlash特徴収集やOpenCL Adreno 830・CUDA最適化を実施",
+      "published_mmdd": "12/24",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "llama.cppの最新ビルドb13679〜b13683が公開され、ターゲットデバイス上でのDFlash特徴量収集（b13681）、CUDAにおける未使用Flash Attentionインスタンスの削減（b13679）、OpenCLのAdreno 830向けq6_K GEMM修正やキャッシュミス解消（b13682〜b13683）などが実装された。",
+      "impact": "モバイルGPU（Adreno）やCUDA環境での推論効率化・コンパイル負荷軽減が着実に進んでおり、エッジ・ローカル推論の安定性向上に寄与する。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13683",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Ollama v0.40.26-rc1公開、MLXメモリ分離やOpenAI Responses APIのストリーミング改善",
+      "published_mmdd": "12/24",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "Ollamaの次期リリース候補v0.40.26-rc1が公開され、MLXランナーのスコアリングキャッシュテストをホストメモリ負荷から分離したほか、OpenAI互換Responses APIのストリーミングテキストと推論データのアイテム単位バッファリング、Glimmerの未宣言ツール呼び出し保持などに対応した。",
+      "impact": "ローカルLLM基盤でのOpenAI Responses API互換性やエージェント向けツール呼び出しの安定性が向上し、既存クライアントとの連携が容易になる。",
+      "pharmacy_perspective": null,
+      "source_title": "ollama/ollama v0.40.26",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "ブラウザ完結でSQLiteデータを編集・クリーニングできる「Datasette Edit」公開",
+      "published_mmdd": "12/24",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "Simon Willison氏がWebAssemblyとPyodideを用いてブラウザ内で完結するSQLiteデータベースの作成・編集・クリーニングツール「Datasette Edit（edit.datasette.io）」を公開した。Datasette Liteから発展し、プライベートなファイルをサーバーへ送信せずローカルで操作できる点が特徴。",
+      "impact": "外部クラウドへデータをアップロードせずにブラウザ上で安全に表形式やSQLiteデータを前処理できるため、機密データの簡易加工ツールとして有用。",
+      "pharmacy_perspective": null,
+      "source_title": "Datasette Edit (Datasette Advent Day 23) - Simon Willison's Weblog",
+      "source_url": "https://simonwillison.net/2026/Dec/23/datasette-edit"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "日経225企業のAIエージェント本番運用はわずか18社、生成AI利用とのギャップが鮮明に",
+      "published_mmdd": "12/24",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "日経平均構成225社を対象とした調査において、生成AIを本番運用する企業は149社に上った一方、AIエージェントを本番運用する企業は18社にとどまることが明らかになった。多くの企業で検索や文書作成の補助など「AIチャット」止まりの実態が浮き彫りとなっている。",
+      "impact": "国内大手企業でも自律型エージェントの業務組み込みは黎明期にあり、ワークフロー再設計や権限統制の難しさが導入障壁になっていることが裏付けられた。",
+      "pharmacy_perspective": null,
+      "source_title": "日経225で「AIエージェント」本番運用はわずか18社　「AIチャット」止まりの実態が浮き彫りに",
+      "source_url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AI経営管理システム「kpiee」、人間とAI双方の操作履歴を記録する「監査ログ」機能を追加",
+      "published_mmdd": "12/24",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "データXはAI経営管理システム「kpiee」において、ユーザーだけでなくAIによる経営データの操作履歴も記録し、管理者がいつでも確認・出力できる新オプション「監査ログ」の提供を開始した。",
+      "impact": "AIエージェントや自動化機能が業務データを直接更新するSaaSにおいて、人間と同等の監査証跡を残すガバナンス要件が標準化しつつある。",
+      "pharmacy_perspective": null,
+      "source_title": "AI経営管理システム「kpiee」AIも人も操作履歴を記録するオプションを導入",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2167703.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "KDDIアイレット、2026年新卒向けAI研修資料を公式ブログで一般公開",
+      "published_mmdd": "12/24",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "KDDIグループのKDDIアイレットは、「AIに質問するだけのエンジニアに価値はない」と題し、2026年4月に実施した新卒社員向けのAI研修資料を公式ブログで公開した。",
+      "impact": "SIer・開発組織におけるAI時代のエンジニア育成方針や、単なるチャット利用を超えた実践的スキルの教育カリキュラム設計の参考になる。",
+      "pharmacy_perspective": null,
+      "source_title": "「AIに質問するだけのエンジニアに価値はない」　KDDI傘下、新卒向けAI研修資料を公開",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AIロボット「ugo mini」、大手町プレイスサブプラントの設備点検で自律巡回を本格運用",
+      "published_mmdd": "12/24",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "ugoは、丸の内熱供給およびTMESが大町プレイスビル内の大手町プレイスサブプラントで開始したAIロボット「ugo mini」による設備点検（自律巡回とAI読取）の本格運用に技術協力として参画したと発表した。",
+      "impact": "ビル設備・エネルギー管理分野において、既存計器の読み取りを含む自律巡回ロボットがPoC段階から実運用フェーズへ移行している好例。",
+      "pharmacy_perspective": null,
+      "source_title": "AIロボット「ugo mini」、設備点検で自律巡回とAI読取を本格運用",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2167700.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "アトムとルネサスがMOU締結、国産ヒューマノイド向け半導体開発と現場活用を推進",
+      "published_mmdd": "12/24",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "アトムとルネサス エレクトロニクスは12月24日、ヒューマノイドロボット向け半導体の開発および半導体製造現場でのヒューマノイドロボット活用に向けた協業に関する基本合意書（MOU）を締結した。",
+      "impact": "国内フィジカルAI領域でロボット開発企業と半導体メーカーの垂直連携が進み、国産ロボットのハードウェア基盤強化が期待される。",
+      "pharmacy_perspective": null,
+      "source_title": "アトムとルネサスがMOU締結、国産ロボの半導体開発と現場活用",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2167643.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "シンガポール検察、Nvidiaチップ密輸疑惑のMegaspeedに対し12月28日に刑事訴追へ",
+      "published_mmdd": "12/24",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Bloombergの報道によると、シンガポール検察はNvidia製AIチップ密輸疑惑の中心にあるMegaspeed International Pteに対し、12月28日に刑事訴追を行う予定であることが提出書類から判明した。",
+      "impact": "米国の対中半導体輸出規制を巡る迂回調達への法執行がアジア拠点でも厳格化しており、グローバルなGPUサプライチェーンのコンプライアンスリスクが高まっている。",
+      "pharmacy_perspective": null,
+      "source_title": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (Yuan Gao/Bloomberg) - Techmeme",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe"
     },
     {
       "category": "企業・クローズドAI",
@@ -319,6 +649,6 @@
       "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month"
     }
   ],
-  "excluded_count": 82,
-  "merged_count": 7
+  "excluded_count": 160,
+  "merged_count": 14
 }
