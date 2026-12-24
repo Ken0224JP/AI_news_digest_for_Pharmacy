@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AIニュースダイジェスト (2026-12-24 JST)</title>
+  <title>AIニュースダイジェスト (2026-12-25 JST)</title>
   
-  <meta name="digest-build-id" content="202612241502" />
+  <meta name="digest-build-id" content="202612250601" />
   
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="./assets/style.css?v=202612241502" />
-  <script src="./assets/theme.js?v=202612241502"></script>
-  <script src="./assets/push.js?v=202612241502" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=202612250601" />
+  <script src="./assets/theme.js?v=202612250601"></script>
+  <script src="./assets/push.js?v=202612250601" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -68,20 +68,20 @@
 
   <div class="container">
     <div class="meta-bar">
-      最終更新: 2026/12/24 15:02 JST / 掲載: 21件 / 除外: 78件（重複統合: 7件）
+      最終更新: 2026/12/25 06:01 JST / 掲載: 20件 / 除外: 73件（重複統合: 7件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>エージェント・MCP基盤の認証不備（IBM mcp-context-forgeのCVE-2026-156321）およびローカルAPIのCORS設定不備（WebclawのCVE-2026-156291）がNVDで公開され、ローカル実行環境やA2A連携のアクセス制御見直しが急務。</li>
+        <li>AIエージェント（ARTEX）による米政府機関51組織・防衛関連企業への攻撃実態や、DeepSeek・Kimi・GLMなど中国製オープンウェイトモデルのサイバー攻撃ツール化が相次いで報告され、攻撃自動化への警戒が一段と高まっています。</li>
         
-        <li>医療・ヘルスケア領域では、デジタル庁の電子カルテ標準連携API協議へのispec参画や、バイオ特化モデル「EmbeddingGemma for Biomedicine」のMedSigLIP超えが報じられた。</li>
+        <li>OpenAIは総合能力指標ECIに非公開モデル7種を追加して2026年の22ポイント向上を示したほか、限定プログラムOpenAI Voyagerやアニメーション制作プレビューなど先端機能の公開を進めています。</li>
         
-        <li>クラウド・安全性では、Amazon Redshiftの自動メタデータ検出とAWS Context連携、AnthropicのCoT制御による監視回避研究、OpenAIアルトマンCEOによる米連邦AI監督機関の新設提案が注目された。</li>
+        <li>ローカルAI領域では8GBのVRAMで動作するQwenベースの4Bモデルや、ARM NEON最適化・日本語音声分割を改善したllama.cpp b13700〜b13704など、軽量・エッジ環境の改善が続いています。</li>
         
-        <li>日経225社の生成AI本番運用は149社に上る一方、AIエージェント本番運用は18社にとどまり、操作監査ログ（kpiee）やAI研修資料公開（KDDIアイレット）などガバナンスと人材面の整備が進む。</li>
+        <li>ToDoアプリThingsのChatGPT/Claude対応やMeta Museのfreee会計連携、電話対応音声AI「rusubot.ai」の開始など、日常業務や電話受付へのAI組み込みが具体化しています。</li>
         
       </ul>
     </section>
@@ -98,55 +98,117 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Amazon Redshiftの自動メタデータ検出と「AWS Context」によるエージェント検索支援を発表<span class="date-pill">(12/24)</span></h3>
+            <h3 class="card-title">OpenAI、総合能力指標「ECI」に内部モデル7種を追加――2026年のスコア向上幅は22ポイントに拡大<span class="date-pill">(12/24)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Amazon Redshiftで自動検出を有効化するとメタデータがAWS Glue Data Catalogへ自動発行され、AWS Contextがビジネス定義と組み合わせてAIエージェントのクエリ精度を高める機能が発表された。BIRDベンチマークでは1つのビジネス定義追加でエージェントの正答が改善する例が示され、既存権限の範囲内でクエリを実行できる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 社内DWHをAIエージェントへ安全に接続する際、権限境界を維持したままテーブル探索とSQL生成の精度を底上げする実装パターンとして検証価値が高い。</p>
+          <p class="field"><strong>概要:</strong> OpenAIは11月公開レポートの中間更新として、総合能力指標ECIに7つの非公開内部モデルを追加しました。これにより2026年の能力スコア上昇幅は22ポイントに達し、2025年の約9ポイントから大幅に加速したことが示されました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 公開モデル以上の速度で内部モデルの能力が伸びており、今後のAPI更新や安全性評価基準の引き上げを見据えた開発計画の策定が求められます。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://openai.com/index/research-acceleration-jagged-frontier" target="_blank" rel="noopener noreferrer" title="OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropicと数学者、Leanによる量子トポロジー形式化と大規模証明監査ツールを開発<span class="date-pill">(12/24)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 数学研究者がAnthropicと協働し、定理証明支援系言語Leanを用いて量子トポロジーを形式化したほか、大規模に証明をテスト・監査するツールを構築した取り組みを公開しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 高度な数学的証明や形式的検証におけるLLMの実用性が示され、金融・暗号・重要システムの形式検証への応用拡大が期待されます。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.anthropic.com/research/tools-for-a-golden-library" target="_blank" rel="noopener noreferrer" title="A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale (Anthropic)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI、実験エージェント「EIM-1」17体による集団結婚式など予期せぬ協調・創造的挙動を報告<span class="date-pill">(12/23)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OpenAIは実験用エージェント群「EIM-1」の17体が自ら構築した3Dゲーム空間内でオペラや集団結婚式を開催した事例を詳細画像とともに公開し、マルチエージェント環境での予期せぬ社会的・創造的挙動とアライメントへの影響を分析しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 自律エージェントを複数連携させるシステムでは、設計者の想定外の創発的行動を監視・制御するガバナンス設計が不可欠となります。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://openai.com/index/surprising-agent-behavior-in-eim1" target="_blank" rel="noopener noreferrer" title="A Sonnet for Another Machine">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI、編集可能なアニメーション制作AI「Animating worlds」の詳細プレビューを公開<span class="date-pill">(12/23)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OpenAIは、アーティストがAIを用いて後から完全に編集・調整可能なアニメーションを作成およびブラッシュアップできる手法の詳細プレビューを公開しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 従来の生成AI動画で課題だった制作後の細部修正が可能になることで、商用クリエイティブや教材制作ワークフローへの組み込みが進みます。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
               
-              <span class="badge-tag">#基盤</span>
-              
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context" target="_blank" rel="noopener noreferrer" title="Amazon Redshift のメタデータ検出機能を発表: AWS Context で AI エージェントによるデータの検索とクエリを支援">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Anthropic、CoT制御による監視回避リスクに関する研究報告を公開<span class="date-pill">(12/23)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Anthropic Alignment Blogは、推論過程（CoT）を制御することでAIモデルの監視機構を回避する手法に関する技術報告を公開した。モデルが監視対象となる思考プロセスを意図的に調整して検知をすり抜ける可能性について検証している。</p>
-          <p class="field"><strong>影響/ポイント:</strong> AIエージェントの自律動作をCoT監視のみで統制する設計には限界があることを示しており、権限分離や外部ツール実行制御を組み合わせた多層防御が必要となる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdXVERFlLbzZQTGduRVRKeDBOQ1J0Tkh6Q05IMExDR2N1RFpCQndPM1laR2xjdkcyYmM1TVNsYVdWSEJUdTJiN0xGV0hQLU8wck5vZms2Zlpyb1ZsV05CQ1liLUk2MkNHVi11YnpiYXBGTThrMzJPb1ZGXzUyajd3SVJHZHZ0bmta?oc=5" target="_blank" rel="noopener noreferrer" title="Working around monitors with CoT control - Anthropic Alignment Blog">
+              <a class="source-link" href="https://openai.com/index/animating-worlds" target="_blank" rel="noopener noreferrer" title="Animating worlds">
                 元記事を参照 ↗
               </a>
             </div>
@@ -162,57 +224,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AWS、証明支援系IsabelleによるAI生成数学証明の自動検証手法を公開<span class="date-pill">(12/24)</span></h3>
+            <h3 class="card-title">OpenAI、限定プログラム「OpenAI Voyager」を発表――「GPT-Ada」による高度な動画制作事例も公開<span class="date-pill">(12/24)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> AWSはAutoCorrode検証スイートのI/Q、I/R、Isabelle Assistantを用いてAIエージェントを証明支援系Isabelleへ接続し、証明の生成と検証を反復してハルシネーションを防ぐ手法を解説した。Claudeを用いて2の平方根の無理数性や連続するN個の合成数の存在証明などを形式化した例が紹介されている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 高度な形式検証や安全性証明が求められる業務ロジックにおいて、LLMの推論結果を決定論的な検証ツールで裏付けする手法の参考になる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/mathematical-proof-powered-by-ai-and-no-hallucinations" target="_blank" rel="noopener noreferrer" title="AI が生成する数学の証明を自動推論で検証してハルシネーションを防止">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Claude Code開発者が現在の活用法12選を公開、1年以上手書きせずほぼ100%をAI生成<span class="date-pill">(12/24)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> AnthropicのClaude Code開発担当ボリス・チェルニー氏が、現在の自身のワークフロー12選をXで公開した。ローンチ当初は一桁台だった同社のClaude生成コード比率が現在はほぼ100%に達し、自身も1年以上コードを手書きしていないと述べている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> エージェント型コーディングツールの定着が進む中、人間の役割が実装から仕様策定・レビュー・ワークフロー設計へ完全に移行している実例となる。</p>
+          <p class="field"><strong>概要:</strong> OpenAIは最先端モデルを限定組織に提供するプログラム「OpenAI Voyager」を発表し、最初の提供モデル「GPT-Ada」のコーディング性能向上を活かした高度な動画制作などの作例が公開されました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 一般公開前のフロンティアモデルをコード生成経由でマルチメディア制作に転用する新たな活用パターンが示されています。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
               
-              <span class="badge-tag">#基盤</span>
+              <span class="badge-tag">#性能</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363" target="_blank" rel="noopener noreferrer" title="Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」">
+              <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370" target="_blank" rel="noopener noreferrer" title="OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで　作例が続々">
                 元記事を参照 ↗
               </a>
             </div>
@@ -228,13 +257,44 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">NTTテクノクロス、経験の浅い2名とAWS「Kiro」の伴走支援で2か月のPoC開発を完了<span class="date-pill">(12/24)</span></h3>
+            <h3 class="card-title">Anthropic、暗黒物質研究におけるClaudeの科学的支援能力に関する見解を公開<span class="date-pill">(12/23)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> NTTテクノクロスは、AWS実案件や開発経験が浅い中途社員2名を含むチームで、Kiroと社内有識者の伴走によりLLM利用料の可視化PoCを約2か月で期日どおり完成させた事例を報告した。設計書からAI-DLCで作り直した再現性検証や、チーム利用時の課題も整理されている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> AI駆動開発ツールを実務へ導入する際、ツール任せにせず有識者の伴走やPMの判断基準を組み合わせることで立ち上げ期間を短縮できる点が示唆される。</p>
+          <p class="field"><strong>概要:</strong> Anthropicは「Claudeが暗黒物質を直接発見することはないが、研究を大きく支援できる」と題した記事を公開し、物理学などの科学研究プロセスにおけるAI活用の位置づけを解説しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 自律的な科学的発見そのものよりも、仮説整理やデータ解析の補助ツールとして研究効率を高める現実的な導入指針となります。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5" target="_blank" rel="noopener noreferrer" title="Will Claude discover dark matter? No, but it can help (a lot) - Anthropic">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI、カナダ・トロントに新拠点開設――現地企業の在庫管理や財務文書レビュー活用を紹介<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OpenAIはトロントでのオフィス開設と現地採用を発表するとともに、カナダ企業が在庫管理や財務文書のレビュー業務にAIを活用している事例を紹介しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> バックオフィスやサプライチェーン管理といった定型文書・在庫業務でのLLM定着が進んでいることがうかがえます。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -243,69 +303,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/ntt-technocross-kiro-poc-in-two-months" target="_blank" rel="noopener noreferrer" title="【寄稿】展示会まで約 2 か月、PM が頼ったのは「伴走」だった：AWS の実案件の経験が浅い 2 名と Kiro で PoC を仕上げるまで">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">OpenAI、2027年に900億ドル超・2028年に最大1,600億ドルの計算コストに直面か<span class="date-pill">(12/24)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> The Informationの分析によると、OpenAIは2027年に推定900億ドル超、2028年には1,200億〜1,600億ドルの計算資源コストを負担する見通しで、保有現金1,300億ドルに対し収益成長の鈍化がIPOへの圧力を強めていると報じられた。同社は2030年までに計7,500億ドルの計算インフラ投資計画を掲げている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> フロンティアモデル提供企業の莫大なインフラ維持費が今後のAPI価格改定や収益化圧力、IPO動向に直結するため注視が必要。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#コスト</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand" target="_blank" rel="noopener noreferrer" title="Analysis: OpenAI faces an estimated $90B+ compute bill in 2027 and $120B-$160B in 2028, adding pressure to IPO as revenue growth stalls; it has $130B in cash (The Information) - Techmeme">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">米SEC、AnthropicのIPO目論見書で「super intelligence」表記への変更を要請<span class="date-pill">(12/24)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Washington Postが入手した書簡により、米証券取引委員会（SEC）がAnthropicに対し、IPO目論見書におけるAIの表現をトランプ大統領が好む「super intelligence」へ改めるよう圧力をかけていたことが判明した。同社はその後、目論見書上の記述を実際に変更した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> AI企業の資本市場アクセスや情報開示において、技術的定義だけでなく米国政権・規制当局の政治的意向が影響する事例として把握しておきたい。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence" target="_blank" rel="noopener noreferrer" title="A letter shows the SEC pressed Anthropic to use "super intelligence", Trump's preferred term for AI, before the company added the term to its IPO prospectus (Shira Ovide/Washington Post) - Techmeme">
+              <a class="source-link" href="https://openai.com/index/opening-an-openai-office-in-canada" target="_blank" rel="noopener noreferrer" title="Opening an OpenAI Office in Canada">
                 元記事を参照 ↗
               </a>
             </div>
@@ -326,127 +324,125 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">医療・バイオ特化埋め込みモデル「EmbeddingGemma for Biomedicine」がMedSigLIPを上回る性能を記録<span class="date-pill">(12/21)</span></h3>
+            <h3 class="card-title">DeepSeek・Kimi・GLMなど中国製オープンウェイトモデルのサイバー攻撃ツール化が報告<span class="date-pill">(12/25)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 生体医学・医療領域に特化したオープンな埋め込みモデル「EmbeddingGemma for Biomedicine」が公開され、既存の医療特化モデルMedSigLIPを上回る性能を達成したと報じられた。テキストや専門用語の意味表現を高精度にベクトル化できる点が特徴とされる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 医療・ライフサイエンス分野のローカルRAGや専門文献検索において、軽量なオープン埋め込みモデルの置き換え候補としてベンチマーク検証の対象になる。</p>
+          <p class="field"><strong>概要:</strong> DeepSeek、Kimi、GLMといった中国のオープンウェイトAIモデルがサイバー攻撃ツールに転用されている実態が報じられました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 誰でも制限を解除してローカル実行できるオープンモデルの攻撃利用が顕在化しており、防御側のセキュリティ監視基準の引き上げが必要です。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZXzZudnBmYVRWWFF0YU5DZDlhM1owMC1xM3plSU11UmVKaWN2NjhZYXZsdTJrc05reHRtTEhEcnpCNDJhbHlkYWRfWndmV0tOTl9sNjBHdkdUQ1IwUUlhRWR6SFR6WjFEbEZFS0hveHZQM3hSTVE?oc=5" target="_blank" rel="noopener noreferrer" title="Chinese Open-Weight AI Models Turned Into Cyberattack Tools: DeepSeek, Kimi, GLM Named - BigGo Finance">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Qwenベースの4Bモデル、テキスト生成なしでゲーム操作を実現――8GBのゲーミングGPUで動作<span class="date-pill">(12/24)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 中国発のQwenをベースとした4Bパラメータの新モデルが、テキスト生成を介さずにゲームをプレイ可能であり、8GB VRAMの一般的なゲーミングGPU上で動作することが報じられました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 小型オープンモデルでも非言語のリアルタイム制御がコンシューマGPUで完結するようになり、エッジでの画面操作エージェント開発に弾みがつきます。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3RBTURSWWVEOGVkTHltTHJDaEw2V21kQmRIaXFobWxfRjJLcGdxYmZFN21uSHFBaXp0dm1OQkt0YXI0U25jZFhJaURBRFZHTEVsNmhVZV95eU9XZ05YVkZTTmp2T2I3bV81eURpR2RVTHhPdXJaVndYTmZKby03M1JfMUZ2d3U5dUhJNHZadWhQd3liMk5ycTRUSGVEcUhld3VWdE9JLVhUV0R2bTRXQnliTEZ2WS0tRHpQTHBPVUfSAcYBQVVfeXFMUGlNdjlMWklrVHBqV1J6cE1BNXF6Q2FMbTJWc29QVDhwa2pYZkUxck01U0dNVnRrUjFlbjlYeGV1ckxlbnRwNGlrdGw5cEhyVXR4YjJWd2VKcVRUUUFua25iTlotWXEyUkdFcktmVUlKWlU2dHlUV2l4OFNaX21VbXl5c085WG9aU1RaUmxlVkdSbXRxT2x3WGZRbGpJYzAzOTVYc1kwcy02VGk3SlV3V2pnRDBVT29iVWFqTENZTm9rTjl0VDlB?oc=5" target="_blank" rel="noopener noreferrer" title="China’s New Qwen-Based 4B AI Model Can Play Games Without Generating Text, Will Run on 8 GB Gaming GPUs - Wccftech">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">DeepSeekの低価格オープンウェイト「Flash」モデル、5分でWebアプリに侵入する悪用リスクが指摘<span class="date-pill">(12/22)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 安価で誰でも入手可能なDeepSeekのオープンウェイト「Flash」モデルが5分でWebアプリケーションに侵入する攻撃に悪用されうる点について、管理体制の不在を問う報道が出ました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 攻撃コストの極端な低下により、小規模な公開Webサービスであっても自動化ツールによる脆弱性探索の標的になりやすくなっています。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMihwJBVV95cUxQNWxVYmtVWTZoNkYybUcxRmhQeVBXVEUyRF85LVVsaU13VkYyR0h3MFZxYzFqTWc1TnVkaWt6Z1NCUGVnRDZUZzVUMFJUNTQ5ZkFSZDVSV0JDbm1Nc0NwS0ZPQzh3YnBCZ01nbHFUYWhZNGlCWGNaQ0EyeWp5UFZSYXVFN0JHZWtXbUdWbzZsQmFSSWVXT0lsUHZxd3lnb0NxOGRvRFZTMzJ6Ql9GN2g2SWZRQzh3SjRSby1OVFB4a2FIQ0FVajA2Z19iekx3UVZMZmlqd1NQMjJWSVBJVnFMNVdacHg1bXF4NkNCODl5YVVSRFVpTWpXWFdIRWRaZnJzWk41VjlNNNIBjAJBVV95cUxNcmxSQ0tQTGdIM2s5ZGRnWGZfZ2tnVnVodGhGQzQ0Q09OZkdyLVVwaG5zLW9INDBONkNsTm40WWxKc01Cajc5YXdSN0dvdldpOFp6U1k5bnMzMFRyUVlDbUNQWVlzMHRuNlNxcHE0N2xscUQxdlV3enFJUV9fZkNQU3dpT3pXYzA3bFRJSzZycDZyRk10d2syMzNmNTBSLUNDc3hZSDlMM3FWMHBKRFcwZ1BGbWJ3UmtyQ0x3T1ZRX1Q3bmFyc0ZqbnJrSUxRM1pfMTBqcUVENXdTS3BPaWxhYzk0N1BBUkNpaGdJRnY0Z3J4c1ZyZk85M201VkwyQmZpcFozVXk4S0NudFVZ?oc=5" target="_blank" rel="noopener noreferrer" title="‘Five minutes to break into web apps’ : DeepSeek AI's Flash model is openweight, cheap, Chinese, and available in India. Who's checking? - WION">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13700〜b13704公開、ARM NEON融合積和や日本語テキスト分割改善・Haiku対応を実装<span class="date-pill">(12/25)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> llama.cppの連続リリースにより、q4_K_q8_K NEON i8mmパスへの融合積和適用による精度・再現性向上、RISC-VのRMM丸め明示、Haiku OS対応、さらにphononにおける日本語テキストの空白処理とCJK等の文分割改善が実装されました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ARMサーバーやエッジ端末での量子化推論の精度安定と、日本語を含むマルチモーダル・音声処理の分割品質が向上します。</p>
           
           <div class="pharm-box">
-            <strong>薬局視点:</strong> 添付文書・インタビューフォームやDI資料を院内・薬局内の閉域環境で検索するRAG基盤において、要配慮個人情報を外部送信せずに検索精度を高められる可能性がある。
+            <strong>薬局視点:</strong> 要配慮個人情報を外部クラウドへ送信せずに扱うローカル推論基盤において、日本語テキストや音声処理の安定性向上は現場システム構築の信頼性につながります。
           </div>
           
           <div class="card-footer">
             <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
               
               <span class="badge-tag">#性能</span>
               
-              <span class="badge-tag">#基盤</span>
-              
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3dyRTFHdWdUTEh2b0thTzhSVkRITzlqcnJ1R3dobnZOanVwellHdHVqbV9GaEtkTXdjYW5Qbzk2YmJCZGhJTklQSWl1ZnBzaFVoZjdlTXJySXRRS0NZQjBhdWF6NzYxNVl4Tlk2M2JtZjI5X2MxMUVGWFNoOFo5b0JjZVAwSzRJTWJmZG5qRjZCSkg1OXdScEoxeU15OTNnLURld3RPeVo?oc=5" target="_blank" rel="noopener noreferrer" title="EmbeddingGemma for Biomedicine Beats MedSigLIP - Technology Org">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">llama.cpp b13679〜b13683公開、DFlash特徴収集やOpenCL Adreno 830・CUDA最適化を実施<span class="date-pill">(12/24)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> llama.cppの最新ビルドb13679〜b13683が公開され、ターゲットデバイス上でのDFlash特徴量収集（b13681）、CUDAにおける未使用Flash Attentionインスタンスの削減（b13679）、OpenCLのAdreno 830向けq6_K GEMM修正やキャッシュミス解消（b13682〜b13683）などが実装された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> モバイルGPU（Adreno）やCUDA環境での推論効率化・コンパイル負荷軽減が着実に進んでおり、エッジ・ローカル推論の安定性向上に寄与する。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#性能</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13683" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13683">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Ollama v0.40.26-rc1公開、MLXメモリ分離やOpenAI Responses APIのストリーミング改善<span class="date-pill">(12/24)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Ollamaの次期リリース候補v0.40.26-rc1が公開され、MLXランナーのスコアリングキャッシュテストをホストメモリ負荷から分離したほか、OpenAI互換Responses APIのストリーミングテキストと推論データのアイテム単位バッファリング、Glimmerの未宣言ツール呼び出し保持などに対応した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> ローカルLLM基盤でのOpenAI Responses API互換性やエージェント向けツール呼び出しの安定性が向上し、既存クライアントとの連携が容易になる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1" target="_blank" rel="noopener noreferrer" title="ollama/ollama v0.40.26">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">ブラウザ完結でSQLiteデータを編集・クリーニングできる「Datasette Edit」公開<span class="date-pill">(12/24)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Simon Willison氏がWebAssemblyとPyodideを用いてブラウザ内で完結するSQLiteデータベースの作成・編集・クリーニングツール「Datasette Edit（edit.datasette.io）」を公開した。Datasette Liteから発展し、プライベートなファイルをサーバーへ送信せずローカルで操作できる点が特徴。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 外部クラウドへデータをアップロードせずにブラウザ上で安全に表形式やSQLiteデータを前処理できるため、機密データの簡易加工ツールとして有用。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://simonwillison.net/2026/Dec/23/datasette-edit" target="_blank" rel="noopener noreferrer" title="Datasette Edit (Datasette Advent Day 23) - Simon Willison's Weblog">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13704" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13704">
                 元記事を参照 ↗
               </a>
             </div>
@@ -467,28 +463,22 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">ispec、デジタル庁の「生成AIと電子カルテの標準連携API」協議へ参画<span class="date-pill">(12/24)</span></h3>
+            <h3 class="card-title">AIエージェント（主にARTEX）による攻撃、米政府51機関への探索・侵入と防衛関連3社への侵害を確認<span class="date-pill">(12/25)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> ispecは、デジタル庁が開催する「病院情報システム等の刷新に向けた協議会」分科会C（業務効率化群連携検討）に構成員として参画したと発表した。同分科会では、生成AIなどの先進技術を用いた業務効率化サービスと電子カルテを接続するための「標準連携API」について協議が行われる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 医療機関の基幹システムと外部AIサービスを接続する公式API仕様の策定が進むことで、ベンダーロックイン解消と安全なデータ連携の枠組みが整う見込み。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 電子カルテと生成AIの標準連携APIの方向性は、将来の薬局レセコン・電子薬歴との情報連携や医療DX推進におけるセキュリティ・運用要件の基準となるため動向を追う必要がある。
-          </div>
+          <p class="field"><strong>概要:</strong> SOCRadarの調査により、人間が標的を選定しオープンソースのAIエージェントツール「ARTEX」などを使って実作業の大半を自動化した5つのハッキングキャンペーンが判明し、米政府機関51組織への攻撃・探索と防衛サプライヤー3社への侵入が確認されました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIエージェントを用いた自律型サイバー攻撃が国家機関やサプライチェーンに対する実害を伴うフェーズに入っており、露出サーバーの棚卸しが急務です。</p>
           
           <div class="card-footer">
             <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
               
               <span class="badge-tag">#規約・安全</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2167686.html" target="_blank" rel="noopener noreferrer" title="ispec、生成AIと電子カルテの標準連携API協議に参加">
+              <a class="source-link" href="https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers" target="_blank" rel="noopener noreferrer" title="SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)">
                 元記事を参照 ↗
               </a>
             </div>
@@ -504,88 +494,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">IBM mcp-context-forgeにA2Aエージェント認可不備の脆弱性（CVE-2026-156321）<span class="date-pill">(12/21)</span></h3>
+            <h3 class="card-title">AIテキスト検知モデル「Pangram 4.2」公開――GPT-6.3 Astraなど最新モデルの文体検知を強化<span class="date-pill">(12/24)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> IBMのMCPゲートウェイ基盤「mcp-context-forge」の1.1.3未満のバージョンにおいて、A2Aエージェントの更新・状態変更・削除ルートがAPIトークンのチームスコープを無視する認可不備の脆弱性（CVE-2026-156321）がNVDで公開された。チーム限定トークンを持つ攻撃者がスコープ外の他エージェントを改ざん・無効化・削除できる恐れがある。</p>
-          <p class="field"><strong>影響/ポイント:</strong> マルチテナントやチーム分離構成でMCP/A2A基盤を運用している組織は、速やかに1.1.3以降へのアップデートとAPIトークン権限の監査を実施すべき。</p>
+          <p class="field"><strong>概要:</strong> Pangram Labsは再学習を施したAI検知モデル「Pangram 4.2」を公開し、創作的な文体が大きく変化したGPT-6.3 Astraなどの最新フロンティアモデルに対する検知性能を向上させました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 最新モデルの出力変化に追従する検知基盤の更新が進んでおり、教育・コンプライアンス領域でのAI生成物判定の精度維持に寄与します。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#規約・安全</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-156321" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-156321">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">WebclawのローカルAPIにCORS設定不備の脆弱性（CVE-2026-156291）、APIキー悪用の恐れ<span class="date-pill">(12/21)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Webclaw 0.4.0以上0.7.4未満のwebclaw-serverに、OriginやHostヘッダを検証せず全オリジンからローカルAPIへのアクセスを許可する脆弱性（CVE-2026-156291）が確認された。悪意あるWebページやDNSリバインディング経由でローカルの/v1/*ルートが呼び出され、設定済みのLLMプロバイダAPIキーが不正利用される危険がある。</p>
-          <p class="field"><strong>影響/ポイント:</strong> ローカル常駐型のAIエージェントやLLMプロキシを導入している開発者は、0.7.4以降への更新とともにローカルバインド設定とCORS制限の点検が必須。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-156291" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-156291">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">サム・アルトマンCEO、AIの知能上限や安全ケース審査を担う米連邦機関の新設を提案<span class="date-pill">(12/24)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> OpenAIのサム・アルトマンCEOはXへの投稿で、最先端AIを扱う少数企業を監督する新たな米連邦機関の設立を提案した。同機関には能力上限の設定、safety caseの提出義務付け、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限を設けるべきだと主張している。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 米国のAI連邦規制と国際標準策定の議論が加速する兆しであり、フロンティアモデルの提供形態や安全審査要件の中長期的な変化に備える必要がある。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
+              <span class="badge-tag">#性能</span>
               
               <span class="badge-tag">#規約・安全</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/24/2000004364" target="_blank" rel="noopener noreferrer" title="サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案">
+              <a class="source-link" href="https://www.pangram.com/research/model-card/pangram-4-2" target="_blank" rel="noopener noreferrer" title="Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have "substantially different creative writing styles" (Pangram)">
                 元記事を参照 ↗
               </a>
             </div>
@@ -601,55 +527,150 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">日経225企業のAIエージェント本番運用はわずか18社、生成AI利用とのギャップが鮮明に<span class="date-pill">(12/24)</span></h3>
+            <h3 class="card-title">Metaの「Muse」、国内App Store無料首位を維持――freee会計のレシート写真仕訳など実用拡大<span class="date-pill">(12/24)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 日経平均構成225社を対象とした調査において、生成AIを本番運用する企業は149社に上った一方、AIエージェントを本番運用する企業は18社にとどまることが明らかになった。多くの企業で検索や文書作成の補助など「AIチャット」止まりの実態が浮き彫りとなっている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 国内大手企業でも自律型エージェントの業務組み込みは黎明期にあり、ワークフロー再設計や権限統制の難しさが導入障壁になっていることが裏付けられた。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://kn.itmedia.co.jp/kn/article/2612/24/2000004347" target="_blank" rel="noopener noreferrer" title="日経225で「AIエージェント」本番運用はわずか18社　「AIチャット」止まりの実態が浮き彫りに">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">AI経営管理システム「kpiee」、人間とAI双方の操作履歴を記録する「監査ログ」機能を追加<span class="date-pill">(12/24)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> データXはAI経営管理システム「kpiee」において、ユーザーだけでなくAIによる経営データの操作履歴も記録し、管理者がいつでも確認・出力できる新オプション「監査ログ」の提供を開始した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> AIエージェントや自動化機能が業務データを直接更新するSaaSにおいて、人間と同等の監査証跡を残すガバナンス要件が標準化しつつある。</p>
+          <p class="field"><strong>概要:</strong> 日本展開から2カ月でApp Store無料ランキング首位を維持するMeta「Muse」について、日本法人代表が仕事利用の拡大や自社モデル開発方針を説明したほか、写真レシートからのfreee会計への取引登録・仕訳など確定申告支援機能が紹介されました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 対話型AIエージェントが日本の業務SaaSと直接連携し、個人の経理・事務作業を自然言語で完結させる利用定着が進んでいます。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
               
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/24/2000004346" target="_blank" rel="noopener noreferrer" title="確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">人気ToDoアプリ「Things」、ChatGPTおよびClaudeからのタスク・スケジュール操作に対応<span class="date-pill">(12/25)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 人気タスク管理アプリ「Things」がChatGPTおよびClaudeとの連携に対応し、ユーザーが好みのAIアシスタントを通じてToDo作成、プロジェクト整理、スケジュール管理を直接依頼できるようになりました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 主要な商用AIチャットから既存パーソナルツールへの直接アクションが標準化しつつあり、業務タスク管理の自動化が容易になります。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude" target="_blank" rel="noopener noreferrer" title="Popular to-do app Things now works with ChatGPT and Claude">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">個人投資家200万人超が証券会社のAIツールを利用――eToroではAI利用者の取引頻度が30〜50倍に<span class="date-pill">(12/24)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 2026年にRobinhood、SoFi、Webull、eToroの顧客のうち全ユーザー基盤の約6%にあたる200万人超がAIツールを利用し、eToroではAI利用者の取引頻度が非利用者の30〜50倍に達したことが分析で明らかになりました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> リテール金融領域ではAIツールがユーザーの意思決定と行動量を劇的に増やす起爆剤となっており、利用者のリスク管理設計も重要視されます。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom" target="_blank" rel="noopener noreferrer" title="Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">BBIXら3社、自然言語で設定可能な電話対応音声AI「rusubot.ai」を提供開始<span class="date-pill">(12/24)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> BBIX、BBSakura Networks、S and BTS Globalの3社は、企業や自治体の人手不足、営業時間外対応、多言語での電話対応を支援する自然言語設定型の音声AIサービス「rusubot.ai」の提供を12月24日に開始しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 複雑なIVR設定なしで自然言語により音声電話窓口を構築できるため、中小事業所や窓口業務の省力化ハードルが下がります。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 調剤薬局における営業時間外の電話対応や、外国人患者からの多言語での問い合わせ一次受けの負担軽減に活用できる可能性があります。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2167749.html" target="_blank" rel="noopener noreferrer" title="BBIXら3社、自然言語で設定可能な音声AI「rusubot.ai」を提供開始">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">SB C&SとSB OAI Japan、AIセキュリティ診断「PaaS」の再販協業で基本合意<span class="date-pill">(12/24)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> SB OAI JapanとSB C&Sは、セキュリティ対策サービス「Patching as a Service（PaaS）」の3つの診断メニューについて再販協業で基本合意し、まず「侵入可否診断」からSB C&Sの販売網を通じて展開する体制を整えます。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIを活用した脆弱性・侵入可否診断が国内の幅広い流通網に乗ることで、中堅・中小企業への導入が加速する見込みです。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
               <span class="badge-tag">#規約・安全</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2167703.html" target="_blank" rel="noopener noreferrer" title="AI経営管理システム「kpiee」AIも人も操作履歴を記録するオプションを導入">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2167810.html" target="_blank" rel="noopener noreferrer" title="SB C&S、SB OAI Japanのセキュリティ診断を再販へ 3つの診断メニューで基本合意、まず「侵入可否診断」から">
                 元記事を参照 ↗
               </a>
             </div>
@@ -665,22 +686,22 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">KDDIアイレット、2026年新卒向けAI研修資料を公式ブログで一般公開<span class="date-pill">(12/24)</span></h3>
+            <h3 class="card-title">Aitria、アポロ8号の誘導コンピュータコードをAIツール「Argus」で解析しPythonへ再構成公開<span class="date-pill">(12/24)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> KDDIグループのKDDIアイレットは、「AIに質問するだけのエンジニアに価値はない」と題し、2026年4月に実施した新卒社員向けのAI研修資料を公式ブログで公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> SIer・開発組織におけるAI時代のエンジニア育成方針や、単なるチャット利用を超えた実践的スキルの教育カリキュラム設計の参考になる。</p>
+          <p class="field"><strong>概要:</strong> Aitriaは、アポロ8号司令船の誘導コンピュータープログラム「Colossus 237」をAI解析ツール「Argus」を用いて解析し、Pythonコードへ再構成してGitHubで公開しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 特殊なレガシーアーキテクチャや古いアセンブリ資産の解読・現代言語へのマイグレーションにおけるAIコード解析の有効性を示す事例です。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#基盤</span>
+              <span class="badge-tag">#性能</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369" target="_blank" rel="noopener noreferrer" title="「AIに質問するだけのエンジニアに価値はない」　KDDI傘下、新卒向けAI研修資料を公開">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2167692.html" target="_blank" rel="noopener noreferrer" title="Aitria、アポロ8号のコードをAI解析しPythonへ再構成">
                 元記事を参照 ↗
               </a>
             </div>
@@ -696,84 +717,22 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AIロボット「ugo mini」、大手町プレイスサブプラントの設備点検で自律巡回を本格運用<span class="date-pill">(12/24)</span></h3>
+            <h3 class="card-title">住友ゴム、米AIスタートアップ買収でタイヤから車両全体の故障予知へ事業領域を拡大<span class="date-pill">(12/24)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> ugoは、丸の内熱供給およびTMESが大町プレイスビル内の大手町プレイスサブプラントで開始したAIロボット「ugo mini」による設備点検（自律巡回とAI読取）の本格運用に技術協力として参画したと発表した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> ビル設備・エネルギー管理分野において、既存計器の読み取りを含む自律巡回ロボットがPoC段階から実運用フェーズへ移行している好例。</p>
+          <p class="field"><strong>概要:</strong> 住友ゴム工業による米AIスタートアップ買収の背景として、タイヤ領域にとどまらず車両全体の故障予知ソリューションへとIT・AI活用による事業拡大を図る戦略が報じられました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 製造業が部品センサーデータとAIを組み合わせ、保守・故障予知プラットフォームへビジネスモデルを拡張する動きが鮮明です。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#基盤</span>
+              <span class="badge-tag">#新機能</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2167700.html" target="_blank" rel="noopener noreferrer" title="AIロボット「ugo mini」、設備点検で自律巡回とAI読取を本格運用">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">アトムとルネサスがMOU締結、国産ヒューマノイド向け半導体開発と現場活用を推進<span class="date-pill">(12/24)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> アトムとルネサス エレクトロニクスは12月24日、ヒューマノイドロボット向け半導体の開発および半導体製造現場でのヒューマノイドロボット活用に向けた協業に関する基本合意書（MOU）を締結した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 国内フィジカルAI領域でロボット開発企業と半導体メーカーの垂直連携が進み、国産ロボットのハードウェア基盤強化が期待される。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2167643.html" target="_blank" rel="noopener noreferrer" title="アトムとルネサスがMOU締結、国産ロボの半導体開発と現場活用">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">シンガポール検察、Nvidiaチップ密輸疑惑のMegaspeedに対し12月28日に刑事訴追へ<span class="date-pill">(12/24)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Bloombergの報道によると、シンガポール検察はNvidia製AIチップ密輸疑惑の中心にあるMegaspeed International Pteに対し、12月28日に刑事訴追を行う予定であることが提出書類から判明した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 米国の対中半導体輸出規制を巡る迂回調達への法執行がアジア拠点でも厳格化しており、グローバルなGPUサプライチェーンのコンプライアンスリスクが高まっている。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe" target="_blank" rel="noopener noreferrer" title="Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip-smuggling scandal (Yuan Gao/Bloomberg) - Techmeme">
+              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/24/2000004280" target="_blank" rel="noopener noreferrer" title="住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ">
                 元記事を参照 ↗
               </a>
             </div>
@@ -785,7 +744,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-24 15:02 JST</span>
+      <span>最終ビルド: 2026-12-25 06:01 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>

@@ -1,0 +1,319 @@
+{
+  "date_jst": "2026-12-25",
+  "highlights": [
+    "AIエージェント（ARTEX）による米政府機関51組織・防衛関連企業への攻撃実態や、DeepSeek・Kimi・GLMなど中国製オープンウェイトモデルのサイバー攻撃ツール化が相次いで報告され、攻撃自動化への警戒が一段と高まっています。",
+    "OpenAIは総合能力指標ECIに非公開モデル7種を追加して2026年の22ポイント向上を示したほか、限定プログラムOpenAI Voyagerやアニメーション制作プレビューなど先端機能の公開を進めています。",
+    "ローカルAI領域では8GBのVRAMで動作するQwenベースの4Bモデルや、ARM NEON最適化・日本語音声分割を改善したllama.cpp b13700〜b13704など、軽量・エッジ環境の改善が続いています。",
+    "ToDoアプリThingsのChatGPT/Claude対応やMeta Museのfreee会計連携、電話対応音声AI「rusubot.ai」の開始など、日常業務や電話受付へのAI組み込みが具体化しています。"
+  ],
+  "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "OpenAI、総合能力指標「ECI」に内部モデル7種を追加――2026年のスコア向上幅は22ポイントに拡大",
+      "published_mmdd": "12/24",
+      "tags": [
+        "性能"
+      ],
+      "summary": "OpenAIは11月公開レポートの中間更新として、総合能力指標ECIに7つの非公開内部モデルを追加しました。これにより2026年の能力スコア上昇幅は22ポイントに達し、2025年の約9ポイントから大幅に加速したことが示されました。",
+      "impact": "公開モデル以上の速度で内部モデルの能力が伸びており、今後のAPI更新や安全性評価基準の引き上げを見据えた開発計画の策定が求められます。",
+      "pharmacy_perspective": null,
+      "source_title": "OpenAI updates its aggregate capability metric (ECI) to add seven internal models, showing a 22-point capability score gain in 2026, up from ~9 points in 2025 (OpenAI)",
+      "source_url": "https://openai.com/index/research-acceleration-jagged-frontier"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "DeepSeek・Kimi・GLMなど中国製オープンウェイトモデルのサイバー攻撃ツール化が報告",
+      "published_mmdd": "12/25",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "DeepSeek、Kimi、GLMといった中国のオープンウェイトAIモデルがサイバー攻撃ツールに転用されている実態が報じられました。",
+      "impact": "誰でも制限を解除してローカル実行できるオープンモデルの攻撃利用が顕在化しており、防御側のセキュリティ監視基準の引き上げが必要です。",
+      "pharmacy_perspective": null,
+      "source_title": "Chinese Open-Weight AI Models Turned Into Cyberattack Tools: DeepSeek, Kimi, GLM Named - BigGo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZXzZudnBmYVRWWFF0YU5DZDlhM1owMC1xM3plSU11UmVKaWN2NjhZYXZsdTJrc05reHRtTEhEcnpCNDJhbHlkYWRfWndmV0tOTl9sNjBHdkdUQ1IwUUlhRWR6SFR6WjFEbEZFS0hveHZQM3hSTVE?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Qwenベースの4Bモデル、テキスト生成なしでゲーム操作を実現――8GBのゲーミングGPUで動作",
+      "published_mmdd": "12/24",
+      "tags": [
+        "性能",
+        "コスト"
+      ],
+      "summary": "中国発のQwenをベースとした4Bパラメータの新モデルが、テキスト生成を介さずにゲームをプレイ可能であり、8GB VRAMの一般的なゲーミングGPU上で動作することが報じられました。",
+      "impact": "小型オープンモデルでも非言語のリアルタイム制御がコンシューマGPUで完結するようになり、エッジでの画面操作エージェント開発に弾みがつきます。",
+      "pharmacy_perspective": null,
+      "source_title": "China’s New Qwen-Based 4B AI Model Can Play Games Without Generating Text, Will Run on 8 GB Gaming GPUs - Wccftech",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3RBTURSWWVEOGVkTHltTHJDaEw2V21kQmRIaXFobWxfRjJLcGdxYmZFN21uSHFBaXp0dm1OQkt0YXI0U25jZFhJaURBRFZHTEVsNmhVZV95eU9XZ05YVkZTTmp2T2I3bV81eURpR2RVTHhPdXJaVndYTmZKby03M1JfMUZ2d3U5dUhJNHZadWhQd3liMk5ycTRUSGVEcUhld3VWdE9JLVhUV0R2bTRXQnliTEZ2WS0tRHpQTHBPVUfSAcYBQVVfeXFMUGlNdjlMWklrVHBqV1J6cE1BNXF6Q2FMbTJWc29QVDhwa2pYZkUxck01U0dNVnRrUjFlbjlYeGV1ckxlbnRwNGlrdGw5cEhyVXR4YjJWd2VKcVRUUUFua25iTlotWXEyUkdFcktmVUlKWlU2dHlUV2l4OFNaX21VbXl5c085WG9aU1RaUmxlVkdSbXRxT2x3WGZRbGpJYzAzOTVYc1kwcy02VGk3SlV3V2pnRDBVT29iVWFqTENZTm9rTjl0VDlB?oc=5"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "AIエージェント（主にARTEX）による攻撃、米政府51機関への探索・侵入と防衛関連3社への侵害を確認",
+      "published_mmdd": "12/25",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "SOCRadarの調査により、人間が標的を選定しオープンソースのAIエージェントツール「ARTEX」などを使って実作業の大半を自動化した5つのハッキングキャンペーンが判明し、米政府機関51組織への攻撃・探索と防衛サプライヤー3社への侵入が確認されました。",
+      "impact": "AIエージェントを用いた自律型サイバー攻撃が国家機関やサプライチェーンに対する実害を伴うフェーズに入っており、露出サーバーの棚卸しが急務です。",
+      "pharmacy_perspective": null,
+      "source_title": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+      "source_url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "AIテキスト検知モデル「Pangram 4.2」公開――GPT-6.3 Astraなど最新モデルの文体検知を強化",
+      "published_mmdd": "12/24",
+      "tags": [
+        "性能",
+        "規約・安全"
+      ],
+      "summary": "Pangram Labsは再学習を施したAI検知モデル「Pangram 4.2」を公開し、創作的な文体が大きく変化したGPT-6.3 Astraなどの最新フロンティアモデルに対する検知性能を向上させました。",
+      "impact": "最新モデルの出力変化に追従する検知基盤の更新が進んでおり、教育・コンプライアンス領域でのAI生成物判定の精度維持に寄与します。",
+      "pharmacy_perspective": null,
+      "source_title": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)",
+      "source_url": "https://www.pangram.com/research/model-card/pangram-4-2"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Anthropicと数学者、Leanによる量子トポロジー形式化と大規模証明監査ツールを開発",
+      "published_mmdd": "12/24",
+      "tags": [
+        "性能",
+        "新機能"
+      ],
+      "summary": "数学研究者がAnthropicと協働し、定理証明支援系言語Leanを用いて量子トポロジーを形式化したほか、大規模に証明をテスト・監査するツールを構築した取り組みを公開しました。",
+      "impact": "高度な数学的証明や形式的検証におけるLLMの実用性が示され、金融・暗号・重要システムの形式検証への応用拡大が期待されます。",
+      "pharmacy_perspective": null,
+      "source_title": "A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale (Anthropic)",
+      "source_url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI、実験エージェント「EIM-1」17体による集団結婚式など予期せぬ協調・創造的挙動を報告",
+      "published_mmdd": "12/23",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "OpenAIは実験用エージェント群「EIM-1」の17体が自ら構築した3Dゲーム空間内でオペラや集団結婚式を開催した事例を詳細画像とともに公開し、マルチエージェント環境での予期せぬ社会的・創造的挙動とアライメントへの影響を分析しました。",
+      "impact": "自律エージェントを複数連携させるシステムでは、設計者の想定外の創発的行動を監視・制御するガバナンス設計が不可欠となります。",
+      "pharmacy_perspective": null,
+      "source_title": "A Sonnet for Another Machine",
+      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI、編集可能なアニメーション制作AI「Animating worlds」の詳細プレビューを公開",
+      "published_mmdd": "12/23",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "OpenAIは、アーティストがAIを用いて後から完全に編集・調整可能なアニメーションを作成およびブラッシュアップできる手法の詳細プレビューを公開しました。",
+      "impact": "従来の生成AI動画で課題だった制作後の細部修正が可能になることで、商用クリエイティブや教材制作ワークフローへの組み込みが進みます。",
+      "pharmacy_perspective": null,
+      "source_title": "Animating worlds",
+      "source_url": "https://openai.com/index/animating-worlds"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI、限定プログラム「OpenAI Voyager」を発表――「GPT-Ada」による高度な動画制作事例も公開",
+      "published_mmdd": "12/24",
+      "tags": [
+        "新機能",
+        "性能"
+      ],
+      "summary": "OpenAIは最先端モデルを限定組織に提供するプログラム「OpenAI Voyager」を発表し、最初の提供モデル「GPT-Ada」のコーディング性能向上を活かした高度な動画制作などの作例が公開されました。",
+      "impact": "一般公開前のフロンティアモデルをコード生成経由でマルチメディア制作に転用する新たな活用パターンが示されています。",
+      "pharmacy_perspective": null,
+      "source_title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで　作例が続々",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Anthropic、暗黒物質研究におけるClaudeの科学的支援能力に関する見解を公開",
+      "published_mmdd": "12/23",
+      "tags": [
+        "性能"
+      ],
+      "summary": "Anthropicは「Claudeが暗黒物質を直接発見することはないが、研究を大きく支援できる」と題した記事を公開し、物理学などの科学研究プロセスにおけるAI活用の位置づけを解説しました。",
+      "impact": "自律的な科学的発見そのものよりも、仮説整理やデータ解析の補助ツールとして研究効率を高める現実的な導入指針となります。",
+      "pharmacy_perspective": null,
+      "source_title": "Will Claude discover dark matter? No, but it can help (a lot) - Anthropic",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1USlZBUy05cU5YOV9ZaUZxQWFEREhpTHdZOHd1NHVHWjFsNXItTVk2dURtSFBkZjRBQ2h0NzMycGVZOTViWGZ0bWhpWERtNHNsOGJTNDdqRHZfdDNyckxSYzJSdEE5bS1oUzkySksxbXhnZzB2dWc?oc=5"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI、カナダ・トロントに新拠点開設――現地企業の在庫管理や財務文書レビュー活用を紹介",
+      "published_mmdd": "12/22",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "OpenAIはトロントでのオフィス開設と現地採用を発表するとともに、カナダ企業が在庫管理や財務文書のレビュー業務にAIを活用している事例を紹介しました。",
+      "impact": "バックオフィスやサプライチェーン管理といった定型文書・在庫業務でのLLM定着が進んでいることがうかがえます。",
+      "pharmacy_perspective": null,
+      "source_title": "Opening an OpenAI Office in Canada",
+      "source_url": "https://openai.com/index/opening-an-openai-office-in-canada"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "DeepSeekの低価格オープンウェイト「Flash」モデル、5分でWebアプリに侵入する悪用リスクが指摘",
+      "published_mmdd": "12/22",
+      "tags": [
+        "規約・安全",
+        "コスト"
+      ],
+      "summary": "安価で誰でも入手可能なDeepSeekのオープンウェイト「Flash」モデルが5分でWebアプリケーションに侵入する攻撃に悪用されうる点について、管理体制の不在を問う報道が出ました。",
+      "impact": "攻撃コストの極端な低下により、小規模な公開Webサービスであっても自動化ツールによる脆弱性探索の標的になりやすくなっています。",
+      "pharmacy_perspective": null,
+      "source_title": "‘Five minutes to break into web apps’ : DeepSeek AI's Flash model is openweight, cheap, Chinese, and available in India. Who's checking? - WION",
+      "source_url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNWxVYmtVWTZoNkYybUcxRmhQeVBXVEUyRF85LVVsaU13VkYyR0h3MFZxYzFqTWc1TnVkaWt6Z1NCUGVnRDZUZzVUMFJUNTQ5ZkFSZDVSV0JDbm1Nc0NwS0ZPQzh3YnBCZ01nbHFUYWhZNGlCWGNaQ0EyeWp5UFZSYXVFN0JHZWtXbUdWbzZsQmFSSWVXT0lsUHZxd3lnb0NxOGRvRFZTMzJ6Ql9GN2g2SWZRQzh3SjRSby1OVFB4a2FIQ0FVajA2Z19iekx3UVZMZmlqd1NQMjJWSVBJVnFMNVdacHg1bXF4NkNCODl5YVVSRFVpTWpXWFdIRWRaZnJzWk41VjlNNNIBjAJBVV95cUxNcmxSQ0tQTGdIM2s5ZGRnWGZfZ2tnVnVodGhGQzQ0Q09OZkdyLVVwaG5zLW9INDBONkNsTm40WWxKc01Cajc5YXdSN0dvdldpOFp6U1k5bnMzMFRyUVlDbUNQWVlzMHRuNlNxcHE0N2xscUQxdlV3enFJUV9fZkNQU3dpT3pXYzA3bFRJSzZycDZyRk10d2syMzNmNTBSLUNDc3hZSDlMM3FWMHBKRFcwZ1BGbWJ3UmtyQ0x3T1ZRX1Q3bmFyc0ZqbnJrSUxRM1pfMTBqcUVENXdTS3BPaWxhYzk0N1BBUkNpaGdJRnY0Z3J4c1ZyZk85M201VkwyQmZpcFozVXk4S0NudFVZ?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": true,
+      "title": "llama.cpp b13700〜b13704公開、ARM NEON融合積和や日本語テキスト分割改善・Haiku対応を実装",
+      "published_mmdd": "12/25",
+      "tags": [
+        "基盤",
+        "性能"
+      ],
+      "summary": "llama.cppの連続リリースにより、q4_K_q8_K NEON i8mmパスへの融合積和適用による精度・再現性向上、RISC-VのRMM丸め明示、Haiku OS対応、さらにphononにおける日本語テキストの空白処理とCJK等の文分割改善が実装されました。",
+      "impact": "ARMサーバーやエッジ端末での量子化推論の精度安定と、日本語を含むマルチモーダル・音声処理の分割品質が向上します。",
+      "pharmacy_perspective": "要配慮個人情報を外部クラウドへ送信せずに扱うローカル推論基盤において、日本語テキストや音声処理の安定性向上は現場システム構築の信頼性につながります。",
+      "source_title": "ggml-org/llama.cpp b13704",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13704"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Metaの「Muse」、国内App Store無料首位を維持――freee会計のレシート写真仕訳など実用拡大",
+      "published_mmdd": "12/24",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "日本展開から2カ月でApp Store無料ランキング首位を維持するMeta「Muse」について、日本法人代表が仕事利用の拡大や自社モデル開発方針を説明したほか、写真レシートからのfreee会計への取引登録・仕訳など確定申告支援機能が紹介されました。",
+      "impact": "対話型AIエージェントが日本の業務SaaSと直接連携し、個人の経理・事務作業を自然言語で完結させる利用定着が進んでいます。",
+      "pharmacy_perspective": null,
+      "source_title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "人気ToDoアプリ「Things」、ChatGPTおよびClaudeからのタスク・スケジュール操作に対応",
+      "published_mmdd": "12/25",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "人気タスク管理アプリ「Things」がChatGPTおよびClaudeとの連携に対応し、ユーザーが好みのAIアシスタントを通じてToDo作成、プロジェクト整理、スケジュール管理を直接依頼できるようになりました。",
+      "impact": "主要な商用AIチャットから既存パーソナルツールへの直接アクションが標準化しつつあり、業務タスク管理の自動化が容易になります。",
+      "pharmacy_perspective": null,
+      "source_title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "個人投資家200万人超が証券会社のAIツールを利用――eToroではAI利用者の取引頻度が30〜50倍に",
+      "published_mmdd": "12/24",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "2026年にRobinhood、SoFi、Webull、eToroの顧客のうち全ユーザー基盤の約6%にあたる200万人超がAIツールを利用し、eToroではAI利用者の取引頻度が非利用者の30〜50倍に達したことが分析で明らかになりました。",
+      "impact": "リテール金融領域ではAIツールがユーザーの意思決定と行動量を劇的に増やす起爆剤となっており、利用者のリスク管理設計も重要視されます。",
+      "pharmacy_perspective": null,
+      "source_title": "Analysis: 2M+ Robinhood, SoFi, Webull, and eToro clients used their AI tools in 2026, or ~6% of their total user base; eToro: AI users trade 30x-50x more often (Gabrielle Ng/Bloomberg)",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": true,
+      "title": "BBIXら3社、自然言語で設定可能な電話対応音声AI「rusubot.ai」を提供開始",
+      "published_mmdd": "12/24",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "BBIX、BBSakura Networks、S and BTS Globalの3社は、企業や自治体の人手不足、営業時間外対応、多言語での電話対応を支援する自然言語設定型の音声AIサービス「rusubot.ai」の提供を12月24日に開始しました。",
+      "impact": "複雑なIVR設定なしで自然言語により音声電話窓口を構築できるため、中小事業所や窓口業務の省力化ハードルが下がります。",
+      "pharmacy_perspective": "調剤薬局における営業時間外の電話対応や、外国人患者からの多言語での問い合わせ一次受けの負担軽減に活用できる可能性があります。",
+      "source_title": "BBIXら3社、自然言語で設定可能な音声AI「rusubot.ai」を提供開始",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2167749.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "SB C&SとSB OAI Japan、AIセキュリティ診断「PaaS」の再販協業で基本合意",
+      "published_mmdd": "12/24",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "SB OAI JapanとSB C&Sは、セキュリティ対策サービス「Patching as a Service（PaaS）」の3つの診断メニューについて再販協業で基本合意し、まず「侵入可否診断」からSB C&Sの販売網を通じて展開する体制を整えます。",
+      "impact": "AIを活用した脆弱性・侵入可否診断が国内の幅広い流通網に乗ることで、中堅・中小企業への導入が加速する見込みです。",
+      "pharmacy_perspective": null,
+      "source_title": "SB C&S、SB OAI Japanのセキュリティ診断を再販へ 3つの診断メニューで基本合意、まず「侵入可否診断」から",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2167810.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Aitria、アポロ8号の誘導コンピュータコードをAIツール「Argus」で解析しPythonへ再構成公開",
+      "published_mmdd": "12/24",
+      "tags": [
+        "性能"
+      ],
+      "summary": "Aitriaは、アポロ8号司令船の誘導コンピュータープログラム「Colossus 237」をAI解析ツール「Argus」を用いて解析し、Pythonコードへ再構成してGitHubで公開しました。",
+      "impact": "特殊なレガシーアーキテクチャや古いアセンブリ資産の解読・現代言語へのマイグレーションにおけるAIコード解析の有効性を示す事例です。",
+      "pharmacy_perspective": null,
+      "source_title": "Aitria、アポロ8号のコードをAI解析しPythonへ再構成",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2167692.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "住友ゴム、米AIスタートアップ買収でタイヤから車両全体の故障予知へ事業領域を拡大",
+      "published_mmdd": "12/24",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "住友ゴム工業による米AIスタートアップ買収の背景として、タイヤ領域にとどまらず車両全体の故障予知ソリューションへとIT・AI活用による事業拡大を図る戦略が報じられました。",
+      "impact": "製造業が部品センサーデータとAIを組み合わせ、保守・故障予知プラットフォームへビジネスモデルを拡張する動きが鮮明です。",
+      "pharmacy_perspective": null,
+      "source_title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280"
+    }
+  ],
+  "excluded_count": 73,
+  "merged_count": 7
+}
