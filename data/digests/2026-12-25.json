@@ -1,12 +1,127 @@
 {
   "date_jst": "2026-12-25",
   "highlights": [
+    "AWSがAIエージェントの実行時ガバナンス言語「Dogwood」やサンドボックス「Strands Box」をOSS公開し、Bedrock AgentCoreでも時系列ポリシーと自然言語からのルール生成を提供",
+    "富士通がGoogle Cloudの「Google Distributed Cloud エアギャップ」のリセール契約と国産基盤の適合性評価を開始したほか、九州電力のCopilot全社展開における権限管理やClaude API請求差の検証など実務知見が公開",
+    "MicrosoftがAIエージェント悪用サイバー攻撃の実態（約16億トークンで推論コスト約30ドル）を公開し、米国ではSupermicroによる中国向けNvidiaチップ密輸幇助の疑いが報じられる",
+    "ローカルAIではOllama v0.40.26正式版公開やllama.cppの最適化が進む一方、Copilot+ PCのNPU性能（40TOPS以上）よりメモリ帯域幅がLLM動作を左右する実機検証が示された",
     "AIエージェント（ARTEX）による米政府機関51組織・防衛関連企業への攻撃実態や、DeepSeek・Kimi・GLMなど中国製オープンウェイトモデルのサイバー攻撃ツール化が相次いで報告され、攻撃自動化への警戒が一段と高まっています。",
     "OpenAIは総合能力指標ECIに非公開モデル7種を追加して2026年の22ポイント向上を示したほか、限定プログラムOpenAI Voyagerやアニメーション制作プレビューなど先端機能の公開を進めています。",
     "ローカルAI領域では8GBのVRAMで動作するQwenベースの4Bモデルや、ARM NEON最適化・日本語音声分割を改善したllama.cpp b13700〜b13704など、軽量・エッジ環境の改善が続いています。",
     "ToDoアプリThingsのChatGPT/Claude対応やMeta Museのfreee会計連携、電話対応音声AI「rusubot.ai」の開始など、日常業務や電話受付へのAI組み込みが具体化しています。"
   ],
   "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Claude APIで同一単価にもかかわらず請求額が4倍になる挙動を検証",
+      "published_mmdd": "12/25",
+      "tags": [
+        "コスト"
+      ],
+      "summary": "Claude APIにおいて同じ料金設定のモデル利用でも請求額に最大4倍の差が生じる事例について、ソフトウェアエンジニアによる検証結果が公開された。",
+      "impact": "エージェントやバッチ処理でClaude APIを運用する際、意図しない課金膨張を防ぐために実測ベースのコスト監視が不可欠となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Claude APIの「課金トリック」　同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+      "source_url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "九州電力が約1.6万人規模でCopilotエージェントを全社展開、共有時の閲覧権限リスクに対処",
+      "published_mmdd": "12/25",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "九州電力が約1万6000人のMicrosoft 365環境へCopilotのエージェント作成機能を全社展開し、事前検証で判明した共有時の閲覧権限拡大リスクへの対策と管理削減手法を公開した。",
+      "impact": "社内データ連携を伴うAIエージェント展開において、最小権限の維持とガバナンス自動化の設計指針として参考になる。",
+      "pharmacy_perspective": "薬局内でAIエージェントやチャットツールを共有する際、患者の要配慮個人情報や経営資料への閲覧権限が意図せず拡大しない権限設計の参考になる。",
+      "source_title": "九州電力がCopilotエージェントを全社展開　共有で閲覧権限が広がるリスクをどう防いだ？",
+      "source_url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "富士通がGoogle CloudのエアギャップAI基盤をリセール契約、次世代CPUでの適合性評価へ",
+      "published_mmdd": "12/25",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "富士通がインターネット分離環境向けの「Google Distributed Cloud エアギャップ」のリセール契約を締結し、次世代プロセッサ「FUJITSU-MONAKA」搭載サーバやPRIMERGYでの稼働適合性評価で合意した。",
+      "impact": "完全閉域網でクラウドAI機能を利用できる国内ハードウェア基盤の選択肢が広がり、機密性の高い業務への導入障壁が下がる。",
+      "pharmacy_perspective": "外部ネットワークと遮断した閉域環境でAIを運用できるため、患者情報や処方データなど厳格な機密保持が求められる医療・薬局基盤の候補として注目される。",
+      "source_title": "富士通、Google Cloudと提携し国産基盤の適合性評価を開始",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2167983.html"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "AWS、エージェント実行時ガバナンス言語「Dogwood」とサンドボックス「Strands Box」をOSS公開",
+      "published_mmdd": "12/25",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "AWSがCedar互換の時系列ポリシー言語「Dogwood」、ローカル検証エンジン「Dogwood Local Engine」、OS分離型サンドボックス「Strands Box」をオープンソースとして公開した。",
+      "impact": "自律型エージェントが危険なコマンドを実行したり過去の失敗を無視して操作を進めたりするリスクを、ローカル環境で厳密に制御できる。",
+      "pharmacy_perspective": null,
+      "source_title": "Strands Box の紹介: Dogwood を活用した AI エージェント向けサンドボックス",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "AI PCのNPU性能「40TOPS超」でもLLMが伸び悩む理由、ボトルネックはメモリ帯域幅",
+      "published_mmdd": "12/25",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "40TOPS以上のNPUを搭載するCopilot+ PCでローカルLLMの推論速度が伸び悩む要因について、実機計測をもとに演算性能ではなくメモリ帯域幅が律速している構造を検証した。",
+      "impact": "ローカル推論用のPC選定において、NPUのTOPS表記だけでなくメモリ帯域幅や構成を重視すべきことが明確になった。",
+      "pharmacy_perspective": "患者情報を外部へ送信せずに薬局内PCでローカルAIを動かす場合、カタログのTOPS値ではなくメモリ帯域幅を基準に端末を選定する必要がある。",
+      "source_title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "MicrosoftがAI悪用サイバー攻撃の実態を公開、約16億トークンの推論コストは約30ドル",
+      "published_mmdd": "12/25",
+      "tags": [
+        "規約・安全",
+        "コスト"
+      ],
+      "summary": "Microsoftが攻撃者の設定不備で露出した会話記録を分析し、AIエージェントが指示を誤解して攻撃者に叱責されたり架空データを返したりする実態とともに、約16億トークンの推論コストが約30ドルと試算した。",
+      "impact": "AIの低コスト化により試行錯誤を伴う自動攻撃が極めて安価に実行可能となっており、防御側の監視強化が急務である。",
+      "pharmacy_perspective": null,
+      "source_title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "米当局、Supermicroが中国向けNvidia AIチップ密輸を幇助した疑いを追及（NYT報道）",
+      "published_mmdd": "12/25",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Nvidiaの主要顧客であるSupermicroに対し、中国へのAIチップ密輸に関与した疑いが米国側から提起されているとNew York Timesが報じた。",
+      "impact": "米国の対中半導体輸出規制の執行がサーバベンダー単位へ波及しており、グローバルなAI計算基盤のサプライチェーンリスクが高まっている。",
+      "pharmacy_perspective": null,
+      "source_title": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
+      "source_url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share"
+    },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
@@ -83,6 +198,194 @@
       "pharmacy_perspective": null,
       "source_title": "Pangram releases Pangram 4.2, offering improved detection of frontier AI models like GPT-6.3 Astra that have \"substantially different creative writing styles\" (Pangram)",
       "source_url": "https://www.pangram.com/research/model-card/pangram-4-2"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Amazon Bedrock AgentCoreが時系列ポリシーと自然言語からのDogwoodポリシー生成に対応",
+      "published_mmdd": "12/25",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "AWSはAmazon Bedrock AgentCoreにおいて、エージェントの行動履歴を参照して認可を判定する時系列ポリシーと、自然言語ドキュメントからDogwoodポリシーを作成するPolicy Authoring機能を解説した。",
+      "impact": "累計予算上限やワークフロー順序の強制をエージェント外部のゲートウェイ境界で担保でき、本番運用の安全性が高まる。",
+      "pharmacy_perspective": null,
+      "source_title": "Amazon Bedrock AgentCore の時系列ポリシーによる AI エージェントの保護",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/securing-ai-agents-with-temporal-policies-in-amazon-bedrock-agentcore"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AWS、KiroとBedrock AgentCoreを用いたAmazon Aurora DSQL移行アシスタントを公開",
+      "published_mmdd": "12/25",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "AWSがPostgreSQLやMySQLから分散SQLデータベースAmazon Aurora DSQLへのスキーマ分析や互換性評価、移行を自動化するリファレンス実装を公開した。",
+      "impact": "エージェント基盤と開発支援ツールを組み合わせたレガシーDBのモダナイゼーション手法の具体例となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Kiro と Amazon Bedrock AgentCore で Amazon Aurora DSQL へのデータベース移行を加速する",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/accelerate-database-migration-to-amazon-aurora-dsql-with-kiro-and-amazon-bedrock-agentcore"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "動画生成AI「Kling 4.5 Preview」公開、1回の生成で45秒の動画作成に対応",
+      "published_mmdd": "12/25",
+      "tags": [
+        "新機能",
+        "性能"
+      ],
+      "summary": "Kling AIが新モデル「Kling 4.5 Preview」をリリースし、複雑な表現や1回あたり45秒の長尺動画生成に対応したほか、正式版も間もなく公開予定としている。",
+      "impact": "長尺かつ一貫性のあるAI動画生成の実用域が拡大し、説明用コンテンツや広告制作のワークフロー短縮につながる。",
+      "pharmacy_perspective": null,
+      "source_title": "Kling 4.5 Previewをリリース。より複雑に、1回の生成で45秒の動画を作成 Kling 4.5の正式版もまもなくリリース",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2168081.html"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": true,
+      "title": "「Stella AI for Biz」の議事録機能が1回2時間・利用回数無制限へ拡大",
+      "published_mmdd": "12/25",
+      "tags": [
+        "新機能",
+        "コスト"
+      ],
+      "summary": "SUPERNOVAが法人向け生成AIサービス「Stella AI for Biz」の議事録機能を刷新し、Web・デスクトップ版で1回の上限を従来の90分から2時間へ延長するとともに回数制限を撤廃した。",
+      "impact": "長時間の会議や定例ミーティングを回数や時間を気にせず文字起こし・要約できる環境が整う。",
+      "pharmacy_perspective": "薬局内のカンファレンスや多職種連携会議の音声認識・議事録作成において、時間超過や回数上限を気にせず業務効率化に活用しやすい。",
+      "source_title": "SUPERNOVA、議事録機能の上限を1回2時間に拡大し回数無制限へ 「Stella AI for Biz」をアップデート",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2168075.html"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "法人向けAIアシスタント「Lightblue」がClaude Opus 5.6とSonnet 5.6を提供開始",
+      "published_mmdd": "12/25",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "Lightblueが法人向け生成AIプラットフォームにおいて、Anthropicの最新モデル「Claude Opus 5.6」および「Claude Sonnet 5.6」の提供を開始した。",
+      "impact": "国内向けの法人SaaS環境からも最新のClaude 5.6系モデルを即座に業務利用できる選択肢が増えた。",
+      "pharmacy_perspective": null,
+      "source_title": "生成AI「Lightblue」、Claude Opus 5.6/Claude Sonnet 5.6の提供開始",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2168004.html"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Ollama v0.40.26正式版公開、Muse Glimmer 1.5のツール呼び出し改善とMLXキャッシュ保持を実装",
+      "published_mmdd": "12/24",
+      "tags": [
+        "新機能",
+        "性能"
+      ],
+      "summary": "Ollama v0.40.26が公開され、Muse Glimmer 1.0/1.5でのツール呼び出し信頼性向上や、MLXランナー上のClaude Codeでクライアント編集後もプロンプトキャッシュを保持する改善が行われた。",
+      "impact": "Apple Silicon等のローカル環境でコード支援やツール連携モデルを動かす際の応答速度と安定性が向上する。",
+      "pharmacy_perspective": null,
+      "source_title": "ollama/ollama v0.40.26",
+      "source_url": "https://github.com/ollama/ollama/releases/tag/v0.40.26"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13706〜b13710公開、vllm-d3動画対応やSYCL Xe2・OpenCL最適化を実施",
+      "published_mmdd": "12/25",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "llama.cppの連続アップデートにより、/v1/systemoneでのvllm-d3動画読み込み対応や、SYCL Xe2のFlashAttention最適化、OpenCLのCONV_3DおよびQ8_0対応が追加された。",
+      "impact": "マルチモーダル動画入力やIntel・モバイルGPU等を含む多様なローカル推論バックエンドの性能向上が継続している。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13710",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13710"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AT ProtocolでSQLiteデータベースを共有できる「dbshare.town」がDatasette連携で公開",
+      "published_mmdd": "12/25",
+      "tags": [
+        "基盤",
+        "新機能"
+      ],
+      "summary": "Bluesky基盤のAT Protocolを活用してSQLiteデータベースを公開・共有し、ブラウザ完結型のDatasette Liteと連携して扱える「dbshare.town」が紹介された。",
+      "impact": "独自サーバーでファイルホスティングを行わずに小規模データセットや分析環境を手軽に配布できる手段となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "source_url": "https://simonwillison.net/2026/Dec/24/dbshare-town"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Meta訴訟の黒塗り解除文書、学習元サイトのトラフィック減少リスクを社内認識と判明",
+      "published_mmdd": "12/25",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Entrepreneur誌によるMeta相手の訴訟で公開された非黒塗り文書から、Meta社員がAI回答による学習元ウェブサイトへの悪影響や利益還元なしの便乗を社内で議論していたことが明らかになった。",
+      "impact": "AI検索や要約機能によるパブリッシャーへの送客減少と対価配分を巡る訴訟・法規制論争がさらに激化する可能性がある。",
+      "pharmacy_perspective": null,
+      "source_title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "imecが北海道大学内に国内初の研究拠点「imec Hokkaido」発足、CPO開発でRapidusとも連携",
+      "published_mmdd": "12/25",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "ベルギーの半導体研究機関imecが北海道大学内に日本初の研究開発拠点「imec Hokkaido」を正式発足させ、光電融合（CPO）技術などでRapidusとも連携することを発表した。",
+      "impact": "AIデータセンターの高速・省電力化に不可欠な次世代半導体・光電融合技術の研究開発体制が国内で強化される。",
+      "pharmacy_perspective": null,
+      "source_title": "imecが北海道大学内に日本初の研究拠点、CPO開発でRapidusとも連携",
+      "source_url": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news051.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "元経産省・みずほFG・日立ヴァンタラがAIエージェント時代の「データ主導権」を議論",
+      "published_mmdd": "12/25",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "AIST Solutionsの和泉氏、みずほFG、日立ヴァンタラの3者が、AIエージェントにどのデータを利用させどこまでの処理を許可するかを制御するデータガバナンスの重要性を議論した。",
+      "impact": "エージェント導入が進む金融・大企業において、単なるデータ保有からアクセス境界の設計・統制へ焦点が移っている。",
+      "pharmacy_perspective": null,
+      "source_title": "「AIが鉄砲なら、データは火薬と鉛」　元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "エンジニアの74.5%が生成AIで成果物の品質向上を実感、61.7%が実作業時間を削減（Ninja Code調査）",
+      "published_mmdd": "12/25",
+      "tags": [
+        "性能"
+      ],
+      "summary": "業務で生成AIを利用するエンジニア94人を対象としたNinja Codeの調査で、確認・修正を含めた実作業時間が減った回答が61.7%、品質向上を感じた回答が74.5%にのぼった。",
+      "impact": "開発現場では手戻りやレビュー負荷を考慮しても一定の生産性と品質の押し上げ効果が定着しつつある。",
+      "pharmacy_perspective": null,
+      "source_title": "7割超「むしろ生成AIで成果物の品質が向上」　最も使った開発／運用工程は？　点検のポイントは？",
+      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html"
     },
     {
       "category": "企業・クローズドAI",
@@ -314,6 +617,6 @@
       "source_url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280"
     }
   ],
-  "excluded_count": 73,
-  "merged_count": 7
+  "excluded_count": 140,
+  "merged_count": 14
 }
