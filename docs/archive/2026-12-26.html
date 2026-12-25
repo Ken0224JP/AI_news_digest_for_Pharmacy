@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIニュースダイジェスト (2026-12-26 JST)</title>
+  
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../assets/style.css?v=202612260601" />
+  <script src="../assets/theme.js?v=202612260601"></script>
+  <script src="../assets/push.js?v=202612260601" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">AI Technology &amp; Pharmacy DX Daily Digest</h1>
+      <nav class="view-switcher" aria-label="表示切替">
+        <a class="switch-tab " href="../index.html" >最新号</a>
+        <a class="switch-tab" href="../search.html">過去記事検索</a>
+      </nav>
+    </div>
+
+    <div class="settings-wrap" id="settings-wrap">
+      <button
+        type="button"
+        class="settings-btn"
+        id="settings-btn"
+        aria-label="設定を開く"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-controls="settings-menu"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      </button>
+
+      <div class="settings-menu" id="settings-menu" role="menu">
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="theme-toggle">テーマ</label>
+            <span class="settings-sub" id="theme-status-text">ライトモード</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="theme-toggle" aria-label="ダークテーマの切り替え" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="notify-toggle">通知オン/オフ</label>
+            <span class="settings-sub" id="notify-status-text">確認中...</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="notify-toggle" aria-label="通知オン/オフ" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="meta-bar">
+      アーカイブ: 2026-12-26 JST / 掲載: 15件 / 除外: 73件（重複統合: 1件）
+    </div>
+
+    <section class="highlights">
+      <h2>今日のハイライト</h2>
+      <ul>
+        
+        <li>MCP関連ツールの脆弱性が3件（Snipe-IT、Tidewave for Rails、Flowise）相次いで公開され、トークン漏えいや任意コード実行への即時対応が必要</li>
+        
+        <li>韓国関税庁でAI悪用の疑いがある不正アクセスにより約86万人分の個人情報が流出し、行政・対外窓口の防御強化が急務に</li>
+        
+        <li>vLLM v0.36.0がQwen4 MoEやMolmo3、Cohere Transcribe 2.0等に対応し、ローカル推論・音声認識基盤が大幅拡張</li>
+        
+        <li>AmazonがOpenAIやMetaのAIエージェントとの連携を交渉中と報じられ、データ共有や手数料を巡る主導権争いが鮮明化</li>
+        
+      </ul>
+    </section>
+
+    
+    <section class="category-block">
+      <h2 class="section-title">1. 企業・クローズドAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Amazon、OpenAIおよびMetaのAIエージェントとの連携を交渉中（FT報道）<span class="date-pill">(12/26)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AmazonはAIエージェント「Instinct」との連携に続き、OpenAIおよびMetaのAIエージェントとの接続に向けて協議を行っているとFinancial Timesが報じた。一方、Amazon幹部はMetaとの提携においてデータ共有や手数料徴収の可能性に警戒感を示している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> EC大手と主要AIエージェント間の商業連携が進む一方、顧客データ主権と課金モデルの設計が開発・事業提携の重要論点になる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367" target="_blank" rel="noopener noreferrer" title="Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Claude Opus 5.6、1968年アポロ8号の宇宙写真から中国の核実験の閃光を特定<span class="date-pill">(12/25)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AnthropicのNitarshan Rajkumar氏がClaude Opus 5.6を用いて1968年のアポロ8号の地球写真から中国の核実験による閃光を発見したとNYTが報じた。軌道上から撮影された唯一の画像である可能性が指摘されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 高解像度の歴史的資料や画像解析におけるフロンティアVLMの微細特徴検出能力の実証例として注目される。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share" target="_blank" rel="noopener noreferrer" title="Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">2. ローカル・オープンAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">vLLM v0.36.0公開、Qwen4 MoEやMolmo3・Cohere Transcribe 2.0等に対応<span class="date-pill">(12/25)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 427名による1,055コミットを含むvLLM v0.36.0がリリースされた。NVIDIA・AMD ROCm・Intel XPUでのQwen4 MoE（RedHat NVFP4やDGX Sparkレシピ対応）に加え、Amazon-FMR Ergo、Molmo3マルチモーダル、Cohere Transcribe 2.0などをサポートしている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> マルチベンダーGPU環境での最新MoEモデルや音声認識モデルの高速サービングが一つの推論基盤で完結しやすくなる。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> ローカル環境での大規模言語モデルやCohere Transcribe 2.0等の音声認識推論により、要配慮個人情報を外部送信しない服薬指導記録・文書作成基盤の構築に活用できる。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/vllm-project/vllm/releases/tag/v0.36.0" target="_blank" rel="noopener noreferrer" title="vllm-project/vllm v0.36.0">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13712・b13713公開、OpenCL最適化とVulkan Flash Attention修正を実施<span class="date-pill">(12/26)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> llama.cppのb13712およびb13713がリリースされ、OpenCLにおける128幅の最大プーリングへのsubgroups適用と、Vulkanのflash_attn_cm1.compでのbfloat16_tからfloatへのキャスト修正が行われた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 非CUDA環境におけるローカル推論の安定性と演算効率の継続的な改善が進んでいる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13713" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13713">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Simon Willison氏、Claude Codeを活用したDatasetteプラグイン開発・公開手法を紹介<span class="date-pill">(12/25)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Simon Willison氏がcookiecutterテンプレートとGitHub Actions、Claude Codeを組み合わせてDatasetteプラグインを開発・PyPI公開する手順を解説し、JSON数値配列をインラインチャート化するdatasette-sparklinesを公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 定型テンプレートとAIコーディング支援を組み合わせた軽量OSSツールの高速リリース手法が示された。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins" target="_blank" rel="noopener noreferrer" title="How I build and release Datasette plugins (Datasette Advent Day 25)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">3. 横断・エコシステム</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">韓国関税庁、AI悪用の疑いがある不正アクセスで約86万人の個人情報が流出<span class="date-pill">(12/25)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 韓国関税庁は、オンライン旅行者申告システムがAIを用いたとみられるサイバー攻撃を受け、推計約86万人分の個人情報が流出したと発表した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIを悪用した自動攻撃が公的機関のWebシステムを突破し大規模漏えいを引き起こしており、対外公開システムの防御基準見直しが急務となっている。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 薬局のWeb問診やオンライン服薬指導の受付システムでも同様の自動攻撃リスクがあるため、認証強化と脆弱性監視の徹底が求められる。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25" target="_blank" rel="noopener noreferrer" title="Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Snipe-ITのMCPツールに権限確認不備の脆弱性（CVE-2026-158275）<span class="date-pill">(12/23)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Snipe-IT 8.8.4〜8.8.7未満において、MCPのlist_licensesツールがviewKeys権限を確認せずにマスク済みシリアルを検索できる脆弱性（CVE-2026-158275）が確認された。ライセンス一覧権限を持つ認証済みユーザーが候補値検索でマスク済みキーを推測できる恐れがある。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 既存資産管理ツールのMCP対応において、GUI同等の細かな権限チェックが欠落しやすいリスクが露呈した。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-158275" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-158275">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Tidewave for Railsに初期設定不備、MCP経由で任意コード実行の恐れ（CVE-2026-158256）<span class="date-pill">(12/23)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Tidewave for Rails 0.2.0〜0.9.2未満にallow_remote_accessが初期値trueとなりループバック検証をスキップする脆弱性（CVE-2026-158256）が判明した。非ループバックに公開された開発サーバー上で未認証攻撃者がproject_eval等のMCPツールから任意Rubyコードを実行できる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 開発支援MCPツールを導入する際は、バインド設定やリモートアクセス制御のデフォルト値を厳格に監査する必要がある。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-158256" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-158256">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Flowiseに情報漏えいの脆弱性、公開エンドポイント経由でMCPトークン等が取得可能（CVE-2026-158234）<span class="date-pill">(12/23)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Flowise 3.1.0〜3.1.4において、sanitizeFlowDataForPublicEndpoint()の不備により未認証の攻撃者が公開チャットフロー設定からMCPベアラー・トークンやCustomMCP設定、認証ヘッダーを取得できる脆弱性（CVE-2026-158234）が公開された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローコードAIワークフロー基盤を外部公開する環境では、認証情報のサニタイズ漏れによる連鎖的侵害に直結するため速やかなアップデートが必須となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-158234" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-158234">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Frontier Model Forum、トランプ政権の自主AI安全協定への各社準拠を調整へ<span class="date-pill">(12/25)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 業界団体Frontier Model Forumが、トランプ政権の自主的なAI安全協定に対する加盟各社の遵守調整を担い、外部法律顧問を起用して体制を正式化しているとThe Informationが報じた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 米政府による自主規制組織の設立断念を受け、業界団体主導の準自主規制スキームへ重心が移りつつある。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house" target="_blank" rel="noopener noreferrer" title="Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">富士通、製品・サービスおよび社内システムの耐量子計算機暗号（PQC）移行計画を策定<span class="date-pill">(12/25)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 富士通は、量子時代の暗号解読リスクに備え、主要な製品・サービスと社内システムにおける耐量子計算機暗号（PQC）への対応方針および目標時期を示すロードマップを策定した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 主要国内ベンダーがPQC移行時期を明示し始めたことで、エンタープライズ調達でも暗号俊敏性の要件化が進む見通し。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2168264.html" target="_blank" rel="noopener noreferrer" title="富士通、量子時代の暗号解読リスクに備えるPQC移行計画を策定">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">日立、製造業サプライチェーンの問題分析から実行計画までを支援するAIエージェント技術を開発<span class="date-pill">(12/25)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 日立は、在庫・生産・調達などの問題分析から施策案の提示、実行計画の策定までを支援する製造業サプライチェーン向けAIエージェント技術を開発したと発表した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 業務分析にとどまらず計画策定まで踏み込む産業特化型エージェントの実用化が進んでいる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2168219.html" target="_blank" rel="noopener noreferrer" title="AIエージェントがサプライチェーンの問題分析から施策案の提示、計画までを支援">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">ミネベアミツミら4社、22関節の次世代多指ロボットハンドのフィジカルAI制御で連携<span class="date-pill">(12/25)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> ミネベアミツミ、ヘッドウォータース、日本マイクロソフト、富士ソフトの4社が、22関節の次世代多指ロボットハンドにおけるフィジカルAI制御に向けてAI学習環境の構築で連携している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 高自由度ハードウェアとクラウド・AI学習基盤の垂直統合によるフィジカルAI実装が加速している。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2168122.html" target="_blank" rel="noopener noreferrer" title="22関節の次世代多指ロボットハンドのフィジカルAI制御に向け連携 ミネベアミツミ、ヘッドウォータース、日本マイクロソフト、富士ソフトの4社">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">デジタル庁、ガバメントAI「源内」におけるAIエージェント等の利用状況を公表<span class="date-pill">(12/25)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> デジタル庁は、政府職員向けAI基盤「ガバメントAI 源内」におけるAIエージェント等の利用状況を取りまとめて公表した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 行政現場でのAIエージェント実利用の透明化により、公共調達や自治体展開のベンチマーク形成が進む。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.digital.go.jp/policies/genai/6848cf95-150c-45fc-95f1-d0f73d000442" target="_blank" rel="noopener noreferrer" title="ガバメントAI 源内におけるAIエージェント等の利用状況を公表します">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">デジタル庁、第7回先進的AI利活用アドバイザリーボードの会議資料を公開<span class="date-pill">(12/25)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> デジタル庁は、第7回先進的AI利活用アドバイザリーボードの開催情報および会議資料を公式ページに掲載した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 国内の公的AI利活用ガバナンスや最新検討論点を把握するための一次資料として参照できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b" target="_blank" rel="noopener noreferrer" title="第7回先進的AI利活用アドバイザリーボードの開催情報や会議資料を掲載しました">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+
+    <footer>
+      <span>最終ビルド: 2026-12-26 06:01 JST</span>
+      <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
+    </footer>
+  </div>
+
+  
+</body>
+</html>
