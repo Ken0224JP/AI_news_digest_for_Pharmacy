@@ -1,8 +1,88 @@
 {
-  "fetched_at_jst": "2026-12-26T06:00:27.525203+09:00",
+  "fetched_at_jst": "2026-12-26T15:00:21.144178+09:00",
   "lookback_hours": 72,
-  "count": 89,
+  "count": 80,
   "items": [
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
+      "published_jst": "2026-12-26T14:10:47+09:00",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-com"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+      "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink",
+      "published_jst": "2026-12-26T11:50:01+09:00",
+      "summary": "Wall Street Journal : Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets — A trove of the operatives' own data show them using chatbots at nearly every step of a scheme that hit more than 1,400 victims and, the FBI says, stole $400 million"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13718",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13718",
+      "published_jst": "2026-12-26T10:58:01+09:00",
+      "summary": "sycl: Add kv_rows support for GGML_OP_FLASH_ATTN_EXT on SYCL (#33487) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13718/llama-b13718-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13718/llama-b13718-xcframework.zip) **Linux:** - [Ubuntu x64 ("
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13717",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13717",
+      "published_jst": "2026-12-26T10:35:25+09:00",
+      "summary": "sycl: XMX enablement 4/4 - Dense enablement for on-line dequant (#32750) Co-authored-by: cwriter Co-authored-by: Titaniumtown **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13717/llama-b13717-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13717/"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13716",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13716",
+      "published_jst": "2026-12-26T09:26:01+09:00",
+      "summary": "sycl: pack short rows into one work-group for contiguous CONCAT along dimension 0 (#35253) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13716/llama-b13716-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13716/llama-b13716-xcframework.zip) **Lin"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "published_jst": "2026-12-26T08:25:29+09:00",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "published_jst": "2026-12-26T08:00:00+09:00",
+      "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns (Fang Wu/@wufang40615703)",
+      "url": "https://x.com/wufang40615703",
+      "published_jst": "2026-12-26T07:40:00+09:00",
+      "summary": "Fang Wu / @wufang40615703 : A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns — A serious warning for anyone using Claude Opus for scientific data preparation: During Proteo-R2 (a protein reasoning foundation model) development, we discovered that Opus had silently removed full protein seq"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+      "published_jst": "2026-12-26T07:00:00+09:00",
+      "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13714",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+      "published_jst": "2026-12-26T06:42:37+09:00",
+      "summary": "opencl: optimization of Qwen4 prefill and narrow-batch matmuls on Adreno GPUs (#35464) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13714/llama-b13714-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13714/llama-b13714-xcframework.zip) **Linux:*"
+    },
     {
       "source": "llama.cpp Releases",
       "category_hint": "ローカル・オープンAI",
@@ -10,14 +90,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13713",
       "published_jst": "2026-12-26T05:38:53+09:00",
       "summary": "vulkan: cast bfloat16_t to float in flash_attn_cm1.comp (#35710) Fixes #35680 Assisted-by: Antigravity Co-authored-by: mikejinhua **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13713/llama-b13713-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13712",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13712",
-      "published_jst": "2026-12-26T01:03:21+09:00",
-      "summary": "opencl : use subgroups for 128-wide max pooling (#35794) Assisted-by: OpenAI Dot (Rui) Signed-off-by: huadeng408 **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13712/llama-b13712-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13712/llama-b13712-"
     },
     {
       "source": "Simon Willison's Weblog",
@@ -172,28 +244,12 @@
       "summary": ""
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13710",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13710",
-      "published_jst": "2026-12-25T14:44:15+09:00",
-      "summary": "opencl : add CONV_3D GMEM bin kernel (#32269) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13710/llama-b13710-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13710/llama-b13710-xcframework.zip) **Linux:** - [Ubuntu x64 (CPU)](https://github.com"
-    },
-    {
       "source": "インプレス AI Watch",
       "category_hint": "横断・エコシステム",
       "title": "Kling 4.5 Previewをリリース。より複雑に、1回の生成で45秒の動画を作成 Kling 4.5の正式版もまもなくリリース",
       "url": "https://ai.watch.impress.co.jp/docs/news/2168081.html",
       "published_jst": "2026-12-25T14:13:11+09:00",
       "summary": "Kling AIは、新しい動画生成モデル「Kling 4.5 Preview」をリリースした。さらに、Kling 4.5の正式版については現在も改良を続けており、間もなくリリースされる予定。"
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
-      "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share",
-      "published_jst": "2026-12-25T14:00:15+09:00",
-      "summary": "New York Times : How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling — For three decades, Nvidia and Super Micro rose side by side in Silicon Valley. — Jensen Huang founded Nvidia in April 1993."
     },
     {
       "source": "AWS Japan News Blog",
@@ -236,14 +292,6 @@
       "summary": "ディー・エル・イーは12月25日、イラストレーター・わかる氏が手掛けるキャラクター「にこにこず」のTVアニメーションをAI映像スタジオ「OBETA AI STUDIO」が制作することを発表した。"
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13709",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13709",
-      "published_jst": "2026-12-25T13:19:06+09:00",
-      "summary": "sycl: fix local memory size in SOFT_MAX (#35708) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13709/llama-b13709-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13709/llama-b13709-xcframework.zip) **Linux:** - [Ubuntu x64 (CPU)](https://github."
-    },
-    {
       "source": "インプレス AI Watch",
       "category_hint": "横断・エコシステム",
       "title": "生成AI「Lightblue」、Claude Opus 5.6/Claude Sonnet 5.6の提供開始",
@@ -284,14 +332,6 @@
       "summary": "Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。"
     },
     {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "published_jst": "2026-12-25T10:20:00+09:00",
-      "summary": "Dominic Preston / The Verge : Filing: Meta staff discussed how AI answers could hurt sites used for training; one said “we're benefitting from their content without sharing the benefits($$)” — An unredacted filing from Entrepreneur magazine's lawsuit reveals Meta knew the risk it posed to websites.﻿"
-    },
-    {
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
       "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
@@ -306,14 +346,6 @@
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
       "published_jst": "2026-12-25T10:00:00+09:00",
       "summary": "AIの活用で生まれた余力の振り向け先を尋ねた調査では、「既存業務の品質向上・高度化」が最多でした。余力が担当業務の中で使われていくと、企業には何が起きるのでしょうか。余力を経営資源として配分する考え方を筆者が提言します。"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13708",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13708",
-      "published_jst": "2026-12-25T09:45:32+09:00",
-      "summary": "sycl: F16-KV and re-tiled Q8_0 decode arms for fattn-dpas on Xe2 (#32486) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13708/llama-b13708-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13708/llama-b13708-xcframework.zip) **Linux:** - [Ubuntu x"
     },
     {
       "source": "ITmedia AI+",
@@ -386,14 +418,6 @@
       "url": "https://simonwillison.net/2026/Dec/24/dbshare-town",
       "published_jst": "2026-12-25T07:58:15+09:00",
       "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite opera"
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
-      "url": "https://x.com/ajeya_cotra/status/2135506377087070252",
-      "published_jst": "2026-12-25T07:35:01+09:00",
-      "summary": "Ajeya Cotra / @ajeya_cotra : METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed — When I reflect on my experience leading the writing on this report, I have two feelings. First: this was the real deal."
     },
     {
       "source": "TechCrunch AI",
@@ -540,22 +564,6 @@
       "summary": "OpenAIは、最先端モデルを限られた組織に提供するプログラム「OpenAI Voyager」を発表し、同プログラムで提供する最初のモデルとして「GPT-Ada」の性能を公開した。"
     },
     {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "「AIに質問するだけのエンジニアに価値はない」　KDDI傘下、新卒向けAI研修資料を公開",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369",
-      "published_jst": "2026-12-24T12:17:01+09:00",
-      "summary": "KDDIグループのKDDIアイレットが、2026年4月に実施した新卒社員向けAI研修の資料を公式ブログで公開している。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280",
-      "published_jst": "2026-12-24T12:04:00+09:00",
-      "summary": "グローバルニッチは高い技術力を持つ一方で、知名度が実力に比べて劣り、ITを駆使して海外でのブランディングや販売に生かしていることも多い。今回はタイヤ、スポーツ用品製造などを手掛ける住友ゴム工業を取り上げる。"
-    },
-    {
       "source": "調剤薬局・医療生成AI (Google News)",
       "category_hint": "医療・薬局DX",
       "title": "従来型SEO代理店は限界か。廃業し薬剤師に転職した元経営者の告白 - DIGIDAY［日本版］",
@@ -628,92 +636,12 @@
       "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months "
     },
     {
-      "source": "JPCERT/CC 注意喚起",
-      "category_hint": "横断・エコシステム",
-      "title": "Weekly Report: Google Chromeに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html",
-      "published_jst": "2026-12-23T09:10:00+09:00",
-      "summary": "Google Chromeに複数の脆弱性"
-    },
-    {
-      "source": "OpenAI News",
-      "category_hint": "企業・クローズドAI",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "published_jst": "2026-12-23T09:00:00+09:00",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations."
-    },
-    {
-      "source": "OpenAI News",
-      "category_hint": "企業・クローズドAI",
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "published_jst": "2026-12-23T09:00:00+09:00",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
-      "published_jst": "2026-12-23T08:58:27+09:00",
-      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces l"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "datasette-export-database 0.3a3",
-      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
-      "published_jst": "2026-12-23T08:57:20+09:00",
-      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project."
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
-      "published_jst": "2026-12-23T08:53:09+09:00",
-      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "asgi-gzip 0.4",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
-      "published_jst": "2026-12-23T08:49:26+09:00",
-      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip "
-    },
-    {
       "source": "NIST NVD",
       "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-158275",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158275",
-      "published_jst": "2026-12-23T08:18:37.010000+09:00",
-      "summary": "Snipe-IT 8.8.4 before 8.8.7 contains an observable discrepancy vulnerability in the MCP list_licenses tool that searches masked license serials without checking viewKeys permission. Authenticated users with license index access can search candidate product key values and infer masked license keys from which licenses are returned."
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-158256",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158256",
-      "published_jst": "2026-12-23T08:18:33.350000+09:00",
-      "summary": "Tidewave for Rails 0.2.0 before 0.9.2 contains an insecure default configuration that sets allow_remote_access to true, causing valid_client_ip? to skip loopback checks on REMOTE_ADDR. Unauthenticated network attackers can reach a Rails development server bound to a non-loopback interface and call Tidewave MCP tools like project_eval to execute arbitrary Ruby code."
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-158234",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158234",
-      "published_jst": "2026-12-23T08:18:29.257000+09:00",
-      "summary": "Flowise 3.1.0 through 3.1.4 contains an information disclosure vulnerability in sanitizeFlowDataForPublicEndpoint() that allows unauthenticated attackers to read secrets by requesting public chatflow data. Attackers can request GET /api/v1/public-chatflows/:id or the public chatbot configuration endpoint to retrieve MCP bearer tokens, CustomMCP configurations, and unstripped authentication headers from flowData."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
-      "published_jst": "2026-12-23T06:13:30+09:00",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+      "title": "NVD CVE-2026-157695",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157695",
+      "published_jst": "2026-12-23T15:18:19.543000+09:00",
+      "summary": "In the Linux kernel, the following vulnerability has been resolved: mm/mremap: fix moving PUD leaves pud_none_or_clear_bad() only really works on page tables. PUD leaves confuse the check and make us clear the page table entry and print a warning. Since commit aed877c2b4257 (\"device/dax: properly refcount device dax pages when mapping\"), this also leaks device-DAX folio references, mapcounts and RSS accounting, resulting in \"Bad rss-counter state\" warnings on exit. Allow PUD leaves in get_old_pu"
     }
   ]
 }
