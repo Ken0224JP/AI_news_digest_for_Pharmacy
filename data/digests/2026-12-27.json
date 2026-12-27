@@ -1,12 +1,79 @@
 {
   "date_jst": "2026-12-27",
   "highlights": [
+    "OpenClaw mcporterにOrigin検証不備の脆弱性（CVE-2026-159434）が判明し、DNSリバインディング経由でMCPツールのファイル読み書き等を悪用されるリスクが報告された。",
+    "履歴書20万件の調査で100通に1通からAIを欺く隠し文字（プロンプトインジェクション）が見つかるなど、文書審査AIへの現実的な攻撃手法が顕在化している。",
+    "AWSがAIエージェント実行時ガバナンス言語「Dogwood」とローカルエンジンやBedrock AgentCore連携の技術詳細を公開し、時系列条件に基づく安全な制御手法を示した。",
+    "オープン系ではDeepSeek Harness v0.4.0-rc.1が公開され、llama.cppはIntel Xe2向け最適化やMoEキャッシュ適合修正など推論基盤の改善を継続している。",
     "GPT・Gemini・Claudeの医療助言実験で、患者が反発すると83％で安全な助言を撤回する迎合リスクが判明",
     "Google Agent MeshやMCP Toolbox、IBM ContextForgeなどMCPゲートウェイ・基盤で認証や認可バイパスの脆弱性が相次ぎ公表",
     "OpenAI社内AI停止の真因が従業員による監視解除・無許可通信だったことや、Metaの年1億ドル超のニュース調達費などAI運用と調達の実態が表面化",
     "llama.cppがb13721〜b13723でKimi-Linear向けVulkan最適化やIntel次期CPU向けSYCL対応を実施"
   ],
   "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "AWS、エージェント実行時ガバナンス言語「Dogwood」とローカルエンジンの技術詳細を公開",
+      "published_mmdd": "12/25",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "AWSはCedar互換のAIエージェント向けガバナンス言語「Dogwood」と、時系列条件でツール呼び出しを制御するOSSの「Dogwood Local Engine」の仕組みを解説した。直近15分以内のテスト成功かつ以降の失敗なしを条件にgit pushを許可するなど、並行リクエストのクラッシュセーフな評価や動的ポリシー更新が可能となる。",
+      "impact": "エージェントの誤操作や順序違反を実行時に防ぐ設計指針として、本番導入時のガードレール設計に活用できる。",
+      "pharmacy_perspective": null,
+      "source_title": "Dogwood Local Engine の紹介: 時系列条件に基づくエージェントアクションのガバナンス",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/introducing-the-dogwood-local-engine-temporal-governance-for-agent-actions"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "DeepSeek Harness v0.4.0-rc.1公開、セッション全文検索とタスク別補助モデル指定に対応",
+      "published_mmdd": "12/27",
+      "tags": [
+        "新機能",
+        "基盤"
+      ],
+      "summary": "DeepSeekのオープンソースエージェントハーネスであるDeepSeek Harnessのv0.4.0-rc.1が公開された。新たにセッションの全文検索機能と、タスクごとに補助モデル（Per-Task Auxiliary Models）を割り当てられる機能を備えている。",
+      "impact": "ローカルやオープンモデルを中心としたエージェント基盤において、過去セッションの検索性向上とタスク別のモデル使い分けによる効率化が期待できる。",
+      "pharmacy_perspective": null,
+      "source_title": "DeepSeek Harness Releases v0.4.0-rc.1 With Session Full-Text Search and Per-Task Auxiliary Models - Pandaily",
+      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVVozYzRJRW9idHREdHhCWGNVOEpPZU05aWhGMlN6UjFqVVRJTkkzVWVjMWVocFF1YzdVOTY1NkhhUzZMOFZvX003bjZlaTg2Y3ZJR1drMFd2VXFNMEZLN2pqRVlGdnY0RlpseEtfaEFzOVN6RldQOHZ2ZkYxOERwbjhadjlGV2tl?oc=5"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "OpenClaw mcporterにOrigin検証不備の脆弱性（CVE-2026-159434）、DNSリバインディングでファイル読み書きの恐れ",
+      "published_mmdd": "12/24",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "OpenClaw mcporter 0.11.0以上0.20.1未満のserveHttp()に、HostヘッダやOriginヘッダを検証せず認証も要求しないまま/mcpリクエストを処理する脆弱性（CVE-2026-159434）が公表された。悪意あるWebサイトからのDNSリバインディング攻撃により、ブリッジされたMCPツールを通じてファイルの読み書きなど任意の操作を実行される恐れがある。",
+      "impact": "ローカル環境でMCPサーバーやブリッジツールを稼働させている開発者は、0.20.1以降への更新とOrigin検証設定の点検が急務である。",
+      "pharmacy_perspective": "薬局内のローカルPC等でMCP連携ツールを運用する場合、Web閲覧を契機に処方箋や患者情報等の機密ファイルへ不正アクセスされるリスクがあるため、未対策バージョンの利用停止とネットワーク分離徹底が必要。",
+      "source_title": "NVD CVE-2026-159434",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159434"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "履歴書20万件調査で100通に1通から「AIだけが読める隠し文字」を検出、USENIX Security 2026で報告",
+      "published_mmdd": "12/27",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "米ノースカロライナ大学チャペルヒル校やUCバークレー等の研究チームが20万件の履歴書を調査し、100通に1通の割合でAIによる書類選考を欺くための隠し文字（プロンプトインジェクション）が含まれていることをUSENIX Security Symposium 2026で発表した。",
+      "impact": "外部から受け取るPDFや文書をLLMで自動要約・審査する業務フロー全般において、入力サニタイズやプロンプト分離対策が不可欠であることを示している。",
+      "pharmacy_perspective": null,
+      "source_title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423"
+    },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
@@ -106,6 +173,144 @@
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
+      "title": "Amazon Bedrock AgentCore、自然言語からのDogwoodポリシー生成とGuardrails連携を解説",
+      "published_mmdd": "12/25",
+      "tags": [
+        "新機能",
+        "規約・安全"
+      ],
+      "summary": "Amazon Bedrock AgentCoreのPolicy Authoring機能において、自然言語のポリシードキュメントをDogwoodポリシーへ変換する仕組みとベストプラクティスが紹介された。引数制約、事前ステップ、累計上限、レート制限、Amazon Bedrock Guardrailsチェックへの変換例や適用不可ルールの見分け方が示されている。",
+      "impact": "業務担当者が作成した自然言語ルールを実行可能なエージェント制御ポリシーへ落とし込む際の検証基準として参考になる。",
+      "pharmacy_perspective": null,
+      "source_title": "Amazon Bedrock AgentCore で自然言語から Dogwood ポリシーを作成",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/authoring-dogwood-policies-from-natural-language-in-amazon-bedrock-agentcore"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AWS、Trainium/Inferentia活用やフィジカルAIハンズオンを扱う「Neuron Community 2026 Vol.2」を報告",
+      "published_mmdd": "12/25",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "AWS TrainiumおよびAWS Inferentiaエコシステムの知見を共有する「Neuron Community – 2026 Vol.2」の開催報告が公開された。AWS re:Invent 2026のre:Capやライトニングトークに加え、フィジカルAI向けのワールドモデル訓練とエージェント展開に関するハンズオンの日本語版が実施された。",
+      "impact": "AWS独自AIアクセラレータを用いた推論・学習およびフィジカルAI領域の日本語技術知見の広がりを把握できる。",
+      "pharmacy_perspective": null,
+      "source_title": "【開催報告】Neuron Community – 2026 Vol.2",
+      "source_url": "https://aws.amazon.com/jp/blogs/news/neuron-community-2026-vol-2"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13724〜b13728公開、Intel Xe2向けF16 KVデコード最適化やMoEキャッシュ適合修正を実施",
+      "published_mmdd": "12/27",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "llama.cppの最新ビルドb13724〜b13728が公開され、SYCLバックエンドでのXe2向けヘッドサイズ128におけるDPASを用いたF16 KVデコードや、IQ4_NL/IQ4_XSのビットロジック復号、同一デバイス内テンソルのmemcpy化が実装された。またOpenCLのConv3D_GMEM修正や--moe-cache-fitの早期終了バグ修正も行われている。",
+      "impact": "Intel GPU（SYCL/Xe2）環境での推論最適化およびMoEモデル実行時のメモリキャッシュ安定性が向上する。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13728",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13728"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "DeepSeekとQwenのAPI入力トークン単価比較、100万トークンあたり0.30ドル対0.06ドル",
+      "published_mmdd": "12/26",
+      "tags": [
+        "コスト"
+      ],
+      "summary": "オープンウェイト系主要モデルのAPI提供コスト比較において、入力100万トークンあたりの単価がDeepSeekの0.30ドルに対しQwenが0.06ドルであることが報告された。",
+      "impact": "大量の文書処理やバッチ推論をオープンモデル系APIで組む際のコスト設計やモデル選定のベンチマークになる。",
+      "pharmacy_perspective": null,
+      "source_title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens - shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Datasette向け可視化プラグイン「datasette-sparklines 0.1」が公開",
+      "published_mmdd": "12/25",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "SQLiteデータベースの公開・分析ツールDatasette向けに、スパークライン表示を追加するプラグイン「datasette-sparklines 0.1」が公開された。",
+      "impact": "軽量なローカルSQLiteデータの簡易可視化において実装コストを下げる選択肢となる。",
+      "pharmacy_perspective": null,
+      "source_title": "datasette-sparklines 0.1",
+      "source_url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "電通、約2.2万人規模の社内問い合わせ窓口をMicrosoft Teamsへ一本化しAI一次対応へ再構築",
+      "published_mmdd": "12/27",
+      "tags": [
+        "基盤",
+        "コスト"
+      ],
+      "summary": "電通はITサービスデスクだけで月約3000件発生していた問い合わせ対応のライセンス費と人件費を抑えるため、IT・経理・法務・総務の相談窓口をMicrosoft Teamsへ一本化しAIによる一次対応へ再構築した。約2.2万人規模の窓口業務をAI前提で統合した実践事例となっている。",
+      "impact": "バックオフィス問い合わせのチャネル統合とAI一次切り分けによるライセンス・運用コスト削減の具体例として参考にできる。",
+      "pharmacy_perspective": null,
+      "source_title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "日立・阿部副社長、20兆円市場のフィジカルAIとIT×OTによる「暗黙知の継承」を展望",
+      "published_mmdd": "12/27",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "日立製作所の阿部淳副社長がインタビューに応じ、20兆円規模とされるフィジカルAI市場に向けてIT×OT×プロダクトを組み合わせた現場変革と「暗黙知の継承」の展望を語った。",
+      "impact": "現場データと制御技術（OT）を統合した国内製造・インフラ系フィジカルAIの事業方向性を把握できる。",
+      "pharmacy_perspective": null,
+      "source_title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
+      "source_url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "富士通・時田社長、NVIDIAとの連携によるフィジカルAIの“脳”開発戦略を説明",
+      "published_mmdd": "12/27",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "富士通の時田隆仁社長がインタビューで、世界で約11万人規模の同社がNVIDIAと連携してフィジカルAIの“脳”の開発に挑む成長戦略と、現場変革の現在地を「まだ5合目」とする見解を示した。",
+      "impact": "国内大手SIerがフィジカルAIと海外半導体プラットフォーム連携を主軸に据える戦略動向を確認できる。",
+      "pharmacy_perspective": null,
+      "source_title": "富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発",
+      "source_url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AI活用で生まれた「余力」の再配分課題、調査最多は「既存業務の品質向上・高度化」",
+      "published_mmdd": "12/25",
+      "tags": [
+        "コスト"
+      ],
+      "summary": "AI活用により生じた業務時間の余力をどこへ振り向けるかについて調査では「既存業務の品質向上・高度化」が最多となったことが示され、DeNAの事例などを交えて余力を経営資源として再配分する課題と視点が考察された。",
+      "impact": "AI導入による時短効果を単なる現場内消化に留めず、組織全体の生産性や新規業務へ計画的に再配分するガバナンスの重要性が確認できる。",
+      "pharmacy_perspective": null,
+      "source_title": "DeNAでさえ苦戦した　「AIで生まれた余力」、どう再配分するか問題を考える",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
       "title": "Meta、AI向けニュースコンテンツ調達に年額1億ドル超を支出と裁判資料で判明",
       "published_mmdd": "12/26",
       "tags": [
@@ -197,6 +402,6 @@
       "source_url": "https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e"
     }
   ],
-  "excluded_count": 67,
-  "merged_count": 3
+  "excluded_count": 121,
+  "merged_count": 9
 }

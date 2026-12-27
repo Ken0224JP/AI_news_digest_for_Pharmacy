@@ -1,8 +1,104 @@
 {
-  "fetched_at_jst": "2026-12-27T06:00:25.101042+09:00",
+  "fetched_at_jst": "2026-12-27T15:00:42.344063+09:00",
   "lookback_hours": 72,
-  "count": 82,
+  "count": 73,
   "items": [
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "DeepSeek Harness Releases v0.4.0-rc.1 With Session Full-Text Search and Per-Task Auxiliary Models - Pandaily",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVVozYzRJRW9idHREdHhCWGNVOEpPZU05aWhGMlN6UjFqVVRJTkkzVWVjMWVocFF1YzdVOTY1NkhhUzZMOFZvX003bjZlaTg2Y3ZJR1drMFd2VXFNMEZLN2pqRVlGdnY0RlpseEtfaEFzOVN6RldQOHZ2ZkYxOERwbjhadjlGV2tl?oc=5",
+      "published_jst": "2026-12-27T13:16:31+09:00",
+      "summary": "DeepSeek Harness Releases v0.4.0-rc.1 With Session Full-Text Search and Per-Task Auxiliary Models Pandaily"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13728",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13728",
+      "published_jst": "2026-12-27T13:13:34+09:00",
+      "summary": "SYCL: copy same-device tensors with a plain memcpy (#35865) Co-authored-by: cwriter **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13728/llama-b13728-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13728/llama-b13728-xcframework.zip) **Linux:** -"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13727",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13727",
+      "published_jst": "2026-12-27T12:34:04+09:00",
+      "summary": "sycl: decode IQ4_NL/IQ4_XS codes with bit logic instead of a table (#35201) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13727/llama-b13727-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13727/llama-b13727-xcframework.zip) **Linux:** - [Ubuntu"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423",
+      "published_jst": "2026-12-27T12:00:00+09:00",
+      "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13726",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13726",
+      "published_jst": "2026-12-27T10:32:09+09:00",
+      "summary": "opencl : avoid direct clCreateBufferWithProperties call in Conv3D_GMEM (#35899) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13726/llama-b13726-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13726/llama-b13726-xcframework.zip) **Linux:** - [Ub"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13725",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+      "published_jst": "2026-12-27T09:00:06+09:00",
+      "summary": "common : fix --moe-cache-fit giving up early (#35961) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13725/llama-b13725-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13725/llama-b13725-xcframework.zip) **Linux:** - [Ubuntu x64 (CPU)](https://gi"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13724",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13724",
+      "published_jst": "2026-12-27T08:30:14+09:00",
+      "summary": "sycl: use DPAS for F16 KV decode on Xe2 at head size 128 (#35447) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13724/llama-b13724-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13724/llama-b13724-xcframework.zip) **Linux:** - [Ubuntu x64 (CPU)"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+      "published_jst": "2026-12-27T08:00:00+09:00",
+      "summary": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+      "published_jst": "2026-12-27T08:00:00+09:00",
+      "summary": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+      "published_jst": "2026-12-27T08:00:00+09:00",
+      "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+      "published_jst": "2026-12-27T08:00:00+09:00",
+      "summary": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "published_jst": "2026-12-27T06:30:32+09:00",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+    },
     {
       "source": "Techmeme (AI厳選)",
       "category_hint": "横断・エコシステム",
@@ -14,18 +110,10 @@
     {
       "source": "Open Models (Google News補完)",
       "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek Harness 0.4.0-rc.1: rc.2 maandag, daarna een nieuw model? - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd1YzSk9QLXphbF9DaWdnR3VqTzhBSEJ0SFJsNlFxcGhjdFRQN09oYnRtQlg1RGwwUExDUWdkYlpUc1U0NTdSSkNxU1lBR2xCdld3WURuUEQxazB3R1RuVlNuRW9FbnRBanIzVTFldS15ZGJqSHdPbnNXdmJGZjJ6VTNR?oc=5",
+      "title": "DeepSeek Harness 0.4.0-rc.1: rc.2 Monday, Then a New Model? - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PWXJ4dzU0azhoenRfbUZWcFlNV0dRSWhDd3hpWWl3MUhkZkIxeXNyUXpUbFdNYmg3bmE5ZTQyYmJKS250WDRYRHF5TGRNdFBEaW1xZTVlNnl1ZEFjVVdkTWlIZnZOcUJDV2RPMDRuSHN4clA1S2ZUa3gxb0JvUQ?oc=5",
       "published_jst": "2026-12-27T04:34:13+09:00",
-      "summary": "DeepSeek Harness 0.4.0-rc.1: rc.2 maandag, daarna een nieuw model? OrcaRouter"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13723",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723",
-      "published_jst": "2026-12-27T03:47:06+09:00",
-      "summary": "vulkan: use one subgroup reduction per token in GATED_DELTA_NET (#35618) The state update of a token is s' = g*s + k*delta, where delta needs sum(g*s*k), and the attention output is sum(q*s'). The shader reduced the two sums one after the other. Since sum(q*s') = sum(g*s*q) + delta*sum(k*q), all sums can go through one vec3 reduction before delta is known. This also avoids a perf issue in the NVIDIA compiler. The coopmat shaders are not changed. They do not support KDA, so Kimi-Linear uses this "
+      "summary": "DeepSeek Harness 0.4.0-rc.1: rc.2 Monday, Then a New Model? OrcaRouter"
     },
     {
       "source": "TechCrunch AI",
@@ -44,14 +132,6 @@
       "summary": "Cristina Criddle / Financial Times : Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated — Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it"
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13722",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13722",
-      "published_jst": "2026-12-27T02:25:41+09:00",
-      "summary": "models(granite): skip residual scale = 1.0f (#35790) * models(granite): skip residual scale = 1.0f Signed-off-by: Aaron Teo * models(granite-switch): skip residual scale = 1.0f Signed-off-by: Aaron Teo * models(granite): skip embedding scale = 1.0f Signed-off-by: Aaron Teo --------- Signed-off-by: Aaron Teo **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13722/llama-b13722-bin-macos-arm64.tar.gz) - macOS A"
-    },
-    {
       "source": "Techmeme (AI厳選)",
       "category_hint": "横断・エコシステム",
       "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
@@ -66,14 +146,6 @@
       "url": "https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODI1Nzk1MywiZXhwIjoxNzk4ODYyNzUzLCJhcnRpY2xlSWQiOiJUUUhGOFRLR1pBSlQwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.zrAiED0sdfNxvKQTPOspj4XeavfCd3MBH2jQauyMnUU",
       "published_jst": "2026-12-26T21:30:16+09:00",
       "summary": "Parmy Olson / Bloomberg : An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more — For a dismal reminder of our moral shortcomings, look no further than how humans treat animals destined for our dinner plates."
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13721",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
-      "published_jst": "2026-12-26T18:58:49+09:00",
-      "summary": "sycl: enable XMX ESIMD kernels on Panther Lake and Wildcat Lake (#35073) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13721/llama-b13721-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13721/llama-b13721-xcframework.zip) **Linux:** - [Ubuntu x6"
     },
     {
       "source": "Techmeme (AI厳選)",
@@ -108,22 +180,6 @@
       "summary": "Wall Street Journal : Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets — A trove of the operatives' own data show them using chatbots at nearly every step of a scheme that hit more than 1,400 victims and, the FBI says, stole $400 million"
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13718",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13718",
-      "published_jst": "2026-12-26T10:58:01+09:00",
-      "summary": "sycl: Add kv_rows support for GGML_OP_FLASH_ATTN_EXT on SYCL (#33487) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13718/llama-b13718-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13718/llama-b13718-xcframework.zip) **Linux:** - [Ubuntu x64 ("
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13717",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13717",
-      "published_jst": "2026-12-26T10:35:25+09:00",
-      "summary": "sycl: XMX enablement 4/4 - Dense enablement for on-line dequant (#32750) Co-authored-by: cwriter Co-authored-by: Titaniumtown **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13717/llama-b13717-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13717/"
-    },
-    {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -154,6 +210,14 @@
       "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
       "published_jst": "2026-12-26T07:00:00+09:00",
       "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5",
+      "published_jst": "2026-12-26T05:17:34+09:00",
+      "summary": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens shattered.io"
     },
     {
       "source": "Simon Willison's Weblog",
@@ -468,22 +532,6 @@
       "summary": "ClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。"
     },
     {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "九州電力がCopilotエージェントを全社展開　共有で閲覧権限が広がるリスクをどう防いだ？",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367",
-      "published_jst": "2026-12-25T07:00:00+09:00",
-      "summary": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "データセンター特需で「空調の会社」はもうかる？　ダイキンと高砂熱学、冷却技術を生かせるか",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
-      "published_jst": "2026-12-25T07:00:00+09:00",
-      "summary": "データセンターでは、AIサーバなどの排熱を冷却する必要がある。そこで、冷却技術に強みを持つ「空調の会社」に商機があるのではないか。空調設備のダイキンと、空調工事の高砂熱学のビジネス動向を解剖する。"
-    },
-    {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "Why tech made us feel insane this year",
@@ -500,12 +548,12 @@
       "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
     },
     {
-      "source": "ITmedia AI+",
+      "source": "NIST NVD",
       "category_hint": "横断・エコシステム",
-      "title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346",
-      "published_jst": "2026-12-24T20:25:45+09:00",
-      "summary": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルから自社で手掛ける考えを語った。一方で、説明会では触れられなかった新機能もある。"
+      "title": "NVD CVE-2026-159434",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159434",
+      "published_jst": "2026-12-24T23:19:39.390000+09:00",
+      "summary": "OpenClaw mcporter 0.11.0 before 0.20.1 contains an origin validation error in serveHttp() that routes /mcp requests without checking Host or Origin headers or requiring authentication. Attackers can use DNS rebinding from a malicious website to call bridged MCP tools with arbitrary arguments, such as reading and writing files."
     },
     {
       "source": "インプレス AI Watch",
@@ -514,14 +562,6 @@
       "url": "https://ai.watch.impress.co.jp/docs/news/2167810.html",
       "published_jst": "2026-12-24T18:02:42+09:00",
       "summary": "SB OAI JapanとSB C&Sは12月24日、SB OAI Japanのサイバーセキュリティ対策サービス「Patching as a Service（PaaS）」の診断メニューについて、再販に向けた協業で基本合意したと発表した。まず「侵入可否診断」を対象に、SB C&Sの販売ネットワークを通じて提供する体制を整える。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
-      "published_jst": "2026-12-24T17:30:00+09:00",
-      "summary": "ヒューマノイド開発スタートアップのアトムとルネサス エレクトロニクスは、ヒューマノイド向け半導体の開発と、半導体製造現場でのヒューマノイド活用に向けた協業に関する基本合意書を締結したと発表した。"
     },
     {
       "source": "JPCERT/CC 注意喚起",
@@ -546,118 +586,6 @@
       "url": "https://ai.watch.impress.co.jp/docs/news/2167730.html",
       "published_jst": "2026-12-24T16:07:07+09:00",
       "summary": "Skyは、随時開催している「SKYSEA Client View 限定ライブ オンラインセミナー」（受講費無料）の2027年1月開催分を発表した。2027年1月14日と1月20日に開催される。"
-    },
-    {
-      "source": "デジタル庁 新着情報",
-      "category_hint": "医療・薬局DX",
-      "title": "AI時代における自動運転車の社会的ルールの在り方検討サブワーキンググループ（第7回）の議事録を掲載しました",
-      "url": "https://www.digital.go.jp/councils/mobility-subworking-group/381811c5-6db7-4cca-82d9-58b059286d5e",
-      "published_jst": "2026-12-24T15:00:00+09:00",
-      "summary": ""
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "AIロボット「ugo mini」、設備点検で自律巡回とAI読取を本格運用",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167700.html",
-      "published_jst": "2026-12-24T14:32:04+09:00",
-      "summary": "ugoは、丸の内熱供給およびTMESが大町プレイスビル内の大手町プレイスサブプラントで開始するAIロボット「ugo mini」の本格運用に、技術協力として参画したと発表した。"
-    },
-    {
-      "source": "Ollama Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ollama/ollama v0.40.26",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
-      "published_jst": "2026-12-24T13:43:37+09:00",
-      "summary": "## What's Changed * More reliable tool calling with Muse Glimmer 1.0 and 1.5 (#20728, #20855) * Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back (#20855) * Faster streaming of long responses through the OpenAI-compatible Responses API (#20733) * `/v1/chat/completions` no longer returns an error when an earlier tool call has empty arguments (#20595) * Fixed the macOS install script failing to launch Ollama on some s"
-    },
-    {
-      "source": "AWS Japan News Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "【寄稿】展示会まで約 2 か月、PM が頼ったのは「伴走」だった：AWS の実案件の経験が浅い 2 名と Kiro で PoC を仕上げるまで",
-      "url": "https://aws.amazon.com/jp/blogs/news/ntt-technocross-kiro-poc-in-two-months",
-      "published_jst": "2026-12-24T12:27:43+09:00",
-      "summary": "展示会まで約 2 か月、チームには AWS の実案件とプログラム開発の経験が浅い中途入社の 2 名がいました。NTTテクノクロスは、Kiro と社内の有識者の伴走で 2 名に開発を引き継ぎ、LLM の利用料を見える化する PoC を期日どおりに仕上げました。PM が下した 5 つの判断と、設計書から AI-DLC で作り直した再現性の検証、チームで Kiro を使う中で分かった課題を紹介します。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "OpenAIの限定公開モデル「Ada」、コーディング性能向上で高度な動画制作まで　作例が続々",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370",
-      "published_jst": "2026-12-24T12:21:42+09:00",
-      "summary": "OpenAIは、最先端モデルを限られた組織に提供するプログラム「OpenAI Voyager」を発表し、同プログラムで提供する最初のモデルとして「GPT-Ada」の性能を公開した。"
-    },
-    {
-      "source": "調剤薬局・医療生成AI (Google News)",
-      "category_hint": "医療・薬局DX",
-      "title": "従来型SEO代理店は限界か。廃業し薬剤師に転職した元経営者の告白 - DIGIDAY［日本版］",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQTQtTkExTUtBcjFESXJ4NGtJS2dlWUZMRlFaaWJMaUdwbFRIbVhFd05KTDJUa1BGelFQX0xsYkU3VjM5UGFwZDhyRUk5aXNMbllFWGk1cWRsRHg2VWJTRm8wV05JZWlEcDg5WkREUDFYUFdBQ05PTkduU1ZiWWFxLWU4MWRlblRPLVBkV1dFcHVsQlN4dUY2TDdYcHc3RlR1?oc=5",
-      "published_jst": "2026-12-24T09:02:12+09:00",
-      "summary": "従来型SEO代理店は限界か。廃業し薬剤師に転職した元経営者の告白 DIGIDAY［日本版］"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
-      "published_jst": "2026-12-24T08:55:15+09:00",
-      "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your "
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
-      "published_jst": "2026-12-24T07:19:38+09:00",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-158227",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158227",
-      "published_jst": "2026-12-24T06:18:42.190000+09:00",
-      "summary": "Interpretation Conflict in InspectJSONRPCMCPBody (api/mcp.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). Agent Mesh parsed MCP JSON-RPC request bodies with Go's encoding/json (which matches object keys case-insensitively and lets the last duplicate key win) and forwarded the raw unmodified bytes to the backend MCP server. Case-sensitive backends (such as Python or TypeScript MCP servers) can parse the forwarded payload differently fr"
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-158226",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158226",
-      "published_jst": "2026-12-24T06:18:42.047000+09:00",
-      "summary": "Authentication Bypass by Spoofing and Reliance on Untrusted Inputs in Envoy ext_authz and ext_proc policy enforcement points (internal/envoy/server.go) in Google Agent Mesh (github.com/google/agentmesh) versions v0.1.0-rc.9 through v0.2.0 (fixed in v0.3.0). If a request includes a non-empty X-Mesh-Mcp-Tool HTTP header, the node skips inspecting the JSON-RPC request body and evaluates allowed_tools against the header value. Because the node did not strip or authenticate this header on Envoy endpo"
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-158188",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-158188",
-      "published_jst": "2026-12-24T06:18:41.907000+09:00",
-      "summary": "Improper Authentication and issuer confusion vulnerability in the Generic Toolbox Auth provider (internal/auth/generic, AuthService.GetClaimsFromHeader) in Google MCP Toolbox for Databases (googleapis/mcp-toolbox) versions 0.31.0 through 1.14.0 (fixed in 1.15.0). When a generic authService is configured in standard tool-level mode (mcpEnabled: false), AuthService.GetClaimsFromHeader verifies the JWT signature against the configured JWKS and validates the aud (audience) claim, but fails to valida"
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-130564",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130564",
-      "published_jst": "2026-12-24T06:18:39.643000+09:00",
-      "summary": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote attacker to take over an existing user account due to improper authentication."
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-128883",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-128883",
-      "published_jst": "2026-12-24T06:18:39.410000+09:00",
-      "summary": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to obtain sensitive information due to improper authorization."
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-127068",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127068",
-      "published_jst": "2026-12-24T06:18:39.033000+09:00",
-      "summary": "IBM ContextForge MCP Gateway 1.0.0 through 1.1.1 could allow a remote authenticated attacker to bypass security restrictions due to missing authorization."
     }
   ]
 }
