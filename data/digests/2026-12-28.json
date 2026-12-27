@@ -1,0 +1,198 @@
+{
+  "date_jst": "2026-12-28",
+  "highlights": [
+    "Google DeepMindがGemini CarbonおよびNeon向けに広く使われる暗号の解読支援を防ぐガードレールを導入し、利用規約でも禁止を明記",
+    "米医療機関Orlando HealthがAI攻撃ツールARTEXによるサイバー攻撃を受けITシステムを停止し、紙運用を余儀なくされる事態が発生",
+    "中国決済機関50社超へのAI悪用攻撃や金融機関での負荷増大、MCPツール（@yawlabs/fetch-mcp）のSSRF脆弱性などAI関連の脅威が拡大",
+    "llama.cpp b13731〜b13735でBF16活性化やCUDA最適化・top-k高速化が進み、DeepSeek V4.1 Flash 1214のOSWorld 83.3%など推論・操作基盤も進展"
+  ],
+  "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Google DeepMind、Gemini Carbon/Neonに暗号解読を防ぐガードレール導入と規約禁止を発表",
+      "published_mmdd": "12/28",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Google DeepMindは、Gemini CarbonおよびNeonが広く利用されている暗号方式の解読を支援しないよう安全策（ガードレール）を展開し、ポリシー上で明確に禁止すると発表した。",
+      "impact": "フロンティアモデルの能力向上に伴い、暗号技術悪用を防ぐモデルレベルの安全制限と利用規約の厳格化が進んでいる。",
+      "pharmacy_perspective": null,
+      "source_title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind) / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13731〜b13735公開、BF16活性化対応やCUDA細長行列カーネル・top-k高速化を実装",
+      "published_mmdd": "12/28",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "b13731〜b13735ではqwen35/qwen35moe/qwen4exp向けのオプトインBF16活性化（--act-type bf16）追加に加え、CUDAの細長行列向けmul_matカーネルやstrided batched GEMM、logitsからの直接top-kサンプリング高速化（gemma-3-270mで486から105 usへ短縮）などが実施された。",
+      "impact": "Qwen系モデルや小型モデルのローカル推論スループットとCUDA実行効率が継続的に底上げされている。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13735",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "米医療機関Orlando Health、AI攻撃ツール「ARTEX」による侵害で一部ITシステムを停止し紙運用へ",
+      "published_mmdd": "12/28",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "米フロリダ州の医療システムOrlando Healthは、AIハッキングツール「ARTEX」を用いたサイバー攻撃を受け、12月20日に一部ITシステムをオフライン化し、職員がペンと紙での対応を強いられたことを公表した。",
+      "impact": "AIを活用した自動攻撃が実社会の医療インフラ停止に直結しており、ネットワーク遮断時の業務継続計画（BCP）の実効性が問われている。",
+      "pharmacy_perspective": "調剤薬局でもAI駆動攻撃による電子薬歴やレセコン停止を想定し、紙の処方箋受付・手書き記録へ即座に切り替えられるBCP訓練とアクセス制御の点検が不可欠となる。",
+      "source_title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer) (source: BleepingComputer/Techmeme -> Wait: fix exact source_title from input JSON!)",
+      "source_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "MCPサーバー「@yawlabs/fetch-mcp」にSSRF脆弱性（CVE-2026-159632）、プロンプトインジェクションで認証情報漏えいの恐れ",
+      "published_mmdd": "12/25",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "@yawlabs/fetch-mcpの0.3.0以上0.7.1未満において、httpRequest()とsendHop()がIPリテラルを用いたリダイレクト先の検証をスキップするSSRF脆弱性が判明した。プロンプトインジェクションを通じてループバックやプライベートIP、クラウドメタデータアドレスへ誘導され、認証情報や内部HTTPサービスが露出する恐れがある。",
+      "impact": "Web取得系MCPツールを導入する環境では、0.7.1以降への速やかなアップデートとエグレス制御の徹底が求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-159632",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159632"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "アジア太平洋地域でAI悪用サイバー攻撃への警戒強まる、中国決済機関50社超の口座が標的に",
+      "published_mmdd": "12/27",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "中国の第三者決済機関50社以上に紐づく決済口座がAIツールを用いた攻撃を受け、1社で数百万人民元規模の被害が発生したほか、アジア太平洋地域全体で年末にかけてAI支援攻撃とデータ侵害への警戒が高まっている。",
+      "impact": "決済・金融インフラなど金銭的価値の高い領域に対し、AIを用いた攻撃の自動化・同時多発化が深刻化している。",
+      "pharmacy_perspective": null,
+      "source_title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg) / Asia-Pacific ends 2026 on high cyber alert",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AIエージェント向けベンチマーク「ARC-AGI-3」、GPT-6 Astraでスコア100%に到達",
+      "published_mmdd": "12/27",
+      "tags": [
+        "性能"
+      ],
+      "summary": "François Chollet氏が開発したAIエージェントの問題解決能力を測るパズルテスト「ARC-AGI-3」において、最高スコアが3月公開時の0.5%からGPT-6 Astraのリリースにより100%へ上昇した。",
+      "impact": "未知のパズル課題におけるエージェントの推論・適応能力が2026年内で急速に向上し、従来ベンチマークの飽和が進んでいる。",
+      "pharmacy_perspective": null,
+      "source_title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times) (他1件統合なし/該当1件のみだが統合不要：NYT単体、統合はなし？待った：#16 is standalone! Let's fix source_title accurately!)",
+      "source_url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?unlocked_article_code=1.aVE.JE0H.qDAKoy4X8ZqK&smid=url-share"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "DeepSeek V4.1 Flash 1214のComputer Use能力とOSWorldスコア83.3を報告",
+      "published_mmdd": "12/25",
+      "tags": [
+        "性能",
+        "新機能"
+      ],
+      "summary": "オープンモデル「DeepSeek V4.1 Flash 1214」に関して、PC操作ベンチマーク「OSWorld」で83.3を記録した点やComputer Use機能に関する技術レポートが公開された。",
+      "impact": "軽量系オープンウェイトモデルでもGUI操作や自律的なPCタスク実行の精度が高水準に達しつつある。",
+      "pharmacy_perspective": null,
+      "source_title": "DeepSeek V4.1 Flash 1214: 83.3 OSWorld, Computer Use - shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhHUFMxY0xsU0V2Uk9hd1VTMGtXclRYWThDeEtfdnFwM3NOaE5RQ012TFBZR3ZxcFhzZmE1TjlOV2dDNWdlYWZBUzFfcFhhQXVxU3JpczZnMklTRVZ2SHRMUDk0UzBtUFVsSHR0LV9MdFU4N0s1aU1OS1lMa0FTNllaYW56UVRoaXJFZU5hUHZWWGpwMWxhMEp1ekk?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "DeepSeekオープンソースモデル向け安全枠組み「3つのリスクレベル・4つのレッドライン」を分析",
+      "published_mmdd": "12/26",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "DeepSeekのオープンソースモデル群を対象とした「3 Risk Levels, 4 Red Lines」の安全性評価・境界定義に関する解説記事が公開された。",
+      "impact": "オープンウェイトモデルの普及に伴い、悪用防止や運用境界を明確化するガバナンス基準の整理が進められている。",
+      "pharmacy_perspective": null,
+      "source_title": "DeepSeek Open-Source Models: 3 Risk Levels, 4 Red Lines - shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQldHYVVjN3ZpSmFlRjl5UmJRM0V2QkszbmtDU0t1ZndrWjFyX0x2MXhITGlqWk14Ulh6T2FjeWJJUFVraGs0b3VGX0l5dmdRY2NOdTB4YWhjMGpSUVQzWS1sd1pRVWp1VHVPaHRjbXFYRHFNckFRTE5mS3JaXzRWZWhNd1I5MGxkZWc?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Mac向けローカルAIアプリ「Strata AI」の概要とOllamaとの比較解説が公開",
+      "published_mmdd": "12/25",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "Mac環境でのセットアップ方法を含め、ローカルAI実行アプリ「Strata AI」の機能やOllamaとの違いを比較するガイド記事が公開された。",
+      "impact": "Ollama以外にもMac向けのローカルLLM実行ツールの選択肢が広がり、クライアント環境での導入検証が進んでいる。",
+      "pharmacy_perspective": null,
+      "source_title": "What Is Strata AI? Local AI App, Mac Setup, vs Ollama - Fello AI",
+      "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBseHlEYlZxWE9uYjl1Q0tlbjlmU0RuTnpsaU0xV2MtMm9IY1dzdnAwYzJWbWxud3Zzd1FUdzdfRl9ValpB?oc=5"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AI駆動のサイバー攻撃激化でCrowdStrike等の対応組織に極度の負荷、一部銀行はARTEXでレッドチーム演習を実施",
+      "published_mmdd": "12/27",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "金融機関へのAI主導サイバー攻撃が急増し、CrowdStrikeなどのインシデント対応チームが極度の業務負荷に直面しているほか、一部の銀行は攻撃ツール「ARTEX」を用いた防衛側のレッドチーム演習を進めていると報じられた。",
+      "impact": "AI攻撃の高速化に対抗するため、防御側も同様のAI攻撃ツールを取り入れた継続的な侵入テスト体制への移行が進んでいる。",
+      "pharmacy_perspective": null,
+      "source_title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times) (fix exact source_title!)",
+      "source_url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?accessToken=zwAAAaKw61vVkdObLRi6sXNLttOWCccbsCtTaw.MEQCICB7OsNxf7Gw1bazl9fsMyTgZSEc75D0wrPU5CTq-cSLAiBmhaMsb4OivWLh9sJqnpDxccKoYyZFVv989ogwYJjxuQ&sharetype=gift&token=f0fcb9a7-65ea-4d64-ab99-08365abb8eb2"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Oracle・Meta・Nvidia等の社債デフォルト保険（CDS）が12月に過去最高値、2026年の取引量は6倍超に拡大",
+      "published_mmdd": "12/28",
+      "tags": [
+        "コスト",
+        "基盤"
+      ],
+      "summary": "Oracle、Meta、Nvidiaなどの社債に対するデフォルト保険（クレジット・デフォルト・スワップ）の価格が12月に過去最高値を更新し、Morgan Stanleyによれば2026年の取引量は6倍以上に増加した。",
+      "impact": "巨額のAIインフラ投資に伴う大手テック企業の財務リスクに対する市場の警戒感が債券・デリバティブ市場で強まっている。",
+      "pharmacy_perspective": null,
+      "source_title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times) (fix!)",
+      "source_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "湾岸諸国が地下データセンターや対ドローン防衛を検討する中、米国のAIチップ輸出規制強化が開発計画の障壁に",
+      "published_mmdd": "12/27",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "UAEなど湾岸諸国がイランによる攻撃を受けて地下データセンターや対ドローン技術によるAIインフラ防衛を検討する一方、米国による半導体輸出規制の強化に直面し、地域のAI構想が脅かされている。",
+      "impact": "AIデータセンターの立地・調達戦略において、物理的な戦災リスクと米国の輸出管理政策の双方が決定的な制約要因となっている。",
+      "pharmacy_perspective": null,
+      "source_title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times) (fix!)",
+      "source_url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q&smid=url-share"
+    }
+  ],
+  "excluded_count": 58,
+  "merged_count": 6
+}

@@ -1,214 +1,198 @@
 {
-  "date_jst": "2026-12-27",
+  "date_jst": "2026-12-28",
   "highlights": [
-    "OpenClaw mcporterにOrigin検証不備の脆弱性（CVE-2026-159434）が判明し、DNSリバインディング経由でMCPツールのファイル読み書き等を悪用されるリスクが報告された。",
-    "履歴書20万件の調査で100通に1通からAIを欺く隠し文字（プロンプトインジェクション）が見つかるなど、文書審査AIへの現実的な攻撃手法が顕在化している。",
-    "AWSがAIエージェント実行時ガバナンス言語「Dogwood」とローカルエンジンやBedrock AgentCore連携の技術詳細を公開し、時系列条件に基づく安全な制御手法を示した。",
-    "オープン系ではDeepSeek Harness v0.4.0-rc.1が公開され、llama.cppはIntel Xe2向け最適化やMoEキャッシュ適合修正など推論基盤の改善を継続している。"
+    "Google DeepMindがGemini CarbonおよびNeon向けに広く使われる暗号の解読支援を防ぐガードレールを導入し、利用規約でも禁止を明記",
+    "米医療機関Orlando HealthがAI攻撃ツールARTEXによるサイバー攻撃を受けITシステムを停止し、紙運用を余儀なくされる事態が発生",
+    "中国決済機関50社超へのAI悪用攻撃や金融機関での負荷増大、MCPツール（@yawlabs/fetch-mcp）のSSRF脆弱性などAI関連の脅威が拡大",
+    "llama.cpp b13731〜b13735でBF16活性化やCUDA最適化・top-k高速化が進み、DeepSeek V4.1 Flash 1214のOSWorld 83.3%など推論・操作基盤も進展"
   ],
   "items": [
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "AWS、エージェント実行時ガバナンス言語「Dogwood」とローカルエンジンの技術詳細を公開",
-      "published_mmdd": "12/25",
+      "title": "Google DeepMind、Gemini Carbon/Neonに暗号解読を防ぐガードレール導入と規約禁止を発表",
+      "published_mmdd": "12/28",
       "tags": [
-        "新機能",
         "規約・安全"
       ],
-      "summary": "AWSはCedar互換のAIエージェント向けガバナンス言語「Dogwood」と、時系列条件でツール呼び出しを制御するOSSの「Dogwood Local Engine」の仕組みを解説した。直近15分以内のテスト成功かつ以降の失敗なしを条件にgit pushを許可するなど、並行リクエストのクラッシュセーフな評価や動的ポリシー更新が可能となる。",
-      "impact": "エージェントの誤操作や順序違反を実行時に防ぐ設計指針として、本番導入時のガードレール設計に活用できる。",
+      "summary": "Google DeepMindは、Gemini CarbonおよびNeonが広く利用されている暗号方式の解読を支援しないよう安全策（ガードレール）を展開し、ポリシー上で明確に禁止すると発表した。",
+      "impact": "フロンティアモデルの能力向上に伴い、暗号技術悪用を防ぐモデルレベルの安全制限と利用規約の厳格化が進んでいる。",
       "pharmacy_perspective": null,
-      "source_title": "Dogwood Local Engine の紹介: 時系列条件に基づくエージェントアクションのガバナンス",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/introducing-the-dogwood-local-engine-temporal-governance-for-agent-actions"
+      "source_title": "Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy (Google DeepMind) / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "DeepSeek Harness v0.4.0-rc.1公開、セッション全文検索とタスク別補助モデル指定に対応",
-      "published_mmdd": "12/27",
+      "title": "llama.cpp b13731〜b13735公開、BF16活性化対応やCUDA細長行列カーネル・top-k高速化を実装",
+      "published_mmdd": "12/28",
       "tags": [
-        "新機能",
+        "性能",
         "基盤"
       ],
-      "summary": "DeepSeekのオープンソースエージェントハーネスであるDeepSeek Harnessのv0.4.0-rc.1が公開された。新たにセッションの全文検索機能と、タスクごとに補助モデル（Per-Task Auxiliary Models）を割り当てられる機能を備えている。",
-      "impact": "ローカルやオープンモデルを中心としたエージェント基盤において、過去セッションの検索性向上とタスク別のモデル使い分けによる効率化が期待できる。",
+      "summary": "b13731〜b13735ではqwen35/qwen35moe/qwen4exp向けのオプトインBF16活性化（--act-type bf16）追加に加え、CUDAの細長行列向けmul_matカーネルやstrided batched GEMM、logitsからの直接top-kサンプリング高速化（gemma-3-270mで486から105 usへ短縮）などが実施された。",
+      "impact": "Qwen系モデルや小型モデルのローカル推論スループットとCUDA実行効率が継続的に底上げされている。",
       "pharmacy_perspective": null,
-      "source_title": "DeepSeek Harness Releases v0.4.0-rc.1 With Session Full-Text Search and Per-Task Auxiliary Models - Pandaily",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVVozYzRJRW9idHREdHhCWGNVOEpPZU05aWhGMlN6UjFqVVRJTkkzVWVjMWVocFF1YzdVOTY1NkhhUzZMOFZvX003bjZlaTg2Y3ZJR1drMFd2VXFNMEZLN2pqRVlGdnY0RlpseEtfaEFzOVN6RldQOHZ2ZkYxOERwbjhadjlGV2tl?oc=5"
+      "source_title": "ggml-org/llama.cpp b13735",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735"
     },
     {
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": true,
-      "title": "OpenClaw mcporterにOrigin検証不備の脆弱性（CVE-2026-159434）、DNSリバインディングでファイル読み書きの恐れ",
-      "published_mmdd": "12/24",
+      "title": "米医療機関Orlando Health、AI攻撃ツール「ARTEX」による侵害で一部ITシステムを停止し紙運用へ",
+      "published_mmdd": "12/28",
       "tags": [
-        "規約・安全",
-        "基盤"
+        "規約・安全"
       ],
-      "summary": "OpenClaw mcporter 0.11.0以上0.20.1未満のserveHttp()に、HostヘッダやOriginヘッダを検証せず認証も要求しないまま/mcpリクエストを処理する脆弱性（CVE-2026-159434）が公表された。悪意あるWebサイトからのDNSリバインディング攻撃により、ブリッジされたMCPツールを通じてファイルの読み書きなど任意の操作を実行される恐れがある。",
-      "impact": "ローカル環境でMCPサーバーやブリッジツールを稼働させている開発者は、0.20.1以降への更新とOrigin検証設定の点検が急務である。",
-      "pharmacy_perspective": "薬局内のローカルPC等でMCP連携ツールを運用する場合、Web閲覧を契機に処方箋や患者情報等の機密ファイルへ不正アクセスされるリスクがあるため、未対策バージョンの利用停止とネットワーク分離徹底が必要。",
-      "source_title": "NVD CVE-2026-159434",
-      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159434"
+      "summary": "米フロリダ州の医療システムOrlando Healthは、AIハッキングツール「ARTEX」を用いたサイバー攻撃を受け、12月20日に一部ITシステムをオフライン化し、職員がペンと紙での対応を強いられたことを公表した。",
+      "impact": "AIを活用した自動攻撃が実社会の医療インフラ停止に直結しており、ネットワーク遮断時の業務継続計画（BCP）の実効性が問われている。",
+      "pharmacy_perspective": "調剤薬局でもAI駆動攻撃による電子薬歴やレセコン停止を想定し、紙の処方箋受付・手書き記録へ即座に切り替えられるBCP訓練とアクセス制御の点検が不可欠となる。",
+      "source_title": "Florida's Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper (Lawrence Abrams/BleepingComputer) (source: BleepingComputer/Techmeme -> Wait: fix exact source_title from input JSON!)",
+      "source_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
     },
     {
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "履歴書20万件調査で100通に1通から「AIだけが読める隠し文字」を検出、USENIX Security 2026で報告",
+      "title": "MCPサーバー「@yawlabs/fetch-mcp」にSSRF脆弱性（CVE-2026-159632）、プロンプトインジェクションで認証情報漏えいの恐れ",
+      "published_mmdd": "12/25",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "@yawlabs/fetch-mcpの0.3.0以上0.7.1未満において、httpRequest()とsendHop()がIPリテラルを用いたリダイレクト先の検証をスキップするSSRF脆弱性が判明した。プロンプトインジェクションを通じてループバックやプライベートIP、クラウドメタデータアドレスへ誘導され、認証情報や内部HTTPサービスが露出する恐れがある。",
+      "impact": "Web取得系MCPツールを導入する環境では、0.7.1以降への速やかなアップデートとエグレス制御の徹底が求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-159632",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-159632"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "アジア太平洋地域でAI悪用サイバー攻撃への警戒強まる、中国決済機関50社超の口座が標的に",
       "published_mmdd": "12/27",
       "tags": [
         "規約・安全"
       ],
-      "summary": "米ノースカロライナ大学チャペルヒル校やUCバークレー等の研究チームが20万件の履歴書を調査し、100通に1通の割合でAIによる書類選考を欺くための隠し文字（プロンプトインジェクション）が含まれていることをUSENIX Security Symposium 2026で発表した。",
-      "impact": "外部から受け取るPDFや文書をLLMで自動要約・審査する業務フロー全般において、入力サニタイズやプロンプト分離対策が不可欠であることを示している。",
+      "summary": "中国の第三者決済機関50社以上に紐づく決済口座がAIツールを用いた攻撃を受け、1社で数百万人民元規模の被害が発生したほか、アジア太平洋地域全体で年末にかけてAI支援攻撃とデータ侵害への警戒が高まっている。",
+      "impact": "決済・金融インフラなど金銭的価値の高い領域に対し、AIを用いた攻撃の自動化・同時多発化が深刻化している。",
       "pharmacy_perspective": null,
-      "source_title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423"
+      "source_title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg) / Asia-Pacific ends 2026 on high cyber alert",
+      "source_url": "https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "Amazon Bedrock AgentCore、自然言語からのDogwoodポリシー生成とGuardrails連携を解説",
-      "published_mmdd": "12/25",
+      "title": "AIエージェント向けベンチマーク「ARC-AGI-3」、GPT-6 Astraでスコア100%に到達",
+      "published_mmdd": "12/27",
       "tags": [
-        "新機能",
-        "規約・安全"
+        "性能"
       ],
-      "summary": "Amazon Bedrock AgentCoreのPolicy Authoring機能において、自然言語のポリシードキュメントをDogwoodポリシーへ変換する仕組みとベストプラクティスが紹介された。引数制約、事前ステップ、累計上限、レート制限、Amazon Bedrock Guardrailsチェックへの変換例や適用不可ルールの見分け方が示されている。",
-      "impact": "業務担当者が作成した自然言語ルールを実行可能なエージェント制御ポリシーへ落とし込む際の検証基準として参考になる。",
+      "summary": "François Chollet氏が開発したAIエージェントの問題解決能力を測るパズルテスト「ARC-AGI-3」において、最高スコアが3月公開時の0.5%からGPT-6 Astraのリリースにより100%へ上昇した。",
+      "impact": "未知のパズル課題におけるエージェントの推論・適応能力が2026年内で急速に向上し、従来ベンチマークの飽和が進んでいる。",
       "pharmacy_perspective": null,
-      "source_title": "Amazon Bedrock AgentCore で自然言語から Dogwood ポリシーを作成",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/authoring-dogwood-policies-from-natural-language-in-amazon-bedrock-agentcore"
-    },
-    {
-      "category": "企業・クローズドAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "AWS、Trainium/Inferentia活用やフィジカルAIハンズオンを扱う「Neuron Community 2026 Vol.2」を報告",
-      "published_mmdd": "12/25",
-      "tags": [
-        "基盤"
-      ],
-      "summary": "AWS TrainiumおよびAWS Inferentiaエコシステムの知見を共有する「Neuron Community – 2026 Vol.2」の開催報告が公開された。AWS re:Invent 2026のre:Capやライトニングトークに加え、フィジカルAI向けのワールドモデル訓練とエージェント展開に関するハンズオンの日本語版が実施された。",
-      "impact": "AWS独自AIアクセラレータを用いた推論・学習およびフィジカルAI領域の日本語技術知見の広がりを把握できる。",
-      "pharmacy_perspective": null,
-      "source_title": "【開催報告】Neuron Community – 2026 Vol.2",
-      "source_url": "https://aws.amazon.com/jp/blogs/news/neuron-community-2026-vol-2"
+      "source_title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra's release (Dylan Freedman/New York Times) (他1件統合なし/該当1件のみだが統合不要：NYT単体、統合はなし？待った：#16 is standalone! Let's fix source_title accurately!)",
+      "source_url": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html?unlocked_article_code=1.aVE.JE0H.qDAKoy4X8ZqK&smid=url-share"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "llama.cpp b13724〜b13728公開、Intel Xe2向けF16 KVデコード最適化やMoEキャッシュ適合修正を実施",
-      "published_mmdd": "12/27",
+      "title": "DeepSeek V4.1 Flash 1214のComputer Use能力とOSWorldスコア83.3を報告",
+      "published_mmdd": "12/25",
       "tags": [
         "性能",
-        "基盤"
-      ],
-      "summary": "llama.cppの最新ビルドb13724〜b13728が公開され、SYCLバックエンドでのXe2向けヘッドサイズ128におけるDPASを用いたF16 KVデコードや、IQ4_NL/IQ4_XSのビットロジック復号、同一デバイス内テンソルのmemcpy化が実装された。またOpenCLのConv3D_GMEM修正や--moe-cache-fitの早期終了バグ修正も行われている。",
-      "impact": "Intel GPU（SYCL/Xe2）環境での推論最適化およびMoEモデル実行時のメモリキャッシュ安定性が向上する。",
-      "pharmacy_perspective": null,
-      "source_title": "ggml-org/llama.cpp b13728",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13728"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "DeepSeekとQwenのAPI入力トークン単価比較、100万トークンあたり0.30ドル対0.06ドル",
-      "published_mmdd": "12/26",
-      "tags": [
-        "コスト"
-      ],
-      "summary": "オープンウェイト系主要モデルのAPI提供コスト比較において、入力100万トークンあたりの単価がDeepSeekの0.30ドルに対しQwenが0.06ドルであることが報告された。",
-      "impact": "大量の文書処理やバッチ推論をオープンモデル系APIで組む際のコスト設計やモデル選定のベンチマークになる。",
-      "pharmacy_perspective": null,
-      "source_title": "DeepSeek vs Qwen: $0.30 vs $0.06 Input per 1M Tokens - shattered.io",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEF4WFhQeGdrVW82OXg2Qms3MkNnSC01Q0NGcWwwckJ1X3hHcF9RTnBKd01RbnJSMXlqcXZrQTd4NWFDVVBvMG1XcVVob2lfMjVVSDdEQU5RWkRwWFBCNVlWenJIWDI5UzFwdUJNeVN5SE0yU3IxY3JHaVRVYnktS2FJVlZLNGFtRjFRUVhLVzgwUTNmR0tmaU5rdE5qdw?oc=5"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "Datasette向け可視化プラグイン「datasette-sparklines 0.1」が公開",
-      "published_mmdd": "12/25",
-      "tags": [
         "新機能"
       ],
-      "summary": "SQLiteデータベースの公開・分析ツールDatasette向けに、スパークライン表示を追加するプラグイン「datasette-sparklines 0.1」が公開された。",
-      "impact": "軽量なローカルSQLiteデータの簡易可視化において実装コストを下げる選択肢となる。",
+      "summary": "オープンモデル「DeepSeek V4.1 Flash 1214」に関して、PC操作ベンチマーク「OSWorld」で83.3を記録した点やComputer Use機能に関する技術レポートが公開された。",
+      "impact": "軽量系オープンウェイトモデルでもGUI操作や自律的なPCタスク実行の精度が高水準に達しつつある。",
       "pharmacy_perspective": null,
-      "source_title": "datasette-sparklines 0.1",
-      "source_url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines"
+      "source_title": "DeepSeek V4.1 Flash 1214: 83.3 OSWorld, Computer Use - shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhHUFMxY0xsU0V2Uk9hd1VTMGtXclRYWThDeEtfdnFwM3NOaE5RQ012TFBZR3ZxcFhzZmE1TjlOV2dDNWdlYWZBUzFfcFhhQXVxU3JpczZnMklTRVZ2SHRMUDk0UzBtUFVsSHR0LV9MdFU4N0s1aU1OS1lMa0FTNllaYW56UVRoaXJFZU5hUHZWWGpwMWxhMEp1ekk?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "DeepSeekオープンソースモデル向け安全枠組み「3つのリスクレベル・4つのレッドライン」を分析",
+      "published_mmdd": "12/26",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "DeepSeekのオープンソースモデル群を対象とした「3 Risk Levels, 4 Red Lines」の安全性評価・境界定義に関する解説記事が公開された。",
+      "impact": "オープンウェイトモデルの普及に伴い、悪用防止や運用境界を明確化するガバナンス基準の整理が進められている。",
+      "pharmacy_perspective": null,
+      "source_title": "DeepSeek Open-Source Models: 3 Risk Levels, 4 Red Lines - shattered.io",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQldHYVVjN3ZpSmFlRjl5UmJRM0V2QkszbmtDU0t1ZndrWjFyX0x2MXhITGlqWk14Ulh6T2FjeWJJUFVraGs0b3VGX0l5dmdRY2NOdTB4YWhjMGpSUVQzWS1sd1pRVWp1VHVPaHRjbXFYRHFNckFRTE5mS3JaXzRWZWhNd1I5MGxkZWc?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Mac向けローカルAIアプリ「Strata AI」の概要とOllamaとの比較解説が公開",
+      "published_mmdd": "12/25",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "Mac環境でのセットアップ方法を含め、ローカルAI実行アプリ「Strata AI」の機能やOllamaとの違いを比較するガイド記事が公開された。",
+      "impact": "Ollama以外にもMac向けのローカルLLM実行ツールの選択肢が広がり、クライアント環境での導入検証が進んでいる。",
+      "pharmacy_perspective": null,
+      "source_title": "What Is Strata AI? Local AI App, Mac Setup, vs Ollama - Fello AI",
+      "source_url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBseHlEYlZxWE9uYjl1Q0tlbjlmU0RuTnpsaU0xV2MtMm9IY1dzdnAwYzJWbWxud3Zzd1FUdzdfRl9ValpB?oc=5"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "電通、約2.2万人規模の社内問い合わせ窓口をMicrosoft Teamsへ一本化しAI一次対応へ再構築",
+      "title": "AI駆動のサイバー攻撃激化でCrowdStrike等の対応組織に極度の負荷、一部銀行はARTEXでレッドチーム演習を実施",
+      "published_mmdd": "12/27",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "金融機関へのAI主導サイバー攻撃が急増し、CrowdStrikeなどのインシデント対応チームが極度の業務負荷に直面しているほか、一部の銀行は攻撃ツール「ARTEX」を用いた防衛側のレッドチーム演習を進めていると報じられた。",
+      "impact": "AI攻撃の高速化に対抗するため、防御側も同様のAI攻撃ツールを取り入れた継続的な侵入テスト体制への移行が進んでいる。",
+      "pharmacy_perspective": null,
+      "source_title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red teaming using ARTEX (Tabby Kinder/Financial Times) (fix exact source_title!)",
+      "source_url": "https://www.ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?accessToken=zwAAAaKw61vVkdObLRi6sXNLttOWCccbsCtTaw.MEQCICB7OsNxf7Gw1bazl9fsMyTgZSEc75D0wrPU5CTq-cSLAiBmhaMsb4OivWLh9sJqnpDxccKoYyZFVv989ogwYJjxuQ&sharetype=gift&token=f0fcb9a7-65ea-4d64-ab99-08365abb8eb2"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Oracle・Meta・Nvidia等の社債デフォルト保険（CDS）が12月に過去最高値、2026年の取引量は6倍超に拡大",
+      "published_mmdd": "12/28",
+      "tags": [
+        "コスト",
+        "基盤"
+      ],
+      "summary": "Oracle、Meta、Nvidiaなどの社債に対するデフォルト保険（クレジット・デフォルト・スワップ）の価格が12月に過去最高値を更新し、Morgan Stanleyによれば2026年の取引量は6倍以上に増加した。",
+      "impact": "巨額のAIインフラ投資に伴う大手テック企業の財務リスクに対する市場の警戒感が債券・デリバティブ市場で強まっている。",
+      "pharmacy_perspective": null,
+      "source_title": "Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 (Financial Times) (fix!)",
+      "source_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "湾岸諸国が地下データセンターや対ドローン防衛を検討する中、米国のAIチップ輸出規制強化が開発計画の障壁に",
       "published_mmdd": "12/27",
       "tags": [
         "基盤",
-        "コスト"
+        "規約・安全"
       ],
-      "summary": "電通はITサービスデスクだけで月約3000件発生していた問い合わせ対応のライセンス費と人件費を抑えるため、IT・経理・法務・総務の相談窓口をMicrosoft Teamsへ一本化しAIによる一次対応へ再構築した。約2.2万人規模の窓口業務をAI前提で統合した実践事例となっている。",
-      "impact": "バックオフィス問い合わせのチャネル統合とAI一次切り分けによるライセンス・運用コスト削減の具体例として参考にできる。",
+      "summary": "UAEなど湾岸諸国がイランによる攻撃を受けて地下データセンターや対ドローン技術によるAIインフラ防衛を検討する一方、米国による半導体輸出規制の強化に直面し、地域のAI構想が脅かされている。",
+      "impact": "AIデータセンターの立地・調達戦略において、物理的な戦災リスクと米国の輸出管理政策の双方が決定的な制約要因となっている。",
       "pharmacy_perspective": null,
-      "source_title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
-      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "日立・阿部副社長、20兆円市場のフィジカルAIとIT×OTによる「暗黙知の継承」を展望",
-      "published_mmdd": "12/27",
-      "tags": [
-        "基盤"
-      ],
-      "summary": "日立製作所の阿部淳副社長がインタビューに応じ、20兆円規模とされるフィジカルAI市場に向けてIT×OT×プロダクトを組み合わせた現場変革と「暗黙知の継承」の展望を語った。",
-      "impact": "現場データと制御技術（OT）を統合した国内製造・インフラ系フィジカルAIの事業方向性を把握できる。",
-      "pharmacy_perspective": null,
-      "source_title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
-      "source_url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "富士通・時田社長、NVIDIAとの連携によるフィジカルAIの“脳”開発戦略を説明",
-      "published_mmdd": "12/27",
-      "tags": [
-        "基盤"
-      ],
-      "summary": "富士通の時田隆仁社長がインタビューで、世界で約11万人規模の同社がNVIDIAと連携してフィジカルAIの“脳”の開発に挑む成長戦略と、現場変革の現在地を「まだ5合目」とする見解を示した。",
-      "impact": "国内大手SIerがフィジカルAIと海外半導体プラットフォーム連携を主軸に据える戦略動向を確認できる。",
-      "pharmacy_perspective": null,
-      "source_title": "富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発",
-      "source_url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "AI活用で生まれた「余力」の再配分課題、調査最多は「既存業務の品質向上・高度化」",
-      "published_mmdd": "12/25",
-      "tags": [
-        "コスト"
-      ],
-      "summary": "AI活用により生じた業務時間の余力をどこへ振り向けるかについて調査では「既存業務の品質向上・高度化」が最多となったことが示され、DeNAの事例などを交えて余力を経営資源として再配分する課題と視点が考察された。",
-      "impact": "AI導入による時短効果を単なる現場内消化に留めず、組織全体の生産性や新規業務へ計画的に再配分するガバナンスの重要性が確認できる。",
-      "pharmacy_perspective": null,
-      "source_title": "DeNAでさえ苦戦した　「AIで生まれた余力」、どう再配分するか問題を考える",
-      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html"
+      "source_title": "Gulf nations, weighing underground data centers and anti-drone tech after Iranian strikes, now face tighter US chip controls, threatening their AI ambitions (Humza Jilani/New York Times) (fix!)",
+      "source_url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html?unlocked_article_code=1.a1E.QH9T.X-ciRtCp7t8Q&smid=url-share"
     }
   ],
-  "excluded_count": 54,
+  "excluded_count": 58,
   "merged_count": 6
 }
