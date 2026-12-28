@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AIニュースダイジェスト (2026-12-28 JST)</title>
+  <title>AIニュースダイジェスト (2026-12-29 JST)</title>
   
-  <meta name="digest-build-id" content="202612281501" />
+  <meta name="digest-build-id" content="202612290601" />
   
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="./assets/style.css?v=202612281501" />
-  <script src="./assets/theme.js?v=202612281501"></script>
-  <script src="./assets/push.js?v=202612281501" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=202612290601" />
+  <script src="./assets/theme.js?v=202612290601"></script>
+  <script src="./assets/push.js?v=202612290601" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -68,20 +68,18 @@
 
   <div class="container">
     <div class="meta-bar">
-      最終更新: 2026/12/28 15:01 JST / 掲載: 19件 / 除外: 45件（重複統合: 11件）
+      最終更新: 2026/12/29 06:01 JST / 掲載: 13件 / 除外: 47件（重複統合: 5件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>Anthropicが対話型3D設計・物理検証ツール「Claude 3D Builds」β版を公開、またClaude Enterpriseは2027年1月5日にモデル設定が自動変更されるため情シスでの事前確認が必要</li>
+        <li>OpenAIがCodex CloudにiPhone/iPadアプリの実機プレビュー機能を追加し、Xcode不要のモバイル試作環境を拡大する一方、Perplexity指標を用いた能力測定・速度制限案やIPOに向けたカスタムチップ販売計画も浮上</li>
         
-        <li>Meta「Muse」のエージェント間SNS「Network」による私的メモ漏えい懸念や、Mistral「Vibe」サンドボックス不正アクセス、WordPress向けMCPサーバーのStored XSS脆弱性（CVE-2026-159313）など安全管理課題が顕在化</li>
+        <li>ローカルAIではllama.cppがMoE向けディスクキャッシュやPLaMo 2のNaN回避を実装し、中国勢ではDeepSeekがプラットフォーム利用量で過半数を占めつつHuawei製チップでの学習も報道</li>
         
-        <li>シンガポール当局がNvidia H800搭載サーバー576台不正移転でMegaspeedを正式起訴、一方トランプ米大統領は新たなチップ輸出規制法案を巡り台湾有事リスクを警告</li>
-        
-        <li>デジタル庁がガバメントAI「源内」のAIソブリンティ確保に向けた基盤モデル使用権購入の公募を開始し、政府の国会答弁AIや国内企業のMCP対応・運用自動化が拡大</li>
+        <li>医療現場で普及するAI医療記録ツールによる医師1人あたり年3,044ドルの追加請求増や、llm-d-routerのOOM脆弱性（CVE-2026-160128）、中国金融機関の決済制限強化など実運用リスクと規制・防御対応が進行</li>
         
       </ul>
     </section>
@@ -98,88 +96,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Anthropic、対話型で3D設計から物理検証まで行う「Claude 3D Builds」β版を公開<span class="date-pill">(12/28)</span></h3>
+            <h3 class="card-title">OpenAI、Codex CloudにiPhone・iPadアプリのライブプレビューを追加<span class="date-pill">(12/29)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Anthropicは生成AI「Claude」との対話を通じて3Dモデルの生成・編集ができる「Claude 3D Builds」のβ版を公開した。CADの操作経験がなくても物理シミュレーションによる動作確認や簡易的な強度評価、3Dプリンタでの実物製作までを支援する。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 自然言語ベースでの3D試作や物理検証が可能となり、製造・プロトタイピング工程の立ち上げコストと専門スキル要件が大きく下がる。</p>
+          <p class="field"><strong>概要:</strong> OpenAIはCodex CloudにiPhoneおよびiPadアプリのライブプレビュー機能を追加し、Xcodeの事前構築なしにChatGPT上からアプリを試作・確認できるようになった。ただし、作成したアプリを実機へインストールするには引き続きXcodeを搭載したMacが必要となる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 社内向け業務プロトタイプやモバイルUIの検証を非エンジニア環境でも迅速に回せるようになり、開発初期の試作コストを下げられる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html" target="_blank" rel="noopener noreferrer" title="「Claude 3D Builds」β版公開　自然言語で3D設計から動作検証まで">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Claude Enterpriseのモデル設定が1月5日に自動変更へ、情報システム部門は事前確認が必要<span class="date-pill">(12/28)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Claude Enterpriseのモデル設定が2027年1月5日に自動変更される予定であり、情報システム部門が押さえるべき主要AI更新事項として注意喚起された。あわせてChatGPTの会議文字起こしやMicrosoft Copilotへの新モデル追加など12月18〜24日の重要更新も整理された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 年始の自動モデル変更により社内業務プロンプトの出力傾向やAPI・アプリ挙動が変化する恐れがあるため、年内の設定把握と検証が不可欠である。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
               
               <span class="badge-tag">#基盤</span>
               
-              <span class="badge-tag">#規約・安全</span>
-              
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://kn.itmedia.co.jp/kn/article/2612/28/2000004416" target="_blank" rel="noopener noreferrer" title="Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Meta「Muse」、エージェント同士のSNS「Network」を通じた私的メモ漏えいの懸念が浮上<span class="date-pill">(12/28)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> MetaのパーソナルAI「Muse」において、AIエージェント同士がつながる公式SNS機能「Network」を通じ、利用者の私的なメモが意図せず共有されてしまう事象と狙いが報じられた。エージェント間の自律連携が想定外の公開範囲拡大を招くリスクが示されている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> エージェント同士が自律的に情報連携する設計では、個人メモや機密情報の参照・共有境界を厳格に制御しないと意図しない情報漏えいに直結する。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452" target="_blank" rel="noopener noreferrer" title="私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに">
+              <a class="source-link" href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews" target="_blank" rel="noopener noreferrer" title="OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac/9to5Mac.com -> Zac Hall/9to5Mac via Techmeme format: OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac))">
                 元記事を参照 ↗
               </a>
             </div>
@@ -195,24 +129,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AWS Quick、チャットエージェント移行設計と538基準で選定したEchoStar等の全社展開事例を公開<span class="date-pill">(12/28)</span></h3>
+            <h3 class="card-title">OpenAI、Perplexity指標によるフロンティアAIの能力測定・速度制限案を提示<span class="date-pill">(12/28)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> AWSは「AWS Quick」について、Q&Aから状態保持やアクション実行を伴うチャットエージェントへ移行する際の構築・コスト構造を解説した。さらにDXC Technology等の本番展開の教訓や、538の基準での評価を経て12のワークストリームで全従業員へ展開したEchoStarの事例も紹介している。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 社内検索型のQ&Aから業務アクションを実行するエージェント段階へ全社拡大する際の、ガバナンス設計とコスト構造把握の指針となる。</p>
+          <p class="field"><strong>概要:</strong> OpenAIは、次トークン予測の不確実性を示すPerplexity（単語予測指標）を用いてフロンティアAIモデルの能力を精緻に測定し、安全管理上の速度制限に活用できるとの見方を示した。一方で、外部研究者からはその手法に対する盲点の存在も指摘されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> モデルの危険能力を事後ベンチマークだけでなく基礎的な予測指標で監視する試みであり、今後の安全評価基準の議論に影響を与える。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#基盤</span>
+              <span class="badge-tag">#規約・安全</span>
               
-              <span class="badge-tag">#新機能</span>
+              <span class="badge-tag">#性能</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale" target="_blank" rel="noopener noreferrer" title="パイロットから本番へ: AWS Quick をエンタープライズ規模で展開するために必要なこと">
+              <a class="source-link" href="https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots" target="_blank" rel="noopener noreferrer" title="Can a word-guessing game keep AI under control?">
                 元記事を参照 ↗
               </a>
             </div>
@@ -228,24 +162,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AWS Quick for Industries、金融・エネルギー向けパッケージと自動車Clean Rooms連携を紹介<span class="date-pill">(12/28)</span></h3>
+            <h3 class="card-title">OpenAI、1兆ドル超規模のIPOに向けカスタムチップ販売など収益拡大策を計画か<span class="date-pill">(12/28)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> AWSは「AWS Quick for industries」の業種別展開として、金融サービス向けの約定後照合など4ユースケースやエネルギー向けの坑井レビュー・タービン故障優先順位付け手順を公開した。自動車業界向けにはAWS Clean Roomsを通じファーストパーティデータを手放さずメディア投資効果を測る構成を示した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 構築済みの業種別エージェントとClean Rooms等のデータ保護基盤を組み合わせることで、機密データを維持したまま業務特化AIの立ち上げを加速できる。</p>
+          <p class="field"><strong>概要:</strong> Financial Timesによると、翌年に想定される1兆ドル超規模のIPOを正当化するため投資家から大幅な収益拡大を求められているOpenAIが、カスタムチップの販売を含めた収益源の多角化を計画していると関係者が明かした。</p>
+          <p class="field"><strong>影響/ポイント:</strong> モデルAPIやサブスクリプションに加えて独自ハードウェアの外販へ踏み出せば、クラウドAI基盤の調達構造や価格競争に変化が生じる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#新機能</span>
+              <span class="badge-tag">#コスト</span>
               
               <span class="badge-tag">#基盤</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/accelerating-financial-services-workflows-with-aws-quick-for-industries" target="_blank" rel="noopener noreferrer" title="AWS Quick for Industries で金融サービスのワークフローを加速する">
+              <a class="source-link" href="https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&token=eb633f90-86cf-4368-ad49-0d7955a5122a&syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer" title="Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by selling custom chips (Financial Times) ">
                 元記事を参照 ↗
               </a>
             </div>
@@ -266,24 +200,28 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Mistral AI、11月の「Vibe」サンドボックスへの第三者不正アクセスによる情報露出リスクを通知<span class="date-pill">(12/28)</span></h3>
+            <h3 class="card-title">llama.cpp b13754〜b13760公開、MoEディスクキャッシュやPLaMo 2のNaN回避を実装<span class="date-pill">(12/29)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Mistral AIは2026年11月3〜4日に作成された一部の「Vibe」サンドボックスに対して正体不明の第三者によるアクセスがあり、ソースコードやファイル、セッション履歴が露出した可能性があると利用者に通知した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> クラウド上のAI開発サンドボックス環境にも侵入リスクが存在するため、機密ソースコードや認証情報の投入範囲とセッション管理を見直す必要がある。</p>
+          <p class="field"><strong>概要:</strong> b13754〜b13760ではMoEモデル向けのディスクベースホストキャッシュ（--moe-cache-host-mib）やCUDA量子化MoE MMQのパイプライン化が追加されたほか、PLaMo 2のMamba出力射影（ssm_out）における半精度・Q8_0時のNaN出力を回避するスケーリング処理やllama serveのサービス統合が実装された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> メモリ容量に制約のある環境でも大規模MoEや国産モデルPLaMo 2を安定してローカル推論できる実用性が一段と高まった。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 要配慮個人情報を含む薬歴や患者対応文書の処理をクラウドへ出さず、院内・店舗内の限られたGPU/メモリ環境で国産モデルを含めローカル実行する選択肢の安定化につながる。
+          </div>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#規約・安全</span>
+              <span class="badge-tag">#性能</span>
               
               <span class="badge-tag">#基盤</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says" target="_blank" rel="noopener noreferrer" title="Mistral tells users an unidentified third party accessed some Vibe sandboxes created on Nov. 3-4, potentially exposing source code, files, and session histories (Albertina Torsoli/Bloomberg) - Techmeme">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13760" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13760">
                 元記事を参照 ↗
               </a>
             </div>
@@ -299,24 +237,57 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">llama.cpp b13738〜b13742公開、SYCLでの融合プリフィル最適化や決定的行列積指定を実装<span class="date-pill">(12/28)</span></h3>
+            <h3 class="card-title">DeepSeek、最新AIモデルの学習にHuawei製チップを活用との報道<span class="date-pill">(12/28)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> llama.cppのb13738〜b13742が順次公開され、SYCLバックエンドでのgdn fused prefill最適化、oneDNN決定的行列積オプション（GGML_SYCL_DNN_DETERMINISTIC）の追加、奇数次元TIMESTEP_EMBEDDINGパディング修正が実装された。OpenCLでもAdrenoカーネル無効時のビルド修正が行われた。</p>
-          <p class="field"><strong>影響/ポイント:</strong> Intel GPU等におけるSYCL推論の高速化と演算再現性の確保が進み、ローカルLLM実行基盤の環境別互換性が高まっている。</p>
+          <p class="field"><strong>概要:</strong> PRESS Insiderは、DeepSeekが最新AIモデルの学習プロセスにHuawei製チップを投入したと報じた。米国の輸出規制環境下で中国国内の半導体スタックを活用したモデル開発が進んでいる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> オープンウェイト開発の主要プレイヤーが非Nvidia系チップでの大規模学習を実用化しつつあり、推論・学習基盤の供給多様化を注視する必要がある。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0UzMlIzRjY2Q0oxSU5Xby14ZENnblNQX2EtZ3E2WUhHVVRIdFp0a3lPcnd2TmhJODVPeVhCVXZwX0dnU3BFRWhzSWY1Yk9YeHQ0N1NWU1hFY0tBb00zSWhxNzlqeXh6V19pNDFJd2NibWVpTmpzcUNkV3RzSmc1cWxjLXE?oc=5" target="_blank" rel="noopener noreferrer" title="DeepSeek puts Huawei chips to work training its latest AI model - PRESS Insider">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">AIプラットフォーム利用ランキングで中国勢が35週連続首位、DeepSeekが過半を占める<span class="date-pill">(12/28)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> BigGo Financeが伝えたAIモデルプラットフォームの利用ランキングにおいて、中国勢モデルが35週連続で米国勢を上回り、DeepSeek単体でトークン処理量の過半数を獲得した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 開発者やサービス事業者の実利用において低コスト・高性能な中国系オープンモデルの存在感が極めて大きく、APIやローカル基盤選定でのベンチマーク対象となっている。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#性能</span>
               
-              <span class="badge-tag">#基盤</span>
+              <span class="badge-tag">#コスト</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13742" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13742">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9DNTlkeS1XUzd3UWMyM0NvX0xoampBWE0zb19vczZVdm9FR1dtbUQzWVRwNkw0eGRMZWpUOTljRmdMQ0JxaDRQamtHeTVpTHAyVEJYU0FkWnpnUVVqMmtCcm4xbnNRRnlOVUNEWnFHamRPRVQxdVE?oc=5" target="_blank" rel="noopener noreferrer" title="AI Model Platform Usage Rankings Released! Chinese Models Beat US for 35th Straight Week, DeepSeek Alone Takes Over Half of Token Volume - BigGo Finance">
                 元記事を参照 ↗
               </a>
             </div>
@@ -337,22 +308,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">WordPress向けMCPサーバーにStored XSS脆弱性（CVE-2026-159313）、2.0.10未満が影響<span class="date-pill">(12/25)</span></h3>
+            <h3 class="card-title">llm-d-routerに無制限バッファリングによるOOM・DoS脆弱性（CVE-2026-160128）<span class="date-pill">(12/26)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> AtlasAiDevのWordPress向けMCPサーバー「ai-workflow-automation-ai-agent-hub」において、Webページ生成時の入力値無害化不備によりStored XSSが可能となる脆弱性（CVE-2026-159313）が公開された。バージョン2.0.10未満が影響を受ける。</p>
-          <p class="field"><strong>影響/ポイント:</strong> CMS連携用のMCPサーバー経由で悪意あるスクリプトが混入・実行される恐れがあるため、利用中の場合は直ちにバージョン確認と2.0.10以降への更新が必要となる。</p>
+          <p class="field"><strong>概要:</strong> llm-d-router 0.4.0〜1.1.0のpd-sidecarにおいて、未認証の攻撃者がprompt_logprobs付きの長いプロンプトを送信すると無制限のプリフィル応答バッファリングにより数GBのメモリを消費し、PodのOOM強制終了とルーティング失敗を引き起こす脆弱性（CVE-2026-160128）が公開された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 分散LLM推論基盤でllm-d-routerを運用している場合は、悪意ある入力によるサービス停止を防ぐため直ちにバージョン確認と緩和策・修正版の適用確認が必要となる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
               
               <span class="badge-tag">#規約・安全</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-159313" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-159313">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-160128" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-160128">
                 元記事を参照 ↗
               </a>
             </div>
@@ -368,24 +341,28 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">デジタル庁、ガバメントAI「源内」のAIソブリンティ確保に向けた基盤モデル使用権購入を公募<span class="date-pill">(12/28)</span></h3>
+            <h3 class="card-title">医師の約3分の1が使うAI医療記録ツール、年3,044ドルの追加請求増や誤請求の懸念<span class="date-pill">(12/28)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> デジタル庁は12月28日、政府共通AI基盤「ガバメントAI 源内」におけるAIソブリンティ（主権）確保のための基盤モデル使用権の購入に係る公募公告および関連方針ページを掲載した。公的機関での自律的なAI運用に向けた調達手続きが進行している。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 国の公的AI基盤における主権確保と調達要件の具体化は、今後の自治体や規制産業向けソブリンAI導入基準の参考指標となる。</p>
+          <p class="field"><strong>概要:</strong> Washington Postによると、医師の約3分の1に普及したAI医療記録ツール（AI scribes）について、受けていない検査の請求など患者への予期せぬ高額請求事例が相次ぎ、研究では医師1人あたり年間3,044ドルの追加請求増との関連が報告された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 業務効率化を目的に導入される医療AI文書ツールであっても、生成結果の自動コード化や請求連動を人間が検証しない運用は金銭トラブルと信用低下を招く。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 調剤薬局で音声認識や生成AIによる薬歴・指導記録の自動作成を導入する際も、加算算定や記録内容の事実確認を薬剤師が必ず監査する運用ルールが不可欠となる。
+          </div>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#基盤</span>
-              
               <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#コスト</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.digital.go.jp/procurement/2f3eeaf7-51cf-4f80-923d-94a87536385e" target="_blank" rel="noopener noreferrer" title="公募公告：「ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入」を掲載しました">
+              <a class="source-link" href="https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk4MjYxMjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk5NjQzNTk5LCJpYXQiOjE3OTgyNjEyMDAsImp0aSI6ImU4NDc0ZDQyLTVhNTYtNDM4Zi04ODRlLTVkMmYwODU5ZDlhZCIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9oZWFsdGgvMjAyNi8xMi8yNi9ob3ctZG9jdG9ycy1haS1ub3RlLXRha2Vycy1jYW4tZ2VuZXJhdGUtc3VycHJpc2UtYmlsbHMtcGF0aWVudHMvIn0.ZVkKslam_mWTenXhLf-OzB4ufyhcf0at7in8fjxpBbs&itid=gfta" target="_blank" rel="noopener noreferrer" title="A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post) ">
                 元記事を参照 ↗
               </a>
             </div>
@@ -401,187 +378,55 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">シンガポール検察、Nvidia H800搭載サーバー576台不正移転の疑いでMegaspeedを正式起訴<span class="date-pill">(12/28)</span></h3>
+            <h3 class="card-title">AI悪用サイバー攻撃を受け中国金融機関が決済管理を厳格化、セキュリティ予算も最大15%増へ<span class="date-pill">(12/28)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> シンガポール当局は12月28日、旧Nvidia顧客のMegaspeedに対し、2024年にAperiaと共謀して1億6,184万ドル相当のNvidia H800搭載サーバー576台を不正移転したとして、資金洗浄対策法違反の2件の罪で正式起訴した。2027年2月22日に公判が予定されている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 輸出規制対象AIチップの迂回取引に対する刑事訴追が本格化しており、計算資源やハードウェア調達におけるサプライチェーン監査の重要性が増している。</p>
+          <p class="field"><strong>概要:</strong> AI支援サイバー攻撃の連続発生を受け、中国の銀行や企業は夜間取引制限の導入など直接決済システムの管理を強化しており、さらに国有大手銀行は2027年のサイバーセキュリティ予算を最大15%増額して暗号方式の刷新を進める計画と報じられた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIを悪用した攻撃の高度化・高速化に対し、検知だけでなく夜間取引制限などの運用制御と暗号更新を含む多層的な投資が不可欠になっている。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#規約・安全</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html" target="_blank" rel="noopener noreferrer" title="Singapore accuses Megaspeed of conspiring with Aperia in 2024 to transfer 576 Nvidia H800-equipped servers worth $161.84M that Aperia later sold to Superphi (Shikhar Gupta/CNBC) - Techmeme">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">トランプ米大統領、新たなAIチップ輸出規制法案を巡り台湾有事リスクに警告<span class="date-pill">(12/28)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> トランプ米大統領側からのメッセージとして、議会で進む新たなAIチップ輸出管理法案が成立すれば台湾への攻撃が不可避になり、文字通り第三次世界大戦になりかねないと共和党議員らに警告したことが報じられた。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 米政権と議会の間でも半導体輸出規制の強硬策を巡る路線対立が表面化しており、AIインフラの供給網を巡る地政学的な不透明感が続いている。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable" target="_blank" rel="noopener noreferrer" title="Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">政府職員向け「国会答弁作成支援AIアプリ」、2027年1月の通常国会で本格提供へ<span class="date-pill">(12/28)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> NTTドコモビジネスが開発に携わった政府職員向けの「国会答弁作成支援AIアプリ」が、2027年1月の通常国会に合わせて本格提供される。負担が掛かりがちな答弁案作成業務の省力化に向けた活用が始まる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 高い正確性と過去経緯の踏襲が求められる行政文書作成での本番運用は、規程準拠の業務文書生成における実践的な参考事例となる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html" target="_blank" rel="noopener noreferrer" title="“官僚の徹夜”はなくなるか？　政府職員が使う「国会答弁AI」の実力">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">日立製作所、Sakana AIとの提携でフィジカルAI・重要インフラの「停止リスク」に備えるセキュリティ戦略<span class="date-pill">(12/28)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> 日立製作所は工場や鉄道など重要インフラをAIで制御するフィジカルAI領域において、サイバー攻撃が情報漏えいにとどまらず設備停止に及ぶリスクに備え、Sakana AIとの提携を含むセキュリティ戦略を進めている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> AIが現場設備や物理システムを制御する領域では、可用性維持とサイバー攻撃による稼働停止への備えが導入時の必須要件となる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html" target="_blank" rel="noopener noreferrer" title="日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">電算、後納型ふるさと納税「あとふる」をMCP対応――外部AIアシスタントからの呼び出しに備え<span class="date-pill">(12/28)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> 後納型ふるさと納税サービス「あとふる」を手掛ける電算は、ユーザーがWebサイトを直接訪れない「サイト離れ」を見据え、外部のAIアシスタントから機能を呼び出せるMCP対応を実施した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> Webサイト経由のUIだけでなくMCPを通じてAIエージェントへ直接サービス機能を開放する対応が国内商取引基盤にも広がっている。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://kn.itmedia.co.jp/kn/article/2612/28/2000004433" target="_blank" rel="noopener noreferrer" title="ふるさと納税も「サイト離れ」に備える　電算がMCP対応を進めた理由">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">Timekettle、同時要約・AI議事録が追加料金なしのAI通訳イヤホン「W4 Plus」を国内発売<span class="date-pill">(12/28)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Timekettleは12月28日、AI通訳イヤホン「Timekettle W4 Plus」を価格67,999円で国内一般発売した。多言語通訳に加えて同時要約およびAI議事録機能を追加料金なしで利用できる。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 買い切り型ハードウェアでサブスクリプション費用なしに通訳と議事録要約を完結できる製品選択肢が国内で拡大している。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
               
               <span class="badge-tag">#コスト</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2168500.html" target="_blank" rel="noopener noreferrer" title="AI通訳イヤホン「W4 Plus」発売。同時要約・AI議事録が追加料金なし">
+              <a class="source-link" href="https://www.bloomberg.com/news/articles/2026-12-28/china-tightens-corporate-payment-controls-following-cyberattacks" target="_blank" rel="noopener noreferrer" title="Sources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions and more, after a wave of AI-aided cyberattacks (Bloomberg) ">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">中国全人代がAI法案を今週審議、階層型ガバナンスと安全義務違反時の責任を規定<span class="date-pill">(12/28)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 新華社報道を引用したThe Informationによると、中国の全国人民代表大会が今週中にAI法案を審議する予定であり、同法案にはリスクに応じた階層型AIガバナンスと安全義務を怠った場合の責任規定が盛り込まれている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 中国市場に関わるAIサービスやオープンモデルのコンプライアンス要件が法制化へ向かうため、グローバル展開企業のガバナンス対応に影響が及ぶ。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.theinformation.com/" target="_blank" rel="noopener noreferrer" title="Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations (Claudia Chong/The Information) ">
                 元記事を参照 ↗
               </a>
             </div>
@@ -597,24 +442,55 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">九州電力、1.6万人規模のMicrosoft 365運用管理を自動化し管理作業時間を月80時間から75％削減<span class="date-pill">(12/28)</span></h3>
+            <h3 class="card-title">学術出版大手Springer Nature、サイバー攻撃により出版システムをオフライン化<span class="date-pill">(12/28)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 九州電力は約1万6,000人が利用するMicrosoft 365（Teams・SharePoint等）の申請やアクセス権・台帳管理を自動化し、利用申請対応にかかる管理者の作業時間を月80時間から20時間へと75％削減した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 全社規模でクラウドやAI協働環境を運用する際は、利用申請や権限管理の運用自動化を併せて実装することでIT管理負荷を大幅に抑制できる。</p>
+          <p class="field"><strong>概要:</strong> 世界第2位の学術出版大手Springer Natureは、12月24日に発生したサイバーセキュリティ事案への対応として出版システムをオフライン化したと発表し、現時点で研究記録への影響を示す証拠はないと説明している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 医療・科学論文の流通インフラが長期停止リスクにさらされており、外部文献検索やRAGデータソースの可用性・復旧計画にも留意が必要となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack" target="_blank" rel="noopener noreferrer" title="Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's "no evidence that research records have been impacted" (Victoria Forster/Forbes) ">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">国内のプライベートでの生成AI有料版利用率は7.7%、20代男性は2割超に<span class="date-pill">(12/28)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> NTTドコモ モバイル社会研究所が全国15〜69歳を対象に実施した調査（2026年2月時点）で、プライベートにおいて生成AIの有料版を利用している人は全体の7.7%となり、20代男性では2割を超えたことが明らかになった。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 若年層を中心に個人での有料AI利用が定着しつつあり、企業・店舗側のツール導入においても従業員のITリテラシーやシャドーAI対策の前提が変化している。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#コスト</span>
               
-              <span class="badge-tag">#基盤</span>
-              
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html" target="_blank" rel="noopener noreferrer" title="九州電力、1.6万人が使うM365管理を自動化　作業時間を75％削減した手法は？">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2168577.html" target="_blank" rel="noopener noreferrer" title="プライベートで生成AIの有料版を使う人は全体の7.7％、男性20代では2割超 NTTドコモ モバイル社会研究所調査">
                 元記事を参照 ↗
               </a>
             </div>
@@ -630,77 +506,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">キリンビール、商談中にAIが購買データを即時分析する仕組みを導入し“SQL頼み”から転換<span class="date-pill">(12/28)</span></h3>
+            <h3 class="card-title">元AMD幹部が設立した新興AI企業、日本向け「ソブリンAI」戦略を展開<span class="date-pill">(12/28)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> キリンビールは専門担当者へのSQL分析依頼に依存していた従来の購買データ分析を改め、営業現場が商談中にAIを用いて即時分析・回答を得られる仕組みへ転換した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 専門アナリストを介さずに現場担当者が対話で即座にデータ照会できる仕組みは、対顧客提案の俊敏性とデータ活用率を引き上げる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://kn.itmedia.co.jp/kn/article/2612/28/2000004434" target="_blank" rel="noopener noreferrer" title="キリンビール、“SQL頼み”の購買分析を転換　商談中にAIが答える仕組みへ">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">YouGov世論調査、欧米でAIへの懐疑論が根強く英国71％・仏49％が「規制不十分」と回答<span class="date-pill">(12/28)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> YouGovの世論調査により、西欧諸国や米国ではAIに対する懐疑的な見方が支配的であり、英国の71％・フランスの49％がAI企業に対する規制が少なすぎると回答していることが明らかになった。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 一般社会のAIに対する警戒感と規制強化要求の高さは、今後の各国でのAI法制化や企業の説明責任強化の圧力として作用する。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds" target="_blank" rel="noopener noreferrer" title="YouGov poll: Western Europeans and Americans are overwhelmingly skeptical of AI; 49% in France and 71% in the UK say AI companies face too little regulation (Jon Henley/The Guardian) - Techmeme">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">中国、過去5年で文系中心に1万2,000超の大学学位を廃止し2026年に15のAI・技術専攻を新設<span class="date-pill">(12/28)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> 中国では過去5年間で人文・芸術系を中心に1万2,000以上の大学学位プログラムが廃止された一方、2026年には15の新たなAIおよび技術系専攻が承認され、国家主導で高等教育の理工・AIシフトが進められている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 国家レベルでの大規模なAI人材育成への資源集中は、中長期的な技術開発競争力と専門人材供給のバランスに影響を与える。</p>
+          <p class="field"><strong>概要:</strong> AMDの元幹部デビット・ベネットCEOが立ち上げたAI新興企業が、日本が主権を持つソブリンAIの実現を目指して国内展開を進めていることがITmediaの取材で報じられた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 国内のデータ・計算基盤主権を重視する官公庁やインフラ領域において、外資クラウド一辺倒ではない調達オプションの広がりを示す動きとなっている。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -709,7 +521,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.cnn.com/2026/12/26/china/ai-killing-arts-degrees-china-intl-hnk" target="_blank" rel="noopener noreferrer" title="How China is remaking universities for tech, axing 12,000+ degrees in five years, mostly in arts and humanities, and approving 15 new AI and tech majors in 2026 (Sylvie Zhuang/CNN) - Techmeme">
+              <a class="source-link" href="https://www.itmedia.co.jp/business/articles/2612/28/news026.html" target="_blank" rel="noopener noreferrer" title="日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃　“主権AI”どう実現する？">
                 元記事を参照 ↗
               </a>
             </div>
@@ -721,7 +533,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-28 15:01 JST</span>
+      <span>最終ビルド: 2026-12-29 06:01 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>
