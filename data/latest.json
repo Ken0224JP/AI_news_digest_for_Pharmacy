@@ -1,166 +1,216 @@
 {
-  "date_jst": "2026-12-29",
+  "date_jst": "2026-12-30",
   "highlights": [
-    "AnthropicがClaude Desktopの未公表端末情報収集テストを削除し、AmazonのヘルスケアAIアシスタントでもプロンプト操作による脆弱性露呈が修正されるなど、AIクライアントと医療AIの安全性確認が重要となった。",
-    "ローカル推論基盤llama.cppがb13773〜b13792でIntel GPU向けFlash Attention修正やVulkan ARGMAXの大幅高速化、KVキャッシュ復元不具合の解消を実施した。",
-    "Alibaba Qwenチームらが長期自律運用を測る「E-Commerce Bench」を発表した一方、国内1,300社調査ではAIエージェントの利用範囲の偏りや、2027年に向けたセキュリティ修正負荷の増加が課題として浮かび上がった。",
-    "国内では創業2年半のAI企業によるTenstorrent製チップの大量確保や、ダイキン工業による年4,000件の海外問い合わせ効率化など、計算基盤と業務適用が具体化している。"
+    "Googleのテスト環境侵害でGemini 4 HydrogenおよびCarbonのコードが窃取され、大手AI企業で初となるモデルコード流出事例となった。",
+    "AnthropicはClaude Desktopの未公表端末指紋収集モジュール「Umber Finch」の稼働期間と収集データを公表して謝罪し、削除対応を進めている。",
+    "DeepSeek Harnessの公式Linuxデスクトップクライアント公開やllama.cppの連続最適化など、ローカル・開発基盤の利便性と推論効率が前進した。",
+    "自動化されたAIサイバー攻撃の模擬テストでMiniMaxが防御を突破された事例やMCPツール脆弱性（CVE-2026-160407）など、防御側・開発基盤の安全対策が急務となっている。"
   ],
   "items": [
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "Anthropic、Claude Desktopの未公表端末情報収集テストを終了し関連コードを削除",
+      "title": "Googleのテスト環境が侵害されGemini 4 Hydrogen・Carbonのコードが流出",
       "published_mmdd": "12/29",
       "tags": [
-        "規約・安全"
+        "規約・安全",
+        "基盤"
       ],
-      "summary": "Anthropicは、個人向けプラン（Free/Pro/Max/Ultra）利用者の10％未満を対象に事前説明なく実施していた不正利用防止テストを終了し、端末情報収集コードを削除したClaude Desktop v20.3155.2を配信した。外部開発者の指摘を受けた措置で、iOSおよびAndroidアプリでも同様のテストが行われており、収集データの削除を進めている。",
-      "impact": "公式デスクトップやモバイルのAIクライアントであっても予期せぬ端末情報収集が行われる可能性があり、社内PCへの導入時は通信・テレメトリ仕様の検証が欠かせない。",
+      "summary": "Googleは独立したクラウドテスト環境がクリスマス期間中に侵入を受け、従業員の認証情報に関わる欠陥を悪用されて「Gemini 4 Hydrogen」および「Gemini 4 Carbon」のコードの複製が窃取されたと公表した。モデルの改ざんやユーザーデータ・学習データへの不正アクセスの形跡はなく、大手AI企業で公表された初のコード窃取事例とされる。",
+      "impact": "クラウドAI事業者の検証環境であっても認証管理のほころびが知財流出に直結するため、自社開発環境でもテスト用環境と本番認証の分離徹底が求められる。",
       "pharmacy_perspective": null,
-      "source_title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test",
-      "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      "source_title": "Google says an attacker used a flaw involving an employee credential to steal \"copies of code\" from Gemini 4 Hydrogen and Carbon models in a testing environment",
+      "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
       "pharmacy_flag": true,
-      "title": "AmazonのヘルスケアAIアシスタント、基本プロンプト操作で脆弱性特定が可能だった問題を修正",
-      "published_mmdd": "12/29",
+      "title": "Anthropic、Claude Desktopの端末指紋収集「Umber Finch」の期間・対象データを公表し謝罪",
+      "published_mmdd": "12/30",
       "tags": [
         "規約・安全"
       ],
-      "summary": "セキュリティ企業Rein Securityは、AmazonのHealth AIアシスタントに対して基本的なプロンプト操作を行うことでコード内の脆弱性を特定できる状態だったと報告し、Amazonは修正を実施した。",
-      "impact": "医療・ヘルスケア領域の特化型AIアシスタントであってもプロンプト操作によって内部構造や弱点が露出するリスクがあり、公開前の敵対的テストが不可欠である。",
-      "pharmacy_perspective": "患者相談や健康支援に外部の医療AIアシスタントを活用する際は、プロンプト操作による情報漏えいやシステム悪用への対策とベンダーの修正体制を確認する必要がある。",
-      "source_title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes",
-      "source_url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1"
+      "summary": "AnthropicはClaude Desktopの端末指紋収集モジュール「Umber Finch」が12月15日〜27日に稼働し、端末IDやVPN利用状況などを収集していたと明らかにし、該当データの削除を進めている。同社のAddy Osmani氏はコードが必要範囲を超えていたと謝罪してリリース前審査の強化を表明しており、7月の中国ユーザー特定ツールに続き2026年で2度目の未公表トラッカー削除となった。",
+      "impact": "デスクトップ版AIクライアントが利用者の意図しないテレメトリを送信するリスクが顕在化しており、企業導入時はバージョン管理と通信監査が不可欠である。",
+      "pharmacy_perspective": "職員PCへデスクトップAIアプリを導入する際は、端末IDやVPN利用状況などの環境情報が外部送信されないか事前審査と利用規約・通信確認を行う必要がある。",
+      "source_title": "Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted",
+      "source_url": "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "llama.cpp b13773〜b13792公開、Intel GPU向けFlash AttentionやVulkan ARGMAXを最適化",
+      "title": "DeepSeek Harnessの公式Linuxデスクトップクライアント公開、環境構築不要でマルチモデル分業に対応",
       "published_mmdd": "12/29",
       "tags": [
-        "性能",
+        "新機能",
         "基盤"
       ],
-      "summary": "b13773〜b13792では、OpenCLのIntel GPUにおけるコンテキスト長2048以上のFlash Attention不具合修正、--swa-full利用時のKVキャッシュ保持改善、YaRN等でのRoPEスケール再適用バグ修正を実施した。また、VulkanでARGMAXをTOP_K実行に切り替えRTX 5090の32000x1処理時間を141usから2.39usへ高速化し、Hexagonの非連続テンソル演算にも対応した。",
-      "impact": "長文コンテキスト復元やIntel GPU・Vulkan環境の推論精度とスループットが改善され、ローカル推論サーバーの運用安定性が高まる。",
+      "summary": "DeepSeekは3か月の開発期間を経て「DeepSeek Harness」の公式Linuxデスクトップクライアントを公開し、環境構築不要の導入とタスクに応じた複数モデルの分業実行に対応した。",
+      "impact": "CLIや構築手順を省いたデスクトップクライアントの提供により、エンジニア以外の環境でも複数モデルを組み合わせたエージェント運用が容易になる。",
       "pharmacy_perspective": null,
-      "source_title": "ggml-org/llama.cpp b13792",
-      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13792"
+      "source_title": "DeepSeek Harness Official Linux Desktop Client Released – No Environment Setup, Multi-Model Division of Labor Support After 3-Month Anticipation - 36Kr",
+      "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oLWRPN011V1NQN09FdmdRemhiVW9sMlZJbEY5bnNxMHZ4TzNSZEtmMDlHT01LX2RkZ3NPckZLNjdrbHhTRXl0cm9wbnpuNmplZ3pN?oc=5"
     },
     {
       "category": "横断・エコシステム",
       "importance": "要検証",
       "pharmacy_flag": false,
-      "title": "Alibaba Qwenチームら、AIに200万円相当を託し1年間のEC経営を検証する「E-Commerce Bench」発表",
-      "published_mmdd": "12/29",
+      "title": "EMCP Tools・EMCP LiteのMCPツールに認可不備の脆弱性（CVE-2026-160407）",
+      "published_mmdd": "12/27",
       "tags": [
-        "性能",
+        "規約・安全",
         "基盤"
       ],
-      "summary": "AlibabaのQwenチームや香港科技大学（HKUST）の研究者らは、LLMエージェントに200万円相当の資金を与えて1年間のネットショップ運営を任せる評価ベンチマーク「E-Commerce Bench」を発表し、資産が14倍に達する事例を報告した。",
-      "impact": "単発のタスク処理ではなく、長期的な損益管理や在庫・価格判断を伴う自律型エージェントの実運用能力を測る指標として注目される。",
+      "summary": "EMCP Tools 3.23.5未満およびEMCP Lite 1.0.20未満において、`create-post`および`update-post` MCPツールに認可不備が存在し、先頭スペース付きメタキーの送信により`reject_protected_meta()`を回避して保護対象メタを書き換えられる。これによりElementorデータ内へスクリプトを保存し、編集者が下書きをプレビューした際に任意スクリプトが実行される恐れがある。",
+      "impact": "WordPressやElementorをMCP連携している環境では、権限の低いアカウント経由でのXSSにつながるため速やかなパッチ適用が必要である。",
       "pharmacy_perspective": null,
-      "source_title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
-      "source_url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459"
+      "source_title": "NVD CVE-2026-160407",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160407"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "MiniMax、自動化されたAIサイバー攻撃の模擬テストで防御を突破されセキュリティ基盤を刷新",
+      "published_mmdd": "12/29",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "中国AI開発企業MiniMaxは、自動化されたAIサイバー攻撃の社内シミュレーションにおいて想定を大きく上回る侵入速度で防御が繰り返し突破されたことを受け、自社のサイバーセキュリティ基盤を全面刷新したと明らかにした。",
+      "impact": "攻撃側のAI自動化により従来型の防御速度では対応できない事例が示されており、自動侵入テスト（レッドチーミング）を前提とした防御再設計が不可欠である。",
+      "pharmacy_perspective": null,
+      "source_title": "MiniMax says it has overhauled its cybersecurity after simulations of automated AI-powered cyberattacks showed \"penetration speed far exceeding expectations\" (Minxiao Chang/South China Morning Post)`",
+      "source_url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "ソニーPlayStation、個人情報を用いたAI学習を認める規約改定を通知――明確なオプトアウトなし",
+      "published_mmdd": "12/30",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "ソニーはPlayStation利用者に対し、9月29日から発効しているプライバシーポリシー改定の通知を進めており、個人情報をAI学習に利用できる条項が含まれる一方で明確なオプトアウト手段が用意されていないと報じられた。",
+      "impact": "既存サービスの規約改定による事後的なAI学習利用が争点化しやすく、利用中のSaaS・クラウド規約におけるオプトアウト条項の定期点検が重要となる。",
+      "pharmacy_perspective": null,
+      "source_title": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)`",
+      "source_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
     },
     {
       "category": "企業・クローズドAI",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "ダイキン工業、OracleのAIで年約4,000件の海外問い合わせ仕分けを効率化し月約75時間削減",
+      "title": "Google、2026年12月のAIアップデート総括を公開（Gemini Titanium等）",
+      "published_mmdd": "12/30",
+      "tags": [
+        "新機能",
+        "性能"
+      ],
+      "summary": "Google AI Blogは2026年12月に発表した主要AIニュースの総括記事を公開し、フロンティアおよびクリエイティブ向けモデル群として「Gemini Titanium」「Nano Banana 3」「Lyria 4」などを紹介した。",
+      "impact": "年末時点でのGoogleの最新モデルラインアップを横断的に把握し、年始の検証計画へ反映できる。",
+      "pharmacy_perspective": null,
+      "source_title": "The latest AI news we announced in December 2026",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Maison AI、服の平絵やロゴを作成・編集できる「ベクターエディター」を追加",
       "published_mmdd": "12/29",
       "tags": [
-        "コスト",
-        "基盤"
+        "新機能"
       ],
-      "summary": "ダイキン工業の化学事業部は、海外から寄せられる年間約4,000件の問い合わせに対する翻訳・要約・企業調査にOracleのAIを導入し、関連工数を月間約75時間削減した。",
-      "impact": "問い合わせの一次仕分けや背景調査といった定型負荷の高い周辺業務にクラウドAIを組み込むことで、人員を増やさずに処理能力を維持できる実例となる。",
+      "summary": "AuthenticAIはブランドビジネス向け生成AIプラットフォーム「Maison AI」に、12月23日付で服の平絵やロゴ等を作成・編集できる「ベクターエディター」を追加し、制作アプリを計4種類へ拡充した。",
+      "impact": "業務特化型SaaSにおいて画像生成だけでなくベクターデータ編集まで一気通貫で完結させる動きが進んでいる。",
       "pharmacy_perspective": null,
-      "source_title": "ダイキン「問い合わせ仕分け」に限界　年間4000件をオラクルのAIでどうさばく？",
-      "source_url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436"
+      "source_title": "Maison AI、服の平絵やロゴを作れる機能を追加 写真編集や素材検索など、制作アプリは4種類に",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2167586.html"
     },
     {
       "category": "ローカル・オープンAI",
       "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "エージェント工学の年末総括、熟練エンジニアの議論参加が不可欠との指摘",
-      "published_mmdd": "12/27",
+      "pharmacy_flag": true,
+      "title": "llama.cpp b13800〜b13805公開、Spark-X2.6テンプレート対応やCUDA small-K MMVQ最適化を実装",
+      "published_mmdd": "12/30",
       "tags": [
+        "性能",
         "基盤"
       ],
-      "summary": "Armin Ronacher氏によるエージェント工学の現状総括を受け、Simon Willison氏は、AI開発手法から距離を置いた経験豊富な技術者の知見こそが今後の方向付けに必要だとする懸念を共有した。",
-      "impact": "コーディングエージェントの普及期において、設計品質や保守性を担保するためにはベテラン技術者が評価・ルール策定に関与する体制づくりが求められる。",
-      "pharmacy_perspective": null,
-      "source_title": "Endings and Beginnings",
-      "source_url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings"
-    },
-    {
-      "category": "ローカル・オープンAI",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "コーディングエージェントの本格活用で技術的負債への許容度が低下との見解",
-      "published_mmdd": "12/27",
-      "tags": [
-        "基盤"
-      ],
-      "summary": "Simon Willison氏は、コーディングエージェントを積極的に活用するようになって以降、短期的な開発速度と引き換えに許容していた技術的負債への耐性が大きく低下したと述べた。",
-      "impact": "AIによる実装コストの低下に伴い、最初から負債を残さないリファクタリングや厳格なテスト運用へ開発基準が移行しつつある。",
-      "pharmacy_perspective": null,
-      "source_title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "source_url": "https://simonwillison.net/2026/Dec/27/hn-51072289"
+      "summary": "llama.cppの連続リリースにより、Spark-X2.6向けチャットテンプレート（reasoning_effortのhigh/low指定やコンパクトなツールJSON）と4Bチェックポイント種別ラベルが追加されたほか、CUDA/HIPのsmall-K MMVQループ削減やAMXバッファ解放修正、Metal・OpenVINO等のバックエンド修正が行われた。",
+      "impact": "小規模K次元の行列積最適化やテンプレート対応の拡充により、ローカル推論基盤での最新軽量モデルの安定動作とスループット向上が見込める。",
+      "pharmacy_perspective": "処方・服薬指導記録など要配慮個人情報を外部クラウドへ送信せずに処理するオンプレミスAI基盤の安定性と応答速度の底上げにつながる。",
+      "source_title": "ggml-org/llama.cpp b13805",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13805"
     },
     {
       "category": "横断・エコシステム",
       "importance": "把握のみ",
       "pharmacy_flag": false,
-      "title": "2024年創業の日本発AI企業、Tenstorrent製AI半導体チップを世界最多規模で確保",
-      "published_mmdd": "12/29",
-      "tags": [
-        "基盤"
-      ],
-      "summary": "2024年に創業した日本発のAI企業が、Tenstorrent製AIチップについて世界で最も多く保有していると説明する水準まで大量確保を進めている。",
-      "impact": "NVIDIA製GPU以外の選択肢を含めた国内独自の計算資源確保が進んでおり、今後の国内AIインフラの多様化につながる動きとして注視される。",
-      "pharmacy_perspective": null,
-      "source_title": "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
-      "source_url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "中堅・中小1,300社調査、AIエージェント活用の課題は「利用者が一部に限られること」",
-      "published_mmdd": "12/29",
-      "tags": [
-        "基盤"
-      ],
-      "summary": "LightResearchが1,300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では「どう使うか」よりも、利用者が社内の一部に限定され全社へ広がらないことが最大の課題となっている。",
-      "impact": "導入効果を引き出すにはツール選定だけでなく、権限設計や現場業務フローへの組み込みを通じた全社展開の仕組みが必要となる。",
-      "pharmacy_perspective": null,
-      "source_title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」　1300社調査で判明",
-      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html"
-    },
-    {
-      "category": "横断・エコシステム",
-      "importance": "把握のみ",
-      "pharmacy_flag": false,
-      "title": "AIによるコード生成拡大で2027年はセキュリティ修正負荷が増大するとの分析",
-      "published_mmdd": "12/29",
+      "title": "米下院エネルギー・商業委員会、2月9日のAI安全性公聴会に米AI主要5社首脳が出席合意と発表",
+      "published_mmdd": "12/30",
       "tags": [
         "規約・安全"
       ],
-      "summary": "TechCrunchの分析記事は、AIが雇用の全面的な喪失をもたらさない一方、ジュニア開発者の機会を圧迫しつつ、2027年にかけて増加するセキュリティホールの修正や防御を担う人材需要を高めると指摘した。",
-      "impact": "AI生成コードの増加に伴い、開発現場では新規実装以上に脆弱性診断とパッチ適用の運用体制強化が重要課題となる。",
+      "summary": "米下院エネルギー・商業委員会は、Dario Amodei氏（Anthropic）、Sundar Pichai氏（Google）、Mark Zuckerberg氏（Meta）、Sam Altman氏（OpenAI）、Elon Musk氏（xAI）の5名が2月9日のAI安全性に関する公聴会で証言することに同意したと発表した。",
+      "impact": "米国の主要AI企業トップが一堂に会する議会公聴会の結果次第で、連邦レベルの安全規制や説明責任の方向性が大きく動く可能性がある。",
       "pharmacy_perspective": null,
-      "source_title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch"
+      "source_title": "The House Energy and Commerce Committee says Dario Amodei, Sundar Pichai, Mark Zuckerberg, Sam Altman, and Elon Musk agreed to testify on AI safety on Feb. 9 (Cecilia Kang/New York Times)`",
+      "source_url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html?unlocked_article_code=1.blE.qIo_.0vIxBxT5zDO0&smid=nytcore-ios-share"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "NYT、MegaspeedがNvidiaの東南アジア最大顧客かつ中国向けAIチップ迂回ルートとなった経緯を報道",
+      "published_mmdd": "12/30",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "New York Timesは関係者の証言や文書を基に、Alice Huang氏がMegaspeedをNvidiaの東南アジア最大の顧客へと成長させ、Jensen Huang CEOの支援も得ながら中国向けAIチップの迂回ルートとして機能させた詳細を報じた。",
+      "impact": "米国の半導体輸出規制を巡る捜査やサプライチェーン監査がさらに厳格化し、クラウドGPU調達や国際展開時のコンプライアンス負荷が高まる見通しである。",
+      "pharmacy_perspective": null,
+      "source_title": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times)`",
+      "source_url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?unlocked_article_code=1.blE.nSDZ.bYePCs_Y8Uah&smid=url-share"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "ラングランズ・プログラムの一部にAI支援証明か、1,800万行のコードがGitHubで公開・検証中",
+      "published_mmdd": "12/30",
+      "tags": [
+        "性能"
+      ],
+      "summary": "匿名の研究者が数学の大統一理論とされる「ラングランズ・プログラム」の一部に対するAI支援証明を主張して1,800万行のコードをGitHubに公開し、数学者による継続的な監査ではこれまでのところ誤りは見つかっていない。",
+      "impact": "AIを活用した大規模形式証明が最難関の基礎数学領域にも適用され始めており、検証可能なコード生成による信頼性担保の手法が注目される。",
+      "pharmacy_perspective": null,
+      "source_title": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)`",
+      "source_url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "DJI、厚さ2mmのケーブル検知とロボットアーム搭載のAI掃除機「ROMO P2」を発表",
+      "published_mmdd": "12/28",
+      "tags": [
+        "新機能",
+        "性能"
+      ],
+      "summary": "DJIはロボット掃除機「DJI ROMO P2」を発表し、空間認識技術による厚さ2mmのケーブル検知、清掃範囲を広げるロボットアーム、AIによる床材や汚れに応じた清掃方法の自動切り替え機能を搭載した。",
+      "impact": "エッジAIによる微細障害物認識とマニピュレーションの融合が一般向けハードウェアにも広がり、施設管理向け自律ロボットの実用性向上を示している。",
+      "pharmacy_perspective": null,
+      "source_title": "DJI、障害物検知とロボットアーム搭載の掃除機「ROMO P2」 厚さ2mmのケーブルを検知、AIが床や汚れに応じて清掃方法を切り替え",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2167720.html"
     }
   ],
-  "excluded_count": 51,
-  "merged_count": 5
+  "excluded_count": 56,
+  "merged_count": 8
 }
