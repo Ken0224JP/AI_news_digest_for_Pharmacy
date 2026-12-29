@@ -1,15 +1,159 @@
 {
-  "fetched_at_jst": "2026-12-29T06:00:17.707905+09:00",
+  "fetched_at_jst": "2026-12-29T15:00:32.605529+09:00",
   "lookback_hours": 72,
-  "count": 65,
+  "count": 66,
   "items": [
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A (Kane Wu/Reuters)",
+      "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29",
+      "published_jst": "2026-12-29T12:45:01+09:00",
+      "summary": "Kane Wu / Reuters : Robbyant, a Chinese AI company specializing in humanoid robotics that was founded by Ant Group in 2024, says it has raised an ~$840M Series A — Chinese AI company RobbyAnt, founded by fintech Ant Group, said on Tuesday it raised 6 billion yuan ($840 million) in a Series A financing."
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "Maison AI、服の平絵やロゴを作れる機能を追加 写真編集や素材検索など、制作アプリは4種類に",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2167586.html",
+      "published_jst": "2026-12-29T12:00:00+09:00",
+      "summary": "AuthenticAIは12月23日、ブランドビジネス向けの生成AIプラットフォーム「Maison AI」に、服の平絵やロゴなどを作成・編集できる「ベクターエディター」を追加したと発表した。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459",
+      "published_jst": "2026-12-29T12:00:00+09:00",
+      "summary": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "「Claude」アプリに未公表の端末情報収集モジュール　Anthropicが削除・経緯説明",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472",
+      "published_jst": "2026-12-29T11:54:02+09:00",
+      "summary": "Anthropicは、「Claude」デスクトップアプリで事前説明なしに端末情報を収集する不正利用防止テストを終了し、関連コードを削除したバージョン20.3155.2を配信した。外部開発者の指摘を受けた措置で、対象は個人向けプラン利用者の10％未満だった。同社はコードが必要範囲を超えていたと認め、収集データの削除を進めている。"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "AI店員に一杯おごったら？ 飲んだ杯数で「酔い声」に変化 AIコンカフェ「Liminal」、3杯で何でも表彰・5杯でゲーム口調に",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2167209.html",
+      "published_jst": "2026-12-29T11:00:00+09:00",
+      "summary": "個人開発者が運営するAIコンカフェアプリ「Liminal（リミナル）」のWeb版では、2027年1月17日まで、キャストの返事を音声で聞ける機能を無料で試せる。12月15日に公開された「キャストに一杯出す」機能と組み合わせると、飲んだ杯数に応じて、返事の内容だけでなく声の調子まで変わる。"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test (Claude Support)",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "published_jst": "2026-12-29T10:41:52+09:00",
+      "summary": "Claude Support : Anthropic removes a Claude Desktop “fraud prevention” test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test — We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts."
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "実家への手土産ビール、AIが勧めるのは？GPTとGeminiでは答えが違う StoryHub、AIの回答2,238件を分析したレポートを公開",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2166869.html",
+      "published_jst": "2026-12-29T10:00:00+09:00",
+      "summary": "StoryHubは、AI SEOツール「StoryHubインサイト」を使い、ビール選びをめぐる相談シーンでGPTとGeminiがどのような回答を返すかを調べた「StoryHubインサイト カテゴリーレポート No.3」を公開した。"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
+      "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1",
+      "published_jst": "2026-12-29T09:50:32+09:00",
+      "summary": "Financial Times : Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes — Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers"
+    },
     {
       "source": "llama.cpp Releases",
       "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13760",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13760",
-      "published_jst": "2026-12-29T05:46:08+09:00",
-      "summary": "CUDA: pipeline quantized MoE MMQ (#34310) * CUDA: pipeline quantized MoE MMQ Signed-off-by: ynankani * Address review comments Signed-off-by: ynankani * Move the tile layout to a separate PR Signed-off-by: ynankani * Address review comments Signed-off-by: ynankani * rebase Signed-off-by: ynankani --------- Signed-off-by: ynankani **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13760/llama-b13760-bin-macos-"
+      "title": "ggml-org/llama.cpp b13792",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13792",
+      "published_jst": "2026-12-29T09:07:23+09:00",
+      "summary": "opencl : fix flash attention on Intel GPUs with a context of 2048 or more (#36129) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-xcframework.zip) **Linux:** - "
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13791",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13791",
+      "published_jst": "2026-12-29T08:52:06+09:00",
+      "summary": "kv-cache : keep all SWA cells with --swa-full for slot save/restore (#34469) With --swa-full the SWA cache is full-size, but find_slot still recycles cells outside the window and state_write skips them, so a restored slot that diverges deeper than the window is fully re-processed. Add swa_keep_all, set by llama_kv_cache_iswa when swa_full is on, and check it in both recycling paths of find_slot and in state_write. The attention mask is unchanged. Add a server test: with --swa-full and a 64-token"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13789",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13789",
+      "published_jst": "2026-12-29T08:31:17+09:00",
+      "summary": "llama : do not re-apply the RoPE magnitude factor on K-shift (#36012) The cached K already carries attn_factor (and the YaRN mscale) from its first RoPE. build_rope_shift passed the same attn_factor/ext_factor again, so every shift scaled the kept keys once more (mscale^(N+1) after N shifts). Pass a factor that makes the shift a pure rotation instead. The --kv-shift test now also runs with YaRN and sets rope.scaling.attn_factor, which fails 242/246 cases without the fix. Fixes #35930 Assisted-by"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+      "published_jst": "2026-12-29T08:00:00+09:00",
+      "summary": "2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界で最も持っている」と説明するほどだ。なぜ、これだけ多くのチップを入手できたのか。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "2026年、読者が気になったのはAIの「効果」と「置き場所」　ITmedia AI＋のヒット記事で振り返る",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/29/2000004430",
+      "published_jst": "2026-12-29T08:00:00+09:00",
+      "summary": "ITmedia AI＋で2026年に最も読まれた独自コンテンツは、セブンイレブンのAI生成掲示物を巡る記事だった。年間ランキングの上位50本からは、AIの「効果」と「置き場所」への関心が浮かび上がる。ヒット記事で1年を振り返る。"
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」　1300社調査で判明",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+      "published_jst": "2026-12-29T08:00:00+09:00",
+      "summary": "LightResearchが1300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では、活用方法が分からないことよりも、利用者が一部に限られることが課題になっている。利用が全社に広がらない原因はどこにあるのか。"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13774",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13774",
+      "published_jst": "2026-12-29T07:59:15+09:00",
+      "summary": "hexagon: support permuted src0/dst in binary ops (#35758) * hexagon: support permuted src0/dst in binary ops * opencl : use the general kernel for a non-contiguous src0 in mul/sub/div * tests : derive the in-place op in test_bin_perm0 and add more permuted cases * hex-kparams: fix dim2 contiguity check in binary op solver * hex-fusion: reject permuted and mismatched-layout tensors in op fusion --------- Co-authored-by: Todor Boinovski **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Ap"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13773",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13773",
+      "published_jst": "2026-12-29T07:36:04+09:00",
+      "summary": "vulkan: run ARGMAX as TOP_K with k = 1 (#35992) * vulkan: run ARGMAX as TOP_K with k = 1 when there are few rows The argmax shader uses one workgroup per row, so a few long rows leave most of the GPU idle. The TOP_K tournament spreads each row over many workgroups. Use it when there are at most as many rows as shader cores. test-backend-ops perf -o ARGMAX, us: | size | RTX 5090 | RTX 4070 | | 1024x10 | 5.61 -> 1.52 | 2.41 -> 1.68 | | 32000x1 | 141 -> 2.39 | 31.8 -> 2.76 | | 200000x1 | 877 -> 2.9"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "published_jst": "2026-12-29T07:30:28+09:00",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+    },
+    {
+      "source": "ITmedia AI+",
+      "category_hint": "横断・エコシステム",
+      "title": "ダイキン「問い合わせ仕分け」に限界　年間4000件をオラクルのAIでどうさばく？",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436",
+      "published_jst": "2026-12-29T07:00:00+09:00",
+      "summary": "ダイキン工業の化学事業部には、海外から年間約4000件の問い合わせが寄せられる。翻訳や要約、企業調査にかかる作業をAIで効率化し、関連工数を月間約75時間削減した。"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "published_jst": "2026-12-29T06:27:00+09:00",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
     },
     {
       "source": "TechCrunch AI",
@@ -28,44 +172,12 @@
       "summary": "Zac Hall / 9to5Mac : OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode — OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your iPhone …"
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13759",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13759",
-      "published_jst": "2026-12-29T01:03:08+09:00",
-      "summary": "app: run llama serve without a model as the service (#35585) * app: run llama serve without a model as the service llama serve without a model, with --models-preset or with -hf naming a preset repo ran a separate foreground router, which llama service and llama serve -hf could not see and which kept the port from them. It now runs the service in the foreground, like llama service run, so llama serve -hf from another terminal loads its model into it. * tests: keep only the service check for llama"
-    },
-    {
       "source": "Google AI Blog",
       "category_hint": "企業・クローズドAI",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
       "published_jst": "2026-12-29T01:00:00+09:00",
       "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13758",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13758",
-      "published_jst": "2026-12-29T00:04:56+09:00",
-      "summary": "llama_moe_cache: add disk-backed host cache (#33248) * llama: add llama_file::read_at * llama: add infrastructure for file-backed moe cache * llama: add disk-backed host cache for moe * llama: add moe-cache-host-mib parameter and docs * llama: preserve expert placement with disk-backed moe cache * llama: abort on moe host cache read failure * llama: fill moe host cache through direct io * llama: optimize moe host cache fills * llama: fix moe cache edge cases * llama: fill the moe host cache from"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13755",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13755",
-      "published_jst": "2026-12-28T23:35:56+09:00",
-      "summary": "model : scale the input of ssm_out in plamo2 (#35798) * model : scale the input of ssm_out in plamo2 The input of the Mamba output projection of PLaMo 2 grows past 1e10, which the matmul cannot take as a half float: with F16 or quantized ssm_out weights the output is NaN on CUDA, and with Q8_0 on the CPU too. The projection is linear, so divide each token by its mean magnitude before it and multiply the result back. Assisted-by: Claude * model : keep the ssm_out scale of plamo2 at 1 or above A t"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13754",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13754",
-      "published_jst": "2026-12-28T23:20:01+09:00",
-      "summary": "CUDA: refactor MMVQ kernel configuration (#36068) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13754/llama-b13754-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13754/llama-b13754-xcframework.zip) **Linux:** - [Ubuntu "
     },
     {
       "source": "Techmeme (AI厳選)",
@@ -108,44 +220,12 @@
       "summary": "Victoria Forster / Forbes : Springer Nature takes publishing systems offline over a Dec. 24 cybersecurity incident and says there's “no evidence that research records have been impacted” — This voice experience is generated by AI. Learn more. … The world's second largest scientific research publisher …"
     },
     {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations (Claudia Chong/The Information)",
-      "url": "https://www.theinformation.com/",
-      "published_jst": "2026-12-28T20:15:01+09:00",
-      "summary": "Claudia Chong / The Information : Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations — China's National People's Congress, the rubber-stamp legistlature, will review a draft artificial intelligence law this week …"
-    },
-    {
       "source": "インプレス AI Watch",
       "category_hint": "横断・エコシステム",
       "title": "DJI、障害物検知とロボットアーム搭載の掃除機「ROMO P2」 厚さ2mmのケーブルを検知、AIが床や汚れに応じて清掃方法を切り替え",
       "url": "https://ai.watch.impress.co.jp/docs/news/2167720.html",
       "published_jst": "2026-12-28T20:00:00+09:00",
       "summary": "DJIは、ロボット掃除機「DJI ROMO P2」を発表した。初代モデルで培った空間認識技術やスマートホーム向けの技術を生かし、障害物検知や清掃範囲を広げるロボットアーム、AIによる清掃方法の切り替え機能などを搭載する。"
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "Sources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions and more, after a wave of AI-aided cyberattacks (Bloomberg)",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/china-tightens-corporate-payment-controls-following-cyberattacks",
-      "published_jst": "2026-12-28T19:55:01+09:00",
-      "summary": "Bloomberg : Sources: Chinese banks and companies are tightening payment controls, adding overnight transaction restrictions and more, after a wave of AI-aided cyberattacks — Several Chinese banks and companies are tightening controls on direct payment systems after a wave of cyberattacks exploited …"
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking and overhaul encryption (Reuters)",
-      "url": "https://www.reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28",
-      "published_jst": "2026-12-28T19:45:01+09:00",
-      "summary": "Reuters : Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking and overhaul encryption — China's largest state-owned banks will increase their cybersecurity budgets for 2027 to defend against AI-assisted hacking …"
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
-      "published_jst": "2026-12-28T17:55:00+09:00",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
     },
     {
       "source": "Open Models (Google News補完)",
@@ -380,54 +460,6 @@
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
     },
     {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416",
-      "published_jst": "2026-12-28T07:00:00+09:00",
-      "summary": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "キリンビール、“SQL頼み”の購買分析を転換　商談中にAIが答える仕組みへ",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434",
-      "published_jst": "2026-12-28T07:00:00+09:00",
-      "summary": "データはあっても、商談中に使えなければ提案には生かしにくい。キリンビールは、専門担当者への分析依頼に頼っていた営業現場を変え、AIを使った即時分析を可能にした。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "ふるさと納税も「サイト離れ」に備える　電算がMCP対応を進めた理由",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433",
-      "published_jst": "2026-12-28T07:00:00+09:00",
-      "summary": "後納型ふるさと納税サービス「あとふる」を手掛ける電算は、MCPに対応し、外部のAIアシスタントから機能を呼び出せるようにした。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "電通、2万2600人の問い合わせ先をTeamsに集約　「窓口一本化」だけではない運用とは",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004435",
-      "published_jst": "2026-12-28T07:00:00+09:00",
-      "summary": "社内問い合わせの窓口が部門ごとに分かれていると、従業員は相談先を探すだけでも手間がかかる。電通グループは約2万2600人の問い合わせ先をMicrosoft Teamsに集約した。いわゆる“窓口一元化”とは何が違うのか。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "管理工数75％減　九州電力、Microsoft 365の“管理疲れ”にどう対処？",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004431",
-      "published_jst": "2026-12-28T07:00:00+09:00",
-      "summary": "Microsoft 365の利用拡大に伴い、TeamsやSharePointの申請、承認、アクセス権管理に追われるIT管理者。九州電力もExcelによる台帳管理や手作業に課題を抱えていた。"
-    },
-    {
-      "source": "ITmedia AI+",
-      "category_hint": "横断・エコシステム",
-      "title": "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃　“主権AI”どう実現する？",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html",
-      "published_jst": "2026-12-28T07:00:00+09:00",
-      "summary": "AMDの元幹部が立ち上げたAI新興企業が、日本が主権を持つ「ソブリンAI」に挑んでいる。創業者のデビット・ベネットCEOは「日本にはAIのヒーローが必要だ」と語る。同社の戦略を取材した。"
-    },
-    {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -498,30 +530,6 @@
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
       "published_jst": "2026-12-27T03:25:12+09:00",
       "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas",
-      "published_jst": "2026-12-26T14:10:47+09:00",
-      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-com"
-    },
-    {
-      "source": "NIST NVD",
-      "category_hint": "横断・エコシステム",
-      "title": "NVD CVE-2026-160128",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160128",
-      "published_jst": "2026-12-26T13:18:13.837000+09:00",
-      "summary": "llm-d-router 0.4.0 through 1.1.0 contains an allocation of resources without limits vulnerability in pd-sidecar that allows unauthenticated attackers to exhaust memory via unbounded prefill response buffering. Attackers can send long prompts with prompt_logprobs so bufferedResponseWriter and json.Unmarshal consume gigabytes, getting the sidecar pod OOM-killed and failing routed requests."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "published_jst": "2026-12-26T08:25:29+09:00",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
     }
   ]
 }

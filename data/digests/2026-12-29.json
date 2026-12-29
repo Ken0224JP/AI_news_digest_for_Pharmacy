@@ -1,11 +1,77 @@
 {
   "date_jst": "2026-12-29",
   "highlights": [
+    "AnthropicがClaude Desktopの未公表端末情報収集テストを削除し、AmazonのヘルスケアAIアシスタントでもプロンプト操作による脆弱性露呈が修正されるなど、AIクライアントと医療AIの安全性確認が重要となった。",
+    "ローカル推論基盤llama.cppがb13773〜b13792でIntel GPU向けFlash Attention修正やVulkan ARGMAXの大幅高速化、KVキャッシュ復元不具合の解消を実施した。",
+    "Alibaba Qwenチームらが長期自律運用を測る「E-Commerce Bench」を発表した一方、国内1,300社調査ではAIエージェントの利用範囲の偏りや、2027年に向けたセキュリティ修正負荷の増加が課題として浮かび上がった。",
+    "国内では創業2年半のAI企業によるTenstorrent製チップの大量確保や、ダイキン工業による年4,000件の海外問い合わせ効率化など、計算基盤と業務適用が具体化している。",
     "OpenAIがCodex CloudにiPhone/iPadアプリの実機プレビュー機能を追加し、Xcode不要のモバイル試作環境を拡大する一方、Perplexity指標を用いた能力測定・速度制限案やIPOに向けたカスタムチップ販売計画も浮上",
     "ローカルAIではllama.cppがMoE向けディスクキャッシュやPLaMo 2のNaN回避を実装し、中国勢ではDeepSeekがプラットフォーム利用量で過半数を占めつつHuawei製チップでの学習も報道",
     "医療現場で普及するAI医療記録ツールによる医師1人あたり年3,044ドルの追加請求増や、llm-d-routerのOOM脆弱性（CVE-2026-160128）、中国金融機関の決済制限強化など実運用リスクと規制・防御対応が進行"
   ],
   "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Anthropic、Claude Desktopの未公表端末情報収集テストを終了し関連コードを削除",
+      "published_mmdd": "12/29",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Anthropicは、個人向けプラン（Free/Pro/Max/Ultra）利用者の10％未満を対象に事前説明なく実施していた不正利用防止テストを終了し、端末情報収集コードを削除したClaude Desktop v20.3155.2を配信した。外部開発者の指摘を受けた措置で、iOSおよびAndroidアプリでも同様のテストが行われており、収集データの削除を進めている。",
+      "impact": "公式デスクトップやモバイルのAIクライアントであっても予期せぬ端末情報収集が行われる可能性があり、社内PCへの導入時は通信・テレメトリ仕様の検証が欠かせない。",
+      "pharmacy_perspective": null,
+      "source_title": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test",
+      "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "AmazonのヘルスケアAIアシスタント、基本プロンプト操作で脆弱性特定が可能だった問題を修正",
+      "published_mmdd": "12/29",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "セキュリティ企業Rein Securityは、AmazonのHealth AIアシスタントに対して基本的なプロンプト操作を行うことでコード内の脆弱性を特定できる状態だったと報告し、Amazonは修正を実施した。",
+      "impact": "医療・ヘルスケア領域の特化型AIアシスタントであってもプロンプト操作によって内部構造や弱点が露出するリスクがあり、公開前の敵対的テストが不可欠である。",
+      "pharmacy_perspective": "患者相談や健康支援に外部の医療AIアシスタントを活用する際は、プロンプト操作による情報漏えいやシステム悪用への対策とベンダーの修正体制を確認する必要がある。",
+      "source_title": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes",
+      "source_url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13773〜b13792公開、Intel GPU向けFlash AttentionやVulkan ARGMAXを最適化",
+      "published_mmdd": "12/29",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "b13773〜b13792では、OpenCLのIntel GPUにおけるコンテキスト長2048以上のFlash Attention不具合修正、--swa-full利用時のKVキャッシュ保持改善、YaRN等でのRoPEスケール再適用バグ修正を実施した。また、VulkanでARGMAXをTOP_K実行に切り替えRTX 5090の32000x1処理時間を141usから2.39usへ高速化し、Hexagonの非連続テンソル演算にも対応した。",
+      "impact": "長文コンテキスト復元やIntel GPU・Vulkan環境の推論精度とスループットが改善され、ローカル推論サーバーの運用安定性が高まる。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13792",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13792"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Alibaba Qwenチームら、AIに200万円相当を託し1年間のEC経営を検証する「E-Commerce Bench」発表",
+      "published_mmdd": "12/29",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "AlibabaのQwenチームや香港科技大学（HKUST）の研究者らは、LLMエージェントに200万円相当の資金を与えて1年間のネットショップ運営を任せる評価ベンチマーク「E-Commerce Bench」を発表し、資産が14倍に達する事例を報告した。",
+      "impact": "単発のタスク処理ではなく、長期的な損益管理や在庫・価格判断を伴う自律型エージェントの実運用能力を測る指標として注目される。",
+      "pharmacy_perspective": null,
+      "source_title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459"
+    },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
@@ -100,6 +166,97 @@
       "pharmacy_perspective": null,
       "source_title": "Xinhua: China's top legislature will review a draft AI law this week; the bill sets up tiered AI governance and liability for failing to meet safety obligations (Claudia Chong/The Information) ",
       "source_url": "https://www.theinformation.com/"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "ダイキン工業、OracleのAIで年約4,000件の海外問い合わせ仕分けを効率化し月約75時間削減",
+      "published_mmdd": "12/29",
+      "tags": [
+        "コスト",
+        "基盤"
+      ],
+      "summary": "ダイキン工業の化学事業部は、海外から寄せられる年間約4,000件の問い合わせに対する翻訳・要約・企業調査にOracleのAIを導入し、関連工数を月間約75時間削減した。",
+      "impact": "問い合わせの一次仕分けや背景調査といった定型負荷の高い周辺業務にクラウドAIを組み込むことで、人員を増やさずに処理能力を維持できる実例となる。",
+      "pharmacy_perspective": null,
+      "source_title": "ダイキン「問い合わせ仕分け」に限界　年間4000件をオラクルのAIでどうさばく？",
+      "source_url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "エージェント工学の年末総括、熟練エンジニアの議論参加が不可欠との指摘",
+      "published_mmdd": "12/27",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "Armin Ronacher氏によるエージェント工学の現状総括を受け、Simon Willison氏は、AI開発手法から距離を置いた経験豊富な技術者の知見こそが今後の方向付けに必要だとする懸念を共有した。",
+      "impact": "コーディングエージェントの普及期において、設計品質や保守性を担保するためにはベテラン技術者が評価・ルール策定に関与する体制づくりが求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "Endings and Beginnings",
+      "source_url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "コーディングエージェントの本格活用で技術的負債への許容度が低下との見解",
+      "published_mmdd": "12/27",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "Simon Willison氏は、コーディングエージェントを積極的に活用するようになって以降、短期的な開発速度と引き換えに許容していた技術的負債への耐性が大きく低下したと述べた。",
+      "impact": "AIによる実装コストの低下に伴い、最初から負債を残さないリファクタリングや厳格なテスト運用へ開発基準が移行しつつある。",
+      "pharmacy_perspective": null,
+      "source_title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "source_url": "https://simonwillison.net/2026/Dec/27/hn-51072289"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "2024年創業の日本発AI企業、Tenstorrent製AI半導体チップを世界最多規模で確保",
+      "published_mmdd": "12/29",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "2024年に創業した日本発のAI企業が、Tenstorrent製AIチップについて世界で最も多く保有していると説明する水準まで大量確保を進めている。",
+      "impact": "NVIDIA製GPU以外の選択肢を含めた国内独自の計算資源確保が進んでおり、今後の国内AIインフラの多様化につながる動きとして注視される。",
+      "pharmacy_perspective": null,
+      "source_title": "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "source_url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "中堅・中小1,300社調査、AIエージェント活用の課題は「利用者が一部に限られること」",
+      "published_mmdd": "12/29",
+      "tags": [
+        "基盤"
+      ],
+      "summary": "LightResearchが1,300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では「どう使うか」よりも、利用者が社内の一部に限定され全社へ広がらないことが最大の課題となっている。",
+      "impact": "導入効果を引き出すにはツール選定だけでなく、権限設計や現場業務フローへの組み込みを通じた全社展開の仕組みが必要となる。",
+      "pharmacy_perspective": null,
+      "source_title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」　1300社調査で判明",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AIによるコード生成拡大で2027年はセキュリティ修正負荷が増大するとの分析",
+      "published_mmdd": "12/29",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "TechCrunchの分析記事は、AIが雇用の全面的な喪失をもたらさない一方、ジュニア開発者の機会を圧迫しつつ、2027年にかけて増加するセキュリティホールの修正や防御を担う人材需要を高めると指摘した。",
+      "impact": "AI生成コードの増加に伴い、開発現場では新規実装以上に脆弱性診断とパッチ適用の運用体制強化が重要課題となる。",
+      "pharmacy_perspective": null,
+      "source_title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch"
     },
     {
       "category": "企業・クローズドAI",
@@ -212,6 +369,6 @@
       "source_url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html"
     }
   ],
-  "excluded_count": 47,
-  "merged_count": 5
+  "excluded_count": 98,
+  "merged_count": 10
 }

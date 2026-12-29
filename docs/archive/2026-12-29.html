@@ -8,9 +8,9 @@
   <link rel="manifest" href="../manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="../assets/style.css?v=202612290601" />
-  <script src="../assets/theme.js?v=202612290601"></script>
-  <script src="../assets/push.js?v=202612290601" defer></script>
+  <link rel="stylesheet" href="../assets/style.css?v=202612291501" />
+  <script src="../assets/theme.js?v=202612291501"></script>
+  <script src="../assets/push.js?v=202612291501" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -66,12 +66,20 @@
 
   <div class="container">
     <div class="meta-bar">
-      アーカイブ: 2026-12-29 JST / 掲載: 13件 / 除外: 47件（重複統合: 5件）
+      アーカイブ: 2026-12-29 JST / 掲載: 23件 / 除外: 98件（重複統合: 10件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
+        
+        <li>AnthropicがClaude Desktopの未公表端末情報収集テストを削除し、AmazonのヘルスケアAIアシスタントでもプロンプト操作による脆弱性露呈が修正されるなど、AIクライアントと医療AIの安全性確認が重要となった。</li>
+        
+        <li>ローカル推論基盤llama.cppがb13773〜b13792でIntel GPU向けFlash Attention修正やVulkan ARGMAXの大幅高速化、KVキャッシュ復元不具合の解消を実施した。</li>
+        
+        <li>Alibaba Qwenチームらが長期自律運用を測る「E-Commerce Bench」を発表した一方、国内1,300社調査ではAIエージェントの利用範囲の偏りや、2027年に向けたセキュリティ修正負荷の増加が課題として浮かび上がった。</li>
+        
+        <li>国内では創業2年半のAI企業によるTenstorrent製チップの大量確保や、ダイキン工業による年4,000件の海外問い合わせ効率化など、計算基盤と業務適用が具体化している。</li>
         
         <li>OpenAIがCodex CloudにiPhone/iPadアプリの実機プレビュー機能を追加し、Xcode不要のモバイル試作環境を拡大する一方、Perplexity指標を用いた能力測定・速度制限案やIPOに向けたカスタムチップ販売計画も浮上</li>
         
@@ -85,6 +93,72 @@
     
     <section class="category-block">
       <h2 class="section-title">1. 企業・クローズドAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropic、Claude Desktopの未公表端末情報収集テストを終了し関連コードを削除<span class="date-pill">(12/29)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Anthropicは、個人向けプラン（Free/Pro/Max/Ultra）利用者の10％未満を対象に事前説明なく実施していた不正利用防止テストを終了し、端末情報収集コードを削除したClaude Desktop v20.3155.2を配信した。外部開発者の指摘を受けた措置で、iOSおよびAndroidアプリでも同様のテストが行われており、収集データの削除を進めている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 公式デスクトップやモバイルのAIクライアントであっても予期せぬ端末情報収集が行われる可能性があり、社内PCへの導入時は通信・テレメトリ仕様の検証が欠かせない。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener noreferrer" title="Anthropic removes a Claude Desktop "fraud prevention" test that profiled devices on <10% of personal accounts, says its iOS and Android apps had a similar test">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">AmazonのヘルスケアAIアシスタント、基本プロンプト操作で脆弱性特定が可能だった問題を修正<span class="date-pill">(12/29)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> セキュリティ企業Rein Securityは、AmazonのHealth AIアシスタントに対して基本的なプロンプト操作を行うことでコード内の脆弱性を特定できる状態だったと報告し、Amazonは修正を実施した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 医療・ヘルスケア領域の特化型AIアシスタントであってもプロンプト操作によって内部構造や弱点が露出するリスクがあり、公開前の敵対的テストが不可欠である。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 患者相談や健康支援に外部の医療AIアシスタントを活用する際は、プロンプト操作による情報漏えいやシステム悪用への対策とベンダーの修正体制を確認する必要がある。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer" title="Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
       
       <article class="card">
         <div class="card-header">
@@ -112,6 +186,39 @@
             </div>
             <div class="card-links">
               <a class="source-link" href="https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews" target="_blank" rel="noopener noreferrer" title="OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac/9to5Mac.com -> Zac Hall/9to5Mac via Techmeme format: OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac))">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">ダイキン工業、OracleのAIで年約4,000件の海外問い合わせ仕分けを効率化し月約75時間削減<span class="date-pill">(12/29)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> ダイキン工業の化学事業部は、海外から寄せられる年間約4,000件の問い合わせに対する翻訳・要約・企業調査にOracleのAIを導入し、関連工数を月間約75時間削減した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 問い合わせの一次仕分けや背景調査といった定型負荷の高い周辺業務にクラウドAIを組み込むことで、人員を増やさずに処理能力を維持できる実例となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#コスト</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://kn.itmedia.co.jp/kn/article/2612/29/2000004436" target="_blank" rel="noopener noreferrer" title="ダイキン「問い合わせ仕分け」に限界　年間4000件をオラクルのAIでどうさばく？">
                 元記事を参照 ↗
               </a>
             </div>
@@ -198,6 +305,39 @@
           </span>
           
           <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13773〜b13792公開、Intel GPU向けFlash AttentionやVulkan ARGMAXを最適化<span class="date-pill">(12/29)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> b13773〜b13792では、OpenCLのIntel GPUにおけるコンテキスト長2048以上のFlash Attention不具合修正、--swa-full利用時のKVキャッシュ保持改善、YaRN等でのRoPEスケール再適用バグ修正を実施した。また、VulkanでARGMAXをTOP_K実行に切り替えRTX 5090の32000x1処理時間を141usから2.39usへ高速化し、Hexagonの非連続テンソル演算にも対応した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 長文コンテキスト復元やIntel GPU・Vulkan環境の推論精度とスループットが改善され、ローカル推論サーバーの運用安定性が高まる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13792" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13792">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
             <h3 class="card-title">llama.cpp b13754〜b13760公開、MoEディスクキャッシュやPLaMo 2のNaN回避を実装<span class="date-pill">(12/29)</span></h3>
           </div>
         </div>
@@ -220,6 +360,68 @@
             </div>
             <div class="card-links">
               <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13760" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13760">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">エージェント工学の年末総括、熟練エンジニアの議論参加が不可欠との指摘<span class="date-pill">(12/27)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Armin Ronacher氏によるエージェント工学の現状総括を受け、Simon Willison氏は、AI開発手法から距離を置いた経験豊富な技術者の知見こそが今後の方向付けに必要だとする懸念を共有した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> コーディングエージェントの普及期において、設計品質や保守性を担保するためにはベテラン技術者が評価・ルール策定に関与する体制づくりが求められる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings" target="_blank" rel="noopener noreferrer" title="Endings and Beginnings">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">コーディングエージェントの本格活用で技術的負債への許容度が低下との見解<span class="date-pill">(12/27)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Simon Willison氏は、コーディングエージェントを積極的に活用するようになって以降、短期的な開発速度と引き換えに許容していた技術的負債への耐性が大きく低下したと述べた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIによる実装コストの低下に伴い、最初から負債を残さないリファクタリングや厳格なテスト運用へ開発基準が移行しつつある。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/27/hn-51072289" target="_blank" rel="noopener noreferrer" title="You Can't Force People to Fix Things: An Interview with Colin Percival">
                 元記事を参照 ↗
               </a>
             </div>
@@ -297,6 +499,39 @@
     
     <section class="category-block">
       <h2 class="section-title">3. 横断・エコシステム</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Alibaba Qwenチームら、AIに200万円相当を託し1年間のEC経営を検証する「E-Commerce Bench」発表<span class="date-pill">(12/29)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AlibabaのQwenチームや香港科技大学（HKUST）の研究者らは、LLMエージェントに200万円相当の資金を与えて1年間のネットショップ運営を任せる評価ベンチマーク「E-Commerce Bench」を発表し、資産が14倍に達する事例を報告した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 単発のタスク処理ではなく、長期的な損益管理や在庫・価格判断を伴う自律型エージェントの実運用能力を測る指標として注目される。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/29/2000004459" target="_blank" rel="noopener noreferrer" title="AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
       
       <article class="card">
         <div class="card-header">
@@ -440,6 +675,99 @@
           </span>
           
           <div class="card-title-wrap">
+            <h3 class="card-title">2024年創業の日本発AI企業、Tenstorrent製AI半導体チップを世界最多規模で確保<span class="date-pill">(12/29)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 2024年に創業した日本発のAI企業が、Tenstorrent製AIチップについて世界で最も多く保有していると説明する水準まで大量確保を進めている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> NVIDIA製GPU以外の選択肢を含めた国内独自の計算資源確保が進んでおり、今後の国内AIインフラの多様化につながる動きとして注視される。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/business/articles/2612/29/news014.html" target="_blank" rel="noopener noreferrer" title="「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">中堅・中小1,300社調査、AIエージェント活用の課題は「利用者が一部に限られること」<span class="date-pill">(12/29)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> LightResearchが1,300社を対象に実施した調査によると、中堅・中小企業のAIエージェント活用では「どう使うか」よりも、利用者が社内の一部に限定され全社へ広がらないことが最大の課題となっている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 導入効果を引き出すにはツール選定だけでなく、権限設計や現場業務フローへの組み込みを通じた全社展開の仕組みが必要となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html" target="_blank" rel="noopener noreferrer" title="中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」　1300社調査で判明">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">AIによるコード生成拡大で2027年はセキュリティ修正負荷が増大するとの分析<span class="date-pill">(12/29)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> TechCrunchの分析記事は、AIが雇用の全面的な喪失をもたらさない一方、ジュニア開発者の機会を圧迫しつつ、2027年にかけて増加するセキュリティホールの修正や防御を担う人材需要を高めると指摘した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AI生成コードの増加に伴い、開発現場では新規実装以上に脆弱性診断とパッチ適用の運用体制強化が重要課題となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch" target="_blank" rel="noopener noreferrer" title="AI’s gift to workers in 2027 could be more security holes to patch">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
             <h3 class="card-title">学術出版大手Springer Nature、サイバー攻撃により出版システムをオフライン化<span class="date-pill">(12/28)</span></h3>
           </div>
         </div>
@@ -531,7 +859,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-29 06:01 JST</span>
+      <span>最終ビルド: 2026-12-29 15:01 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>
