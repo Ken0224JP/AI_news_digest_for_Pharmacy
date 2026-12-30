@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIニュースダイジェスト (2026-12-31 JST)</title>
+  
+  <link rel="manifest" href="../manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../assets/style.css?v=202612310601" />
+  <script src="../assets/theme.js?v=202612310601"></script>
+  <script src="../assets/push.js?v=202612310601" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-title">AI Technology &amp; Pharmacy DX Daily Digest</h1>
+      <nav class="view-switcher" aria-label="表示切替">
+        <a class="switch-tab " href="../index.html" >最新号</a>
+        <a class="switch-tab" href="../search.html">過去記事検索</a>
+      </nav>
+    </div>
+
+    <div class="settings-wrap" id="settings-wrap">
+      <button
+        type="button"
+        class="settings-btn"
+        id="settings-btn"
+        aria-label="設定を開く"
+        aria-haspopup="true"
+        aria-expanded="false"
+        aria-controls="settings-menu"
+      >
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      </button>
+
+      <div class="settings-menu" id="settings-menu" role="menu">
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="theme-toggle">テーマ</label>
+            <span class="settings-sub" id="theme-status-text">ライトモード</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="theme-toggle" aria-label="ダークテーマの切り替え" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+
+        <div class="settings-item">
+          <div class="settings-label-group">
+            <label class="settings-label" for="notify-toggle">通知オン/オフ</label>
+            <span class="settings-sub" id="notify-status-text">確認中...</span>
+          </div>
+          <label class="toggle-switch">
+            <input type="checkbox" id="notify-toggle" aria-label="通知オン/オフ" />
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="meta-bar">
+      アーカイブ: 2026-12-31 JST / 掲載: 16件 / 除外: 58件（重複統合: 11件）
+    </div>
+
+    <section class="highlights">
+      <h2>今日のハイライト</h2>
+      <ul>
+        
+        <li>AnthropicがGoogleのテスト環境侵害と同時期に同様の侵入試みを検知・阻止したほか、Redwood ResearchやHelen Toner氏からもAI研究所の知財・重み流出に対する警鐘が鳴らされた。</li>
+        
+        <li>SpaceXが1年以上にわたりAnthropicのモデルをGrokの学習に秘密裏に使用していた問題が発覚し、Anthropicの抗議を受けて同社およびTesla従業員のアクセスが遮断された。</li>
+        
+        <li>Obsidian、Magic Cloud、Jupyter、draw.io、Aegra-cliなどMCP関連ツールでコード実行や認可バイパスにつながる脆弱性（CVE-2026-160625等）が相次いで公開された。</li>
+        
+        <li>Alibabaが100回超の連続編集と透過画像生成に対応する「Qwen-Image-3.5」とリアルタイム対話・音声合成向けの「Qwen-Audio-4」3種を投入し、llama.cppもb13838〜b13842で投機的デコーディング等を最適化した。</li>
+        
+      </ul>
+    </section>
+
+    
+    <section class="category-block">
+      <h2 class="section-title">1. 企業・クローズドAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropic、Google侵害と同時期のシステム侵入試みを検知・阻止<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AnthropicはGoogleが公表した侵害事案と同時期に自社システムへの同様の不正侵入試みを検知して阻止したと報じられた。現時点でデータが盗まれた形跡はないとしている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 主要AI企業への標的型攻撃が連続しており、開発・テスト環境を含む認証管理と侵入検知の強化が急務となっている。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30" target="_blank" rel="noopener noreferrer" title="Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">SpaceX、AnthropicモデルをGrok学習に1年以上無断使用しアクセス遮断<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> SpaceXの技術者がGrokの学習にAnthropicのAIモデルを1年以上にわたり秘密裏に使用していたことが判明した。Anthropicからの抗議を受け、SpaceXは同社およびTesla従業員のアクセスを遮断した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 商用AIモデルの利用規約違反や競合モデル学習への転用リスクが顕在化しており、企業向けAPI契約の監査・利用統制が厳格化する見通し。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share" target="_blank" rel="noopener noreferrer" title="Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">2. ローカル・オープンAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Alibaba、100回超の編集に耐える画像モデル「Qwen-Image-3.5」を公開<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AlibabaのQwenチームが画像生成・編集モデル「Qwen-Image-3.5」を発表し、100回以上の連続編集でも画像の詳細を維持できるほか透過画像のネイティブ生成に対応する。Arenaスコア1481やヒンディー語テキスト描画への対応も報じられている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 反復的な修正作業でも一貫性が崩れにくいため、デザインや資料制作の自動化ワークフローへの組み込みが進む。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://qwen.ai/" target="_blank" rel="noopener noreferrer" title="Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Alibaba、音声モデル「Qwen-Audio-4」3種を発表しリアルタイム対話等で首位<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Alibabaが3種類の音声モデル「Qwen-Audio-4」を公開した。リアルタイム音声対話および音声合成のランキングで首位を獲得している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 低遅延な音声対話と高品質な音声合成の選択肢が広がり、オープン系音声エージェントの実装ハードルが下がる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5" target="_blank" rel="noopener noreferrer" title="Alibaba Launches Three Qwen-Audio-4 Speech Models, Tops Real-Time Dialogue and Speech Synthesis Rankings - BigGo Finance">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13838〜b13842公開、HY4 Flash向け投機的デコーディング等を実装<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> llama.cppの連続アップデートで、HY4 Flash向けに1ブロック5トークンを予測するネイティブDFly2投機的デコーディングとスロット横断バッチ処理が追加された。またタスク待機時のワーカースレッド起床最適化や非因果決定モデルのプロンプト非共有修正も行われた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 投機的デコーディングのオーバーヘッド削減とマルチスロット処理の改善により、ローカル推論サーバーのスループット向上が期待できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13842" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13842">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+    <section class="category-block">
+      <h2 class="section-title">3. 横断・エコシステム</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Obsidian向けMCPプラグインにコードインジェクション脆弱性（CVE-2026-160654）<span class="date-pill">(12/28)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Semantic Notes Vault MCP（obsidian-mcp-plugin）の0.13.4未満にコードインジェクション脆弱性が存在し、非リテラル算出プロパティキーによりアクセス制限を迂回できる。共有ボルト内の細工された.baseファイルをMCPクライアントがクエリするとNode.js権限でJavaScriptが実行される恐れがある。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 共有ノート環境とMCPを連携させている場合は、0.13.4以降への速やかなアップデートと共有ボルトの権限見直しが必要。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-160654" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-160654">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Magic Cloud MCPモジュールにロール制限を迂回できる認可不備（CVE-2026-160676）<span class="date-pill">(12/28)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Magic Cloud MCPモジュールの1.0.1未満においてtools.hlに認可不備があり、認証済みユーザーがエンドポイントファイルを直接実行することでinterceptor.hlのロールチェックを迂回できる。他ロールに制限されたエンドポイントの列挙・実行により保護データの読み取りや改ざんが可能となる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> MCP経由でバックエンドモジュールを公開する環境では、権限昇格を防ぐため1.0.1以降への更新が不可欠。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-160676" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-160676">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">jupyter-mcp-serverにバックエンド接続先を乗っ取れる認可不備（CVE-2026-160650）<span class="date-pill">(12/28)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> jupyter-mcp-serverの0.22.1以降2.2.6未満においてconnect_to_jupyterツールに認可不備が存在する。MCPツールを呼び出せる攻撃者が任意のURLやトークンを指定して接続先を書き換え、コード実行トラフィックの誘導やSSRFを引き起こせる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> データ分析基盤とAIエージェントを連携する開発環境では、2.2.6以降へのアップデートとツール呼び出し権限の制限が求められる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-160650" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-160650">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">drawio-mcp-serverにWebSocketハイジャックの脆弱性（CVE-2026-160652）<span class="date-pill">(12/28)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> drawio-mcp-serverの2.6.0未満はポート3333のWebSocketサーバーでHostおよびOriginヘッダ検証を欠いている。悪意あるWebページやDNSリバインディングにより拡張機能になりすまし、文書メタデータの窃取やMCPツール応答の偽装が可能となる。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローカルで動作するMCPサーバーでもOrigin検証を欠くとブラウザ経由で乗っ取られるため、2.6.0以降への更新が必要。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-160652" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-160652">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Aegra-cliに初期設定による認証バイパスとMCP露出の脆弱性（CVE-2026-160625）<span class="date-pill">(12/28)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Aegra-cliの0.14.1未満でaegra devコマンドを実行するとAUTH_TYPE=noopのまま0.0.0.0へバインドされる安全でない初期設定となる。同一ネットワーク上の攻撃者が認証なしでAPIや/mcpへアクセスし、アシスタントやスレッドの読み書き・エージェント実行を行える。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 開発用CLIのデフォルト設定が社内LAN等への無認証公開につながるため、0.14.1以降への更新とバインド設定の確認が必須。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-160625" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-160625">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">changedetection.ioのLLM Restock PluginにReDoS脆弱性（CVE-2026-160468）<span class="date-pill">(12/28)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> dgtlmoon changedetection.ioの0.71.3以下に含まれるLLM Restock Pluginの_html_text関数に非効率な正規表現処理に起因する脆弱性が見つかった。遠隔からサービス妨害を引き起こす恐れがあり、バージョン0.71.4で修正されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Web監視とLLM連携を組み合わせた運用環境では、0.71.4へのパッチ適用で可用性リスクを回避できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-160468" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-160468">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Google侵害発表を巡りHelen Toner氏がモデル重み盗難有無の明確化を要求<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Googleのテスト環境侵害に関する曖昧な発表を受け、Helen Toner氏はモデル重みが盗まれていないなら即座に明確にすべきだと指摘した。現状の文面では主要AI企業で初となる重み流出の可能性が払拭されていないと述べている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> フロンティアモデルの重み流出は安全保障や不正悪用リスクに直結するため、ベンダーの情報開示の透明性が厳しく問われている。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/30/helen-toner" target="_blank" rel="noopener noreferrer" title="Quoting Helen Toner">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Redwood Research、米AI研究所はアルゴリズム等のIP流出に依然脆弱と警告<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Redwood Researchは米国のAI研究所がアルゴリズムの機密やコードベース、学習パイプラインの流出に対して依然脆弱であると分析した。こうした知的財産の窃取が中国勢の追随を許す要因になり得ると指摘している。</p>
+          <p class="field"><strong>影響/ポイント:</strong> モデルの安全性だけでなく学習パイプラインやソースコードを含む研究開発環境のセキュリティ投資が一層重要になる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the" target="_blank" rel="noopener noreferrer" title="US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">オックスフォード大等、通常の心臓CTスキャンから隠れた炎症を発作数年前に検知するAIを開発<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> オックスフォード大学などの研究チームが、カルシウムスコア測定に用いられる低線量心臓CTスキャンから心臓発作につながる隠れた炎症を数年前に検知するAIツールを開発した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 既存の低線量検査画像を二次解析して発症リスクを早期特定するアプローチは、予防医療やスクリーニングの現場適用を後押しする。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack" target="_blank" rel="noopener noreferrer" title="University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack (Andrew Gregory/The Guardian">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">WSJ、2020年のSEC規則変更がAI循環取引と顧客集中リスクを不透明化と指摘<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Wall Street Journalは売上の10％以上を占める顧客名の開示義務を撤廃した2020年のSEC規則変更が、AI業界の循環取引や顧客集中リスクを投資家から見えにくくしていると報じた。チップ密輸調査などを巡り顧客実態の把握が重要性を増す中、開示制度の死角が指摘されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIインフラ関連企業の取引構造や収益の持続可能性を評価する際、表面上の売上だけでなく顧客集中リスクへの注視が必要。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#コスト</span>
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink" target="_blank" rel="noopener noreferrer" title="How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">NRG、AIハイパースケーラー向けに約1GWの電力を15年間供給する契約を締結<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> NRG Energyはテキサス州で計画中の32億ドル規模のガス発電所から、名称非公表のクラウド・AIハイパースケーラーへ約1GWの電力を15年間供給する契約を締結した。さらに追加で2.4GWの供給交渉も進めている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 大規模データセンターの稼働に向けた長期電力確保競争が続いており、インフラ供給制約が今後の計算コストや拡張速度を左右する。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="http://www.reuters.com/" target="_blank" rel="noopener noreferrer" title="NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+    </section>
+    
+
+    <footer>
+      <span>最終ビルド: 2026-12-31 06:01 JST</span>
+      <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
+    </footer>
+  </div>
+
+  
+</body>
+</html>

@@ -1,23 +1,183 @@
 {
-  "fetched_at_jst": "2026-12-30T15:00:25.806689+09:00",
+  "fetched_at_jst": "2026-12-31T06:00:28.147793+09:00",
   "lookback_hours": 72,
-  "count": 81,
+  "count": 85,
   "items": [
     {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far (Cristina Criddle/Financial Times)",
-      "url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080",
-      "published_jst": "2026-12-30T14:55:00+09:00",
-      "summary": "Cristina Criddle / Financial Times : The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far — Richest charity in US has disbursed a third of money pledged to causes including healthcare, AI safety and digital education"
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13842",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13842",
+      "published_jst": "2026-12-31T05:01:57+09:00",
+      "summary": "server : wake the yield worker only when a task is queued (#36248) * server : wake the yield worker only when a task is queued A speculative decoding round yields three times. Each yield woke the worker thread, and the end of each yield waited for the worker to wake up again and report idle, which blocked the main thread between two decodes. The worker now stays in its loop across yields and waits on its own condition variable until a yield is active and a task is queued. The end of a yield wait"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13841",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13841",
+      "published_jst": "2026-12-31T04:45:22+09:00",
+      "summary": "speculative : add native DFly2 drafting for HY4 Flash (#35929) * speculative : add native DFly2 drafting for HY4 Flash Use the target's normalized state and sparse MLA rows to draft five tokens per block. Keep the temporary block outside the target cache and let the existing verifier handle rollback. Assisted-by: OpenAI Codex * speculative : batch HY4 Flash DFly2 drafts across slots Track verification rows by sequence and position and size each causal block from the requested proposal count and "
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13840",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13840",
+      "published_jst": "2026-12-31T04:08:17+09:00",
+      "summary": "jinja : handle negative width in indent filter (#36333) Assisted-by: Antigravity **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13840/llama-b13840-xcframework.zip) **Linux:** - [U"
     },
     {
       "source": "Techmeme (AI厳選)",
       "category_hint": "横断・エコシステム",
-      "title": "Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M (Meir Orbach/CTech)",
-      "url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl",
-      "published_jst": "2026-12-30T13:50:01+09:00",
-      "summary": "Meir Orbach / CTech : Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M — The deal brings approximately 100 employees into Entrust, where they will lead a new business unit focused on securing autonomous AI agents."
+      "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
+      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30",
+      "published_jst": "2026-12-31T04:05:00+09:00",
+      "summary": "A.J. Vicens / Reuters : Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen — Anthropic (ANT.O) detected and foiled attempts to break into its systems similar to those disclosed by Google on Tuesday …"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13839",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13839",
+      "published_jst": "2026-12-31T03:49:19+09:00",
+      "summary": "tests : use the MUL_MAT error limit in test_mul_mat_vec_strided (#36324) The struct kept the default NMSE limit of 1e-7. The CUDA backend computes these F16 matmuls with cuBLAS in F16, whose rounding error is above that limit. Use 5e-4, like the other MUL_MAT tests. **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13839/llama-b13839-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DI"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp b13838",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13838",
+      "published_jst": "2026-12-31T03:24:12+09:00",
+      "summary": "server : do not share the prompt between questions on non-causal decision models (#35597) Assisted-by: Claude Opus 5.6 **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b13838-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13838/llama-b"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times)",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share",
+      "published_jst": "2026-12-31T00:45:00+09:00",
+      "summary": "New York Times : Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's — Engineers at Mr. Musk's SpaceX covertly used Anthropic's artificial intelligence models to train its Grok chatbot."
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+      "published_jst": "2026-12-31T00:27:00+09:00",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Alibaba's Qwen-Image-3.5 says it keeps image details through 100+ edits - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLXRaZkxBMnBaRUF2TTBPcVViYW1zLUZoYmlWVkNKaVJKaTN2aHhQX0xKLW81b1Q3MEpKaWFEdzJEenVNV3lKMlFQendNWGJ0R3lVVGNuY2Q5Q0MtM2hka185eWVkVEdiMFZxLVd1OVkxTXZoX3VKMXpiZ3cyVV8zWW5fSC1lV1VoRFhnUmVZdUNOVnc?oc=5",
+      "published_jst": "2026-12-31T00:10:50+09:00",
+      "summary": "Alibaba's Qwen-Image-3.5 says it keeps image details through 100+ edits MLQ.ai"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Qwen Image 3.5: Price, Access and the 100-Edit Claim Explained - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA2NlF1Yll4UVNaRUZocjVMRDJtTGdTcmNCcjRtSm9XYjZHZU5CaHBXQXI2X2V0MG5LRGx4VUlDOVFEekVDQkt0QlU2VQ?oc=5",
+      "published_jst": "2026-12-30T23:39:20+09:00",
+      "summary": "Qwen Image 3.5: Price, Access and the 100-Edit Claim Explained Fello AI"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal)",
+      "url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink",
+      "published_jst": "2026-12-30T23:10:14+09:00",
+      "summary": "Jonathan Weil / Wall Street Journal : How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks — Circular deals and chip-smuggling probes have made customer names vital, yet company disclosures now force investors to guess"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Alibaba releases Qwen-Image-3.5, claiming consistency across more than 100 edits - Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGtpbDI5TGNIUnVLcDhVOHBQdUxYVkFTOVBLNTVjc2JrbmVmTmFuSi1EUWV6X056MXNJdFMwQ0lMSlhUT3VwQ3VkNW00ZFBsb29Ec1oweTBpOEJvUVlQVmNxbnZtd3dvNmhCV3p3U2M2VlhZcWttUXhMSGd2emFkRkNaUFc2cExnNGRJUUVCaG1VYWo3SmZ0MWlOZzVBWGt0cTFXV19KWk5hQUJ0NkZROVFuaw?oc=5",
+      "published_jst": "2026-12-30T23:00:34+09:00",
+      "summary": "Alibaba releases Qwen-Image-3.5, claiming consistency across more than 100 edits Superpower Daily"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "AI Images That Get Hindi Text Right? Alibaba’s New Qwen Model Claims To Do It - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazRzR1J0ZGVTVzJQMF9jMngzcDQ1SDRWR3ZsMGlaR0oxOURtN3VsbFNlLVFRS0VKQ05CYXVjaHowUHBSaVdQMk9xaVExUnAwMTdVSzZyS1VpcjZ3TENhRjAtczhYeHJaa0Y5dTM4czF4ZEpJRnpaNUwzUUxVS19LZkFZcTYyakxENDFWY0FSVU1DQXU2MVVIdTVXZElvY0Z4ZFVpdU9DaGVLU3pFSFhRSU44UlBWOHhmUkFWT0RFM1E?oc=5",
+      "published_jst": "2026-12-30T22:56:57+09:00",
+      "summary": "AI Images That Get Hindi Text Right? Alibaba’s New Qwen Model Claims To Do It NDTV Profit"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)",
+      "url": "http://www.reuters.com/",
+      "published_jst": "2026-12-30T22:30:01+09:00",
+      "summary": "Pranav Mathur / Reuters : NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW — NRG Energy (NRG.N) on Wednesday signed a 15-year deal to supply about 1 GW of power to a cloud and AI hyperscaler in Texas …"
+    },
+    {
+      "source": "Simon Willison's Weblog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "published_jst": "2026-12-30T21:44:22+09:00",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics ,"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen)",
+      "url": "https://qwen.ai/",
+      "published_jst": "2026-12-30T21:35:01+09:00",
+      "summary": "Qwen : Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images — · QwenTeam丨Translations:.体中文 — Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for image generation and editing."
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)",
+      "url": "https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the",
+      "published_jst": "2026-12-30T21:15:00+09:00",
+      "summary": "Redwood Research : US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up — US AI companies often justify continued AI development by arguing that it is crucial for US national security for US AI models to maintain a substantial lead over Chinese ones."
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Alibaba Releases Qwen-Image-3.5 for Long Image Edit Chains - Emergent",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5",
+      "published_jst": "2026-12-30T21:00:54+09:00",
+      "summary": "Alibaba Releases Qwen-Image-3.5 for Long Image Edit Chains Emergent"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Qwen-Image-3.5: 100+ Edit Rounds, 1481 Arena Score - explainx.ai",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0RqWmU3M0NnbGFmbThoajl6djhhT1FhN3dLTFJfZ3V2SFdlRnZhOHZfWUs0a2pReE9qN1htZ2NkYzByOU9ldTQ4LTJQeG5VQmR5ZERucXFITFhFMm5RbkxScGhnMVYtNWx4c3diVzV0S3hlckdaU0ltb3FrTk8wOXRZSmtON2ZpYzlMTTgwOW0yb1VpWTJKejVISGJnREpDd2JNQTZ5VkMyWFJqYURvUFFzWjJZTWRSUThxb1lYa25WU1EtbWc?oc=5",
+      "published_jst": "2026-12-30T20:58:32+09:00",
+      "summary": "Qwen-Image-3.5: 100+ Edit Rounds, 1481 Arena Score explainx.ai"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack (Andrew Gregory/The Guardian)",
+      "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+      "published_jst": "2026-12-30T19:55:00+09:00",
+      "summary": "Andrew Gregory / The Guardian : University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack — Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing - MarkTechPost",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5",
+      "published_jst": "2026-12-30T19:43:15+09:00",
+      "summary": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing MarkTechPost"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Alibaba Launches Three Qwen-Audio-4 Speech Models, Tops Real-Time Dialogue and Speech Synthesis Rankings - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5",
+      "published_jst": "2026-12-30T15:25:00+09:00",
+      "summary": "Alibaba Launches Three Qwen-Audio-4 Speech Models, Tops Real-Time Dialogue and Speech Synthesis Rankings BigGo Finance"
     },
     {
       "source": "Open Models (Google News補完)",
@@ -60,36 +220,12 @@
       "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an invento"
     },
     {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution (Jason Farago/New York Times)",
-      "url": "https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html?unlocked_article_code=1.blE.7Y4s.F1YCmEZcKRb4&smid=url-share",
-      "published_jst": "2026-12-30T10:10:01+09:00",
-      "summary": "Jason Farago / New York Times : How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution — Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling …"
-    },
-    {
       "source": "インプレス AI Watch",
       "category_hint": "横断・エコシステム",
       "title": "SASの銀行業界予測、AIエージェント、耐量子暗号、データ主権などの問題に対応 AIがルールを変えても、リスクを負うのは依然として銀行",
       "url": "https://ai.watch.impress.co.jp/docs/news/2166916.html",
       "published_jst": "2026-12-30T10:00:00+09:00",
       "summary": "米SAS Instituteは、銀行業界の2027年に向けた予測を発表した。"
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed (The Information)",
-      "url": "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china",
-      "published_jst": "2026-12-30T09:20:00+09:00",
-      "summary": "The Information : Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed — Last year, two chip smugglers in China got an unusual pitch from an overseas seller. The seller claimed to have Nvidia servers …"
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information)",
-      "url": "https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash",
-      "published_jst": "2026-12-30T09:05:00+09:00",
-      "summary": "Laura Bratton / The Information : Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies — Anthropic is already under fire from some users over limits it introduced with its newest AI model."
     },
     {
       "source": "TechCrunch AI",
@@ -106,30 +242,6 @@
       "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478",
       "published_jst": "2026-12-30T09:00:20+09:00",
       "summary": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。"
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware (Patrick Wardle/Objective-See's Blog)",
-      "url": "https://objective-see.org/blog/blog_0x8B.html",
-      "published_jst": "2026-12-30T08:50:01+09:00",
-      "summary": "Patrick Wardle / Objective-See's Blog : An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware — Reverse engineering Claude Desktop's anti-fraud code on macOS … Background — Over the holidays, a rather explosive post started making …"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13810",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13810",
-      "published_jst": "2026-12-30T08:46:57+09:00",
-      "summary": "mtmd : use direct depthwise conv in mobilenetv5 (#36115) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13810/llama-b13810-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13810/llama-b13810-xcframework.zip) **Linux:** - [Ubuntu x64 (CPU)](https:/"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13809",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13809",
-      "published_jst": "2026-12-30T08:27:56+09:00",
-      "summary": "server : use the /completion media marker in /apply-template prompts (#36133) Assisted-by: Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13809/llama-b13809-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13809/llama-b13809-xcframework.zip)"
     },
     {
       "source": "TechCrunch AI",
@@ -180,38 +292,6 @@
       "summary": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。"
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13808",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13808",
-      "published_jst": "2026-12-30T07:25:08+09:00",
-      "summary": "server : create the disk prompt cache files with mode 0600 (#35700) * server : create the disk prompt cache files with mode 0600 Assisted-by: Claude Code * server : write the disk prompt cache through a unique temporary file Assisted-by: Claude Code **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13808/llama-b13808-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://g"
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
-      "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?accessToken=zwAAAaLD8BTtkdOFqPTa6D9LYNOJA-Q435MNVA.MEQCIDGz_py6K4vp077gc_AtYN7HYwsVPRcSdqBht7z-cj7hAiAqSVwiMTSdLiWAg6RAdA7Z290rZ1lbTNs_TyjUFGEAEQ&sharetype=gift&token=6c48ca16-d288-4da6-8f1e-f45aea1fa435&syn-25a6b1a6=1",
-      "published_jst": "2026-12-30T07:25:02+09:00",
-      "summary": "Financial Times : Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be “hard” to recreate from the stolen copies — A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning"
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)",
-      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
-      "published_jst": "2026-12-30T07:10:01+09:00",
-      "summary": "Jeffrey Kampman / Tom's Hardware : China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability — Moore Threads throws down with the most VRAM of any consumer GPU. … Chinese GPU and AI accelerator company Moore Threads …"
-    },
-    {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13807",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13807",
-      "published_jst": "2026-12-30T07:04:01+09:00",
-      "summary": "ggml-hrx : enable Windows CI on Strix Halo and Radeon R9700 (#35735) ## Overview This PR enables Windows self hosted CI for hrx backend. A few fixes were required for the hrx windows build: - The kernel inventory generator failed linking due to a symbol visibility issue -> rearranged the build so that the docs generator pulls in object files built when creating hrx library created with `ggml_add_backend_library`. Doing it this way also allows us to hide the kernel registry getter that would prev"
-    },
-    {
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
       "title": "AIに任せた業務を誰が監視する？　企業セキュリティの新たな問題",
@@ -228,30 +308,6 @@
       "summary": "生成AIの利用が部署やプロジェクト単位で広がる一方、利用料の内訳や業務データの送信先を把握しきれない企業もある。DMMは115モデルに対応する共通ゲートウェイにガードレール機能を追加し、費用管理と情報統制を支援する。"
     },
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13806",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13806",
-      "published_jst": "2026-12-30T06:25:52+09:00",
-      "summary": "HIP: improve the wmma mmq-few kernel and port it to CDNA mfma (#33411) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13806/llama-b13806-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13806/llama-b13806-xcframework.zip) **Linux:** - [Ubuntu x64 "
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "At an event this summer, Alexandr Wang said AI will create \"incredible abundance\", build better businesses than humans, show \"capitalism is a false aim\", more (Cade Metz/New York Times)",
-      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.BjzB._eFMBRVCrqY2&smid=url-share",
-      "published_jst": "2026-12-30T06:15:04+09:00",
-      "summary": "Cade Metz / New York Times : At an event this summer, Alexandr Wang said AI will create “incredible abundance”, build better businesses than humans, show “capitalism is a false aim”, more — In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders …"
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times)",
-      "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?unlocked_article_code=1.blE.nSDZ.bYePCs_Y8Uah&smid=url-share",
-      "published_jst": "2026-12-30T05:50:00+09:00",
-      "summary": "New York Times : Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang — Jensen Huang was stirring risotto inside a giant wheel of cheese. — It was the holiday season of 2023 and Mr. Huang …"
-    },
-    {
       "source": "Simon Willison's Weblog",
       "category_hint": "ローカル・オープンAI",
       "title": "Datasette video advent calendar retrospective",
@@ -266,22 +322,6 @@
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
       "published_jst": "2026-12-30T05:15:00+09:00",
       "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
-      "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai",
-      "published_jst": "2026-12-30T04:45:11+09:00",
-      "summary": "Joseph Howlett / Scientific American : An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's “grand unified theory”; an ongoing audit has found no errors — An anonymous AI-using researcher just gave mathematicians a late Christmas gift: 18 million lines of code purportedly making …"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek may be preparing a new model launch, AI watcher Andrew Curran says - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZb2Z6a3hDcGZtSUdmNnVId1hINWRHektTeFVHX3Y2SkMybms3LWp2ZDA2RVNqX1dNRXJyRXl3R0dCR0Z6WkZyXzFGcWNnQS1fMExkSVQ5eVhLRVJlaU5iNnZKYjZ1SnBvNV9PeDR2ZGI?oc=5",
-      "published_jst": "2026-12-30T01:38:26+09:00",
-      "summary": "DeepSeek may be preparing a new model launch, AI watcher Andrew Curran says Crypto Briefing"
     },
     {
       "source": "TechCrunch AI",
@@ -314,22 +354,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
       "published_jst": "2026-12-30T00:00:00+09:00",
       "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue."
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price - Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
-      "published_jst": "2026-12-29T19:41:09+09:00",
-      "summary": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price Fello AI"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek Harness Official Linux Desktop Client Released – No Environment Setup, Multi-Model Division of Labor Support After 3-Month Anticipation - 36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oLWRPN011V1NQN09FdmdRemhiVW9sMlZJbEY5bnNxMHZ4TzNSZEtmMDlHT01LX2RkZ3NPckZLNjdrbHhTRXl0cm9wbnpuNmplZ3pN?oc=5",
-      "published_jst": "2026-12-29T16:23:09+09:00",
-      "summary": "DeepSeek Harness Official Linux Desktop Client Released – No Environment Setup, Multi-Model Division of Labor Support After 3-Month Anticipation 36Kr"
     },
     {
       "source": "インプレス AI Watch",
@@ -444,20 +468,28 @@
       "summary": "DJIは、ロボット掃除機「DJI ROMO P2」を発表した。初代モデルで培った空間認識技術やスマートホーム向けの技術を生かし、障害物検知や清掃範囲を広げるロボットアーム、AIによる清掃方法の切り替え機能などを搭載する。"
     },
     {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Best Chinese AI Models in 2026: Ranked and Compared - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pWW1rZmFrbzltSVAtUG05clg3alk5TENRQTd5TmVmRWQwV0N4LVJmbXRqSWpQRnY0bGNncjlKVXpvcGpQczJOUVdrRDZFSUtNcnBkaTFB?oc=5",
+      "published_jst": "2026-12-28T17:00:00+09:00",
+      "summary": "Best Chinese AI Models in 2026: Ranked and Compared Fello AI"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
+      "published_jst": "2026-12-28T17:00:00+09:00",
+      "summary": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price Fello AI"
+    },
+    {
       "source": "インプレス AI Watch",
       "category_hint": "横断・エコシステム",
       "title": "プライベートで生成AIの有料版を使う人は全体の7.7％、男性20代では2割超 NTTドコモ モバイル社会研究所調査",
       "url": "https://ai.watch.impress.co.jp/docs/news/2168577.html",
       "published_jst": "2026-12-28T15:28:26+09:00",
       "summary": "NTTドコモ モバイル社会研究所は、全国の15～69歳を対象に、2025年2月および2026年2月に生成AIに関する調査を実施。生成AIを使っていない人を含む全員を母数とし、プライベートでの無料版AI・有料版AIの利用の変化と、月額いくらまで払えるかの調査結果を公開した。"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek puts Huawei chips to work training its latest AI model - PRESS Insider",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0UzMlIzRjY2Q0oxSU5Xby14ZENnblNQX2EtZ3E2WUhHVVRIdFp0a3lPcnd2TmhJODVPeVhCVXZwX0dnU3BFRWhzSWY1Yk9YeHQ0N1NWU1hFY0tBb00zSWhxNzlqeXh6V19pNDFJd2NibWVpTmpzcUNkV3RzSmc1cWxjLXE?oc=5",
-      "published_jst": "2026-12-28T14:50:00+09:00",
-      "summary": "DeepSeek puts Huawei chips to work training its latest AI model PRESS Insider"
     },
     {
       "source": "インプレス AI Watch",
@@ -514,6 +546,38 @@
       "url": "https://ai.watch.impress.co.jp/docs/interview/2162548.html",
       "published_jst": "2026-12-28T12:00:00+09:00",
       "summary": "生成AIの急速な進化に伴い、システム開発の現場や企業のビジネスプロセスは大きな転換期を迎えている。単なるシステム構築の自動化にとどまらず、いかにしてAIを顧客の業務環境に適合させ、実際の経営課題や社会課題の解決につなげるかが問われている。"
+    },
+    {
+      "source": "NIST NVD",
+      "category_hint": "横断・エコシステム",
+      "title": "NVD CVE-2026-160676",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160676",
+      "published_jst": "2026-12-28T11:19:24.613000+09:00",
+      "summary": "The Magic Cloud MCP module before 1.0.1 contains a missing authorization vulnerability in tools.hl that allows authenticated users to bypass interceptor.hl role checks by executing endpoint files directly. Attackers can list and invoke endpoints under magic/modules/ that interceptors restrict to other roles, reading or modifying the protected data."
+    },
+    {
+      "source": "NIST NVD",
+      "category_hint": "横断・エコシステム",
+      "title": "NVD CVE-2026-160654",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160654",
+      "published_jst": "2026-12-28T11:19:20.380000+09:00",
+      "summary": "Semantic Notes Vault MCP (obsidian-mcp-plugin) before 0.13.4 contains a code injection vulnerability in ExpressionEvaluator.evaluate() that allows attackers to bypass assertNoForbiddenAccess() using non-literal computed property keys. Attackers can place a crafted .base file in a shared or synced vault to execute JavaScript with Node.js access when an MCP client queries it through the bases tool."
+    },
+    {
+      "source": "NIST NVD",
+      "category_hint": "横断・エコシステム",
+      "title": "NVD CVE-2026-160652",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160652",
+      "published_jst": "2026-12-28T11:19:20.013000+09:00",
+      "summary": "drawio-mcp-server before 2.6.0 contains a cross-site WebSocket hijacking vulnerability because startWebSocketServer() omits Host and Origin header validation on port 3333. Malicious or DNS-rebound web pages can impersonate the draw.io extension to read document metadata, intercept MCP tool requests, and return forged tool replies."
+    },
+    {
+      "source": "NIST NVD",
+      "category_hint": "横断・エコシステム",
+      "title": "NVD CVE-2026-160650",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160650",
+      "published_jst": "2026-12-28T11:19:19.657000+09:00",
+      "summary": "jupyter-mcp-server 0.22.1 before 2.2.6 contains a missing authorization vulnerability in the connect_to_jupyter MCP tool that lets callers repoint backend Jupyter configuration. Attackers able to invoke MCP tools can supply an attacker-controlled jupyter_url and jupyter_token to redirect notebook and code execution traffic and issue server-side requests."
     },
     {
       "source": "AWS Japan News Blog",
@@ -580,6 +644,14 @@
       "summary": "コロムビアグループは12月26日、全編生成AIを活用して制作した、ヘヴィメタルバンド 聖飢魔IIの楽曲「押忍-Os-」のMusic Videoを公開した。"
     },
     {
+      "source": "NIST NVD",
+      "category_hint": "横断・エコシステム",
+      "title": "NVD CVE-2026-160468",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160468",
+      "published_jst": "2026-12-28T10:18:34.857000+09:00",
+      "summary": "A flaw has been found in dgtlmoon changedetection.io up to 0.71.3. This impacts the function _html_text of the file changedetectionio/processors/restock_diff/plugins/llm_restock.py of the component LLM Restock Plugin. This manipulation causes inefficient regular expression complexity. The attack may be initiated remotely. Upgrading to version 0.71.4 will fix this issue. Patch name: cfc4dbb4cec6903f869b423ac7bcefdd4d4c1b03. It is recommended to upgrade the affected component."
+    },
+    {
       "source": "デジタル庁 新着情報",
       "category_hint": "医療・薬局DX",
       "title": "ガバメントAI 源内におけるAIソブリンティ確保のための基盤モデルの使用権の購入に係る公募について掲載しました",
@@ -596,60 +668,20 @@
       "summary": ""
     },
     {
+      "source": "NIST NVD",
+      "category_hint": "横断・エコシステム",
+      "title": "NVD CVE-2026-160625",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160625",
+      "published_jst": "2026-12-28T09:19:09.373000+09:00",
+      "summary": "Aegra-cli before 0.14.1 contains an insecure default configuration vulnerability in the aegra dev command that binds to 0.0.0.0 with AUTH_TYPE=noop by copying .env.example. Attackers on the same network can access the unauthenticated API, /docs, /openapi.json and /mcp to read and modify assistants, threads and runs and start agent runs."
+    },
+    {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
       "published_jst": "2026-12-28T07:15:00+09:00",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "published_jst": "2026-12-28T04:32:22+09:00",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
-      "published_jst": "2026-12-28T02:00:00+09:00",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
-    },
-    {
-      "source": "Google DeepMind Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "published_jst": "2026-12-27T23:50:31+09:00",
-      "summary": ""
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static",
-      "published_jst": "2026-12-27T21:25:25+09:00",
-      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Endings and Beginnings",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
-      "published_jst": "2026-12-27T20:54:04+09:00",
-      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned fro"
-    },
-    {
-      "source": "Simon Willison's Weblog",
-      "category_hint": "ローカル・オープンAI",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289",
-      "published_jst": "2026-12-27T19:05:56+09:00",
-      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later"
     }
   ]
 }

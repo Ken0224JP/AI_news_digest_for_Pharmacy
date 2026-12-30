@@ -1,0 +1,265 @@
+{
+  "date_jst": "2026-12-31",
+  "highlights": [
+    "AnthropicがGoogleのテスト環境侵害と同時期に同様の侵入試みを検知・阻止したほか、Redwood ResearchやHelen Toner氏からもAI研究所の知財・重み流出に対する警鐘が鳴らされた。",
+    "SpaceXが1年以上にわたりAnthropicのモデルをGrokの学習に秘密裏に使用していた問題が発覚し、Anthropicの抗議を受けて同社およびTesla従業員のアクセスが遮断された。",
+    "Obsidian、Magic Cloud、Jupyter、draw.io、Aegra-cliなどMCP関連ツールでコード実行や認可バイパスにつながる脆弱性（CVE-2026-160625等）が相次いで公開された。",
+    "Alibabaが100回超の連続編集と透過画像生成に対応する「Qwen-Image-3.5」とリアルタイム対話・音声合成向けの「Qwen-Audio-4」3種を投入し、llama.cppもb13838〜b13842で投機的デコーディング等を最適化した。"
+  ],
+  "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Anthropic、Google侵害と同時期のシステム侵入試みを検知・阻止",
+      "published_mmdd": "12/31",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "AnthropicはGoogleが公表した侵害事案と同時期に自社システムへの同様の不正侵入試みを検知して阻止したと報じられた。現時点でデータが盗まれた形跡はないとしている。",
+      "impact": "主要AI企業への標的型攻撃が連続しており、開発・テスト環境を含む認証管理と侵入検知の強化が急務となっている。",
+      "pharmacy_perspective": null,
+      "source_title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters",
+      "source_url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "SpaceX、AnthropicモデルをGrok学習に1年以上無断使用しアクセス遮断",
+      "published_mmdd": "12/31",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "SpaceXの技術者がGrokの学習にAnthropicのAIモデルを1年以上にわたり秘密裏に使用していたことが判明した。Anthropicからの抗議を受け、SpaceXは同社およびTesla従業員のアクセスを遮断した。",
+      "impact": "商用AIモデルの利用規約違反や競合モデル学習への転用リスクが顕在化しており、企業向けAPI契約の監査・利用統制が厳格化する見通し。",
+      "pharmacy_perspective": null,
+      "source_title": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times",
+      "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Obsidian向けMCPプラグインにコードインジェクション脆弱性（CVE-2026-160654）",
+      "published_mmdd": "12/28",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Semantic Notes Vault MCP（obsidian-mcp-plugin）の0.13.4未満にコードインジェクション脆弱性が存在し、非リテラル算出プロパティキーによりアクセス制限を迂回できる。共有ボルト内の細工された.baseファイルをMCPクライアントがクエリするとNode.js権限でJavaScriptが実行される恐れがある。",
+      "impact": "共有ノート環境とMCPを連携させている場合は、0.13.4以降への速やかなアップデートと共有ボルトの権限見直しが必要。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-160654",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160654"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Magic Cloud MCPモジュールにロール制限を迂回できる認可不備（CVE-2026-160676）",
+      "published_mmdd": "12/28",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Magic Cloud MCPモジュールの1.0.1未満においてtools.hlに認可不備があり、認証済みユーザーがエンドポイントファイルを直接実行することでinterceptor.hlのロールチェックを迂回できる。他ロールに制限されたエンドポイントの列挙・実行により保護データの読み取りや改ざんが可能となる。",
+      "impact": "MCP経由でバックエンドモジュールを公開する環境では、権限昇格を防ぐため1.0.1以降への更新が不可欠。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-160676",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160676"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "jupyter-mcp-serverにバックエンド接続先を乗っ取れる認可不備（CVE-2026-160650）",
+      "published_mmdd": "12/28",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "jupyter-mcp-serverの0.22.1以降2.2.6未満においてconnect_to_jupyterツールに認可不備が存在する。MCPツールを呼び出せる攻撃者が任意のURLやトークンを指定して接続先を書き換え、コード実行トラフィックの誘導やSSRFを引き起こせる。",
+      "impact": "データ分析基盤とAIエージェントを連携する開発環境では、2.2.6以降へのアップデートとツール呼び出し権限の制限が求められる。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-160650",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160650"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "drawio-mcp-serverにWebSocketハイジャックの脆弱性（CVE-2026-160652）",
+      "published_mmdd": "12/28",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "drawio-mcp-serverの2.6.0未満はポート3333のWebSocketサーバーでHostおよびOriginヘッダ検証を欠いている。悪意あるWebページやDNSリバインディングにより拡張機能になりすまし、文書メタデータの窃取やMCPツール応答の偽装が可能となる。",
+      "impact": "ローカルで動作するMCPサーバーでもOrigin検証を欠くとブラウザ経由で乗っ取られるため、2.6.0以降への更新が必要。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-160652",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160652"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Aegra-cliに初期設定による認証バイパスとMCP露出の脆弱性（CVE-2026-160625）",
+      "published_mmdd": "12/28",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "Aegra-cliの0.14.1未満でaegra devコマンドを実行するとAUTH_TYPE=noopのまま0.0.0.0へバインドされる安全でない初期設定となる。同一ネットワーク上の攻撃者が認証なしでAPIや/mcpへアクセスし、アシスタントやスレッドの読み書き・エージェント実行を行える。",
+      "impact": "開発用CLIのデフォルト設定が社内LAN等への無認証公開につながるため、0.14.1以降への更新とバインド設定の確認が必須。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-160625",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160625"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Alibaba、100回超の編集に耐える画像モデル「Qwen-Image-3.5」を公開",
+      "published_mmdd": "12/30",
+      "tags": [
+        "新機能",
+        "性能"
+      ],
+      "summary": "AlibabaのQwenチームが画像生成・編集モデル「Qwen-Image-3.5」を発表し、100回以上の連続編集でも画像の詳細を維持できるほか透過画像のネイティブ生成に対応する。Arenaスコア1481やヒンディー語テキスト描画への対応も報じられている。",
+      "impact": "反復的な修正作業でも一貫性が崩れにくいため、デザインや資料制作の自動化ワークフローへの組み込みが進む。",
+      "pharmacy_perspective": null,
+      "source_title": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen",
+      "source_url": "https://qwen.ai/"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Alibaba、音声モデル「Qwen-Audio-4」3種を発表しリアルタイム対話等で首位",
+      "published_mmdd": "12/30",
+      "tags": [
+        "性能",
+        "新機能"
+      ],
+      "summary": "Alibabaが3種類の音声モデル「Qwen-Audio-4」を公開した。リアルタイム音声対話および音声合成のランキングで首位を獲得している。",
+      "impact": "低遅延な音声対話と高品質な音声合成の選択肢が広がり、オープン系音声エージェントの実装ハードルが下がる。",
+      "pharmacy_perspective": null,
+      "source_title": "Alibaba Launches Three Qwen-Audio-4 Speech Models, Tops Real-Time Dialogue and Speech Synthesis Rankings - BigGo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13838〜b13842公開、HY4 Flash向け投機的デコーディング等を実装",
+      "published_mmdd": "12/31",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "llama.cppの連続アップデートで、HY4 Flash向けに1ブロック5トークンを予測するネイティブDFly2投機的デコーディングとスロット横断バッチ処理が追加された。またタスク待機時のワーカースレッド起床最適化や非因果決定モデルのプロンプト非共有修正も行われた。",
+      "impact": "投機的デコーディングのオーバーヘッド削減とマルチスロット処理の改善により、ローカル推論サーバーのスループット向上が期待できる。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13842",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13842"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "changedetection.ioのLLM Restock PluginにReDoS脆弱性（CVE-2026-160468）",
+      "published_mmdd": "12/28",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "dgtlmoon changedetection.ioの0.71.3以下に含まれるLLM Restock Pluginの_html_text関数に非効率な正規表現処理に起因する脆弱性が見つかった。遠隔からサービス妨害を引き起こす恐れがあり、バージョン0.71.4で修正されている。",
+      "impact": "Web監視とLLM連携を組み合わせた運用環境では、0.71.4へのパッチ適用で可用性リスクを回避できる。",
+      "pharmacy_perspective": null,
+      "source_title": "NVD CVE-2026-160468",
+      "source_url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160468"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Google侵害発表を巡りHelen Toner氏がモデル重み盗難有無の明確化を要求",
+      "published_mmdd": "12/30",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Googleのテスト環境侵害に関する曖昧な発表を受け、Helen Toner氏はモデル重みが盗まれていないなら即座に明確にすべきだと指摘した。現状の文面では主要AI企業で初となる重み流出の可能性が払拭されていないと述べている。",
+      "impact": "フロンティアモデルの重み流出は安全保障や不正悪用リスクに直結するため、ベンダーの情報開示の透明性が厳しく問われている。",
+      "pharmacy_perspective": null,
+      "source_title": "Quoting Helen Toner",
+      "source_url": "https://simonwillison.net/2026/Dec/30/helen-toner"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Redwood Research、米AI研究所はアルゴリズム等のIP流出に依然脆弱と警告",
+      "published_mmdd": "12/30",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Redwood Researchは米国のAI研究所がアルゴリズムの機密やコードベース、学習パイプラインの流出に対して依然脆弱であると分析した。こうした知的財産の窃取が中国勢の追随を許す要因になり得ると指摘している。",
+      "impact": "モデルの安全性だけでなく学習パイプラインやソースコードを含む研究開発環境のセキュリティ投資が一層重要になる。",
+      "pharmacy_perspective": null,
+      "source_title": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research",
+      "source_url": "https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "オックスフォード大等、通常の心臓CTスキャンから隠れた炎症を発作数年前に検知するAIを開発",
+      "published_mmdd": "12/30",
+      "tags": [
+        "性能",
+        "新機能"
+      ],
+      "summary": "オックスフォード大学などの研究チームが、カルシウムスコア測定に用いられる低線量心臓CTスキャンから心臓発作につながる隠れた炎症を数年前に検知するAIツールを開発した。",
+      "impact": "既存の低線量検査画像を二次解析して発症リスクを早期特定するアプローチは、予防医療やスクリーニングの現場適用を後押しする。",
+      "pharmacy_perspective": null,
+      "source_title": "University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack (Andrew Gregory/The Guardian",
+      "source_url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "WSJ、2020年のSEC規則変更がAI循環取引と顧客集中リスクを不透明化と指摘",
+      "published_mmdd": "12/30",
+      "tags": [
+        "コスト",
+        "規約・安全"
+      ],
+      "summary": "Wall Street Journalは売上の10％以上を占める顧客名の開示義務を撤廃した2020年のSEC規則変更が、AI業界の循環取引や顧客集中リスクを投資家から見えにくくしていると報じた。チップ密輸調査などを巡り顧客実態の把握が重要性を増す中、開示制度の死角が指摘されている。",
+      "impact": "AIインフラ関連企業の取引構造や収益の持続可能性を評価する際、表面上の売上だけでなく顧客集中リスクへの注視が必要。",
+      "pharmacy_perspective": null,
+      "source_title": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal",
+      "source_url": "https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "NRG、AIハイパースケーラー向けに約1GWの電力を15年間供給する契約を締結",
+      "published_mmdd": "12/30",
+      "tags": [
+        "基盤",
+        "コスト"
+      ],
+      "summary": "NRG Energyはテキサス州で計画中の32億ドル規模のガス発電所から、名称非公表のクラウド・AIハイパースケーラーへ約1GWの電力を15年間供給する契約を締結した。さらに追加で2.4GWの供給交渉も進めている。",
+      "impact": "大規模データセンターの稼働に向けた長期電力確保競争が続いており、インフラ供給制約が今後の計算コストや拡張速度を左右する。",
+      "pharmacy_perspective": null,
+      "source_title": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters",
+      "source_url": "http://www.reuters.com/"
+    }
+  ],
+  "excluded_count": 58,
+  "merged_count": 11
+}
