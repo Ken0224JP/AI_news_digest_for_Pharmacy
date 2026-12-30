@@ -8,9 +8,9 @@
   <link rel="manifest" href="../manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="../assets/style.css?v=202612300601" />
-  <script src="../assets/theme.js?v=202612300601"></script>
-  <script src="../assets/push.js?v=202612300601" defer></script>
+  <link rel="stylesheet" href="../assets/style.css?v=202612301501" />
+  <script src="../assets/theme.js?v=202612301501"></script>
+  <script src="../assets/push.js?v=202612301501" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -66,12 +66,20 @@
 
   <div class="container">
     <div class="meta-bar">
-      アーカイブ: 2026-12-30 JST / 掲載: 13件 / 除外: 56件（重複統合: 8件）
+      アーカイブ: 2026-12-30 JST / 掲載: 27件 / 除外: 117件（重複統合: 14件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
+        
+        <li>AnthropicがOpus 5.6のAPI利用データをデフォルト30日間保持へ変更し企業ユーザーから反発が起きたほか、Claude Desktop「Umber Finch」の逆解析ではスパイウェアには該当しないとの検証結果が公表されました。</li>
+        
+        <li>ローカルAI向け基盤では、中国Moore Threadsが96GB VRAM搭載のGPU「S180」を発表し、llama.cppはキャッシュファイルのパーミッション制限（0600）など安全・性能面の更新を実施しました。</li>
+        
+        <li>エージェントの認可・統制を巡り、EntrustによるPlainID買収合意（約2.5億ドル）やDMMの115モデル共通ゲートウェイへのガードレール追加など、企業ガバナンス強化の動きが進んでいます。</li>
+        
+        <li>DeepSeekが主要13モデルが拒否する模擬ハッキング試験を23セントのコストで突破した検証や、Gemini 4コード流出へのFBI捜査連携など、AIの悪用とセキュリティ防衛の両面で緊張が続いています。</li>
         
         <li>Googleのテスト環境侵害でGemini 4 HydrogenおよびCarbonのコードが窃取され、大手AI企業で初となるモデルコード流出事例となった。</li>
         
@@ -87,6 +95,76 @@
     
     <section class="category-block">
       <h2 class="section-title">1. 企業・クローズドAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Anthropic、Opus 5.6のAPI利用データをデフォルト30日間保持へ方針変更し企業から反発<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Anthropicは従来Opusモデルで広く提供していたゼロデータ保持（ZDR）を改め、Opus 5.6のAPI利用データをデフォルトで30日間保持する方針とし、一部企業ユーザーから反発が生じています。最新モデルで導入した利用制限に続く議論となっています。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 機密情報や顧客データを扱うシステムでOpus 5.6を利用する場合、デフォルトのデータ保持期間変更が社内セキュリティ規約に抵触しないか確認と契約条件の見直しが必要です。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 要配慮個人情報を含む調剤・服薬指導データを扱う場合、API送信データの30日保持が薬局内の外部送信・委託先管理ルールに抵触しないか確認が不可欠です。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash" target="_blank" rel="noopener noreferrer" title="Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Claude Desktop「Umber Finch」をセキュリティ専門家が逆解析、37項目取得もスパイウェアではないと結論<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> macOSセキュリティ専門家のPatrick Wardle氏がClaude Desktopの不正対策テスト「Umber Finch」をリバースエンジニアリングした結果、37種類のデバイス情報を収集しSecure Enclave鍵とMacを紐付ける挙動が確認されたものの、スパイウェアには類似しないと報告しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 業務用PCにインストールするAIデスクトップアプリについて、ベンダーの不正利用対策機能がどの範囲の端末情報を取得しているかを技術検証に基づき評価する判断材料となります。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 薬局の業務端末へデスクトップ版AIツールを導入する際は、不正防止機能の収集項目を確認し医療情報システムの安全管理方針と照合する運用が望まれます。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://objective-see.org/blog/blog_0x8B.html" target="_blank" rel="noopener noreferrer" title="An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware (Patrick Wardle/Objective-See's Blog)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
       
       <article class="card">
         <div class="card-header">
@@ -149,6 +227,68 @@
             </div>
             <div class="card-links">
               <a class="source-link" href="https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting" target="_blank" rel="noopener noreferrer" title="Anthropic says Claude Desktop's fingerprinting module Umber Finch ran December 15 to 27, and the data collected, like device IDs and VPN use, is being deleted">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">GoogleのGemini 4コード流出でFBIが捜査連携、盗難コピーからのモデル再構築は困難との見方<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 12月24〜25日に従業員の認証情報に関わる脆弱性を悪用され独立したテスト環境からGemini 4 Carbon・Hydrogenのコードが流出した件で、GoogleがFBIと連携し捜査を進めていることが報じられました。盗まれたコピーからモデルを再構築するのは困難とされ、顧客データへの影響はないとしています。</p>
+          <p class="field"><strong>影響/ポイント:</strong> サイバーセキュリティや科学推論に高度な能力を持つGemini 4 Carbonのコード流出は懸念されるものの、重み再現の難しさと顧客データ非影響の発表により直接的なAPI利用リスクは限定的とみられます。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?accessToken=zwAAAaLD8BTtkdOFqPTa6D9LYNOJA-Q435MNVA.MEQCIDGz_py6K4vp077gc_AtYN7HYwsVPRcSdqBht7z-cj7hAiAqSVwiMTSdLiWAg6RAdA7Z290rZ1lbTNs_TyjUFGEAEQ&sharetype=gift&token=6c48ca16-d288-4da6-8f1e-f45aea1fa435&syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer" title="Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be "hard" to recreate from the stolen copies (Financial Times)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAIの「Skydive」でMac上の3Dプリンタソフトを音声操作する実験事例が公開<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Simon Willison氏は、OpenAIの「Skydive」を用いてMac上のBambu Studioを音声で制御し、口頭で説明した単純な3Dオブジェクトをモデル化して3Dプリンタへ送信する試みを紹介しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 音声指示とデスクトップアプリケーションの操作を直結させた具体的なエージェント活用例として、専門ソフトの操作支援UIの参考になります。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/30/jarvis" target="_blank" rel="noopener noreferrer" title="Jarvis">
                 元記事を参照 ↗
               </a>
             </div>
@@ -233,6 +373,72 @@
           </span>
           
           <div class="card-title-wrap">
+            <h3 class="card-title">Moore Threads、96GB VRAM搭載のローカルAI・ゲーム向けGPU「S180」を発表<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 中国のGPU企業Moore Threadsは、ローカルAIおよびゲーム向けに96GBのVRAMを搭載しRTX 5080クラスの性能を謳うGPU「S180」を発表しました。価格や発売時期の詳細は公表されていません。</p>
+          <p class="field"><strong>影響/ポイント:</strong> コンシューマー向けGPUとして最大級となる96GBの大容量VRAMは、大規模なオープンウェイトモデルを単一GPUでローカル推論する際のハードウェア選択肢を広げる可能性があります。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai" target="_blank" rel="noopener noreferrer" title="China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">DeepSeekが模擬ハッキングベンチマークで23セント侵入に成功し首位、主要13モデルは実行を拒否<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AIによるハッキング能力を測るベンチマークの模擬侵入テストにおいて、主要フロンティアモデル13種が攻撃実行を拒否する中、DeepSeekが約23セントの推論コストで侵入を完遂し首位となりました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> オープンモデルの一部でサイバー攻撃タスクへのガードレールが機能せず極めて低コストで悪用可能であることが示されており、導入組織はモデル選定と外部公開環境の防御強化を急ぐ必要があります。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMiswFBVV95cUxObVVqUS04eDhtOEFLUndCNWtvYVVyQ3k1X2tfdkU5UGpMcGpOdDFLMUNPT0lNNzdYaWdZb1pJcVpyLXNhbE11QkJTdFFSNDllTDVhZWxJVW5oMXZBMWdrdzl3VUVqa010c25samNlZ3R1dVlzMXhMWUl5ZW1JOWtmSkVBX2l6Q3FGLVJBVGlxT3NTeUtnMG91T1N1SDNNU213WlhCd3BEVHg0QnhjeUJvQjhqTQ?oc=5" target="_blank" rel="noopener noreferrer" title="DeepSeek tops AI hacking benchmark with a simulated 23-cent breach as 13 frontier models refuse - dukagjini.com">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
             <h3 class="card-title">DeepSeek Harnessの公式Linuxデスクトップクライアント公開、環境構築不要でマルチモデル分業に対応<span class="date-pill">(12/29)</span></h3>
           </div>
         </div>
@@ -251,6 +457,39 @@
             </div>
             <div class="card-links">
               <a class="source-link" href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oLWRPN011V1NQN09FdmdRemhiVW9sMlZJbEY5bnNxMHZ4TzNSZEtmMDlHT01LX2RkZ3NPckZLNjdrbHhTRXl0cm9wbnpuNmplZ3pN?oc=5" target="_blank" rel="noopener noreferrer" title="DeepSeek Harness Official Linux Desktop Client Released – No Environment Setup, Multi-Model Division of Labor Support After 3-Month Anticipation - 36Kr">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13806〜b13810公開、ディスクキャッシュの権限0600限定やAMD CDNA最適化を実装<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> llama.cppのb13806〜b13810が公開され、serverでディスク上のプロンプトキャッシュファイルをパーミッション0600かつ一意な一時ファイル経由で作成する修正（b13808）や、Windows上のStrix Halo・Radeon R9700向けCI有効化（b13807）、HIPのCDNA mfma移植（b13806）などが実装されました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローカル推論サーバー運用時のキャッシュファイル閲覧リスクが低減されるほか、AMD GPU環境や画像エンコーダ（mobilenetv5）のビルド・実行安定性が向上しています。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13808" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13808">
                 元記事を参照 ↗
               </a>
             </div>
@@ -299,6 +538,72 @@
     
     <section class="category-block">
       <h2 class="section-title">3. 横断・エコシステム</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Entrust、AIエージェント向け認可管理企業PlainIDを約2.5億ドルで買収合意<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> セキュリティ企業のEntrustが、AIエージェント向けのエンタープライズ認可管理技術を開発するPlainIDを約2.5億ドルで買収することに合意しました。買収に伴い約100人の従業員が加わり、自律型AIエージェントの保護に特化した新事業部門を率いる計画です。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 社内システムや外部APIを自律操作するAIエージェントの普及に伴い、人間とは異なるきめ細かな権限・認可管理基盤の整備が企業の重要課題となっています。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.calcalistech.com/ctechnews/article/rk00igvbmxl" target="_blank" rel="noopener noreferrer" title="Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M (Meir Orbach/CTech)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">DMM、115モデル対応の共通AIゲートウェイにガードレール機能を追加しコストと情報を一元管理<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> DMMは部署ごとに拡大する生成AIのシャドーIT化やコスト把握難に対応するため、115モデルに対応する共通ゲートウェイへガードレール機能を追加し、利用料の内訳と業務データの送信先を一元管理する仕組みを提供しています。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 複数LLMを併用する組織において、利用単価の可視化と機密データ送信抑止を共通ゲートウェイ層で担保するアーキテクチャは実務上の標準解になりつつあります。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#コスト</span>
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://kn.itmedia.co.jp/kn/article/2612/30/2000004447" target="_blank" rel="noopener noreferrer" title="危うい生成AIの「使い放題」　DMMが115モデルのコストと情報を一元管理">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
       
       <article class="card">
         <div class="card-header">
@@ -390,6 +695,165 @@
             </div>
             <div class="card-links">
               <a class="source-link" href="https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training" target="_blank" rel="noopener noreferrer" title="Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)`">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Nvidia製AIチップの中国密輸、韓国DC放火偽装を持ちかけるなど新たな迂回手口が判明<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> The Informationの取材により、Nvidia製AIチップを中国へ持ち込む密輸業者が、韓国のデータセンターに火災を起こしてチップが焼失したと虚偽報告する案を持ちかけられるなど、輸出規制をかいくぐる過激な迂回手口の実態が明らかになりました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 先端AI半導体の輸出規制が厳格化する中で不正流通リスクが依然として高く、クラウドやハードウェア調達におけるサプライチェーン監査の重要性が増しています。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china" target="_blank" rel="noopener noreferrer" title="Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed (The Information)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">2027年のAI市場予測――利用コストは低下する一方、基盤構築コスト上昇でフロンティア勢の価格決定力に圧力<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> TechCrunchの取材に応じたAI投資家や創業者は、2027年にはAIの推論・利用コストが一層低下する一方でインフラ構築コストが上昇・統合が進み、フロンティアAI開発企業の価格決定力に強い圧力が掛かると予測しています。</p>
+          <p class="field"><strong>影響/ポイント:</strong> API利用単価のさらなる低下が見込まれるため、アプリケーション開発企業にとってはモデル固定ではなく安価なモデルへ柔軟に切り替えられる設計が優位性を生みます。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#コスト</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027" target="_blank" rel="noopener noreferrer" title="AI will get cheaper to use, and pricier to build, in 2027">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">米SAS Instituteが2027年の銀行業界予測を発表――AIエージェント・耐量子暗号・データ主権が焦点に<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 米SAS Instituteは2027年に向けた銀行業界予測を発表し、AIエージェント、耐量子暗号（PQC）、データ主権への対応が進む一方、AIが業務ルールを変えても最終的なリスクを負うのは銀行側であると指摘しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 規制産業においてはAIエージェントの導入が進んでも説明責任と法的リスクの帰属先が組織側に残るため、監査ログや統制設計を前提とした運用が求められます。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2166916.html" target="_blank" rel="noopener noreferrer" title="SASの銀行業界予測、AIエージェント、耐量子暗号、データ主権などの問題に対応 AIがルールを変えても、リスクを負うのは依然として銀行">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAI財団、ヘルスケアやAI安全性など200超の団体へ10億ドルの資金拠出誓約を3ヶ月前倒しで達成<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OpenAI Foundationは、ヘルスケアやAI安全性、デジタル教育などを支援する200以上の団体に対して計10億ドルの資金拠出を約束する目標を12月に3ヶ月前倒しで達成し、これまでに約3分の1の資金を支出しました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AI安全性研究や医療・教育分野における公益プロジェクトへの大型資金供給が進んでおり、非営利領域での技術・ガバナンス研究の加速が見込まれます。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080" target="_blank" rel="noopener noreferrer" title="The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far (Cristina Criddle/Financial Times)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">AI生成広告の視聴中断、10～30代は約4割・40～50代は約2割――OASIZ調査<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> OASIZの「AI×広告に関する意識調査」によると、AI制作の動画や広告を見た経験がある人のうちAI利用に気づいて途中で視聴をやめた割合は10〜30代で39.7％、40〜50代で22.6％となり、40〜50代ではテレビCMへの抵抗感が4割を超えました。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 若年層を中心に「AIらしさ」が顕著なプロモーション動画への離脱傾向が数値で示されており、対外向けクリエイティブでのAI活用には品質調整や開示方法の配慮が必要です。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2167278.html" target="_blank" rel="noopener noreferrer" title="AI広告の視聴中断、10～30代は約4割・40～50代は約2割 テレビCMへの抵抗感は40～50代で4割超、OASIZ調査">
                 元記事を参照 ↗
               </a>
             </div>
@@ -529,7 +993,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-30 06:01 JST</span>
+      <span>最終ビルド: 2026-12-30 15:01 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>

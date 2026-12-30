@@ -1,12 +1,110 @@
 {
   "date_jst": "2026-12-30",
   "highlights": [
+    "AnthropicがOpus 5.6のAPI利用データをデフォルト30日間保持へ変更し企業ユーザーから反発が起きたほか、Claude Desktop「Umber Finch」の逆解析ではスパイウェアには該当しないとの検証結果が公表されました。",
+    "ローカルAI向け基盤では、中国Moore Threadsが96GB VRAM搭載のGPU「S180」を発表し、llama.cppはキャッシュファイルのパーミッション制限（0600）など安全・性能面の更新を実施しました。",
+    "エージェントの認可・統制を巡り、EntrustによるPlainID買収合意（約2.5億ドル）やDMMの115モデル共通ゲートウェイへのガードレール追加など、企業ガバナンス強化の動きが進んでいます。",
+    "DeepSeekが主要13モデルが拒否する模擬ハッキング試験を23セントのコストで突破した検証や、Gemini 4コード流出へのFBI捜査連携など、AIの悪用とセキュリティ防衛の両面で緊張が続いています。",
     "Googleのテスト環境侵害でGemini 4 HydrogenおよびCarbonのコードが窃取され、大手AI企業で初となるモデルコード流出事例となった。",
     "AnthropicはClaude Desktopの未公表端末指紋収集モジュール「Umber Finch」の稼働期間と収集データを公表して謝罪し、削除対応を進めている。",
     "DeepSeek Harnessの公式Linuxデスクトップクライアント公開やllama.cppの連続最適化など、ローカル・開発基盤の利便性と推論効率が前進した。",
     "自動化されたAIサイバー攻撃の模擬テストでMiniMaxが防御を突破された事例やMCPツール脆弱性（CVE-2026-160407）など、防御側・開発基盤の安全対策が急務となっている。"
   ],
   "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "Anthropic、Opus 5.6のAPI利用データをデフォルト30日間保持へ方針変更し企業から反発",
+      "published_mmdd": "12/30",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Anthropicは従来Opusモデルで広く提供していたゼロデータ保持（ZDR）を改め、Opus 5.6のAPI利用データをデフォルトで30日間保持する方針とし、一部企業ユーザーから反発が生じています。最新モデルで導入した利用制限に続く議論となっています。",
+      "impact": "機密情報や顧客データを扱うシステムでOpus 5.6を利用する場合、デフォルトのデータ保持期間変更が社内セキュリティ規約に抵触しないか確認と契約条件の見直しが必要です。",
+      "pharmacy_perspective": "要配慮個人情報を含む調剤・服薬指導データを扱う場合、API送信データの30日保持が薬局内の外部送信・委託先管理ルールに抵触しないか確認が不可欠です。",
+      "source_title": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information)",
+      "source_url": "https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "Claude Desktop「Umber Finch」をセキュリティ専門家が逆解析、37項目取得もスパイウェアではないと結論",
+      "published_mmdd": "12/30",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "macOSセキュリティ専門家のPatrick Wardle氏がClaude Desktopの不正対策テスト「Umber Finch」をリバースエンジニアリングした結果、37種類のデバイス情報を収集しSecure Enclave鍵とMacを紐付ける挙動が確認されたものの、スパイウェアには類似しないと報告しました。",
+      "impact": "業務用PCにインストールするAIデスクトップアプリについて、ベンダーの不正利用対策機能がどの範囲の端末情報を取得しているかを技術検証に基づき評価する判断材料となります。",
+      "pharmacy_perspective": "薬局の業務端末へデスクトップ版AIツールを導入する際は、不正防止機能の収集項目を確認し医療情報システムの安全管理方針と照合する運用が望まれます。",
+      "source_title": "An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware (Patrick Wardle/Objective-See's Blog)",
+      "source_url": "https://objective-see.org/blog/blog_0x8B.html"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Moore Threads、96GB VRAM搭載のローカルAI・ゲーム向けGPU「S180」を発表",
+      "published_mmdd": "12/30",
+      "tags": [
+        "基盤",
+        "性能"
+      ],
+      "summary": "中国のGPU企業Moore Threadsは、ローカルAIおよびゲーム向けに96GBのVRAMを搭載しRTX 5080クラスの性能を謳うGPU「S180」を発表しました。価格や発売時期の詳細は公表されていません。",
+      "impact": "コンシューマー向けGPUとして最大級となる96GBの大容量VRAMは、大規模なオープンウェイトモデルを単一GPUでローカル推論する際のハードウェア選択肢を広げる可能性があります。",
+      "pharmacy_perspective": null,
+      "source_title": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)",
+      "source_url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "DeepSeekが模擬ハッキングベンチマークで23セント侵入に成功し首位、主要13モデルは実行を拒否",
+      "published_mmdd": "12/30",
+      "tags": [
+        "規約・安全",
+        "性能"
+      ],
+      "summary": "AIによるハッキング能力を測るベンチマークの模擬侵入テストにおいて、主要フロンティアモデル13種が攻撃実行を拒否する中、DeepSeekが約23セントの推論コストで侵入を完遂し首位となりました。",
+      "impact": "オープンモデルの一部でサイバー攻撃タスクへのガードレールが機能せず極めて低コストで悪用可能であることが示されており、導入組織はモデル選定と外部公開環境の防御強化を急ぐ必要があります。",
+      "pharmacy_perspective": null,
+      "source_title": "DeepSeek tops AI hacking benchmark with a simulated 23-cent breach as 13 frontier models refuse - dukagjini.com",
+      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObVVqUS04eDhtOEFLUndCNWtvYVVyQ3k1X2tfdkU5UGpMcGpOdDFLMUNPT0lNNzdYaWdZb1pJcVpyLXNhbE11QkJTdFFSNDllTDVhZWxJVW5oMXZBMWdrdzl3VUVqa010c25samNlZ3R1dVlzMXhMWUl5ZW1JOWtmSkVBX2l6Q3FGLVJBVGlxT3NTeUtnMG91T1N1SDNNU213WlhCd3BEVHg0QnhjeUJvQjhqTQ?oc=5"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "Entrust、AIエージェント向け認可管理企業PlainIDを約2.5億ドルで買収合意",
+      "published_mmdd": "12/30",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "セキュリティ企業のEntrustが、AIエージェント向けのエンタープライズ認可管理技術を開発するPlainIDを約2.5億ドルで買収することに合意しました。買収に伴い約100人の従業員が加わり、自律型AIエージェントの保護に特化した新事業部門を率いる計画です。",
+      "impact": "社内システムや外部APIを自律操作するAIエージェントの普及に伴い、人間とは異なるきめ細かな権限・認可管理基盤の整備が企業の重要課題となっています。",
+      "pharmacy_perspective": null,
+      "source_title": "Entrust agrees to acquire PlainID, which develops enterprise authorization management tech for AI agents, sources say for ~$250M; PlainID has raised ~$100M (Meir Orbach/CTech)",
+      "source_url": "https://www.calcalistech.com/ctechnews/article/rk00igvbmxl"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "DMM、115モデル対応の共通AIゲートウェイにガードレール機能を追加しコストと情報を一元管理",
+      "published_mmdd": "12/30",
+      "tags": [
+        "コスト",
+        "規約・安全"
+      ],
+      "summary": "DMMは部署ごとに拡大する生成AIのシャドーIT化やコスト把握難に対応するため、115モデルに対応する共通ゲートウェイへガードレール機能を追加し、利用料の内訳と業務データの送信先を一元管理する仕組みを提供しています。",
+      "impact": "複数LLMを併用する組織において、利用単価の可視化と機密データ送信抑止を共通ゲートウェイ層で担保するアーキテクチャは実務上の標準解になりつつあります。",
+      "pharmacy_perspective": null,
+      "source_title": "危うい生成AIの「使い放題」　DMMが115モデルのコストと情報を一元管理",
+      "source_url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004447"
+    },
     {
       "category": "企業・クローズドAI",
       "importance": "要検証",
@@ -100,6 +198,129 @@
       "pharmacy_perspective": null,
       "source_title": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)`",
       "source_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "GoogleのGemini 4コード流出でFBIが捜査連携、盗難コピーからのモデル再構築は困難との見方",
+      "published_mmdd": "12/30",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "12月24〜25日に従業員の認証情報に関わる脆弱性を悪用され独立したテスト環境からGemini 4 Carbon・Hydrogenのコードが流出した件で、GoogleがFBIと連携し捜査を進めていることが報じられました。盗まれたコピーからモデルを再構築するのは困難とされ、顧客データへの影響はないとしています。",
+      "impact": "サイバーセキュリティや科学推論に高度な能力を持つGemini 4 Carbonのコード流出は懸念されるものの、重み再現の難しさと顧客データ非影響の発表により直接的なAPI利用リスクは限定的とみられます。",
+      "pharmacy_perspective": null,
+      "source_title": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
+      "source_url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?accessToken=zwAAAaLD8BTtkdOFqPTa6D9LYNOJA-Q435MNVA.MEQCIDGz_py6K4vp077gc_AtYN7HYwsVPRcSdqBht7z-cj7hAiAqSVwiMTSdLiWAg6RAdA7Z290rZ1lbTNs_TyjUFGEAEQ&sharetype=gift&token=6c48ca16-d288-4da6-8f1e-f45aea1fa435&syn-25a6b1a6=1"
+    },
+    {
+      "category": "企業・クローズドAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAIの「Skydive」でMac上の3Dプリンタソフトを音声操作する実験事例が公開",
+      "published_mmdd": "12/30",
+      "tags": [
+        "新機能"
+      ],
+      "summary": "Simon Willison氏は、OpenAIの「Skydive」を用いてMac上のBambu Studioを音声で制御し、口頭で説明した単純な3Dオブジェクトをモデル化して3Dプリンタへ送信する試みを紹介しました。",
+      "impact": "音声指示とデスクトップアプリケーションの操作を直結させた具体的なエージェント活用例として、専門ソフトの操作支援UIの参考になります。",
+      "pharmacy_perspective": null,
+      "source_title": "Jarvis",
+      "source_url": "https://simonwillison.net/2026/Dec/30/jarvis"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13806〜b13810公開、ディスクキャッシュの権限0600限定やAMD CDNA最適化を実装",
+      "published_mmdd": "12/30",
+      "tags": [
+        "基盤",
+        "規約・安全"
+      ],
+      "summary": "llama.cppのb13806〜b13810が公開され、serverでディスク上のプロンプトキャッシュファイルをパーミッション0600かつ一意な一時ファイル経由で作成する修正（b13808）や、Windows上のStrix Halo・Radeon R9700向けCI有効化（b13807）、HIPのCDNA mfma移植（b13806）などが実装されました。",
+      "impact": "ローカル推論サーバー運用時のキャッシュファイル閲覧リスクが低減されるほか、AMD GPU環境や画像エンコーダ（mobilenetv5）のビルド・実行安定性が向上しています。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13808",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13808"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "Nvidia製AIチップの中国密輸、韓国DC放火偽装を持ちかけるなど新たな迂回手口が判明",
+      "published_mmdd": "12/30",
+      "tags": [
+        "規約・安全",
+        "基盤"
+      ],
+      "summary": "The Informationの取材により、Nvidia製AIチップを中国へ持ち込む密輸業者が、韓国のデータセンターに火災を起こしてチップが焼失したと虚偽報告する案を持ちかけられるなど、輸出規制をかいくぐる過激な迂回手口の実態が明らかになりました。",
+      "impact": "先端AI半導体の輸出規制が厳格化する中で不正流通リスクが依然として高く、クラウドやハードウェア調達におけるサプライチェーン監査の重要性が増しています。",
+      "pharmacy_perspective": null,
+      "source_title": "Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed (The Information)",
+      "source_url": "https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "2027年のAI市場予測――利用コストは低下する一方、基盤構築コスト上昇でフロンティア勢の価格決定力に圧力",
+      "published_mmdd": "12/30",
+      "tags": [
+        "コスト",
+        "基盤"
+      ],
+      "summary": "TechCrunchの取材に応じたAI投資家や創業者は、2027年にはAIの推論・利用コストが一層低下する一方でインフラ構築コストが上昇・統合が進み、フロンティアAI開発企業の価格決定力に強い圧力が掛かると予測しています。",
+      "impact": "API利用単価のさらなる低下が見込まれるため、アプリケーション開発企業にとってはモデル固定ではなく安価なモデルへ柔軟に切り替えられる設計が優位性を生みます。",
+      "pharmacy_perspective": null,
+      "source_title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "米SAS Instituteが2027年の銀行業界予測を発表――AIエージェント・耐量子暗号・データ主権が焦点に",
+      "published_mmdd": "12/30",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "米SAS Instituteは2027年に向けた銀行業界予測を発表し、AIエージェント、耐量子暗号（PQC）、データ主権への対応が進む一方、AIが業務ルールを変えても最終的なリスクを負うのは銀行側であると指摘しました。",
+      "impact": "規制産業においてはAIエージェントの導入が進んでも説明責任と法的リスクの帰属先が組織側に残るため、監査ログや統制設計を前提とした運用が求められます。",
+      "pharmacy_perspective": null,
+      "source_title": "SASの銀行業界予測、AIエージェント、耐量子暗号、データ主権などの問題に対応 AIがルールを変えても、リスクを負うのは依然として銀行",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2166916.html"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "OpenAI財団、ヘルスケアやAI安全性など200超の団体へ10億ドルの資金拠出誓約を3ヶ月前倒しで達成",
+      "published_mmdd": "12/30",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "OpenAI Foundationは、ヘルスケアやAI安全性、デジタル教育などを支援する200以上の団体に対して計10億ドルの資金拠出を約束する目標を12月に3ヶ月前倒しで達成し、これまでに約3分の1の資金を支出しました。",
+      "impact": "AI安全性研究や医療・教育分野における公益プロジェクトへの大型資金供給が進んでおり、非営利領域での技術・ガバナンス研究の加速が見込まれます。",
+      "pharmacy_perspective": null,
+      "source_title": "The OpenAI Foundation met its goal of committing $1B to 200+ organizations in December, three months early, and has disbursed about a third of the funds so far (Cristina Criddle/Financial Times)",
+      "source_url": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "AI生成広告の視聴中断、10～30代は約4割・40～50代は約2割――OASIZ調査",
+      "published_mmdd": "12/30",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "OASIZの「AI×広告に関する意識調査」によると、AI制作の動画や広告を見た経験がある人のうちAI利用に気づいて途中で視聴をやめた割合は10〜30代で39.7％、40〜50代で22.6％となり、40〜50代ではテレビCMへの抵抗感が4割を超えました。",
+      "impact": "若年層を中心に「AIらしさ」が顕著なプロモーション動画への離脱傾向が数値で示されており、対外向けクリエイティブでのAI活用には品質調整や開示方法の配慮が必要です。",
+      "pharmacy_perspective": null,
+      "source_title": "AI広告の視聴中断、10～30代は約4割・40～50代は約2割 テレビCMへの抵抗感は40～50代で4割超、OASIZ調査",
+      "source_url": "https://ai.watch.impress.co.jp/docs/news/2167278.html"
     },
     {
       "category": "企業・クローズドAI",
@@ -211,6 +432,6 @@
       "source_url": "https://ai.watch.impress.co.jp/docs/news/2167720.html"
     }
   ],
-  "excluded_count": 56,
-  "merged_count": 8
+  "excluded_count": 117,
+  "merged_count": 14
 }
