@@ -8,9 +8,9 @@
   <link rel="manifest" href="../manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="../assets/style.css?v=202612310601" />
-  <script src="../assets/theme.js?v=202612310601"></script>
-  <script src="../assets/push.js?v=202612310601" defer></script>
+  <link rel="stylesheet" href="../assets/style.css?v=202612311501" />
+  <script src="../assets/theme.js?v=202612311501"></script>
+  <script src="../assets/push.js?v=202612311501" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -66,12 +66,20 @@
 
   <div class="container">
     <div class="meta-bar">
-      アーカイブ: 2026-12-31 JST / 掲載: 16件 / 除外: 58件（重複統合: 11件）
+      アーカイブ: 2026-12-31 JST / 掲載: 30件 / 除外: 104件（重複統合: 16件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
+        
+        <li>米NSA等の政府機関がAI支援による発見で脆弱化する暗号方式（DSA、P-256、Ed25519等）を特定し、耐量子計算機暗号（PQC）への移行加速を要請</li>
+        
+        <li>AnthropicのDario Amodei CEOが新年のセキュリティ最優先化と、研究開発用計算資源をセキュリティ到達目標に紐づける法制化への支持を表明</li>
+        
+        <li>AIエージェントが決済や設定変更を担う時代の企業監視体制の課題や、音声デバイス・国内生産の遠隔操作ロボット「kubi 2.0」など業務接点の動向が具体化</li>
+        
+        <li>ローカルAI領域ではllama.cpp b13845〜b13849でSYCL向け修正が進み、2026年の中国製AIモデル比較やDatasetteの年間総括が公開</li>
         
         <li>AnthropicがGoogleのテスト環境侵害と同時期に同様の侵入試みを検知・阻止したほか、Redwood ResearchやHelen Toner氏からもAI研究所の知財・重み流出に対する警鐘が鳴らされた。</li>
         
@@ -87,6 +95,37 @@
     
     <section class="category-block">
       <h2 class="section-title">1. 企業・クローズドAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">AnthropicのAmodei CEO、新年のセキュリティ最優先化と計算資源連動型の規制法案支持を表明<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AnthropicのDario Amodei CEOは、新年に向けてセキュリティを最優先課題とし優秀な能力開発スタッフを再配置していることを公表した。あわせて、AI研究所の研究開発用計算資源をセキュリティ到達目標に紐づける法制化を支持する姿勢を示した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 主要フロンティアAI企業が自主対策から計算資源と安全基準を連動させる法制化支持へ踏み込んだ点は、今後のクラウドAI調達・監査要件に影響する。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://x.com/darioamodei" target="_blank" rel="noopener noreferrer" title="Dario Amodei says Anthropic is "making security its top priority in the new year" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei/)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
       
       <article class="card">
         <div class="card-header">
@@ -152,10 +191,175 @@
         </div>
       </article>
       
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Google、2026年のAI・製品関連の主要発表60件を公式総括<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Googleは公式ブログにて、2026年を通じたGoogle製品、ハードウェア、AI分野の主要な発表60件を振り返る総括記事を公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Googleエコシステムの年間アップデートを俯瞰し、次年度の自社導入・API連携計画の前提を整理するリファレンスとなる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026" target="_blank" rel="noopener noreferrer" title="60 of our biggest announcements in 2026">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Googleドキュメントの「Geminiで作成」ポップアップを非表示にする手順が公開<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> TechCrunchは、Googleドキュメント上で表示される「Geminiで文書作成」のポップアップ通知をオフにするための具体的な設定手順を紹介した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 文書作成時のAI補助UIによる誤操作や不要な表示干渉を防ぎたい業務端末での設定調整に活用できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs" target="_blank" rel="noopener noreferrer" title="How to get the AI pop-ups in your Google Docs to go away">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
     </section>
     
     <section class="category-block">
       <h2 class="section-title">2. ローカル・オープンAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13845〜b13849公開、SYCL向けoneDNN整列修正や非連続入力の不具合を解消<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> llama.cppのb13845〜b13849が公開され、SYCLバックエンドにおけるm=1,k=1 oneDNN経路のbf16アライメント修正、非連続入力に対するSSM_CONV修正、top_k_rows処理の改善やgroup_barrierへの置き換えが実装された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Intel GPU（SYCL）環境でのローカルLLM推論における数値安定性とコードの保守性が向上する。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13849" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13849">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">2026年の中国製AIモデルの比較・ランキング解説記事が公開<span class="date-pill">(12/28)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Fello AIは、2026年に展開された主要な中国製AIモデルを網羅的に比較し、位置づけや性能を整理したランキング解説を公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> オープンウェイトモデルを中心に存在感を増す中国勢の勢力図と選定観点を把握する参考資料となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pWW1rZmFrbzltSVAtUG05clg3alk5TENRQTd5TmVmRWQwV0N4LVJmbXRqSWpQRnY0bGNncjlKVXpvcGpQczJOUVdrRDZFSUtNcnBkaTFB?oc=5" target="_blank" rel="noopener noreferrer" title="Best Chinese AI Models in 2026: Ranked and Compared - Fello AI">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Simon Willison氏、Datasetteエコシステムの2026年機能開発を紹介した動画企画を総括<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Simon Willison氏は、12月1日から25日にかけてDatasetteツール群の2026年の新機能を紹介した計25本（本人22本、Alex Garcia氏3本）の短編動画アドベントカレンダーの振り返りを公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 軽量データ分析・LLM連携ツールとしてのDatasetteの年間進化と活用パターンを短時間で追える。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective" target="_blank" rel="noopener noreferrer" title="Datasette video advent calendar retrospective">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
       
       <article class="card">
         <div class="card-header">
@@ -260,6 +464,111 @@
     
     <section class="category-block">
       <h2 class="section-title">3. 横断・エコシステム</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">米NSA等の政府機関、AI支援発見で脆弱化するP-256やEd25519等の暗号を特定しPQC移行を要請<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 米NSAをはじめとする米政府機関は、AI研究所の新たな発見により脆弱となる暗号方式としてDSA、非推奨のDiffie-Hellman群、ペアリング暗号、P-256ベース暗号、Ed25519などを特定し、即時緩和策とPQC（耐量子計算機暗号）標準への移行加速を要請した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> TLS証明書や認証・電子署名基盤で広く使われる暗号方式の棚卸しと、PQC対応計画の前倒し検証が急務となる。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 電子処方箋やオンライン資格確認・レセコン通信等で扱う要配慮個人情報の機密保持に向け、利用システムやベンダーの暗号規格およびPQC移行計画の確認が重要になる。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30" target="_blank" rel="noopener noreferrer" title="The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters/)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">AIエージェントが決済や設定変更を担う時代の監視体制と企業セキュリティの課題が浮上<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AIエージェントが支払い実行やシステム設定変更まで自律的に担うようになる中、その判断プロセスや操作権限を企業内で誰がどう管理・監視するかが新たなセキュリティ課題として指摘された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 業務へのエージェント導入時はモデル性能だけでなく、実行権限の最小化と監査ログ・承認フローの統制設計が不可欠となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://kn.itmedia.co.jp/kn/article/2612/30/2000004446" target="_blank" rel="noopener noreferrer" title="AIに任せた業務を誰が監視する？　企業セキュリティの新たな問題">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">アサヒ電子、AIエージェント連携対応の卓上型遠隔操作ロボット「kubi 2.0」を国内生産へ<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> アサヒ電子は、iPresenceが企画・開発し同社が試作段階から参画した卓上型AIテレプレゼンスロボット「kubi 2.0」を国内製造すると発表した。AIエージェント連携に対応し、教育や医療での活用が想定されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 遠隔操作ハードウェアとAIエージェントの連携により、対面案内や遠隔支援の自動化・省人化ソリューションの選択肢が広がる。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 医療分野での活用が想定されており、薬局における遠隔服薬指導や店舗間での薬剤師連携窓口としての導入可否とプライバシー配慮の検証対象となる。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2167746.html" target="_blank" rel="noopener noreferrer" title="アサヒ電子、遠隔操作ロボット「kubi 2.0」が国内生産へ AIエージェント連携に対応、教育や医療での活用も想定">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
       
       <article class="card">
         <div class="card-header">
@@ -419,6 +728,167 @@
             </div>
             <div class="card-links">
               <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-160625" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-160625">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">音声と5つのボタンでAI指示や議事録作成を行う新デバイス「SecondBrain VoicePad」の試用報告<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> ITmediaは、5つのボタンとマイクを備え、背後で動く「Genspark」経由でPC作業中の音声指示、選択した英文の翻訳、会議の議事録作成を行える発売前サンプル「SecondBrain VoicePad」の試用レポートを公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> チャット画面を開いて入力する手間をハードウェア操作と音声認識で省くアプローチが業務UIの新たな選択肢となる。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 音声認識による記録・文書作成の効率化に参考となる一方、外部クラウド（Genspark）へ音声送信される前提のため患者の要配慮個人情報を含む会話での利用制限確認が必要。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/31/2000004474" target="_blank" rel="noopener noreferrer" title="PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">ChatGPTとGoogle検索の学習効果を比較した8日間の検証研究論文が発表<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 米ジョージア工科大学やミシガン大学などの研究者らは、8日間の実験を通じてAIチャットbotと従来の検索エンジンのどちらで調べる方が学習効果が高いかを検証した論文「Learning by Chatting?」を発表した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 社員教育や専門知識の習得において、生成AIによる対話学習と検索型リサーチをどう使い分けるかの根拠資料となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/31/2000004461" target="_blank" rel="noopener noreferrer" title="ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">池田泉州銀行、SalesforceとbellSalesAI連携でExcel転記を廃し営業データ蓄積を標準化<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 池田泉州銀行は、Excelや担当者の記憶に分散していた顧客情報の課題を解消するため、SalesforceとbellSalesAIを連携させ、現場の入力負担を抑えつつ均質な営業データを蓄積する仕組みを構築した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 記録作成の負荷をAI連携で軽減しながらCRMへ構造化蓄積する手法は、対人記録業務の多い業種全般に応用できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://kn.itmedia.co.jp/kn/article/2612/31/2000004480" target="_blank" rel="noopener noreferrer" title="池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">StoryHub、GPTとGeminiの推奨回答2,238件を比較分析したレポートを公開<span class="date-pill">(12/29)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> StoryHubは、自社ツール「StoryHubインサイト」を用いてビール選びの相談シーンにおけるGPTとGeminiの回答2,238件を分析し、モデル間での回答傾向の違いをまとめたレポートを公開した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 商品やサービスの相談においてLLMごとに推奨傾向が異なる実態を示し、AI検索最適化（LLMO）の検討材料となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2166869.html" target="_blank" rel="noopener noreferrer" title="実家への手土産ビール、AIが勧めるのは？GPTとGeminiでは答えが違う StoryHub、AIの回答2,238件を分析したレポートを公開">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">SpiralAI、会話型AIアプリ「HAPPY RAT」を刷新し長期記憶と音声合成エンジンを強化<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> SpiralAIは会話型友だちAIアプリ「HAPPY RAT」のAIモデルを大幅にアップデートした新バージョンを本格リリースし、長い会話の流れを保持する記憶機能と音声合成エンジンを強化した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 対話型AIにおける長期コンテキスト維持と自然な感情表現を伴う音声合成の統合水準を示す国内アップデート事例となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2167439.html" target="_blank" rel="noopener noreferrer" title="SpiralAI、会話型AIアプリ「HAPPY RAT」を刷新 長期記憶と音声合成を強化、声優陣のキャラクターとの対話がより自然に">
                 元記事を参照 ↗
               </a>
             </div>
@@ -622,7 +1092,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-31 06:01 JST</span>
+      <span>最終ビルド: 2026-12-31 15:01 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>
