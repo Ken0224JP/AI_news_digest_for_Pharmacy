@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AIニュースダイジェスト (2026-12-31 JST)</title>
+  <title>AIニュースダイジェスト (2027-01-01 JST)</title>
   
-  <meta name="digest-build-id" content="202612311501" />
+  <meta name="digest-build-id" content="202701010601" />
   
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="./assets/style.css?v=202612311501" />
-  <script src="./assets/theme.js?v=202612311501"></script>
-  <script src="./assets/push.js?v=202612311501" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=202701010601" />
+  <script src="./assets/theme.js?v=202701010601"></script>
+  <script src="./assets/push.js?v=202701010601" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -68,20 +68,20 @@
 
   <div class="container">
     <div class="meta-bar">
-      最終更新: 2026/12/31 15:01 JST / 掲載: 14件 / 除外: 46件（重複統合: 5件）
+      最終更新: 2027/01/01 06:01 JST / 掲載: 17件 / 除外: 54件（重複統合: 4件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>米NSA等の政府機関がAI支援による発見で脆弱化する暗号方式（DSA、P-256、Ed25519等）を特定し、耐量子計算機暗号（PQC）への移行加速を要請</li>
+        <li>OpenAIのCodex／ChatGPT Macアプリで設定オフ時もローカルの未コミットコードが送信されていたバグや、Claude Desktopでのサードパーティ製トラッカー読み込み報告など、デスクトップAIツールの機密・プライバシー管理リスクが相次ぎ表面化。</li>
         
-        <li>AnthropicのDario Amodei CEOが新年のセキュリティ最優先化と、研究開発用計算資源をセキュリティ到達目標に紐づける法制化への支持を表明</li>
+        <li>xAI共同創業者率いるRiver AIが総パラメータ2.66T・1Mコンテキストのオープンウェイトモデル「River-1-Base」を公開し、llama.cppもサービス駆動やMoEキャッシュ拡張を盛り込んだ大型版「v1.3.0」をリリース。</li>
         
-        <li>AIエージェントが決済や設定変更を担う時代の企業監視体制の課題や、音声デバイス・国内生産の遠隔操作ロボット「kubi 2.0」など業務接点の動向が具体化</li>
+        <li>Ethereum研究者がBN254暗号曲線のAIに対する脆弱性を警告したほか、米FCCによるStarcloudの軌道上データセンター衛星8万8,000基の認可など、安全保障と次世代インフラの動きが活発化。</li>
         
-        <li>ローカルAI領域ではllama.cpp b13845〜b13849でSYCL向け修正が進み、2026年の中国製AIモデル比較やDatasetteの年間総括が公開</li>
+        <li>国内では平成調剤薬局が産学連携でAI薬剤師を育成する取り組みが報じられるなど、実務現場を見据えた医療・薬局DXの人材育成も進展。</li>
         
       </ul>
     </section>
@@ -98,13 +98,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AnthropicのAmodei CEO、新年のセキュリティ最優先化と計算資源連動型の規制法案支持を表明<span class="date-pill">(12/31)</span></h3>
+            <h3 class="card-title">OpenAIのCodex・ChatGPT Macアプリ、設定オフ時もローカルGitコードを送信するバグを修正<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> AnthropicのDario Amodei CEOは、新年に向けてセキュリティを最優先課題とし優秀な能力開発スタッフを再配置していることを公表した。あわせて、AI研究所の研究開発用計算資源をセキュリティ到達目標に紐づける法制化を支持する姿勢を示した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 主要フロンティアAI企業が自主対策から計算資源と安全基準を連動させる法制化支持へ踏み込んだ点は、今後のクラウドAI調達・監査要件に影響する。</p>
+          <p class="field"><strong>概要:</strong> セキュリティ企業Moothが、ChatGPTのMacアプリでモデル学習とアナリティクスを無効化してもGitリポジトリの未コミットコードや未追跡ファイルが送信されると指摘し、OpenAIは6月以降のCodexアプリのバグを認めて該当機能を無効化した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 開発環境でデスクトップ版AIアプリを利用する企業は、クライアント側の更新適用とソースコード送信範囲の監査を直ちに実施する必要がある。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -113,7 +113,38 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://x.com/darioamodei" target="_blank" rel="noopener noreferrer" title="Dario Amodei says Anthropic is "making security its top priority in the new year" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei/)">
+              <a class="source-link" href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank" rel="noopener noreferrer" title="Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Claude Desktopが外部不正検知Sift Scienceを読み込みチャットタイトル等を平文送信との報告<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 研究者David Bellamy氏が、Claude DesktopがAnthropicの独自ドメイン配下でサードパーティ製不正検知ツール「Sift Science」を読み込み、プライベートなチャットタイトル等の情報が平文で送信されていたと報告した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 端末指紋収集機能の削除に続く外部トラッカー経由の情報送信の指摘であり、業務利用時はデスクトップアプリよりAPIや管理されたWeb環境の利用可否を再評価すべきである。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://x.com/davidrbellamy" target="_blank" rel="noopener noreferrer" title="Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat titles and more (David Bellamy/@davidrbellamy)">
                 元記事を参照 ↗
               </a>
             </div>
@@ -129,13 +160,46 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Google、2026年のAI・製品関連の主要発表60件を公式総括<span class="date-pill">(12/30)</span></h3>
+            <h3 class="card-title">AWS、業務アプリ生成における「人とLLMの境界」と仕様の空白判断を分析した論文を解説<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Googleは公式ブログにて、2026年を通じたGoogle製品、ハードウェア、AI分野の主要な発表60件を振り返る総括記事を公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> Googleエコシステムの年間アップデートを俯瞰し、次年度の自社導入・API連携計画の前提を整理するリファレンスとなる。</p>
+          <p class="field"><strong>概要:</strong> AWS Japanは2026年12月28日にarXivへ公開したプレプリント論文について、業務アプリケーション生成時に仕様が決まっていない判断をLLMがどう補完し、人と役割分担すべきかを解説した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> LLMによる業務システム自動生成を実運用に組み込む際、設計者が明示的に定義すべき境界条件を見極める指針となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/human-llm-boundaries-paper" target="_blank" rel="noopener noreferrer" title="業務アプリケーション生成における人と LLM の境界――仕様が決めていない判断を、LLM はどう埋めるのか（論文解説）">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">OpenAIやAppleらが2027年にAI搭載デバイスを相次ぎ投入へ、CES 2027で注目と報道<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Financial Timesによると、OpenAIやApple、複数のスタートアップ企業がAIアシスタントを物理世界に持ち込む新型AIデバイスを2027年に投入する予定で、CES 2027でも主要トピックになる見通し。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ソフトウェア中心だったAI競争が専用ハードウェアや常時接続型デバイスへと広がり、音声・現場業務インターフェースの刷新が加速する可能性がある。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -146,7 +210,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026" target="_blank" rel="noopener noreferrer" title="60 of our biggest announcements in 2026">
+              <a class="source-link" href="https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31" target="_blank" rel="noopener noreferrer" title="OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)">
                 元記事を参照 ↗
               </a>
             </div>
@@ -162,24 +226,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Googleドキュメントの「Geminiで作成」ポップアップを非表示にする手順が公開<span class="date-pill">(12/31)</span></h3>
+            <h3 class="card-title">MetaのチーフAIオフィサー、社外への楽観的広報と異なり非公開の場で厳しい見解を表明と報道<span class="date-pill">(12/30)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> TechCrunchは、Googleドキュメント上で表示される「Geminiで文書作成」のポップアップ通知をオフにするための具体的な設定手順を紹介した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 文書作成時のAI補助UIによる誤操作や不要な表示干渉を防ぎたい業務端末での設定調整に活用できる。</p>
+          <p class="field"><strong>概要:</strong> TechCrunchの報道により、Metaが対外的にAI事業の順調さをアピールする裏で、チーフAIオフィサーのAlexandr Wang氏が非公開の場では異なる実態や課題を示していたことが明らかになった。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ビッグテックの公式発表と内部のモデル開発・事業化状況には乖離が生じる場合があり、プラットフォーム選定時は実測ベンチマークでの検証が欠かせない。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#新機能</span>
+              <span class="badge-tag">#基盤</span>
               
               <span class="badge-tag">#規約・安全</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs" target="_blank" rel="noopener noreferrer" title="How to get the AI pop-ups in your Google Docs to go away">
+              <a class="source-link" href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture" target="_blank" rel="noopener noreferrer" title="Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture">
                 元記事を参照 ↗
               </a>
             </div>
@@ -195,18 +259,18 @@
       <article class="card">
         <div class="card-header">
           
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">llama.cpp b13845〜b13849公開、SYCL向けoneDNN整列修正や非連続入力の不具合を解消<span class="date-pill">(12/31)</span></h3>
+            <h3 class="card-title">xAI共同創業者率いるRiver AI、総パラメータ2.66Tのオープンウェイトモデル「River-1-Base」を公開<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> llama.cppのb13845〜b13849が公開され、SYCLバックエンドにおけるm=1,k=1 oneDNN経路のbf16アライメント修正、非連続入力に対するSSM_CONV修正、top_k_rows処理の改善やgroup_barrierへの置き換えが実装された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> Intel GPU（SYCL）環境でのローカルLLM推論における数値安定性とコードの保守性が向上する。</p>
+          <p class="field"><strong>概要:</strong> xAI共同創業者Igor Babuschkin氏のRiver AIは、総パラメータ数2.66兆・アクティブパラメータ数528億、コンテキスト長100万トークンに対応するMoE型オープンウェイトモデル「River-1-Base」をリリースした。</p>
+          <p class="field"><strong>影響/ポイント:</strong> クローズドなフロンティアモデルに匹敵する超大規模MoEと長文脈処理がオープンウェイトで提供され、プライベート環境での高性能モデル構築の選択肢が広がる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -217,7 +281,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13849" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13849">
+              <a class="source-link" href="https://river.ai/river-1-base" target="_blank" rel="noopener noreferrer" title="xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)">
                 元記事を参照 ↗
               </a>
             </div>
@@ -228,29 +292,29 @@
       <article class="card">
         <div class="card-header">
           
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">2026年の中国製AIモデルの比較・ランキング解説記事が公開<span class="date-pill">(12/28)</span></h3>
+            <h3 class="card-title">llama.cpp v1.3.0公開、サービス駆動「llama serve」やMoEディスクキャッシュ・新規8モデル群に対応<span class="date-pill">(12/31)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Fello AIは、2026年に展開された主要な中国製AIモデルを網羅的に比較し、位置づけや性能を整理したランキング解説を公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> オープンウェイトモデルを中心に存在感を増す中国勢の勢力図と選定観点を把握する参考資料となる。</p>
+          <p class="field"><strong>概要:</strong> llama.cpp v1.3.0が公開され、Mistral NemoChonk Nano/FlashやGLM-5.4、MiniCPM-o 5.5など8系統の新規モデルに対応したほか、ディスク連動のMoEキャッシュ、BF16活性化、スパースKVオフロード、永続プロンプトキャッシュ、サービス駆動の「llama serve」を導入した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> VRAM容量を超えるMoEモデルのローカル推論効率とサーバー運用時のキャッシュ・スケジューリング性能が大幅に向上するため、推論基盤の更新検証が推奨される。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#性能</span>
+              <span class="badge-tag">#新機能</span>
               
-              <span class="badge-tag">#コスト</span>
+              <span class="badge-tag">#性能</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pWW1rZmFrbzltSVAtUG05clg3alk5TENRQTd5TmVmRWQwV0N4LVJmbXRqSWpQRnY0bGNncjlKVXpvcGpQczJOUVdrRDZFSUtNcnBkaTFB?oc=5" target="_blank" rel="noopener noreferrer" title="Best Chinese AI Models in 2026: Ranked and Compared - Fello AI">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp v1.3.0">
                 元記事を参照 ↗
               </a>
             </div>
@@ -266,13 +330,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Simon Willison氏、Datasetteエコシステムの2026年機能開発を紹介した動画企画を総括<span class="date-pill">(12/30)</span></h3>
+            <h3 class="card-title">Hugging Face、エージェントを世界中のオープンデータへ接続する「Agentic Resource Discovery 1.0」と「Banyan」を公開<span class="date-pill">(12/30)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Simon Willison氏は、12月1日から25日にかけてDatasetteツール群の2026年の新機能を紹介した計25本（本人22本、Alex Garcia氏3本）の短編動画アドベントカレンダーの振り返りを公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 軽量データ分析・LLM連携ツールとしてのDatasetteの年間進化と活用パターンを短時間で追える。</p>
+          <p class="field"><strong>概要:</strong> Hugging Faceは公式ブログにて、AIエージェントが世界中のオープンデータリソースを発見・接続するための仕様・基盤「Agentic Resource Discovery 1.0」および「Banyan」を発表した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> エージェントが外部の公的・学術オープンデータセットを自律的に探索して参照するワークフローの標準化が進む。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -283,7 +347,40 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective" target="_blank" rel="noopener noreferrer" title="Datasette video advent calendar retrospective">
+              <a class="source-link" href="https://huggingface.co/blog/agentic-resource-discovery" target="_blank" rel="noopener noreferrer" title="Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13871〜b13876公開、SYCLやIntel Xe2向け最適化・マルチモーダル画像サイズ制限を修正<span class="date-pill">(01/01)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> v1.3.0に続くb13871〜b13876では、SYCLのDPAS Flash Attentionカーネル終了処理修正、VulkanでのIntel Xe2向けint8演算定数修正、Jinjaフィルタの比較エイリアス対応、マルチモーダルデコード画像サイズの上限設定が実装された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> Intel GPU環境やマルチモーダル推論における描画・メモリ境界の安定性が向上している。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13876" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13876">
                 元記事を参照 ↗
               </a>
             </div>
@@ -304,50 +401,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">米NSA等の政府機関、AI支援発見で脆弱化するP-256やEd25519等の暗号を特定しPQC移行を要請<span class="date-pill">(12/31)</span></h3>
+            <h3 class="card-title">Ethereum研究者、Tornado Cash等が依存するBN254暗号曲線がAIに脆弱とし安全な退避を要請<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 米NSAをはじめとする米政府機関は、AI研究所の新たな発見により脆弱となる暗号方式としてDSA、非推奨のDiffie-Hellman群、ペアリング暗号、P-256ベース暗号、Ed25519などを特定し、即時緩和策とPQC（耐量子計算機暗号）標準への移行加速を要請した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> TLS証明書や認証・電子署名基盤で広く使われる暗号方式の棚卸しと、PQC対応計画の前倒し検証が急務となる。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 電子処方箋やオンライン資格確認・レセコン通信等で扱う要配慮個人情報の機密保持に向け、利用システムやベンダーの暗号規格およびPQC移行計画の確認が重要になる。
-          </div>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#規約・安全</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30" target="_blank" rel="noopener noreferrer" title="The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters/)">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">AIエージェントが決済や設定変更を担う時代の監視体制と企業セキュリティの課題が浮上<span class="date-pill">(12/30)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> AIエージェントが支払い実行やシステム設定変更まで自律的に担うようになる中、その判断プロセスや操作権限を企業内で誰がどう管理・監視するかが新たなセキュリティ課題として指摘された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 業務へのエージェント導入時はモデル性能だけでなく、実行権限の最小化と監査ログ・承認フローの統制設計が不可欠となる。</p>
+          <p class="field"><strong>概要:</strong> Ethereum研究者のJustin Drake氏が個人的見解として、Tornado Cash、RAILGUN、Privacy Poolsが依存するBN254楕円曲線暗号はAIによる攻撃に対し脆弱であるとし、ユーザーに安全な資産退避を呼びかけた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 政府機関によるP-256やEd25519へのPQC移行要請に続き、ブロックチェーンやゼロ知識証明領域でもAI支援による暗号解読リスクへの備えが急務となっている。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -356,7 +416,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://kn.itmedia.co.jp/kn/article/2612/30/2000004446" target="_blank" rel="noopener noreferrer" title="AIに任せた業務を誰が監視する？　企業セキュリティの新たな問題">
+              <a class="source-link" href="https://x.com/drakefjustin" target="_blank" rel="noopener noreferrer" title="Ethereum researcher Justin Drake urges users to "safely" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)">
                 元記事を参照 ↗
               </a>
             </div>
@@ -367,33 +427,27 @@
       <article class="card">
         <div class="card-header">
           
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">アサヒ電子、AIエージェント連携対応の卓上型遠隔操作ロボット「kubi 2.0」を国内生産へ<span class="date-pill">(12/31)</span></h3>
+            <h3 class="card-title">米FCC、Nvidia出資Starcloudによる軌道上データセンター衛星最大8万8,000基の展開を認可<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> アサヒ電子は、iPresenceが企画・開発し同社が試作段階から参画した卓上型AIテレプレゼンスロボット「kubi 2.0」を国内製造すると発表した。AIエージェント連携に対応し、教育や医療での活用が想定されている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 遠隔操作ハードウェアとAIエージェントの連携により、対面案内や遠隔支援の自動化・省人化ソリューションの選択肢が広がる。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 医療分野での活用が想定されており、薬局における遠隔服薬指導や店舗間での薬剤師連携窓口としての導入可否とプライバシー配慮の検証対象となる。
-          </div>
+          <p class="field"><strong>概要:</strong> 米連邦通信委員会（FCC）は、11月のSpaceX（最大100万基）に続き、Nvidiaが出資するスタートアップStarcloudに対し、宇宙空間の軌道上データセンター網として最大8万8,000基の衛星展開を認可した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AI計算需要の急増に伴う地上の電力・冷却制約を背景に、宇宙インフラを活用した超長期のデータセンター構想が制度面で動き出している。</p>
           
           <div class="card-footer">
             <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
               
               <span class="badge-tag">#基盤</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2167746.html" target="_blank" rel="noopener noreferrer" title="アサヒ電子、遠隔操作ロボット「kubi 2.0」が国内生産へ AIエージェント連携に対応、教育や医療での活用も想定">
+              <a class="source-link" href="https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers" target="_blank" rel="noopener noreferrer" title="The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)">
                 元記事を参照 ↗
               </a>
             </div>
@@ -409,26 +463,57 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">音声と5つのボタンでAI指示や議事録作成を行う新デバイス「SecondBrain VoicePad」の試用報告<span class="date-pill">(12/31)</span></h3>
+            <h3 class="card-title">米政府、航空管制AI開発のASI社株式を最大10%取得できる新株予約権を獲得<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> ITmediaは、5つのボタンとマイクを備え、背後で動く「Genspark」経由でPC作業中の音声指示、選択した英文の翻訳、会議の議事録作成を行える発売前サンプル「SecondBrain VoicePad」の試用レポートを公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> チャット画面を開いて入力する手間をハードウェア操作と音声認識で省くアプローチが業務UIの新たな選択肢となる。</p>
+          <p class="field"><strong>概要:</strong> 米政府は、6月に米連邦航空局（FAA）と8億7,500万ドルの契約を結び航空管制管理AIツールを開発するAir Space Intelligence（9月時点の評価額30億ドル）の株式を最大10%取得できる新株予約権契約を締結した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 重要インフラ向けのAI調達において、政府が単なる発注者にとどまらず資本参加を通じて技術ガバナンスや経済的リターンを確保する動きが現れている。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411" target="_blank" rel="noopener noreferrer" title="The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">平成調剤薬局、産学連携で「AI薬剤師」の育成を推進<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 岐阜新聞デジタルの報道で、株式会社平成調剤薬局の大橋哲也代表取締役会長と大橋千加代表取締役社長が、産学連携を通じて「AI薬剤師」を育成する取り組みについて紹介された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 調剤薬局の現場でも単なるツール導入にとどまらず、AIを使いこなす専門人材を大学等と連携して計画的に育成する動きが始まっている。</p>
           
           <div class="pharm-box">
-            <strong>薬局視点:</strong> 音声認識による記録・文書作成の効率化に参考となる一方、外部クラウド（Genspark）へ音声送信される前提のため患者の要配慮個人情報を含む会話での利用制限確認が必要。
+            <strong>薬局視点:</strong> 薬局現場のDX持続性を高めるため、既存の業務フローにAIを組み込む運用設計と並行して、薬学教育・研修段階からのリテラシー育成を連携させる視点が重要となる。
           </div>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#新機能</span>
+              <span class="badge-tag">#基盤</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/31/2000004474" target="_blank" rel="noopener noreferrer" title="PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE45QW95NDV6ZXU4SjZPZ3VHQzRvRjZCVmY1S3o3ME1vcTNITHNhdS1FYTQtbS1rNkxZMm5pYl83THNaT2NDQTExUzBxeF9OMzlPQzBIc09B?oc=5" target="_blank" rel="noopener noreferrer" title="産学連携でＡＩ薬剤師を育成 株式会社平成調剤薬局 代表取締役会長・大橋哲也氏 代表取締役社長・大橋千加氏 - 岐阜新聞デジタル">
                 元記事を参照 ↗
               </a>
             </div>
@@ -444,13 +529,110 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">ChatGPTとGoogle検索の学習効果を比較した8日間の検証研究論文が発表<span class="date-pill">(12/31)</span></h3>
+            <h3 class="card-title">自動車購入でのAIエージェント交渉が拡大、従来の営業手法が通用しないケースが顕在化<span class="date-pill">(12/31)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 米ジョージア工科大学やミシガン大学などの研究者らは、8日間の実験を通じてAIチャットbotと従来の検索エンジンのどちらで調べる方が学習効果が高いかを検証した論文「Learning by Chatting?」を発表した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 社員教育や専門知識の習得において、生成AIによる対話学習と検索型リサーチをどう使い分けるかの根拠資料となる。</p>
+          <p class="field"><strong>概要:</strong> Wall Street Journalによると、自動車購入者がCarEdgeなどのAIエージェントをディーラーとの価格・条件交渉に投入する事例が増えており、時間や心理戦に頼る従来の営業手法がAIボットに通用しなくなっている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> B2C取引において消費者側が自律型エージェントを代理人として使う時代が到来し、企業側の見積提示や接客プロセスの前提見直しが迫られる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink" target="_blank" rel="noopener noreferrer" title="Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Spotifyの上位AIアーティスト18組、月間リスナー総数が6カ月で66%減少との分析<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Soullessの分析によると、Spotifyで追跡対象とした上位18組のAIアーティストの合計月間リスナー数は、2026年6月29日の1,430万人から12月30日の490万人へと半年で66%減少した一方、AIカントリー系は比較的堅調だった。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 初期の話題性による生成コンテンツの流入が一巡し、継続的なファン定着やジャンル適合性が問われるフェーズへ移行している。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://soullessmusic.com/articles/biggest-ai-artists-december-2026" target="_blank" rel="noopener noreferrer" title="Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">富士通・時田社長、空間を理解し人に応じて振る舞う「フィジカルAI」の産業展開を解説<span class="date-pill">(12/30)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 富士通の時田隆仁社長はインタビューで、ロボットや車両などに組み込まれ現実世界で稼働するフィジカルAIについて、空間を理解して人に応じて振る舞う技術の全産業展開の重要性と課題を語った。</p>
+          <p class="field"><strong>影響/ポイント:</strong> テキストや画面内の処理から現場の空間認識・物理動作を伴うAI実装へと、国内大手の重点投資領域が拡大している。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/business/articles/2612/30/news007.html" target="_blank" rel="noopener noreferrer" title="ロボットが“空気”を読む!?　富士通が描く「空間を理解するフィジカルAI」の正体">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">AIが専門家にとっても奇妙な独自の数学的発想を生み出し始めているとの動向報告<span class="date-pill">(01/01)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> TechCrunchは、AIが既存知識の組み合わせにとどまらず、数学の専門家にとっても奇妙に映る独自のアプローチや新たな数学的アイデアを生み出し始めている状況を報じた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 人間の直感とは異なる推論経路をAIが探索する能力が高まっており、科学技術研究での発見支援と検証手法の高度化が同時に求められる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -459,102 +641,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/news/article/2612/31/2000004461" target="_blank" rel="noopener noreferrer" title="ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">池田泉州銀行、SalesforceとbellSalesAI連携でExcel転記を廃し営業データ蓄積を標準化<span class="date-pill">(12/31)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> 池田泉州銀行は、Excelや担当者の記憶に分散していた顧客情報の課題を解消するため、SalesforceとbellSalesAIを連携させ、現場の入力負担を抑えつつ均質な営業データを蓄積する仕組みを構築した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 記録作成の負荷をAI連携で軽減しながらCRMへ構造化蓄積する手法は、対人記録業務の多い業種全般に応用できる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://kn.itmedia.co.jp/kn/article/2612/31/2000004480" target="_blank" rel="noopener noreferrer" title="池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">StoryHub、GPTとGeminiの推奨回答2,238件を比較分析したレポートを公開<span class="date-pill">(12/29)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> StoryHubは、自社ツール「StoryHubインサイト」を用いてビール選びの相談シーンにおけるGPTとGeminiの回答2,238件を分析し、モデル間での回答傾向の違いをまとめたレポートを公開した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 商品やサービスの相談においてLLMごとに推奨傾向が異なる実態を示し、AI検索最適化（LLMO）の検討材料となる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#性能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2166869.html" target="_blank" rel="noopener noreferrer" title="実家への手土産ビール、AIが勧めるのは？GPTとGeminiでは答えが違う StoryHub、AIの回答2,238件を分析したレポートを公開">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">SpiralAI、会話型AIアプリ「HAPPY RAT」を刷新し長期記憶と音声合成エンジンを強化<span class="date-pill">(12/31)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> SpiralAIは会話型友だちAIアプリ「HAPPY RAT」のAIモデルを大幅にアップデートした新バージョンを本格リリースし、長い会話の流れを保持する記憶機能と音声合成エンジンを強化した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 対話型AIにおける長期コンテキスト維持と自然な感情表現を伴う音声合成の統合水準を示す国内アップデート事例となる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
-              
-              <span class="badge-tag">#性能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/news/2167439.html" target="_blank" rel="noopener noreferrer" title="SpiralAI、会話型AIアプリ「HAPPY RAT」を刷新 長期記憶と音声合成を強化、声優陣のキャラクターとの対話がより自然に">
+              <a class="source-link" href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange" target="_blank" rel="noopener noreferrer" title="AI is coming up with math that even experts find strange">
                 元記事を参照 ↗
               </a>
             </div>
@@ -566,7 +653,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2026-12-31 15:01 JST</span>
+      <span>最終ビルド: 2027-01-01 06:01 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>

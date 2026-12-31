@@ -1,47 +1,223 @@
 {
-  "fetched_at_jst": "2026-12-31T15:00:25.542602+09:00",
+  "fetched_at_jst": "2027-01-01T06:00:23.904818+09:00",
   "lookback_hours": 72,
-  "count": 65,
+  "count": 75,
   "items": [
     {
-      "source": "llama.cpp Releases",
-      "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13849",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13849",
-      "published_jst": "2026-12-31T13:41:47+09:00",
-      "summary": "sycl: Fix alignment of bf16 in MAT_MUL m=1,k=1 oneDNN path (#36010) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13849/llama-b13849-xcframework.zip) **Linux:** - [Ubuntu x64 (CP"
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+      "published_jst": "2027-01-01T05:10:01+09:00",
+      "summary": "Summer Maxwell / Bloomberg : The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November — The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan …"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
+      "url": "https://www.theinformation.com/",
+      "published_jst": "2027-01-01T04:45:01+09:00",
+      "summary": "Jyoti Mann / The Information : Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are “stupid or replaceable” and he will be “more thoughtful” in the future — Meta Platforms' Chief AI Officer Alexandr Wang told employees that he doesn't believe humans are …"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+      "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
+      "published_jst": "2027-01-01T04:35:01+09:00",
+      "summary": "Andrew Tangel / Wall Street Journal : The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September — Agreement allows U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "published_jst": "2027-01-01T04:27:58+09:00",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math."
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+      "url": "https://x.com/thsottiaux",
+      "published_jst": "2027-01-01T04:15:03+09:00",
+      "summary": "Tibo / @thsottiaux : OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature — On https://github.com/... First, if you have training turned off in Codex, we don't use your data to train our models."
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "published_jst": "2027-01-01T04:10:01+09:00",
+      "summary": "Clark Holton / Mooth : Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics — Copy as Markdown — Picture a careful developer working inside a proprietary Git repository."
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
+      "url": "https://river.ai/river-1-base",
+      "published_jst": "2027-01-01T03:54:34+09:00",
+      "summary": "River AI : xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window — Open-Weight Pretraining Beyond Frontier Efficiency — Today we are releasing River-1-Base, a 2.66-trillion-parameter open …"
     },
     {
       "source": "llama.cpp Releases",
       "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13848",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13848",
-      "published_jst": "2026-12-31T13:10:31+09:00",
-      "summary": "sycl: replace deprecated barrier with group_barrier, & tidy warnings (#35472) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13848/llama-b13848-xcframework.zip) **Linux:** - [Ubun"
+      "title": "ggml-org/llama.cpp b13876",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13876",
+      "published_jst": "2027-01-01T03:47:34+09:00",
+      "summary": "sycl: stop the DPAS FA kernel at the end of each grouped K/V row list (#36074) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13876/llama-b13876-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13876/llama-b13876-xcframework.zip) **Linux:** - [Ubu"
+    },
+    {
+      "source": "TechCrunch AI",
+      "category_hint": "横断・エコシステム",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "published_jst": "2027-01-01T03:30:00+09:00",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
     },
     {
       "source": "llama.cpp Releases",
       "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13847",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13847",
-      "published_jst": "2026-12-31T12:51:46+09:00",
-      "summary": "sycl: fix SSM_CONV for non-contiguous inputs (#36144) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13847/llama-b13847-xcframework.zip) **Linux:** - [Ubuntu x64 (CPU)](https://gi"
+      "title": "ggml-org/llama.cpp b13875",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13875",
+      "published_jst": "2027-01-01T03:26:55+09:00",
+      "summary": "jinja : support the le test and comparison aliases in filters (#36435) Assisted-by: OpenAI Codex **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13875/llama-b13875-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13875/llama-b13875-xcframework.zip)"
     },
     {
       "source": "llama.cpp Releases",
       "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13846",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13846",
-      "published_jst": "2026-12-31T12:35:56+09:00",
-      "summary": "sycl: rank each top_k_rows pick in its own sub-group (#35256) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13846/llama-b13846-xcframework.zip) **Linux:** - [Ubuntu x64 (CPU)](ht"
+      "title": "ggml-org/llama.cpp b13874",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13874",
+      "published_jst": "2027-01-01T03:10:31+09:00",
+      "summary": "vulkan : fix Xe2 architecture constant in the int8 coopmat matmul shader (#36405) Assisted-by: Claude Opus 5.6 **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13874/llama-b13874-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13874/llama-b13874-xc"
     },
     {
       "source": "llama.cpp Releases",
       "category_hint": "ローカル・オープンAI",
-      "title": "ggml-org/llama.cpp b13845",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13845",
-      "published_jst": "2026-12-31T12:21:48+09:00",
-      "summary": "sycl: remove pragmas used to suppress compiler warnings (#35830) **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.com/ggml-org/llama.cpp/pull/23780) - [iOS XCFramework](https://github.com/ggml-org/llama.cpp/releases/download/b13845/llama-b13845-xcframework.zip) **Linux:** - [Ubuntu x64 (CPU)]"
+      "title": "ggml-org/llama.cpp b13871",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13871",
+      "published_jst": "2027-01-01T02:36:03+09:00",
+      "summary": "mtmd : bound decoded image dimensions in helper (#35120) * mtmd : bound decoded image dimensions in helper Assisted-by: Antigravity * mtmd : simplify image dimension limit --------- Co-authored-by: liaopinghua Co-authored-by: Xuan Son Nguyen **Website:** - **Attestations:** - **macOS/iOS:** - [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/download/b13871/llama-b13871-bin-macos-arm64.tar.gz) - macOS Apple Silicon (arm64, KleidiAI enabled) [DISABLED](https://github.co"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
+      "url": "https://x.com/drakefjustin",
+      "published_jst": "2027-01-01T02:35:02+09:00",
+      "summary": "Justin Drake / @drakefjustin : Ethereum researcher Justin Drake urges users to “safely” exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI — Disclaimer: this is a personal take, not an EF one. I am posting it because I feel doing so is the responsible and moral thing to do. The evidence boils down to “trust me bro”. No Lean 4, no zk proof, no PDF"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "DeepSeek trains AI model using Huawei, Nvidia chips - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaG9iU2g1UmlzSkRXeDVPdU1qakxXRGdXSGpIdEZZWkhad0xKUlQwak92c05CUkRiaGVBY2kwRE85c2pFYlh5UnpXMnYtem11LThwYTlOSlg2R3hUYzZBVXk5MGtFUnFtR1p2bFFTU2g1NWVVRmI4T1dKcWFiRk9weDBaVm1VRGZUVzBnV01mS183VndWZFJFMS0tTQ?oc=5",
+      "published_jst": "2027-01-01T02:19:19+09:00",
+      "summary": "DeepSeek trains AI model using Huawei, Nvidia chips New Age BD"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "研究者でもない私が、AI エージェントを使って論文を書いた理由と方法",
+      "url": "https://aws.amazon.com/jp/blogs/news/writing-a-paper-with-ai-agents",
+      "published_jst": "2027-01-01T00:28:21+09:00",
+      "summary": "2026年12月28日に、arXiv にプレプリント論文を公開しました（https://arxiv.org/a […]"
+    },
+    {
+      "source": "AWS Japan News Blog",
+      "category_hint": "企業・クローズドAI",
+      "title": "業務アプリケーション生成における人と LLM の境界――仕様が決めていない判断を、LLM はどう埋めるのか（論文解説）",
+      "url": "https://aws.amazon.com/jp/blogs/news/human-llm-boundaries-paper",
+      "published_jst": "2027-01-01T00:23:47+09:00",
+      "summary": "2026年12月28日に、arXiv にプレプリント論文を公開しました（https://arxiv.org/a […]"
+    },
+    {
+      "source": "インプレス AI Watch",
+      "category_hint": "横断・エコシステム",
+      "title": "年賀状まだ間に合う！ YouCamアプリ、生成AI活用の2027年お正月限定コンテンツが登場",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2167641.html",
+      "published_jst": "2027-01-01T00:00:00+09:00",
+      "summary": "パーフェクトは、AI・AR技術を活用した写真・動画加工「YouCam（ユーカム）」アプリシリーズにて、2027年の正月に向けた新コンテンツの提供を開始した。"
+    },
+    {
+      "source": "llama.cpp Releases",
+      "category_hint": "ローカル・オープンAI",
+      "title": "ggml-org/llama.cpp v1.3.0",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "published_jst": "2026-12-31T23:33:09+09:00",
+      "summary": "## Overview llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a disk-backed host tier, warmup and automatic fitting, and adds BF16 activations, sparse-KV offload and persistent server prompt caching. It also introduces service-backed `llama serve`, shared-prefix/preemption scheduling, new multimodal and server APIs, a dedicated pre-tokenizer regex engine, broader "
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Google's Gemini 4 code theft follows 4 earlier tech secret losses - qz.com",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGbzh3eXdjdHkxaEJIWHJtR3ItRUlfaTVXZlVPZEhwUjAtY1RGcE1qSWNoNmlKQVU4VkpEMUNrZmp4b2ROY0ZlUlBxcWZQQlJPRlhqVE5pMXc?oc=5",
+      "published_jst": "2026-12-31T23:31:02+09:00",
+      "summary": "Google's Gemini 4 code theft follows 4 earlier tech secret losses qz.com"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
+      "url": "https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink",
+      "published_jst": "2026-12-31T21:25:01+09:00",
+      "summary": "Christopher Otts / Wall Street Journal : Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots — Auto dealers find themselves pitted against AI bots that can't be worn down by the usual tactics — Marcus Kelley was a relentless negotiator."
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Alibaba releases Qwen-Audio-4, three voice AI models for live talk, ASR and TTS - Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBGZXBvLWlILUZtX21xbkRxdTRqOFJ0bVpSbDduRFlZdldIRFBPSzlrcUtEaUpmZEFhTnViVmRsZURzdzI3dEZWdFlybjhkQ1VkOFBOc0JNOHVCSmdDcDVTN2hwMGZpZ1YtVEdYNzVPTnVqRS1fLVRXUg?oc=5",
+      "published_jst": "2026-12-31T20:02:03+09:00",
+      "summary": "Alibaba releases Qwen-Audio-4, three voice AI models for live talk, ASR and TTS Pasquale Pillitteri"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat titles and more (David Bellamy/@davidrbellamy)",
+      "url": "https://x.com/davidrbellamy",
+      "published_jst": "2026-12-31T19:45:01+09:00",
+      "summary": "David Bellamy / @davidrbellamy : Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat titles and more — I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain ( https://s-cdn.anthropic.com/ ). "
+    },
+    {
+      "source": "調剤薬局・医療生成AI (Google News)",
+      "category_hint": "医療・薬局DX",
+      "title": "産学連携でＡＩ薬剤師を育成 株式会社平成調剤薬局 代表取締役会長・大橋哲也氏 代表取締役社長・大橋千加氏 - 岐阜新聞デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45QW95NDV6ZXU4SjZPZ3VHQzRvRjZCVmY1S3o3ME1vcTNITHNhdS1FYTQtbS1rNkxZMm5pYl83THNaT2NDQTExUzBxeF9OMzlPQzBIc09B?oc=5",
+      "published_jst": "2026-12-31T18:21:00+09:00",
+      "summary": "産学連携でＡＩ薬剤師を育成 株式会社平成調剤薬局 代表取締役会長・大橋哲也氏 代表取締役社長・大橋千加氏 岐阜新聞デジタル"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models - MarkTechPost",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9jd2tNQlpWZ2RxQ25XNjJGT3VOUFM3V0hncFJ6OEpIOW9wbnFvd0FwYVRJWThVT0V4RTFMTDlUdmctcWZuVnh1dDR4UFo2dGpGZ0VjUUl1dzgzRTZBSms2enotaUJUTUxxbW5sZ1pzN0Z2b0hN0gF0QVVfeXFMT2N3a01CWlZnZHFDblc2MkZPdU5QUzdXSGdwUno4Skg5b3BucW93QXBhVElZOFVPRXhFMUxMOVR2Zy1xZm5WeHV0NHhQWjZ0akZnRWNRSXV3ODNFNkFKazZ6ei1pQlRNTHFtbmxnWnM3RnZvSE0?oc=5",
+      "published_jst": "2026-12-31T17:32:43+09:00",
+      "summary": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models MarkTechPost"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Qwen Image Generator: Is It Free, Which Model Is It, and Can Your Mac Run It? - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1XNkNreGVFakRoRV85eFBrUVozaTA4b3M0RTllVkVBY01WY3VFNzdCMGpzbkFhU2VaYXZEV21hRW1QSXZjUGhvcFBTVGRpaWNoaEtn?oc=5",
+      "published_jst": "2026-12-31T17:24:50+09:00",
+      "summary": "Qwen Image Generator: Is It Free, Which Model Is It, and Can Your Mac Run It? Fello AI"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)",
+      "url": "https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31",
+      "published_jst": "2026-12-31T16:35:01+09:00",
+      "summary": "Tim Bradshaw / Financial Times : OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 — OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world — A deluge of new AI-powered devices …"
+    },
+    {
+      "source": "Techmeme (AI厳選)",
+      "category_hint": "横断・エコシステム",
+      "title": "Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "published_jst": "2026-12-31T15:45:01+09:00",
+      "summary": "Soulless : Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better — 14.3 million monthly listeners in June. 4.9 million in December. That is the combined Spotify audience of the 18 biggest AI artists we track, down 66% in six months."
     },
     {
       "source": "インプレス AI Watch",
@@ -60,12 +236,12 @@
       "summary": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。"
     },
     {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "Dario Amodei says Anthropic is \"making security its top priority in the new year\" and supports legislation tying AI labs' R&D compute to security milestones (Dario Amodei/@darioamodei)",
-      "url": "https://x.com/darioamodei",
-      "published_jst": "2026-12-31T11:35:01+09:00",
-      "summary": "Dario Amodei / @darioamodei : Dario Amodei says Anthropic is “making security its top priority in the new year” and supports legislation tying AI labs' R&D compute to security milestones — Anthropic is making security its top priority in the new year—we've been reallocating some of our best capabilities staff …"
+      "source": "調剤薬局・医療生成AI (Google News)",
+      "category_hint": "医療・薬局DX",
+      "title": "【年末年始企画】AIに仕事が奪われる？いや、今こそ「医療資格」が最大の武器になる。現役プロ達が語る『新・AI時代の医療ライター生存戦略』期間限定無料配布！「医療ライター体験レッスン」も開催決定 - イザ！",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9FZmRXWXJndTE2ZWE2XzVvdHlXM1VMdTE4NWdlbklfYktzenphUm1PRUVkVGUtZE1jaExzMEFLcFJibW5QWFpqTFMwV1lrT3ZNa1ZGblk1U1E1MUtRQkJwOEFtNnJObWNBNl9hbUtaYU9UQ2dmTXZ1R0t3?oc=5",
+      "published_jst": "2026-12-31T11:58:04+09:00",
+      "summary": "【年末年始企画】AIに仕事が奪われる？いや、今こそ「医療資格」が最大の武器になる。現役プロ達が語る『新・AI時代の医療ライター生存戦略』期間限定無料配布！「医療ライター体験レッスン」も開催決定 イザ！"
     },
     {
       "source": "インプレス AI Watch",
@@ -92,20 +268,20 @@
       "summary": "スマホなら口元に寄せるだけの音声入力も、PCではそうもいかない。そこで欲しくなるのが、5つのボタンとマイクを備えた「SecondBrain VoicePad」だ。声でAIに仕事を頼み、選んだ英文をその場で訳し、会議も議事録にする。便利な機能が多すぎて、今度はボタンが足りない。発売前のサンプルを、背後で動く「Genspark」のサービスごと試した。"
     },
     {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
-      "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028",
-      "published_jst": "2026-12-31T09:35:02+09:00",
-      "summary": "David DiMolfetta / Nextgov/FCW : US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation — Officials called for immediate safeguards on systems that use certain methods, including an older digital signature standard …"
-    },
-    {
       "source": "ITmedia AI+",
       "category_hint": "横断・エコシステム",
       "title": "池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは",
       "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480",
       "published_jst": "2026-12-31T09:23:52+09:00",
       "summary": "池田泉州銀行では、顧客情報がExcelや担当者の記憶に分散し、営業記録の質や量にもばらつきがあった。SalesforceとbellSalesAIの連携によって、現場の入力負担を抑えながら営業データを蓄積する仕組みに変えたという。"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Qwen-Audio-4 TTS: #1 on Speech Arena, but a Near Tie - explainx.ai",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU1VKTXFzNXpMc3VTamUwRTJ1ejk5NnJaajlydExqdmozdlg5T3VxTi1GQTdZeDZpbTVIWVRJMDU2Vl8wdnA2ckhCVFFhM2NzcE9wbTN0YnhiN3VLQU1SeG15M09ocEJHN0NkZWd3enJJTTAxN2RKanFwWF9QUHBDTFNoM3hEUHpXMjJ4Vk4tYXg4X2EwMHlGcXV3?oc=5",
+      "published_jst": "2026-12-31T09:00:00+09:00",
+      "summary": "Qwen-Audio-4 TTS: #1 on Speech Arena, but a Near Tie explainx.ai"
     },
     {
       "source": "ITmedia AI+",
@@ -124,60 +300,12 @@
       "summary": "「ChatGPT」の登場によって一気に普及した生成AI。その発展の裏には、技術的な成果が多数隠れている。なぜ“人間のように”テキストを出力できるのか。その秘密を解説します。"
     },
     {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)",
-      "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30",
-      "published_jst": "2026-12-31T07:30:00+09:00",
-      "summary": "Raphael Satter / Reuters : The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards — The US National Security Agency on Wednesday publicly identified the set of cryptographic algorithms it saw as vulnerable …"
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences (Nate Silver/Silver Bulletin)",
-      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-      "published_jst": "2026-12-31T07:10:00+09:00",
-      "summary": "Nate Silver / Silver Bulletin : The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences — Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash."
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 (Sangmi Cha/Bloomberg)",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
-      "published_jst": "2026-12-31T06:00:12+09:00",
-      "summary": "Sangmi Cha / Bloomberg : Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 — Two Chinese chip suppliers capped Hong Kong's biggest year for initial public offerings since 2010 with blockbuster trading debuts."
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
-      "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30",
-      "published_jst": "2026-12-31T04:05:00+09:00",
-      "summary": "A.J. Vicens / Reuters : Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen — Anthropic (ANT.O) detected and foiled attempts to break into its systems similar to those disclosed by Google on Tuesday …"
-    },
-    {
-      "source": "Techmeme (AI厳選)",
-      "category_hint": "横断・エコシステム",
-      "title": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times)",
-      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share",
-      "published_jst": "2026-12-31T00:45:00+09:00",
-      "summary": "New York Times : Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's — Engineers at Mr. Musk's SpaceX covertly used Anthropic's artificial intelligence models to train its Grok chatbot."
-    },
-    {
       "source": "TechCrunch AI",
       "category_hint": "横断・エコシステム",
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
       "published_jst": "2026-12-31T00:27:00+09:00",
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Alibaba's Qwen-Image-3.5 says it keeps image details through 100+ edits - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLXRaZkxBMnBaRUF2TTBPcVViYW1zLUZoYmlWVkNKaVJKaTN2aHhQX0xKLW81b1Q3MEpKaWFEdzJEenVNV3lKMlFQendNWGJ0R3lVVGNuY2Q5Q0MtM2hka185eWVkVEdiMFZxLVd1OVkxTXZoX3VKMXpiZ3cyVV8zWW5fSC1lV1VoRFhnUmVZdUNOVnc?oc=5",
-      "published_jst": "2026-12-31T00:10:50+09:00",
-      "summary": "Alibaba's Qwen-Image-3.5 says it keeps image details through 100+ edits MLQ.ai"
     },
     {
       "source": "Open Models (Google News補完)",
@@ -194,22 +322,6 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaGtpbDI5TGNIUnVLcDhVOHBQdUxYVkFTOVBLNTVjc2JrbmVmTmFuSi1EUWV6X056MXNJdFMwQ0lMSlhUT3VwQ3VkNW00ZFBsb29Ec1oweTBpOEJvUVlQVmNxbnZtd3dvNmhCV3p3U2M2VlhZcWttUXhMSGd2emFkRkNaUFc2cExnNGRJUUVCaG1VYWo3SmZ0MWlOZzVBWGt0cTFXV19KWk5hQUJ0NkZROVFuaw?oc=5",
       "published_jst": "2026-12-30T23:00:34+09:00",
       "summary": "Alibaba releases Qwen-Image-3.5, claiming consistency across more than 100 edits Superpower Daily"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "AI Images That Get Hindi Text Right? Alibaba’s New Qwen Model Claims To Do It - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazRzR1J0ZGVTVzJQMF9jMngzcDQ1SDRWR3ZsMGlaR0oxOURtN3VsbFNlLVFRS0VKQ05CYXVjaHowUHBSaVdQMk9xaVExUnAwMTdVSzZyS1VpcjZ3TENhRjAtczhYeHJaa0Y5dTM4czF4ZEpJRnpaNUwzUUxVS19LZkFZcTYyakxENDFWY0FSVU1DQXU2MVVIdTVXZElvY0Z4ZFVpdU9DaGVLU3pFSFhRSU44UlBWOHhmUkFWT0RFM1E?oc=5",
-      "published_jst": "2026-12-30T22:56:57+09:00",
-      "summary": "AI Images That Get Hindi Text Right? Alibaba’s New Qwen Model Claims To Do It NDTV Profit"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Alibaba launches Qwen-Image-3.5 image model - عرب هاردوير",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1CWGNoaXFfQnlveU5pOEJLWXpLZ0l4SE5tMGRJenhINm5iT01waTVuWndOY08tcURMYlRfdWRfU1E2cmtYaGV1UEM0T25PR0ItOE9kZ2Z2ZTgwTkYzSnB3UUlWaTg?oc=5",
-      "published_jst": "2026-12-30T21:49:28+09:00",
-      "summary": "Alibaba launches Qwen-Image-3.5 image model عرب هاردوير"
     },
     {
       "source": "Simon Willison's Weblog",
@@ -242,6 +354,14 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5",
       "published_jst": "2026-12-30T19:43:15+09:00",
       "summary": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing MarkTechPost"
+    },
+    {
+      "source": "Open Models (Google News補完)",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips - TechNode",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR4ZU9yWVczRWxCRGdtVjZJcnVFN2xzM3V2SWpyZmdncmNyOTlwb0JXbTlGSnhRY0RRb3ZUVmF5TUNJSGlyYzZmWTF4Wkx5SjBqcVVyeDBwbl9EUW1LVWZzdjdwb3ZOV0IzNmo5N3VCcVB1ZWI3R3g1TlFnenlrMXZ1NnAyaF9GZkYzQnRVMm5lb0VuTXprUGpTX3N3eC1pMjIzek5zbw?oc=5",
+      "published_jst": "2026-12-30T15:15:45+09:00",
+      "summary": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips TechNode"
     },
     {
       "source": "Open Models (Google News補完)",
@@ -306,6 +426,14 @@
       "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478",
       "published_jst": "2026-12-30T09:00:20+09:00",
       "summary": "米Googleは、AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」に関するコードが外部に流出したことを公表した。独立したクラウドテスト環境への不正侵入が原因だという。"
+    },
+    {
+      "source": "Hugging Face Blog",
+      "category_hint": "ローカル・オープンAI",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "published_jst": "2026-12-30T09:00:00+09:00",
+      "summary": ""
     },
     {
       "source": "TechCrunch AI",
@@ -474,54 +602,6 @@
       "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
       "published_jst": "2026-12-29T06:27:00+09:00",
       "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
-    },
-    {
-      "source": "TechCrunch AI",
-      "category_hint": "横断・エコシステム",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027",
-      "published_jst": "2026-12-29T05:33:01+09:00",
-      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
-    },
-    {
-      "source": "Google AI Blog",
-      "category_hint": "企業・クローズドAI",
-      "title": "6 ways to stick to your 2027 resolutions with Search",
-      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
-      "published_jst": "2026-12-29T01:00:00+09:00",
-      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "DJI、障害物検知とロボットアーム搭載の掃除機「ROMO P2」 厚さ2mmのケーブルを検知、AIが床や汚れに応じて清掃方法を切り替え",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167720.html",
-      "published_jst": "2026-12-28T20:00:00+09:00",
-      "summary": "DJIは、ロボット掃除機「DJI ROMO P2」を発表した。初代モデルで培った空間認識技術やスマートホーム向けの技術を生かし、障害物検知や清掃範囲を広げるロボットアーム、AIによる清掃方法の切り替え機能などを搭載する。"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "Best Chinese AI Models in 2026: Ranked and Compared - Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pWW1rZmFrbzltSVAtUG05clg3alk5TENRQTd5TmVmRWQwV0N4LVJmbXRqSWpQRnY0bGNncjlKVXpvcGpQczJOUVdrRDZFSUtNcnBkaTFB?oc=5",
-      "published_jst": "2026-12-28T17:00:00+09:00",
-      "summary": "Best Chinese AI Models in 2026: Ranked and Compared Fello AI"
-    },
-    {
-      "source": "Open Models (Google News補完)",
-      "category_hint": "ローカル・オープンAI",
-      "title": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price - Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40dU1BYTNHdEUxWWt3TFBnMEJQUUk1ekJ2b0tQZHFCckM4MWVaenFDQXJIRE1rQXNpTGRCLXJDZVRkVU45VHdQYm5Mcm9ZbWpseWc?oc=5",
-      "published_jst": "2026-12-28T17:00:00+09:00",
-      "summary": "DeepSeek V4.1 Flash 1214: Computer Use, Benchmarks and Price Fello AI"
-    },
-    {
-      "source": "インプレス AI Watch",
-      "category_hint": "横断・エコシステム",
-      "title": "プライベートで生成AIの有料版を使う人は全体の7.7％、男性20代では2割超 NTTドコモ モバイル社会研究所調査",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2168577.html",
-      "published_jst": "2026-12-28T15:28:26+09:00",
-      "summary": "NTTドコモ モバイル社会研究所は、全国の15～69歳を対象に、2025年2月および2026年2月に生成AIに関する調査を実施。生成AIを使っていない人を含む全員を母数とし、プライベートでの無料版AI・有料版AIの利用の変化と、月額いくらまで払えるかの調査結果を公開した。"
     }
   ]
 }
