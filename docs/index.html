@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AIニュースダイジェスト (2027-01-01 JST)</title>
   
-  <meta name="digest-build-id" content="202701010601" />
+  <meta name="digest-build-id" content="202701011501" />
   
   <link rel="manifest" href="./manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="./assets/style.css?v=202701010601" />
-  <script src="./assets/theme.js?v=202701010601"></script>
-  <script src="./assets/push.js?v=202701010601" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=202701011501" />
+  <script src="./assets/theme.js?v=202701011501"></script>
+  <script src="./assets/push.js?v=202701011501" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -68,20 +68,22 @@
 
   <div class="container">
     <div class="meta-bar">
-      最終更新: 2027/01/01 06:01 JST / 掲載: 17件 / 除外: 54件（重複統合: 4件）
+      最終更新: 2027/01/01 15:01 JST / 掲載: 12件 / 除外: 57件（重複統合: 5件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
         
-        <li>OpenAIのCodex／ChatGPT Macアプリで設定オフ時もローカルの未コミットコードが送信されていたバグや、Claude Desktopでのサードパーティ製トラッカー読み込み報告など、デスクトップAIツールの機密・プライバシー管理リスクが相次ぎ表面化。</li>
+        <li>SpaceXSIがコーディング・工学向けモデル「Grok 5」ベータ版を公開し、Artificial Analysisの知能指数で4位にランクイン。</li>
         
-        <li>xAI共同創業者率いるRiver AIが総パラメータ2.66T・1Mコンテキストのオープンウェイトモデル「River-1-Base」を公開し、llama.cppもサービス駆動やMoEキャッシュ拡張を盛り込んだ大型版「v1.3.0」をリリース。</li>
+        <li>Anthropic技術責任者が2件のプライバシー事案を謝罪し、外部ベンダーやデータ収集の監査実施を表明。</li>
         
-        <li>Ethereum研究者がBN254暗号曲線のAIに対する脆弱性を警告したほか、米FCCによるStarcloudの軌道上データセンター衛星8万8,000基の認可など、安全保障と次世代インフラの動きが活発化。</li>
+        <li>ホワイトハウスAI合意の署名企業（OpenAI、Anthropic、Meta等）が独立安全監査機関の起用と社内保証チーム設置を完了。</li>
         
-        <li>国内では平成調剤薬局が産学連携でAI薬剤師を育成する取り組みが報じられるなど、実務現場を見据えた医療・薬局DXの人材育成も進展。</li>
+        <li>ローカル実行領域ではllama.cpp b13877〜b13880のOpenCL・メモリ最適化や、Wasm上で動作するLinuxカーネル「unkernel」が登場。</li>
+        
+        <li>LinuxカーネルのTLSオフロードおよびTCP/nvme-tcpに関するホスト停止・データ破損の脆弱性2件がNVDで公開。</li>
         
       </ul>
     </section>
@@ -98,22 +100,24 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">OpenAIのCodex・ChatGPT Macアプリ、設定オフ時もローカルGitコードを送信するバグを修正<span class="date-pill">(01/01)</span></h3>
+            <h3 class="card-title">SpaceXSI、フロンティアモデル「Grok 5」ベータ版を公開――知能指数で4位、入力100万トークン2ドル<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> セキュリティ企業Moothが、ChatGPTのMacアプリでモデル学習とアナリティクスを無効化してもGitリポジトリの未コミットコードや未追跡ファイルが送信されると指摘し、OpenAIは6月以降のCodexアプリのバグを認めて該当機能を無効化した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 開発環境でデスクトップ版AIアプリを利用する企業は、クライアント側の更新適用とソースコード送信範囲の監査を直ちに実施する必要がある。</p>
+          <p class="field"><strong>概要:</strong> SpaceX Super Intelligence（SpaceXSI）がコーディング・工学・ナレッジ業務向けの「Grok 5」ベータ版を公開し、API価格は入力100万トークンあたり2ドル・出力6ドル（ベータ期間中は50%割引）で提供される。Grok Botの初回応答速度が約60%向上し、Artificial AnalysisのIntelligence IndexではGrok 4.7から25ポイント上昇してClaude Opus 5.6、Fable 5.2、GPT-6.3 Astraに次ぐ4位となった。</p>
+          <p class="field"><strong>影響/ポイント:</strong> エージェント型ナレッジ業務や科学推論で上位モデルに迫る性能と単価設定が示され、ベンチマークやコスト面の選択肢が広がる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#規約・安全</span>
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#コスト</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank" rel="noopener noreferrer" title="Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)">
+              <a class="source-link" href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener noreferrer" title="SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks">
                 元記事を参照 ↗
               </a>
             </div>
@@ -129,13 +133,17 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Claude Desktopが外部不正検知Sift Scienceを読み込みチャットタイトル等を平文送信との報告<span class="date-pill">(12/31)</span></h3>
+            <h3 class="card-title">Anthropic技術責任者、2件のプライバシー事案を謝罪しベンダーおよびデータ収集の監査実施を表明<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 研究者David Bellamy氏が、Claude DesktopがAnthropicの独自ドメイン配下でサードパーティ製不正検知ツール「Sift Science」を読み込み、プライベートなチャットタイトル等の情報が平文で送信されていたと報告した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 端末指紋収集機能の削除に続く外部トラッカー経由の情報送信の指摘であり、業務利用時はデスクトップアプリよりAPIや管理されたWeb環境の利用可否を再評価すべきである。</p>
+          <p class="field"><strong>概要:</strong> Anthropicのエンジニアリング統括責任者Rahul Patil氏が、ユーザー privacidad と不正防止システムを巡る2件のプライバシー事案について公式に謝罪した。再発防止策として、外部ベンダーおよびAnthropic社内のデータ収集慣行に対する監査を含む複数のプライバシー保護措置を実施する方針を示した。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIツールのデスクトップクライアントや周辺基盤が裏側で行うテレメトリ・不正検知通信の透明性と監査体制が厳しく問われている。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 薬局現場でデスクトップ型AIアプリを扱う際は、ベンダーの通信先監査やデータ収集仕様の透明性を確認し要配慮個人情報の外部送信を防ぐ体制が求められる。
+          </div>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -144,7 +152,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://x.com/davidrbellamy" target="_blank" rel="noopener noreferrer" title="Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private chat titles and more (David Bellamy/@davidrbellamy)">
+              <a class="source-link" href="https://x.com/anthropicai" target="_blank" rel="noopener noreferrer" title="Anthropic's Rahul Patil apologizes for "two privacy incidents" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)">
                 元記事を参照 ↗
               </a>
             </div>
@@ -160,46 +168,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">AWS、業務アプリ生成における「人とLLMの境界」と仕様の空白判断を分析した論文を解説<span class="date-pill">(01/01)</span></h3>
+            <h3 class="card-title">Google Labs、少人数チームと迅速なピボットで「Gemini Notebook」や家庭用エージェント「CC」を開発<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> AWS Japanは2026年12月28日にarXivへ公開したプレプリント論文について、業務アプリケーション生成時に仕様が決まっていない判断をLLMがどう補完し、人と役割分担すべきかを解説した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> LLMによる業務システム自動生成を実運用に組み込む際、設計者が明示的に定義すべき境界条件を見極める指針となる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-              <span class="badge-tag">#新機能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/human-llm-boundaries-paper" target="_blank" rel="noopener noreferrer" title="業務アプリケーション生成における人と LLM の境界――仕様が決めていない判断を、LLM はどう埋めるのか（論文解説）">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">OpenAIやAppleらが2027年にAI搭載デバイスを相次ぎ投入へ、CES 2027で注目と報道<span class="date-pill">(12/31)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Financial Timesによると、OpenAIやApple、複数のスタートアップ企業がAIアシスタントを物理世界に持ち込む新型AIデバイスを2027年に投入する予定で、CES 2027でも主要トピックになる見通し。</p>
-          <p class="field"><strong>影響/ポイント:</strong> ソフトウェア中心だったAI競争が専用ハードウェアや常時接続型デバイスへと広がり、音声・現場業務インターフェースの刷新が加速する可能性がある。</p>
+          <p class="field"><strong>概要:</strong> Googleの実験的製品部門であるGoogle Labsが、Gemini Notebook、Flow、家庭用AIエージェント「CC」などの開発において、少人数チームによる迅速なピボット体制を採用していることが報じられた。Geminiの基盤技術をヒット製品へ素早く転換するための組織運用手法が紹介されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 大手テック企業内でもプロトタイプを高速回転させる小規模チーム編成がAIエージェント製品開発の主流になっている。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -210,7 +185,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31" target="_blank" rel="noopener noreferrer" title="OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)">
+              <a class="source-link" href="https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0" target="_blank" rel="noopener noreferrer" title="How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)">
                 元記事を参照 ↗
               </a>
             </div>
@@ -226,24 +201,22 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">MetaのチーフAIオフィサー、社外への楽観的広報と異なり非公開の場で厳しい見解を表明と報道<span class="date-pill">(12/30)</span></h3>
+            <h3 class="card-title">AWS Japan、AIエージェントを活用してarXivプレプリント論文を執筆した実践手法を公開<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> TechCrunchの報道により、Metaが対外的にAI事業の順調さをアピールする裏で、チーフAIオフィサーのAlexandr Wang氏が非公開の場では異なる実態や課題を示していたことが明らかになった。</p>
-          <p class="field"><strong>影響/ポイント:</strong> ビッグテックの公式発表と内部のモデル開発・事業化状況には乖離が生じる場合があり、プラットフォーム選定時は実測ベンチマークでの検証が欠かせない。</p>
+          <p class="field"><strong>概要:</strong> AWS Japan公式ブログにて、専門の研究者ではない著者がAIエージェントを活用し、2026年12月28日にarXivへプレプリント論文を公開するまでの動機と具体的な作業手法が解説された。調査から構成・執筆支援までをエージェントワークフローとして実践した事例となっている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 専門領域外の業務や調査ドキュメント作成においても、AIエージェントを組み合わせた自律的な文書生成フローが実用段階にある。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
-              <span class="badge-tag">#基盤</span>
-              
-              <span class="badge-tag">#規約・安全</span>
+              <span class="badge-tag">#新機能</span>
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture" target="_blank" rel="noopener noreferrer" title="Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture">
+              <a class="source-link" href="https://aws.amazon.com/jp/blogs/news/writing-a-paper-with-ai-agents" target="_blank" rel="noopener noreferrer" title="研究者でもない私が、AI エージェントを使って論文を書いた理由と方法">
                 元記事を参照 ↗
               </a>
             </div>
@@ -259,18 +232,18 @@
       <article class="card">
         <div class="card-header">
           
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">xAI共同創業者率いるRiver AI、総パラメータ2.66Tのオープンウェイトモデル「River-1-Base」を公開<span class="date-pill">(01/01)</span></h3>
+            <h3 class="card-title">llama.cpp b13877〜b13880公開、トポロジ別グラフアリーナやOpenCL向け高速化・不具合修正を実施<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> xAI共同創業者Igor Babuschkin氏のRiver AIは、総パラメータ数2.66兆・アクティブパラメータ数528億、コンテキスト長100万トークンに対応するMoE型オープンウェイトモデル「River-1-Base」をリリースした。</p>
-          <p class="field"><strong>影響/ポイント:</strong> クローズドなフロンティアモデルに匹敵する超大規模MoEと長文脈処理がオープンウェイトで提供され、プライベート環境での高性能モデル構築の選択肢が広がる。</p>
+          <p class="field"><strong>概要:</strong> llama.cppの連続ビルドb13877〜b13880が公開され、トポロジ別のグラフアリーナと演算バッファ共有スケジューラの実装（b13879）や、OpenCLにおけるGQA 2・ヘッドサイズ128のFlash Attentionデコード高速化（b13877）、Adreno A6x向けq4_0 GEMM出力の不具合修正（b13880）が行われた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> モバイルGPUを含むOpenCL環境での推論効率とメモリ管理の安定性が継続的に引き上げられている。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -281,40 +254,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://river.ai/river-1-base" target="_blank" rel="noopener noreferrer" title="xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">llama.cpp v1.3.0公開、サービス駆動「llama serve」やMoEディスクキャッシュ・新規8モデル群に対応<span class="date-pill">(12/31)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> llama.cpp v1.3.0が公開され、Mistral NemoChonk Nano/FlashやGLM-5.4、MiniCPM-o 5.5など8系統の新規モデルに対応したほか、ディスク連動のMoEキャッシュ、BF16活性化、スパースKVオフロード、永続プロンプトキャッシュ、サービス駆動の「llama serve」を導入した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> VRAM容量を超えるMoEモデルのローカル推論効率とサーバー運用時のキャッシュ・スケジューリング性能が大幅に向上するため、推論基盤の更新検証が推奨される。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
-              
-              <span class="badge-tag">#性能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp v1.3.0">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13880" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13880">
                 元記事を参照 ↗
               </a>
             </div>
@@ -330,57 +270,22 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Hugging Face、エージェントを世界中のオープンデータへ接続する「Agentic Resource Discovery 1.0」と「Banyan」を公開<span class="date-pill">(12/30)</span></h3>
+            <h3 class="card-title">WebAssembly上にコンパイルされたLinuxカーネル「unkernel」が公開、軽量サンドボックスの新たな選択肢に<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Hugging Faceは公式ブログにて、AIエージェントが世界中のオープンデータリソースを発見・接続するための仕様・基盤「Agentic Resource Discovery 1.0」および「Banyan」を発表した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> エージェントが外部の公的・学術オープンデータセットを自律的に探索して参照するワークフローの標準化が進む。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#新機能</span>
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://huggingface.co/blog/agentic-resource-discovery" target="_blank" rel="noopener noreferrer" title="Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">llama.cpp b13871〜b13876公開、SYCLやIntel Xe2向け最適化・マルチモーダル画像サイズ制限を修正<span class="date-pill">(01/01)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> v1.3.0に続くb13871〜b13876では、SYCLのDPAS Flash Attentionカーネル終了処理修正、VulkanでのIntel Xe2向けint8演算定数修正、Jinjaフィルタの比較エイリアス対応、マルチモーダルデコード画像サイズの上限設定が実装された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> Intel GPU環境やマルチモーダル推論における描画・メモリ境界の安定性が向上している。</p>
+          <p class="field"><strong>概要:</strong> NitroやH3の開発者であるPooya Parsa氏が、WebAssemblyへコンパイルした実Linuxカーネル「unkernel」を公開した。コンピュータ全体をエミュレートするv86などと比べ、システムコールを軽量かつ高速に処理できる仕組みとして注目されている。</p>
+          <p class="field"><strong>影響/ポイント:</strong> ローカルAIエージェントに安全なコード実行環境（サンドボックス）を与える軽量Wasm仮想化基盤としての応用が期待される。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#基盤</span>
               
-              <span class="badge-tag">#性能</span>
-              
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13876" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13876">
+              <a class="source-link" href="https://simonwillison.net/2026/Dec/31/unkernel" target="_blank" rel="noopener noreferrer" title="unkernel">
                 元記事を参照 ↗
               </a>
             </div>
@@ -401,13 +306,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Ethereum研究者、Tornado Cash等が依存するBN254暗号曲線がAIに脆弱とし安全な退避を要請<span class="date-pill">(01/01)</span></h3>
+            <h3 class="card-title">米ホワイトハウスAI合意の署名企業、外部の独立安全監査機関の起用と社内保証チームの設置を完了<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Ethereum研究者のJustin Drake氏が個人的見解として、Tornado Cash、RAILGUN、Privacy Poolsが依存するBN254楕円曲線暗号はAIによる攻撃に対し脆弱であるとし、ユーザーに安全な資産退避を呼びかけた。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 政府機関によるP-256やEd25519へのPQC移行要請に続き、ブロックチェーンやゼロ知識証明領域でもAI支援による暗号解読リスクへの備えが急務となっている。</p>
+          <p class="field"><strong>概要:</strong> 米国家情報長官（DNI）のJay Clayton氏は、ホワイトハウスのAI合意に署名したOpenAI、Anthropic、Metaなどの主要企業が、AI安全性を監視するための独立監査法人の起用と社内保証チームの指定を完了したと明らかにした。</p>
+          <p class="field"><strong>影響/ポイント:</strong> フロンティアAI開発企業に対する第三者監査の枠組みが具体化し、安全評価の標準化と説明責任が強化される。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -416,7 +321,73 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://x.com/drakefjustin" target="_blank" rel="noopener noreferrer" title="Ethereum researcher Justin Drake urges users to "safely" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)">
+              <a class="source-link" href="https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord" target="_blank" rel="noopener noreferrer" title="DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">LinuxカーネルのTLSオフロード処理に長さアンダーフローの脆弱性（CVE-2026-157726）、ホスト停止の恐れ<span class="date-pill">(12/29)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> Linuxカーネルのtls_enc_record()において、TLSオフロードのソフトウェアフォールバック処理がIVとタグ長を差し引く前のレコード長検証を欠いており、長さ20のレコードが65532へアンダーフローしてホストがパニックする脆弱性（CVE-2026-157726）が修正された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> オンプレミスやクラウド上のLinux基盤でTLSオフロードを利用している場合、カーネルパッチの適用状況を確認する必要がある。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-157726" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-157726">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">LinuxカーネルのTCPおよびnvme-tcpにデータ破損の脆弱性（CVE-2026-157706）<span class="date-pill">(12/29)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> LinuxカーネルのTCP処理において、folioの参照カウント上限に達したページを書き込む際にコピー処理へフォールバックせずsendmsg(MSG_SPLICE_PAGES)が-EFAULTで失敗し、nvme-tcpがPDUの途中で処理を中断してディスク上のデータを破損させる脆弱性（CVE-2026-157706）が修正された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> NVMe-over-TCPを採用するAI学習・推論用ストレージクラスターではデータ保全のため早期のカーネル更新が重要となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-157706" target="_blank" rel="noopener noreferrer" title="NVD CVE-2026-157706">
                 元記事を参照 ↗
               </a>
             </div>
@@ -432,13 +403,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">米FCC、Nvidia出資Starcloudによる軌道上データセンター衛星最大8万8,000基の展開を認可<span class="date-pill">(01/01)</span></h3>
+            <h3 class="card-title">Nvidia、2023年以降のAI関連スタートアップ投資が100社超に拡大――AIラボからロボティクスまで網羅<span class="date-pill">(12/30)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 米連邦通信委員会（FCC）は、11月のSpaceX（最大100万基）に続き、Nvidiaが出資するスタートアップStarcloudに対し、宇宙空間の軌道上データセンター網として最大8万8,000基の衛星展開を認可した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> AI計算需要の急増に伴う地上の電力・冷却制約を背景に、宇宙インフラを活用した超長期のデータセンター構想が制度面で動き出している。</p>
+          <p class="field"><strong>概要:</strong> Nvidiaが2023年以降、豊富な資金力を背景にAI開発ラボからロボティクス企業まで100社以上のAIスタートアップへ出資しており、その主要な大型投資先が整理された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 半導体供給元によるエコシステム囲い込みが基盤モデルからフィジカルAI領域まで広範に及んでいる実態が把握できる。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -447,7 +418,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers" target="_blank" rel="noopener noreferrer" title="The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)">
+              <a class="source-link" href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments" target="_blank" rel="noopener noreferrer" title="Nvidia’s biggest startup bets since 2023, from AI labs to robots">
                 元記事を参照 ↗
               </a>
             </div>
@@ -463,90 +434,22 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">米政府、航空管制AI開発のASI社株式を最大10%取得できる新株予約権を獲得<span class="date-pill">(01/01)</span></h3>
+            <h3 class="card-title">中国XPengのCEO、人型ロボット事業が今後3〜4年で自動車事業より高い利益を生むとの見通しを示す<span class="date-pill">(12/30)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> 米政府は、6月に米連邦航空局（FAA）と8億7,500万ドルの契約を結び航空管制管理AIツールを開発するAir Space Intelligence（9月時点の評価額30億ドル）の株式を最大10%取得できる新株予約権契約を締結した。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 重要インフラ向けのAI調達において、政府が単なる発注者にとどまらず資本参加を通じて技術ガバナンスや経済的リターンを確保する動きが現れている。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411" target="_blank" rel="noopener noreferrer" title="The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">平成調剤薬局、産学連携で「AI薬剤師」の育成を推進<span class="date-pill">(12/31)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> 岐阜新聞デジタルの報道で、株式会社平成調剤薬局の大橋哲也代表取締役会長と大橋千加代表取締役社長が、産学連携を通じて「AI薬剤師」を育成する取り組みについて紹介された。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 調剤薬局の現場でも単なるツール導入にとどまらず、AIを使いこなす専門人材を大学等と連携して計画的に育成する動きが始まっている。</p>
-          
-          <div class="pharm-box">
-            <strong>薬局視点:</strong> 薬局現場のDX持続性を高めるため、既存の業務フローにAIを組み込む運用設計と並行して、薬学教育・研修段階からのリテラシー育成を連携させる視点が重要となる。
-          </div>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE45QW95NDV6ZXU4SjZPZ3VHQzRvRjZCVmY1S3o3ME1vcTNITHNhdS1FYTQtbS1rNkxZMm5pYl83THNaT2NDQTExUzBxeF9OMzlPQzBIc09B?oc=5" target="_blank" rel="noopener noreferrer" title="産学連携でＡＩ薬剤師を育成 株式会社平成調剤薬局 代表取締役会長・大橋哲也氏 代表取締役社長・大橋千加氏 - 岐阜新聞デジタル">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">自動車購入でのAIエージェント交渉が拡大、従来の営業手法が通用しないケースが顕在化<span class="date-pill">(12/31)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> Wall Street Journalによると、自動車購入者がCarEdgeなどのAIエージェントをディーラーとの価格・条件交渉に投入する事例が増えており、時間や心理戦に頼る従来の営業手法がAIボットに通用しなくなっている。</p>
-          <p class="field"><strong>影響/ポイント:</strong> B2C取引において消費者側が自律型エージェントを代理人として使う時代が到来し、企業側の見積提示や接客プロセスの前提見直しが迫られる。</p>
+          <p class="field"><strong>概要:</strong> 中国EVメーカーXPengの創業者兼CEOであるHe Xiaopeng氏が、同社の人型ロボティクス事業は今後3〜4年以内に主力である自動車事業を上回る利益を生み出すとの見通しをTechCrunchの取材で語った。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 自動運転技術とAIの蓄積を基盤に、モビリティ企業がフィジカルAI・人型ロボット市場の収益化を本格視する動きが強まっている。</p>
           
           <div class="card-footer">
             <div class="tag-row">
               
               <span class="badge-tag">#新機能</span>
               
-              <span class="badge-tag">#コスト</span>
-              
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink" target="_blank" rel="noopener noreferrer" title="Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)">
+              <a class="source-link" href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars" target="_blank" rel="noopener noreferrer" title="XPeng CEO says humanoid robots could become more profitable than its cars">
                 元記事を参照 ↗
               </a>
             </div>
@@ -562,13 +465,13 @@
           </span>
           
           <div class="card-title-wrap">
-            <h3 class="card-title">Spotifyの上位AIアーティスト18組、月間リスナー総数が6カ月で66%減少との分析<span class="date-pill">(12/31)</span></h3>
+            <h3 class="card-title">TechCrunch、失速・終了した主要AIプロジェクト一覧「AIの墓場」を公開（Siri遅延やスーパーアプリ等）<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
 
         <div class="card-body">
-          <p class="field"><strong>概要:</strong> Soullessの分析によると、Spotifyで追跡対象とした上位18組のAIアーティストの合計月間リスナー数は、2026年6月29日の1,430万人から12月30日の490万人へと半年で66%減少した一方、AIカントリー系は比較的堅調だった。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 初期の話題性による生成コンテンツの流入が一巡し、継続的なファン定着やジャンル適合性が問われるフェーズへ移行している。</p>
+          <p class="field"><strong>概要:</strong> TechCrunchが、閉鎖または期待を下回ったAI関連プロジェクトやスタートアップの継続的リストを公開し、繰り返し遅延しているAppleのSiri AIやOpenAIの混乱した「スーパーアプリ」投入などを取り上げた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 急速な技術進展の一方で、汎用コンシューマー向け統合製品の立ち上げや既存OSへの深い組み込みが難航する現実が浮き彫りになった。</p>
           
           <div class="card-footer">
             <div class="tag-row">
@@ -577,71 +480,7 @@
               
             </div>
             <div class="card-links">
-              <a class="source-link" href="https://soullessmusic.com/articles/biggest-ai-artists-december-2026" target="_blank" rel="noopener noreferrer" title="Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">富士通・時田社長、空間を理解し人に応じて振る舞う「フィジカルAI」の産業展開を解説<span class="date-pill">(12/30)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> 富士通の時田隆仁社長はインタビューで、ロボットや車両などに組み込まれ現実世界で稼働するフィジカルAIについて、空間を理解して人に応じて振る舞う技術の全産業展開の重要性と課題を語った。</p>
-          <p class="field"><strong>影響/ポイント:</strong> テキストや画面内の処理から現場の空間認識・物理動作を伴うAI実装へと、国内大手の重点投資領域が拡大している。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#基盤</span>
-              
-              <span class="badge-tag">#新機能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://www.itmedia.co.jp/business/articles/2612/30/news007.html" target="_blank" rel="noopener noreferrer" title="ロボットが“空気”を読む!?　富士通が描く「空間を理解するフィジカルAI」の正体">
-                元記事を参照 ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      </article>
-      
-      <article class="card">
-        <div class="card-header">
-          
-          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
-          </span>
-          
-          <div class="card-title-wrap">
-            <h3 class="card-title">AIが専門家にとっても奇妙な独自の数学的発想を生み出し始めているとの動向報告<span class="date-pill">(01/01)</span></h3>
-          </div>
-        </div>
-
-        <div class="card-body">
-          <p class="field"><strong>概要:</strong> TechCrunchは、AIが既存知識の組み合わせにとどまらず、数学の専門家にとっても奇妙に映る独自のアプローチや新たな数学的アイデアを生み出し始めている状況を報じた。</p>
-          <p class="field"><strong>影響/ポイント:</strong> 人間の直感とは異なる推論経路をAIが探索する能力が高まっており、科学技術研究での発見支援と検証手法の高度化が同時に求められる。</p>
-          
-          <div class="card-footer">
-            <div class="tag-row">
-              
-              <span class="badge-tag">#性能</span>
-              
-            </div>
-            <div class="card-links">
-              <a class="source-link" href="https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange" target="_blank" rel="noopener noreferrer" title="AI is coming up with math that even experts find strange">
+              <a class="source-link" href="https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it" target="_blank" rel="noopener noreferrer" title="The AI graveyard: a running list of projects and startups that didn’t make it">
                 元記事を参照 ↗
               </a>
             </div>
@@ -653,7 +492,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2027-01-01 06:01 JST</span>
+      <span>最終ビルド: 2027-01-01 15:01 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>
