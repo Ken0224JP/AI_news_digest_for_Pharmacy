@@ -1,0 +1,150 @@
+{
+  "date_jst": "2027-01-02",
+  "highlights": [
+    "Anthropicが不正検知ベンダーSiftに対し、2024年6月〜2026年12月にかけてClaudeのチャットタイトルや一部モバイル位置情報を誤送信していたと公式発表",
+    "AI録音ツール「Plaud」で12月15日に発覚した不正アクセスにより、一部ユーザーの録音・文字起こし・AI要約が外部から閲覧される事案が発生",
+    "米バージニア州がAI・サイバー脅威で非常事態宣言と州兵招集を発令したほか、米各州の1月発効AI規制法や中国の「重要AI」管理法案など国内外で規制が本格化",
+    "オープンウェイト分野では米Arcee AIが426Bの「Neo-Flash」と206Bの「Neo-Lite」を公開し、llama.cppはMoE向けCUDA最適化や音声入力長制限を実装"
+  ],
+  "items": [
+    {
+      "category": "企業・クローズドAI",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "Anthropic、Claudeのタイトルや一部位置情報をSiftへ誤送信した事案を公表",
+      "published_mmdd": "01/02",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "Anthropicは2024年6月から2026年12月にかけて、不正アカウント検知ベンダーSiftに対しClaudeのチャット・プロジェクト・アーティファクトのタイトルを誤って送信していたと公式サポートで発表した。一部のケースではモバイル端末の位置情報も送信されていた。",
+      "impact": "クラウドAIサービスのチャット名やプロジェクト名にも機密や識別情報を残さない運用ルールと、外部ベンダー連携の監査確認が求められる。",
+      "pharmacy_perspective": "相談内容や業務名を推測させるチャットタイトル自体が情報漏えいリスクとなるため、タイトルへの患者・個人情報記載禁止を徹底すべきである。",
+      "source_title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)}{\"type\":\"invalid\"",
+      "source_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": true,
+      "title": "AI録音ツール「Plaud」で不正アクセス発生、一部顧客の録音やAI要約が閲覧される",
+      "published_mmdd": "01/02",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "AIノートテイキング企業のPlaudは、12月15日に発覚した不正アクセスにより一部顧客の録音データ、文字起こし、およびAI要約が外部の攻撃者にアクセスされたと発表した。影響を受けたユーザーへのメール通知が進められている。",
+      "impact": "会議や商談をクラウド連携型AIデバイスで録音・要約する運用において、音声データの保存先と侵害時の情報漏えいリスクを再点検する必要がある。",
+      "pharmacy_perspective": "服薬指導や申し送り等の音声録音・文字起こしにクラウド型AIツールを利用する場合、要配慮個人情報が侵害で流出するリスクがあるためローカル処理や医療情報ガイドライン準拠の確認が不可欠である。",
+      "source_title": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget) ",
+      "source_url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "米バージニア州がサイバー・AI脅威で非常事態宣言、12月で5州目・州兵を招集",
+      "published_mmdd": "01/02",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "米バージニア州知事が拡大するサイバー脅威に対処するため非常事態を宣言し、州兵を招集した。サイバー攻撃やAI関連の脅威を直接の理由として非常事態を宣言したのは12月だけで同州が5州目となる。",
+      "impact": "AIを悪用したサイバー攻撃が米国の自治体・重要インフラ防衛において州兵動員を伴う緊急事態レベルに達していることを示している。",
+      "pharmacy_perspective": null,
+      "source_title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News) ",
+      "source_url": "https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "米各州で1月発効のAI・テック規制法が施行、NY州のAI安全法やCA州のデータセンター規制など",
+      "published_mmdd": "01/02",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "米国各州で1月に新たなテック・AI規制法が発効し、カリフォルニア州のデータセンター規制やOSレベルの年齢確認義務、ニューヨーク州のAI安全性や若年層向けフィードに関する規制などが適用開始となった。",
+      "impact": "米国市場向けのAIサービスやプラットフォーム開発において、州ごとに異なる年齢確認・安全対策・インフラ規制へのコンプライアンス対応が急務となる。",
+      "pharmacy_perspective": null,
+      "source_title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge) ",
+      "source_url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "要検証",
+      "pharmacy_flag": false,
+      "title": "中国が包括的AI法案の草案を公開、複数産業の基盤となる「重要AI」を政府管理下に",
+      "published_mmdd": "01/01",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "中国政府は1月1日に包括的なAI規制法案の草案を公開し、複数産業にわたって基盤的役割を果たす「重要AI（critical AI）」システムを政府の管理下に置く方針を示した。",
+      "impact": "中国市場に関わるAI基盤モデルや産業用AIシステムの提供・調達において、政府の認可・管理要件が明確化される見通しである。",
+      "pharmacy_perspective": null,
+      "source_title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press) ",
+      "source_url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "米Arcee AI、426Bの「Neo-Flash」と206Bの「Neo-Lite」をオープンウェイトで公開",
+      "published_mmdd": "01/02",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "米Arcee AIが事前学習パイプラインを改良し、約19日間で学習した総パラメータ数426Bの「Neo-Flash」と、65兆トークンで学習した206Bの「Neo-Lite」のオープンウェイト基盤モデルを公開した。",
+      "impact": "Trinityファミリー以降の事前学習効率化の成果であり、今後のファインチューニングや自社ホスティング向け派生モデルのベースとして注目される。",
+      "pharmacy_perspective": null,
+      "source_title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI) ",
+      "source_url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base"
+    },
+    {
+      "category": "ローカル・オープンAI",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "llama.cpp b13885〜b13893公開、MoE向けCUDAカーネルやJinja処理・音声長制限を改善",
+      "published_mmdd": "01/02",
+      "tags": [
+        "性能",
+        "基盤"
+      ],
+      "summary": "llama.cppのb13885〜b13893が公開され、Q4_K/Q5_KのMoEエキスパート向けCUDA MMQカーネル追加やHIP/CUDAのget_rows最適化、Jinjaの文字単位カウントとデフォルト値処理の統一、音声デコード時の最大長制限（デフォルト600秒）が実装された。",
+      "impact": "MoEモデルのCUDA推論高速化に加え、マルチバイト文字を含むテンプレートや長時間音声入力時のメモリ安全性が向上する。",
+      "pharmacy_perspective": null,
+      "source_title": "ggml-org/llama.cpp b13893",
+      "source_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13893"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "トランプ米大統領、中国・ロシア等関連の自動車と一部車載AI技術を15年間禁止する法案に署名",
+      "published_mmdd": "01/01",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "トランプ米大統領は、中国、ロシア、イラン、北朝鮮に関連する自動車および一部の車載AI技術について、輸入・生産・販売を少なくとも15年間禁止する法案に署名した。",
+      "impact": "コネクテッドカーや車載AIシステムにおけるサプライチェーンの地政学的な分断が長期固定化される。",
+      "pharmacy_perspective": null,
+      "source_title": "Trump signs a bill banning imports, production, and sales of cars and some in-car AI tech tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press) ",
+      "source_url": "https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d"
+    },
+    {
+      "category": "横断・エコシステム",
+      "importance": "把握のみ",
+      "pharmacy_flag": false,
+      "title": "次期米下院議長のジェフリーズ氏、米国民と人類の安全が担保されるまで先端AI開発の停止を要求",
+      "published_mmdd": "01/02",
+      "tags": [
+        "規約・安全"
+      ],
+      "summary": "次期米下院議長のハキーム・ジェフリーズ氏はFinancial Timesの取材に対し、米国民と人類の安全性を中心に据えられるようになるまで高度なAIモデルの開発を一時停止すべきだと訴えた。",
+      "impact": "2027年の米国議会において、先端AI開発の規制強化や安全基準義務化に向けた政治的圧力が高まる可能性がある。",
+      "pharmacy_perspective": null,
+      "source_title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times) ",
+      "source_url": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38"
+    }
+  ],
+  "excluded_count": 52,
+  "merged_count": 4
+}
