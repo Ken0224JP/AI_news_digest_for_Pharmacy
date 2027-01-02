@@ -8,9 +8,9 @@
   <link rel="manifest" href="../manifest.json" />
   <link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="../icons/apple-touch-icon.png" />
-  <link rel="stylesheet" href="../assets/style.css?v=202701020601" />
-  <script src="../assets/theme.js?v=202701020601"></script>
-  <script src="../assets/push.js?v=202701020601" defer></script>
+  <link rel="stylesheet" href="../assets/style.css?v=202701021501" />
+  <script src="../assets/theme.js?v=202701021501"></script>
+  <script src="../assets/push.js?v=202701021501" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -66,12 +66,20 @@
 
   <div class="container">
     <div class="meta-bar">
-      アーカイブ: 2027-01-02 JST / 掲載: 9件 / 除外: 52件（重複統合: 4件）
+      アーカイブ: 2027-01-02 JST / 掲載: 19件 / 除外: 96件（重複統合: 5件）
     </div>
 
     <section class="highlights">
       <h2>今日のハイライト</h2>
       <ul>
+        
+        <li>llama.cpp b13894〜b13895が公開され、CUDA向けMXFP4の32ビット整列ロード最適化とJinjaテンプレートへのadd_generation_prompt引き渡し修正が実施された。</li>
+        
+        <li>Simon Willison氏が2026年のLLM動向を「ツールをループで使う年」と総括し、AIエージェントの実用ソフトウェア化とコード生成比率の劇的な変化を指摘した。</li>
+        
+        <li>2027年の実務定着に向け、AIコスト投資の判断軸「4つの問い」や情シス任せにしないAX推進体制、モデル・ハーネス・アプリの3層構造などの解説が相次いだ。</li>
+        
+        <li>カンボジアの詐欺拠点からの脱出に際し、ChatGPTが国際機関等への安全な連絡手順を案内した事例がAP通信により報じられた。</li>
         
         <li>Anthropicが不正検知ベンダーSiftに対し、2024年6月〜2026年12月にかけてClaudeのチャットタイトルや一部モバイル位置情報を誤送信していたと公式発表</li>
         
@@ -123,10 +131,111 @@
         </div>
       </article>
       
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">カンボジアの詐欺拠点からの脱出でChatGPTが国際機関等への連絡手順を案内<span class="date-pill">(01/02)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> カンボジアの詐欺拠点に監禁された中国人男性が、外部へ売られる危機に直面する中でChatGPTを活用し、国際機関や欧米メディアへ安全に連絡する手順の案内を受けて脱出に成功したとAP通信が報じた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 汎用チャットAIが緊急時の情報収集や対外連絡の支援ツールとして機能し得る一方、高リスク状況下での誤案内リスクや安全対策の在り方も問われる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1" target="_blank" rel="noopener noreferrer" title="How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press) - Techmeme (AI厳選) - 2027-01-02">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
     </section>
     
     <section class="category-block">
       <h2 class="section-title">2. ローカル・オープンAI</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">llama.cpp b13894〜b13895公開、CUDAのMXFP4整列ロード最適化とJinjaプロンプト制御を修正<span class="date-pill">(01/02)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> b13894ではCUDAのMMVQおよびMMQ向けにMXFP4の32ビット整列ロードを導入（AMDおよびHIPはvdr=2設定を維持）し、b13895ではchat処理でadd_generation_promptがfalseの値をJinjaへ正しく渡すよう修正された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> MXFP4量子化モデルのCUDA推論効率向上とチャットテンプレート処理の正確性改善により、ローカルLLM運用時の応答整合性と処理性能が高まる。</p>
+          
+          <div class="pharm-box">
+            <strong>薬局視点:</strong> 処方・服薬指導記録など要配慮個人情報を外部へ送信しないローカルLLM運用において、量子化モデルの推論高速化とテンプレート不具合解消は安定した薬局内稼働に直結する。
+          </div>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#性能</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://github.com/ggml-org/llama.cpp/releases/tag/b13895" target="_blank" rel="noopener noreferrer" title="ggml-org/llama.cpp b13895">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">著名クリエイターPewDiePie氏がローカルPCで無料実行できる独自AIモデルを公開<span class="date-pill">(01/02)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> YouTuberのPewDiePie氏が独自のAIモデルを公開し、手元のコンピュータ上で無料で実行できるとTechish Kenyaが報じた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 著名クリエイター個人によるローカル実行可能なAIモデルの公開は、オープンウェイトやローカル推論の裾野が一般層へ広がっている動向を示す。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+              <span class="badge-tag">#コスト</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://news.google.com/rss/articles/CBMiekFVX3lxTE55ekxyX1U0MnBmTi05SzduYlp6LUtWaVFfdHUyMEU4eU9tTFBNY3JkUmlTMUp3Y25KWmlJdTB5NlkwSktVNmdfU2NIYjlfLTJ1RWVjMV9tMVJ5UWNlQXJvU2ZOaGVYR0tnZDJ3SlRmM2hHb1FXSHlqUzR3?oc=5" target="_blank" rel="noopener noreferrer" title="PewDiePie has released his own AI model, and you can run it on your computer for free - Techish Kenya">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
       
       <article class="card">
         <div class="card-header">
@@ -198,6 +307,72 @@
     
     <section class="category-block">
       <h2 class="section-title">3. 横断・エコシステム</h2>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">Simon Willison氏が2026年のLLM動向を総括、ツールをループ実行するエージェントが実用段階へ<span class="date-pill">(01/02)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 開発者Simon Willison氏は2026年を「ループ内でツールを使う年」と総括し、エージェントが実用的なソフトウェア分野として定着してコードの95%をAIが記述する開発現場も珍しくなくなったほか、数学・暗号・ゲーム開発にも波及したと振り返った。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 単発のチャット応答から自律的なツールループ実行へと開発パラダイムが移行しており、既存の開発ワークフローやテスト・レビュー体制の再設計が急務となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+              <span class="badge-tag">#性能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://simonwillison.net/2027/Jan/1/2026-in-llms" target="_blank" rel="noopener noreferrer" title="2026 in LLMs: The year of tools in a loop">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="要検証（実務・規約・セキュリティ等に影響）" aria-label="要検証">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">膨らむAIコストへの対策としてAI投資の妥当性を見極める「4つの問い」を解説<span class="date-pill">(01/02)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> ビジネスを支えるAI関連コストの増大に対し、AIの価値や成果を損なわずに投資の是非を判断するための基準として「4つの問い」による整理手法が解説された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> API利用料や運用費が膨張しやすいフェーズにおいて、導入前の費用対効果と継続基準を明文化するガバナンス整備の参考になる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#コスト</span>
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/business/articles/2701/02/news002.html" target="_blank" rel="noopener noreferrer" title="膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
       
       <article class="card">
         <div class="card-header">
@@ -335,6 +510,161 @@
           </span>
           
           <div class="card-title-wrap">
+            <h3 class="card-title">2026年の実務課題を踏まえ2027年を「AI実装元年」とするための分岐点を考察<span class="date-pill">(01/02)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 生成AIやAIエージェントが急速に浸透した2026年に実務上の課題が噴出した状況を受け、期待と懸念が交錯する2027年に企業は何を目指すべきかの論点が整理された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> PoCから実務定着へ移行する際の組織的障壁や課題認識を把握する材料となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html" target="_blank" rel="noopener noreferrer" title="2027年を“AI実装元年”にできるか否かの分かれ道とは">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">アナリストDan Wang氏が年次書簡を公開、AIによる個人把握への抵抗や米中テック動向を考察<span class="date-pill">(01/02)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 技術アナリストのDan Wang氏が2026年の年次書簡を公開し、AIが個人について政府や同僚以上に把握し得る状況下でAIから「読解不能」になることやAIへの権限委譲への抵抗、弱含む経済下での中国のテックブームと米国のダイナミズムを論じた。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIによる個人の行動データ蓄積と自律的な権限拡大が進む中、プライバシー防衛や地政学的な米中技術競争の長期的視座を把握できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#規約・安全</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://danwang.co/2026-letter" target="_blank" rel="noopener noreferrer" title="Tech analyst Dan Wang reflects on becoming "illegible" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang) - Techmeme (AI厳選) - 2027-01-02">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">スマートフォン上でその場での自分専用アプリ作成を可能にするツール「Antigravity」を紹介<span class="date-pill">(01/01)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> スマートフォンやPC向けのAIツール活用解説にて、スマートフォン上からその場で自分専用のアプリを作成できるようになったツール「Antigravity」の使いこなし方が紹介された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 非エンジニアでもモバイル端末から即座に業務・個人向け小規模アプリを生成できる環境の広がりを示している。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#新機能</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://ai.watch.impress.co.jp/docs/serial/beginner/2168471.html" target="_blank" rel="noopener noreferrer" title="日沼諭史の「AI活用入門塾」 スマホで、その場で自分専用アプリを作る！ が可能になった「Antigravity」">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">「AI変革（AX）」と従来DXの違いや情報システム部門任せにしない推進体制を図解<span class="date-pill">(01/01)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> AI時代に求められる「AI変革（AX）」が従来のDXとどう異なるのか、また情報システム部門に依存せず全社でAI推進体制を構築する方法について図解を交えて解説された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> 現場主導でのAI活用推進やIT部門との役割分担を整理する際の社内合意形成に活用できる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/business/articles/2701/01/news005.html" target="_blank" rel="noopener noreferrer" title="図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
+            <h3 class="card-title">生成AIシステムを構成する「モデル」「ハーネス」「アプリ」の3層構造と役割を解説<span class="date-pill">(12/31)</span></h3>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <p class="field"><strong>概要:</strong> 生成AIの内部構造が「モデル」「ハーネス」「アプリ」の3つのレイヤーに分かれている点に着目し、それぞれの機能と役割の違いが解説された。</p>
+          <p class="field"><strong>影響/ポイント:</strong> AIツールの選定やトラブル切り分けにおいて、モデル自体と制御ハーネス・UI層の責任境界を整理する基礎知識となる。</p>
+          
+          <div class="card-footer">
+            <div class="tag-row">
+              
+              <span class="badge-tag">#基盤</span>
+              
+            </div>
+            <div class="card-links">
+              <a class="source-link" href="https://www.itmedia.co.jp/business/articles/2612/31/news004.html" target="_blank" rel="noopener noreferrer" title="生成AIの「モデル」「ハーネス」「アプリ」どう違う？　知れば納得、AIシステムの仕組み">
+                元記事を参照 ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
+      
+      <article class="card">
+        <div class="card-header">
+          
+          <span class="importance-icon" title="把握のみ（トレンド・中長期参考）" aria-label="把握のみ">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></svg>
+          </span>
+          
+          <div class="card-title-wrap">
             <h3 class="card-title">トランプ米大統領、中国・ロシア等関連の自動車と一部車載AI技術を15年間禁止する法案に署名<span class="date-pill">(01/01)</span></h3>
           </div>
         </div>
@@ -393,7 +723,7 @@
     
 
     <footer>
-      <span>最終ビルド: 2027-01-02 06:01 JST</span>
+      <span>最終ビルド: 2027-01-02 15:01 JST</span>
       <span>Powered by GitHub Actions + Gemini API + Cloudflare Pages</span>
     </footer>
   </div>
